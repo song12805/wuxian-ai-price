@@ -8,7 +8,7 @@
   const themeBtn = document.getElementById("theme-toggle");
   if (themeBtn) {
     const syncIcon = () => {
-      themeBtn.textContent = root.getAttribute("data-theme") === "dark" ? "☀️ 亮色" : "🌙 暗色";
+      themeBtn.textContent = root.getAttribute("data-theme") === "dark" ? "☀" : "☾";
     };
     syncIcon();
     themeBtn.addEventListener("click", () => {
