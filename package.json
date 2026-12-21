@@ -1,0 +1,15 @@
+{
+  "name": "wuxian-ai-price",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "无限 AI 比价 (wuxian66.com) — AI 订阅卡网实时到手价采集与静态比价站",
+  "scripts": {
+    "scrape": "node src/scrape.mjs",
+    "build": "node src/build.mjs",
+    "all": "npm run scrape && npm run build"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

@@ -1,0 +1,40 @@
+name: Scrape & Build AI Price Site
+
+on:
+  schedule:
+    # 每 3 小时自动采集并更新数据（UTC 时间）
+    - cron: "0 */3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  scrape-and-build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Run price scraper
+        run: npm run scrape
+
+      - name: Verify static site build
+        run: npm run build
+
+      - name: Commit updated price snapshots
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/
+          if git diff --cached --quiet; then
+            echo "No price changes detected."
+          else
+            git commit -m "chore: update price data $(date -u +'%Y-%m-%d %H:%M UTC')"
+            git push
+          fi
