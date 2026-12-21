@@ -41,10 +41,11 @@
     if (!index) return;
     const items = index.filter(x => matches([x.name, x.sub, x.type].join(" "), input.value)).slice(0, 12);
     results.replaceChildren();
-    if (!items.length) results.textContent = "未找到匹配的商品或店铺";
+    if (!items.length) results.textContent = "未找到匹配的商品、店铺或攻略";
     for (const item of items) {
       const link = document.createElement("a");
       link.href = item.url;
+      if (item.sponsored) link.rel = "sponsored nofollow noopener noreferrer";
       link.innerHTML = '<div><strong></strong><small></small></div><span class="tag good"></span>';
       link.querySelector("strong").textContent = item.name;
       link.querySelector("small").textContent = item.sub;
@@ -82,6 +83,11 @@
       e.preventDefault();
       openSearch();
     } else if (modal.open && !e.isComposing) {
+      if (e.key === "Escape") {
+        e.preventDefault();
+        modal.close();
+        return;
+      }
       const links = [...results.querySelectorAll("a")];
       if (e.key === "Enter" && e.target === input) links[0]?.click();
       if (e.key === "ArrowDown" || e.key === "ArrowUp") {
@@ -100,6 +106,68 @@
         onChange(button);
       });
     }
+  }
+
+
+  const board = $("#relay-rows");
+  if (board) {
+    const { rows, models, exchange } = JSON.parse($("#relay-data").textContent);
+    const elements = new Map([...board.rows].map(row => [row.dataset.slug, row]));
+    const sort = $("#relay-sort");
+    const model = $("#model");
+    const fields = [...document.querySelectorAll(".calc-fields input")];
+    const result = $("#costs");
+    let filterKey = "all";
+    let visible = rows;
+
+    function estimate() {
+      if (fields.some(field => !field.validity.valid)) {
+        result.textContent = "请在三项费用与用量中输入 0 至 1 亿之间的数字。";
+        return;
+      }
+      const [input, output, monthly] = fields.map(field => field.valueAsNumber);
+      const cost = ([i,o]) => input * i + output * o;
+      const official = cost(models[model.value].usd) * exchange;
+      const quotes = visible.filter(r => r.models[model.value])
+        .map(r => ({name:r.name, price:cost(r.models[model.value])}))
+        .sort((a,b) => a.price - b.price);
+      const best = quotes[0];
+      const totals = [
+        ["官方 API", official], [best ? "中转站 · " + best.name : "中转站暂无同款", best?.price], ["订阅月卡", monthly],
+      ];
+      const min = Math.min(...totals.map(([,v]) => v ?? Infinity));
+      result.replaceChildren();
+      for (const [label, value] of totals) {
+        const box = document.createElement("div");
+        const amount = document.createElement("strong");
+        if (value != null && value.toFixed(2) === min.toFixed(2)) {
+          box.className = "cheapest";
+          box.append("最低 · ");
+        }
+        amount.textContent = value == null ? "—" : "¥" + value.toFixed(2);
+        box.append(label, amount);
+        result.append(box);
+      }
+    }
+
+    function updateBoard() {
+      const compare = {
+        score: (a,b) => b.score - a.score,
+        multiplier: (a,b) => a.multiplier - b.multiplier,
+        claude: (a,b) => (a.models.claude?.[0] ?? Infinity) - (b.models.claude?.[0] ?? Infinity),
+      };
+      visible = rows.filter(row => filterKey === "all" || row[filterKey]).sort(compare[sort.value]);
+      board.replaceChildren(...visible.map(row => elements.get(row.slug)));
+      estimate();
+    }
+    bindFilters("[data-relay]", button => {
+      filterKey = button.dataset.relay;
+      updateBoard();
+    });
+    for (const field of fields) field.addEventListener("input", estimate);
+    model.addEventListener("change", estimate);
+    sort.addEventListener("change", updateBoard);
+    updateBoard();
   }
 
   const market = $("#market-table");

@@ -3,6 +3,12 @@ import crypto from "node:crypto";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 
+import { loadHistory } from "./history.mjs";
+import { outbound } from "./outbound.mjs";
+import { esc, json, external, placements, trend, highlights, infoPages } from "./components.mjs";
+import { guidePages } from "./guides.mjs";
+import { relayPage } from "./relay.mjs";
+
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, "..");
 const DATA_DIR = path.join(ROOT, "data");
@@ -53,15 +59,6 @@ function productIcon(category) {
 }
 
 
-function esc(s) {
-  return String(s ?? "")
-    .replace(/&/g, "&amp;")
-    .replace(/</g, "&lt;")
-    .replace(/>/g, "&gt;")
-    .replace(/"/g, "&quot;")
-    .replace(/'/g, "&#39;");
-}
-
 function fmtPriceSplit(p) {
   if (p == null) return `<span style="color:var(--text-faint)">暂无现货</span>`;
   const [intPart, decPart] = Number(p).toFixed(2).split(".");
@@ -69,6 +66,7 @@ function fmtPriceSplit(p) {
 }
 
 function fmtCount(n) {
+  if (n == null) return "—";
   if (!n) return "0";
   if (n >= 10000) return `${(n / 10000).toFixed(1)}万`;
   if (n >= 1000) return `${(n / 1000).toFixed(1)}k`;
@@ -90,13 +88,14 @@ function calcMedian(nums) {
 
 function layout({ title, description, canonical, activeNav, meta, body, jsonLd }) {
   const ldScript = jsonLd
-    ? `<script type="application/ld+json">${JSON.stringify(jsonLd)}</script>`
+    ? `<script type="application/ld+json">${json(jsonLd)}</script>`
     : "";
 
   const symbols = { gpt: "💬", gemini: "✦", claude: "✴", grok: "✕", other: "🛠" };
   const navLinks = [
     { href: "/", label: "🏠 全部行情", key: "home" },
     ...CATEGORIES.map(c => ({ href: `/c/${c.id}/`, label: `${symbols[c.id]} ${c.name}`, key: c.id })),
+    { href: "/relay/", label: "⚡ 中转站", key: "relay" },
     { href: "/shops/", label: "🏪 店铺库", key: "shops" },
     { href: "/status/", label: "📡 采集监控", key: "status" },
     { href: "/guides/", label: "📖 避坑指南", key: "guides" },
@@ -159,6 +158,8 @@ function layout({ title, description, canonical, activeNav, meta, body, jsonLd }
         <a href="/shops/">店铺库</a>
         <a href="/status/">采集监控</a>
         <a href="/guides/">避坑指南</a>
+        <a href="/submit/">收录与商务合作</a>
+        <a href="/disclosure/">商业披露与排序</a>
         <a href="/about/">免责声明</a>
         <a href="/llms.txt">llms.txt</a>
         <a href="/api/v1/index.json">JSON API</a>
@@ -170,7 +171,7 @@ function layout({ title, description, canonical, activeNav, meta, body, jsonLd }
     <div class="modal-box">
       <div class="modal-row">
         ${icon("search")}
-        <input id="search-input" type="search" aria-label="搜索套餐或店铺" placeholder="搜索套餐或店铺名称…" autocomplete="off" autofocus />
+        <input id="search-input" type="search" aria-label="搜索套餐、店铺或攻略" placeholder="搜索套餐、店铺或攻略名称…" autocomplete="off" autofocus />
         <button type="button" aria-label="关闭搜索">×</button>
       </div>
       <div id="search-results" aria-live="polite"></div>
@@ -195,9 +196,9 @@ function renderOffer(o, idx, shopMap) {
     </td>
     <td class="stock">${esc(o.stock_label)}</td>
     <td class="cost"><strong>¥${o.final_price.toFixed(2)}</strong>
-      <small>标价 ¥${o.list_price.toFixed(2)} ${o.buyer_pays_fee ? `+ ${o.fee_rate}%` : "免手续费"}</small>
+      <small>标价 ¥${o.list_price.toFixed(2)} ${o.fee_unknown ? "费率待核实" : o.buyer_pays_fee ? `+ ${o.fee_rate}%` : "免手续费"}</small>
     </td>
-    <td class="buy">${o.in_stock ? `<a class="btn-soft" href="${esc(o.url)}" target="_blank" rel="nofollow noopener noreferrer">直达购买 ↗</a>` : "缺货"}</td>
+    <td class="buy">${o.in_stock ? `<a class="btn-soft" ${external(o)}>直达购买 ↗</a>` : esc(o.stock_label)}</td>
   </tr>`;
 }
 
@@ -229,10 +230,10 @@ function renderSkuRow(s, shopMap) {
     <tr class="summary${top.length ? " expandable" : ""}">
       <td class="product"><div>${productIcon(s.category)}
         <div><strong title="${esc(s.desc)}">${esc(s.name)}</strong>
-          <small title="${esc(s.lowest_shop)}">${icon("shop")}${esc(s.lowest_shop || "暂无现货")}</small>
+          <small title="${esc(s.lowest_shop)}">${icon("shop")}${esc(s.lowest_shop || (s.pending ? "等待首次采集" : "暂无现货"))}</small>
         </div></div>
       </td>
-      <td class="low"><strong>${fmtPriceSplit(s.lowest_price)}</strong>${s.save_percent > 0 ? `<span class="save-pill">省 ${s.save_percent}%</span>` : ""}</td>
+      <td class="low"><strong>${s.pending ? "—" : fmtPriceSplit(s.lowest_price)}</strong>${s.save_percent > 0 ? `<span class="save-pill">省 ${s.save_percent}%</span>` : ""}${trend(s, 7)}</td>
       <td class="average">${price(s.avg_price)}</td>
       <td class="official">${price(s.official_cny)}</td>
       <td class="availability"><span class="${top.length ? "stock" : ""}">${s.in_stock_shops}</span> / ${s.total_shops} 家</td>
@@ -266,8 +267,9 @@ function workbench(skus, shopMap, all = false) {
         </select>${icon("down")}</label>
       </div>
     </div>
+    ${all ? highlights(skus) : ""}
     <table id="market-table" aria-label="订阅规格与价格">
-      <thead><tr><th>订阅规格 / 最低价店铺</th><th>最低到手价 <span>含手续费</span></th><th>市场均价</th><th>官方参考价</th><th>有货店铺</th><th>快速比价</th></tr></thead>
+      <thead><tr><th>订阅规格 / 最低价店铺</th><th>最低到手价 <span>含费 · 近 7 天</span></th><th>市场均价</th><th>官方参考价</th><th>有货店铺</th><th>快速比价</th></tr></thead>
       ${skus.map(s => renderSkuRow(s, shopMap)).join("")}
     </table>
     <div class="empty" hidden>未找到匹配的规格 <button type="button">清空筛选</button></div>
@@ -318,6 +320,13 @@ async function main() {
   const shopsData = JSON.parse(
     await fs.readFile(path.join(DATA_DIR, "api", "v1", "shops.json"), "utf8")
   );
+  const config = async name => JSON.parse(await fs.readFile(path.join(ROOT, "config", name + ".json"), "utf8"));
+  const campaigns = new Map((await config("shops")).map(shop => [shop.id, shop]));
+  const rules = await config("skus");
+  const sponsors = await config("sponsors");
+  const relays = await config("relays");
+  const history = await loadHistory(path.join(DATA_DIR, "history.json"), indexData);
+  shopsData.shops = shopsData.shops.map(s => outbound(s, campaigns.get(s.id)));
   const shopMap = new Map(shopsData.shops.map((s) => [s.id, s]));
 
   await fs.rm(DIST_DIR, { recursive: true, force: true });
@@ -329,16 +338,27 @@ async function main() {
   ASSET_VER = crypto.createHash("sha256").update(cssRaw + jsRaw).digest("hex").slice(0, 8);
 
   await copyDir(path.join(DATA_DIR, "api"), path.join(DIST_DIR, "api"));
-  await fs.copyFile(path.join(DATA_DIR, "llms.txt"), path.join(DIST_DIR, "llms.txt"));
-
-  const sitemapUrls = ["/", "/shops/", "/status/", "/guides/", "/about/"];
-
-  const skus = await Promise.all(indexData.skus.map(async ({sku}) =>
-    JSON.parse(await fs.readFile(path.join(DATA_DIR, "api", "v1", "sku", `${sku}.json`), "utf8"))
-  ));
+  const sitemapUrls = ["/", "/shops/", "/status/", "/about/"];
+  // Newly configured SKUs may not yet exist in the last successful snapshot.
+  const summaries = new Set(indexData.skus.map(s => s.sku));
+  const skus = await Promise.all(rules.map(async rule => {
+    const sku = rule.sku;
+    const data = summaries.has(sku)
+      ? JSON.parse(await fs.readFile(path.join(DATA_DIR, "api", "v1", "sku", sku + ".json"), "utf8"))
+      : { sku, category: rule.category, category_name: rule.category_name, lowest_price: null,
+          in_stock_shops: 0, total_shops: 0, offers: [], pending: true };
+    data.offers = data.offers.map(o => outbound(o, campaigns.get(o.shop_id)));
+    return { ...data, name: rule.name, desc: rule.desc, history: history[sku] || [] };
+  }));
+  // Match priority belongs to the classifier. Lead the UI with existing, available categories.
+  skus.sort((a,b) => Number(!!a.pending) - Number(!!b.pending) ||
+    CATEGORIES.findIndex(c => c.id === a.category) - CATEGORIES.findIndex(c => c.id === b.category) ||
+    Number(a.sku !== "gpt_plus_topup") - Number(b.sku !== "gpt_plus_topup"));
+  indexData.skus = skus;
 
   const homeBody = `
     ${hero(indexData, shopsData.shops)}
+    ${placements(sponsors.homepage_slots)}
     ${workbench(skus, shopMap, true)}
     <div class="update-note">${icon("clock")} 更新于 ${esc(indexData.generated_cst)}（北京时间）</div>
 
@@ -352,7 +372,7 @@ async function main() {
           ${shopsData.shops
             .slice(0, 6)
             .map(
-              (s) => `<a class="shop-mini" href="${esc(s.url)}" target="_blank" rel="nofollow noopener noreferrer">
+              (s) => `<a class="shop-mini" ${external(s)}>
                 <span class="shop-mini-name">${esc(s.name)}</span>
                 <span class="shop-mini-meta">销量 ${fmtCount(s.sell_count)}</span>
               </a>`
@@ -452,6 +472,7 @@ async function main() {
           <div style="margin-bottom:8px"><span class="cat-tag">${esc(skuData.category_name)}</span></div>
           <h1>${esc(skuData.name)}</h1>
           <p>${esc(skuData.desc)}</p>
+          <div class="detail-trend">近 14 天最低价 ${trend(skuData, 14)}</div>
           <div class="kpi-row">
             <div><div class="kpi-label">中位到手价</div><div class="kpi-val">${medianPrice != null ? `¥${medianPrice.toFixed(2)}` : "—"}</div></div>
             <div><div class="kpi-label">最高报价</div><div class="kpi-val">${maxPrice != null ? `¥${maxPrice.toFixed(2)}` : "—"}</div></div>
@@ -469,14 +490,15 @@ async function main() {
             bestOffer
               ? `<div>
                   <div class="best-price">¥${bestOffer.final_price.toFixed(2)}</div>
-                  <div style="font-size:12.5px;color:var(--text-muted);margin-top:2px">${esc(bestOffer.shop_name)} · ${bestOffer.buyer_pays_fee ? `已含 ${bestOffer.fee_rate}% 通道费` : "免手续费"} · ${esc(bestOffer.stock_label)}</div>
+                  <div style="font-size:12.5px;color:var(--text-muted);margin-top:2px">${esc(bestOffer.shop_name)} · ${bestOffer.fee_unknown ? "费率待核实" : bestOffer.buyer_pays_fee ? `已含 ${bestOffer.fee_rate}% 通道费` : "免手续费"} · ${esc(bestOffer.stock_label)}</div>
                 </div>
-                <a class="btn-primary" href="${esc(bestOffer.url)}" target="_blank" rel="nofollow noopener noreferrer">立即查看最低价店铺 ↗</a>`
-              : `<div style="color:var(--text-muted);font-size:14px">当前监测店铺暂无现货，可稍后刷新查看。</div>`
+                <a class="btn-primary" ${external(bestOffer)}>立即查看最低价店铺 ↗</a>`
+              : `<div style="color:var(--text-muted);font-size:14px">${skuData.pending ? "等待首次采集，暂时没有报价。" : "当前监测店铺暂无现货，可稍后刷新查看。"}</div>`
           }
         </div>
       </section>
 
+      ${placements(sponsors.sku_top_slots, skuData.sku)}
       <section class="offer-panel">
         <div class="offer-toolbar">
           <div class="chip-list">
@@ -496,14 +518,14 @@ async function main() {
           </div>
         </div>
         ${offersTable(skuData.offers, shopMap, true)}
-        <div class="empty" hidden>暂无匹配报价 <button type="button">清空筛选</button></div>
+        <div class="empty" hidden>${skuData.pending ? "首次采集后将显示店铺报价。" : "暂无匹配报价"} <button type="button" ${skuData.pending ? "hidden" : ""}>清空筛选</button></div>
       </section>
     `;
 
     await writeHtml(
       `sku/${skuData.sku}/index.html`,
       layout({
-        title: `${skuData.name} 低至 ${skuData.lowest_price != null ? `¥${skuData.lowest_price}` : "暂无现货"}`,
+        title: `${skuData.name} ${skuData.lowest_price != null ? `低至 ¥${skuData.lowest_price}` : skuData.pending ? "待采集" : "暂无现货"}`,
         description: `${skuData.name} 实时卡网比价，${skuData.in_stock_shops} 家有货，最低含手续费到手价 ${skuData.lowest_price != null ? `¥${skuData.lowest_price}` : "暂无"}。`,
         canonical: `/sku/${skuData.sku}/`,
         activeNav: skuData.category,
@@ -520,6 +542,7 @@ async function main() {
         <h1>已收录发卡店铺库 (${shopsData.shops.length} 家)</h1>
         <p>按店铺历史累计销量排序，公开展示平台归属、保证金、支付通道费率与现货商品数。</p>
       </div>
+      <a class="btn-soft" href="/submit/">申请收录 →</a>
     </div>
     <section class="offer-panel">
       <div class="table-wrap">
@@ -546,9 +569,9 @@ async function main() {
                   </td>
                   <td><span class="tag">${esc(s.platform.toUpperCase())}</span></td>
                   <td class="mono" style="text-align:right;font-weight:700">${fmtCount(s.sell_count)}</td>
-                  <td class="mono" style="text-align:right;color:var(--text-muted)">${s.buyer_pays_fee ? `买家 ${s.fee_rate}%` : "0%"}</td>
+                  <td class="mono" style="text-align:right;color:var(--text-muted)">${s.fee_unknown ? "待核实" : s.buyer_pays_fee ? `买家 ${s.fee_rate}%` : "0%"}</td>
                   <td class="mono" style="text-align:right"><span><strong>${s.in_stock_count}</strong> / ${s.item_count}</span></td>
-                  <td style="text-align:right"><a class="btn-soft" href="${esc(s.url)}" target="_blank" rel="nofollow noopener noreferrer">进店 ↗</a></td>
+                  <td style="text-align:right"><a class="btn-soft" ${external(s)}>进店 ↗</a></td>
                 </tr>`
               )
               .join("")}
@@ -620,62 +643,20 @@ async function main() {
     })
   );
 
-  // 6. 避坑指南 /guides/index.html
-  const faqLd = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    mainEntity: [
-      {
-        "@type": "Question",
-        name: "ChatGPT Plus 直充、成品号和短效号怎么选？",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "长期自用首选自有号直充，保留对话记录；成品号适合即买即用但归属在商家；短效号多仅保首登，只适合临时测试。",
-        },
-      },
-    ],
-  };
-  const guidesBody = `
-    <div class="hero-banner">
-      <div><h1>AI 订阅选购与避坑指南</h1><p>下单前花 2 分钟看懂交付形态、质保条款与常见风险。</p></div>
-    </div>
-    <section class="offer-panel">
-      <div class="prose">
-        <h2>一、四种常见交付形态对照</h2>
-        <div class="table-wrap" style="margin:12px 0">
-          <table>
-            <thead><tr><th>形态</th><th>归属权</th><th>适用场景</th><th>注意事项</th></tr></thead>
-            <tbody>
-              <tr><td><strong>自有号直充</strong></td><td>你自己</td><td>长期主力使用</td><td>核对正规渠道，警惕黑卡代付。</td></tr>
-              <tr><td><strong>月付成品号</strong></td><td>商家</td><td>即买即用</td><td>看清是否质保 30 天及原邮交付。</td></tr>
-              <tr><td><strong>短效 / 日抛号</strong></td><td>商家</td><td>临时测试</td><td>多仅保首登，掉订不赔。</td></tr>
-              <tr><td><strong>Team 席位</strong></td><td>商家工作区</td><td>高额度过渡</td><td>管理员可随时移出，确认有效期。</td></tr>
-            </tbody>
-          </table>
-        </div>
-        <h2>二、下单前 5 条自查清单</h2>
-        <ul>
-          <li>看清最终到手价（本站已自动加上通道手续费）。</li>
-          <li>勾选「仅看有货」，避开缺货引流标价。</li>
-          <li>整月使用认准「质保 30 天」而非「仅保首登」。</li>
-          <li>Claude / Gemini 对出口 IP 敏感，尽量使用固定干净节点。</li>
-          <li>不要在非官方成品号或拼车号中存放机密与个人隐私。</li>
-        </ul>
-      </div>
-    </section>
-  `;
-  await writeHtml(
-    "guides/index.html",
-    layout({
-      title: "选购与避坑指南",
-      description: "ChatGPT Plus 直充、成品号、短效号与 Team 席位对比及避坑清单。",
-      canonical: "/guides/",
-      activeNav: "guides",
-      meta: indexData,
-      body: guidesBody,
-      jsonLd: faqLd,
-    })
-  );
+  const pages = [...infoPages, relayPage(relays, sponsors.relay_slots), ...guidePages(SITE_URL)];
+  for (const page of pages) {
+    sitemapUrls.push(page.url);
+    const body = page.html ?? `<div class="hero-banner"><div><h1>${esc(page.name)}</h1>
+      <p>${esc(page.sub)}</p></div><a class="btn-soft" href="/">← 返回行情</a></div>
+      <article class="offer-panel prose">${page.body}</article>`;
+    await writeHtml(page.url.slice(1) + "index.html", layout({
+      title: page.name, description: page.sub, canonical: page.url,
+      activeNav: page.url.split("/")[1], meta: indexData, body, jsonLd: page.jsonLd,
+    }));
+  }
+  const llms = await fs.readFile(path.join(DATA_DIR, "llms.txt"), "utf8");
+  await fs.writeFile(path.join(DIST_DIR, "llms.txt"), llms + "\n## 站内导航\n" +
+    pages.map(p => `- [${p.name}](${SITE_URL}${p.url})：${p.sub}`).join("\n") + "\n");
 
   // 7. 关于与声明 /about/index.html
   const aboutBody = `
@@ -686,7 +667,7 @@ async function main() {
       <div class="prose">
         <h2>价格计算口径</h2>
         <div class="callout"><strong>真实到手价 = 店内标价 × (1 + 买家承担的最低人民币支付手续费率)</strong></div>
-        <p>所有自然列表严格按「有货优先、到手价由低到高」排序，商业合作绝不干预自然顺位。</p>
+        <p><a href="/disclosure/">商业披露与排序原则</a> · 同规格自然报价严格按「有货优先、到手价由低到高」排序，商业合作绝不干预自然顺位。</p>
         <h2>开放数据</h2>
         <ul>
           <li>AI 搜索索引：<a href="/llms.txt" style="color:var(--brand)">/llms.txt</a></li>
@@ -712,11 +693,12 @@ async function main() {
 
   // 8. search-index.json, robots.txt, sitemap.xml
   const searchIndex = [
+    ...pages.map(({name, sub, url}) => ({name, sub, url, type: url.startsWith("/guides/") ? "攻略" : "页面", price: ""})),
     ...indexData.skus.map((s) => ({
       type: "SKU",
       name: s.name,
       sub: `${s.category_name} · ${s.in_stock_shops} 家有货`,
-      price: s.lowest_price != null ? `¥${s.lowest_price}` : "暂无现货",
+      price: s.lowest_price != null ? `¥${s.lowest_price}` : s.pending ? "待采集" : "暂无现货",
       url: `/sku/${s.sku}/`,
     })),
     ...shopsData.shops.map((s) => ({
@@ -724,7 +706,7 @@ async function main() {
       name: s.name,
       sub: `${s.platform.toUpperCase()} · 销量 ${fmtCount(s.sell_count)}`,
       price: "",
-      url: s.url,
+      url: s.url, sponsored: !!s.sponsored,
     })),
   ];
   await fs.writeFile(path.join(DIST_DIR, "search-index.json"), JSON.stringify(searchIndex), "utf8");

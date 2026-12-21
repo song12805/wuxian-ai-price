@@ -1,0 +1,225 @@
+[
+  {
+    "slug": "openrouter",
+    "name": "OpenRouter",
+    "url": "https://openrouter.ai/",
+    "cn_direct": false,
+    "cn_pay": false,
+    "invoice": false,
+    "score": 93,
+    "multiplier": 1.055,
+    "models": {
+      "claude": [
+        22.94625,
+        114.73125
+      ],
+      "gpt4o": [
+        19.12187,
+        76.4875
+      ],
+      "gemini": [
+        9.56094,
+        76.4875
+      ]
+    },
+    "tags": [
+      "模型聚合",
+      "多上游"
+    ],
+    "note": "模拟银行卡充值费摊入单价，未计最低手续费。可在官网 FAQ 核对。"
+  },
+  {
+    "slug": "siliconflow",
+    "name": "SiliconFlow 硅基流动",
+    "url": "https://siliconflow.cn/",
+    "cn_direct": true,
+    "cn_pay": true,
+    "invoice": true,
+    "score": 90,
+    "multiplier": 1,
+    "models": {
+      "claude": null,
+      "gpt4o": null,
+      "gemini": null
+    },
+    "tags": [
+      "推理平台",
+      "开源模型"
+    ],
+    "note": "可按平台模型目录对比国产模型，未列三款同名报价。"
+  },
+  {
+    "slug": "deepseek",
+    "name": "DeepSeek 官方",
+    "url": "https://platform.deepseek.com/",
+    "cn_direct": true,
+    "cn_pay": true,
+    "invoice": true,
+    "score": 92,
+    "multiplier": 1,
+    "models": {
+      "claude": null,
+      "gpt4o": null,
+      "gemini": null
+    },
+    "tags": [
+      "官方 API"
+    ],
+    "note": "自有模型按缓存命中情况拆分计费，不能用其他模型单价替代。"
+  },
+  {
+    "slug": "ark",
+    "name": "火山方舟",
+    "url": "https://www.volcengine.com/product/ark",
+    "cn_direct": true,
+    "cn_pay": true,
+    "invoice": true,
+    "score": 88,
+    "multiplier": 1,
+    "models": {
+      "claude": null,
+      "gpt4o": null,
+      "gemini": null
+    },
+    "tags": [
+      "云平台",
+      "企业"
+    ],
+    "note": "请区分在线推理、批处理和资源包。"
+  },
+  {
+    "slug": "bailian",
+    "name": "阿里云百炼",
+    "url": "https://bailian.console.aliyun.com/",
+    "cn_direct": true,
+    "cn_pay": true,
+    "invoice": true,
+    "score": 91,
+    "multiplier": 1,
+    "models": {
+      "claude": null,
+      "gpt4o": null,
+      "gemini": null
+    },
+    "tags": [
+      "云平台",
+      "通义"
+    ],
+    "note": "使用前确认地域、上下文长度以及免费额度到期日。"
+  },
+  {
+    "slug": "302ai",
+    "name": "302.AI",
+    "url": "https://302.ai/",
+    "cn_direct": true,
+    "cn_pay": true,
+    "invoice": false,
+    "score": 86,
+    "multiplier": 1.1,
+    "models": {
+      "claude": [
+        23.925,
+        119.625
+      ],
+      "gpt4o": [
+        19.9375,
+        79.75
+      ],
+      "gemini": [
+        9.96875,
+        79.75
+      ]
+    },
+    "tags": [
+      "聚合网关"
+    ],
+    "note": "按加价 10% 的情景估算，实际扣费需核对模型与渠道。"
+  },
+  {
+    "slug": "portkey",
+    "name": "Portkey",
+    "url": "https://portkey.ai/",
+    "cn_direct": false,
+    "cn_pay": false,
+    "invoice": false,
+    "score": 84,
+    "multiplier": 1,
+    "models": {
+      "claude": [
+        21.75,
+        108.75
+      ],
+      "gpt4o": [
+        18.125,
+        72.5
+      ],
+      "gemini": [
+        9.0625,
+        72.5
+      ]
+    },
+    "tags": [
+      "自带密钥",
+      "路由"
+    ],
+    "note": "按自带上游密钥测算，不含网关套餐费。"
+  },
+  {
+    "slug": "newapi",
+    "name": "New API 自建渠道示例",
+    "url": "https://github.com/QuantumNous/new-api",
+    "cn_direct": true,
+    "cn_pay": false,
+    "invoice": false,
+    "score": 80,
+    "multiplier": 0.9,
+    "models": {
+      "claude": [
+        19.575,
+        97.875
+      ],
+      "gpt4o": [
+        16.3125,
+        65.25
+      ],
+      "gemini": [
+        8.15625,
+        65.25
+      ]
+    },
+    "tags": [
+      "自建",
+      "模拟折扣"
+    ],
+    "note": "假设上游九折。开源软件本身不提供模型额度，部署和运维另计。"
+  },
+  {
+    "slug": "oneapi",
+    "name": "One API 自建渠道示例",
+    "url": "https://github.com/songquanpeng/one-api",
+    "cn_direct": false,
+    "cn_pay": false,
+    "invoice": false,
+    "score": 78,
+    "multiplier": 1,
+    "models": {
+      "claude": [
+        21.75,
+        108.75
+      ],
+      "gpt4o": [
+        18.125,
+        72.5
+      ],
+      "gemini": [
+        9.0625,
+        72.5
+      ]
+    },
+    "tags": [
+      "自建",
+      "原价转发"
+    ],
+    "note": "演示按上游原价转发。可用性和支付取决于部署者。"
+  }
+]

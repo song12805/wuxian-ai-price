@@ -9,6 +9,10 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: price-snapshots
+  cancel-in-progress: false
+
 jobs:
   scrape-and-build:
     runs-on: ubuntu-latest
@@ -21,11 +25,11 @@ jobs:
         with:
           node-version: "22"
 
-      - name: Run price scraper
-        run: npm run scrape
+      - name: Scrape, update history and build offline
+        run: npm run all
 
-      - name: Verify static site build
-        run: npm run build
+      - name: Verify daily price history
+        run: test -s data/history.json
 
       - name: Commit updated price snapshots
         run: |

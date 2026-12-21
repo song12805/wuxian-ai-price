@@ -603,3 +603,95 @@ body:has(dialog[open]) { overflow: hidden }
 @media (prefers-reduced-motion: reduce) {
   *, *::after { transition: none !important }
 }
+
+/* Price history stays within the original price column. */
+.trend, .detail-trend, .ticker, .related, .sponsor {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  color: var(--text-muted);
+}
+.trend { margin-top: 3px; font-size: 11px; font-weight: 600; line-height: 1.4 }
+.trend svg { width: clamp(48px, 5vw, 70px); color: var(--brand); flex: none }
+.trend.rise, .rise svg { color: var(--rust) }
+.trend.fall, .fall svg { color: var(--teal) }
+.detail-trend { font-size: 13px; margin-top: 14px; gap: 14px }
+.detail-trend .trend { margin: 0; font-size: 13px }
+.detail-trend svg { width: clamp(82px, 12vw, 154px) }
+.ticker {
+  margin: -3px 22px 14px;
+  padding: 10px 14px;
+  background: var(--sage);
+  border-radius: 12px;
+  gap: 8px 20px;
+  flex-wrap: wrap;
+  font-size: 12px;
+}
+.ticker strong, .guide h2, .sponsor a { color: var(--deep) }
+.ticker b { color: var(--teal); white-space: nowrap }
+.ticker a:hover, .prose a:hover, .calc a:hover, .relay-board a:hover { text-decoration: underline }
+.sponsor { padding: 14px; border: 1px dashed var(--gold); border-radius: 14px; margin: 16px 0; flex-wrap: wrap }
+.sponsor a:last-child { margin-left: auto; font-size: 12px }
+.sponsor a:first-of-type { font-weight: 700 }
+
+/* Guides and policies */
+.guides-grid, .calc-fields, #costs { display: grid; gap: 16px }
+.guides-grid, #costs { grid-template-columns: repeat(3,minmax(0,1fr)) }
+.guide { display: flex; flex-direction: column; gap: 14px; align-items: flex-start }
+.guide h2, .calc h2 { font-size: 19px; line-height: 1.45 }
+.guide p, .calc p, .reader p { color: var(--text-muted); line-height: 1.8 }
+.guide strong { margin-top: auto; font-size: 13px; color: var(--brand) }
+.guide:hover { background: var(--tint); border-color: var(--brand) }
+.reader { max-width: 810px; margin: auto }
+.reader h1 { font-size: clamp(23px,3vw,31px); line-height: 1.45; margin: 0 0 14px; color: var(--deep) }
+.reader h2 { scroll-margin-top: 155px }
+.reader h3 { font-size: 16px; margin: 16px 0 4px }
+.prose { overflow-wrap: anywhere }
+.prose p + p { margin-top: 12px }
+.prose a, .calc a, .relay-board a { color: var(--brand); font-weight: 650 }
+.toc { margin-top: 20px; display: grid; gap: 4px; font-size: 14px }
+.related { border-top: 1px solid var(--rule); margin-top: 24px; padding-top: 16px; gap: 8px 18px; flex-wrap: wrap; font-size: 14px }
+
+/* Token budget */
+.calc { margin-bottom: 20px; background: var(--paper) }
+.calc p { font-size: 13px; margin-top: 6px }
+.calc-fields { grid-template-columns: 1.3fr repeat(3,minmax(0,1fr)); margin: 16px 0 }
+.calc-fields label { font-size: 13px; color: var(--text-muted); min-width: 0 }
+.calc-fields :is(select,input) {
+  margin-top: 6px;
+  padding: 10px;
+  font-size: 15px;
+  font-weight: 650;
+  width: 100%;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text);
+  border-radius: 11px;
+}
+#costs { margin-bottom: 12px; color: var(--text-muted); font-size: 13px }
+#costs > div { border-radius: 14px; padding: 14px 18px; background: var(--tint); overflow-wrap: anywhere }
+#costs .cheapest { background: var(--sage); color: var(--deep); box-shadow: inset 0 0 0 1px var(--border) }
+#costs strong { display: block; font-size: clamp(18px,2.2vw,27px); color: var(--deep) }
+.relay-board .field select { padding: 0 6px; appearance: auto }
+.relay-board small { display: block; margin-top: 5px; color: var(--text-muted) }
+.relay-board th:first-child { width: 40% }
+.relay-board td:not(:first-child) { white-space: nowrap }
+.relay-note { font-size: 13px; color: var(--text-muted) }
+@media (max-width: 990px) {
+  .guides-grid { grid-template-columns: repeat(2,minmax(0,1fr)) }
+  .relay-board th:first-child { width: 32% }
+  .relay-board table { font-size: 13px }
+}
+@media (max-width: 720px) {
+  .ticker { flex-wrap: nowrap; gap: 16px; margin: 0 12px 10px; white-space: nowrap; overflow-x: auto; scrollbar-width: thin }
+  .low .trend { justify-content: flex-end; gap: 4px }
+  .low .trend svg { width: 40px }
+  .guides-grid, #costs { grid-template-columns: 1fr; gap: 10px }
+  #costs > div { display: flex; justify-content: space-between; align-items: center; padding: 8px 12px; gap: 8px }
+  .calc-fields { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 10px }
+  .calc-fields :is(select,input) { font-size: 13px; padding-inline: 6px }
+  .relay-board .table-wrap td:first-child { text-align: left }
+  .relay-board .table-wrap td:first-child::before { display: none }
+  .relay-note { padding-inline: 4px }
+  .reader .hero-banner { padding-top: 18px }
+}

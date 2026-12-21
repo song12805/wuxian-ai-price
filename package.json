@@ -5,6 +5,7 @@
   "type": "module",
   "description": "无限 AI 比价 (wuxian66.com) — AI 订阅卡网实时到手价采集与静态比价站",
   "scripts": {
+    "test": "node --test",
     "scrape": "node src/scrape.mjs",
     "build": "node src/build.mjs",
     "all": "npm run scrape && npm run build"

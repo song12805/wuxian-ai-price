@@ -55,6 +55,10 @@ export function classifyItem(item, skuRules) {
       if (!hasAny) continue;
     }
 
+    // Additional conditions apply to the title only (shop category names may list other tiers).
+    if (rule.title_pattern && !new RegExp(rule.title_pattern, "iu").test(item.title)) continue;
+    if (rule.title_exclude?.some(kw => item.title.toLowerCase().includes(kw.toLowerCase()))) continue;
+
     return {
       sku: rule.sku,
       category: rule.category,

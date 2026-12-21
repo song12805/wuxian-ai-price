@@ -1,0 +1,6 @@
+{
+  "_comment": "每项填写 title、url，可选 note。sku_top_slots 另需 sku，例如 gpt_plus_topup。空数组不展示。",
+  "homepage_slots": [],
+  "sku_top_slots": [],
+  "relay_slots": []
+}

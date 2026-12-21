@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-21T14:53:49.456Z",
-  "generated_cst": "2026/12/21 22:53",
+  "generated_at": "2026-12-21T16:30:50.625Z",
+  "generated_cst": "2026/12/22 00:30",
   "shops": [
     {
       "id": "ldxp-antmall",
@@ -8,14 +8,14 @@
       "platform": "ldxp",
       "name": "蚂蚁AI",
       "province": "成都市",
-      "sell_count": 333799,
+      "sell_count": 333905,
       "deposit_money": 100,
       "fee_rate": 3,
       "buyer_pays_fee": true,
       "url": "https://wzyp.cn/shop/antmall",
-      "item_count": 26,
-      "in_stock_count": 15,
-      "latency_ms": 1294,
+      "item_count": 25,
+      "in_stock_count": 14,
+      "latency_ms": 1224,
       "status": "ok"
     },
     {
@@ -24,14 +24,14 @@
       "platform": "ldxp",
       "name": "金幺の小店",
       "province": "郑州市",
-      "sell_count": 259886,
+      "sell_count": 259936,
       "deposit_money": 1000,
       "fee_rate": 3,
       "buyer_pays_fee": true,
       "url": "https://wzyp.cn/shop/911",
       "item_count": 70,
-      "in_stock_count": 62,
-      "latency_ms": 1663,
+      "in_stock_count": 63,
+      "latency_ms": 1662,
       "status": "ok"
     },
     {
@@ -40,14 +40,14 @@
       "platform": "ldxp",
       "name": "FranklyBuilds的AI小店",
       "province": "珠海市",
-      "sell_count": 181567,
+      "sell_count": 181869,
       "deposit_money": 100,
       "fee_rate": 3,
       "buyer_pays_fee": true,
       "url": "https://wzyp.cn/shop/7LFUCYI0",
       "item_count": 96,
-      "in_stock_count": 51,
-      "latency_ms": 1752,
+      "in_stock_count": 50,
+      "latency_ms": 1749,
       "status": "ok"
     },
     {
@@ -56,14 +56,14 @@
       "platform": "ldxp",
       "name": "Gemini源头供货商",
       "province": "成都市",
-      "sell_count": 103937,
+      "sell_count": 103942,
       "deposit_money": 500,
       "fee_rate": 3,
       "buyer_pays_fee": true,
       "url": "https://wzyp.cn/shop/pixelshop",
       "item_count": 14,
       "in_stock_count": 9,
-      "latency_ms": 1068,
+      "latency_ms": 1078,
       "status": "ok"
     },
     {
@@ -72,14 +72,14 @@
       "platform": "ldxp",
       "name": "幻境MirageAI",
       "province": "凉山",
-      "sell_count": 75200,
+      "sell_count": 75215,
       "deposit_money": 200,
       "fee_rate": 3,
       "buyer_pays_fee": true,
       "url": "https://wzyp.cn/shop/mirage",
-      "item_count": 97,
-      "in_stock_count": 61,
-      "latency_ms": 1750,
+      "item_count": 95,
+      "in_stock_count": 58,
+      "latency_ms": 1792,
       "status": "ok"
     },
     {
@@ -88,14 +88,14 @@
       "platform": "ldxp",
       "name": "AI工具官方授权店铺",
       "province": "淮北市",
-      "sell_count": 63749,
+      "sell_count": 63753,
       "deposit_money": 5000,
       "fee_rate": 3,
       "buyer_pays_fee": true,
       "url": "https://wzyp.cn/shop/xxdlzs",
       "item_count": 3,
       "in_stock_count": 3,
-      "latency_ms": 1028,
+      "latency_ms": 1041,
       "status": "ok"
     },
     {
@@ -104,14 +104,14 @@
       "platform": "ldxp",
       "name": "Oiai",
       "province": "沈阳市",
-      "sell_count": 52351,
+      "sell_count": 52370,
       "deposit_money": 500,
       "fee_rate": 3,
       "buyer_pays_fee": true,
       "url": "https://wzyp.cn/shop/oiai",
-      "item_count": 38,
-      "in_stock_count": 27,
-      "latency_ms": 1146,
+      "item_count": 37,
+      "in_stock_count": 26,
+      "latency_ms": 1171,
       "status": "ok"
     },
     {
@@ -120,14 +120,14 @@
       "platform": "ldxp",
       "name": "Chineseworkshops",
       "province": "未知",
-      "sell_count": 25392,
+      "sell_count": 25398,
       "deposit_money": 100,
       "fee_rate": 3,
       "buyer_pays_fee": true,
       "url": "https://wzyp.cn/shop/V4E0E6T7",
-      "item_count": 40,
-      "in_stock_count": 9,
-      "latency_ms": 1142,
+      "item_count": 41,
+      "in_stock_count": 10,
+      "latency_ms": 1180,
       "status": "ok"
     },
     {
@@ -136,14 +136,14 @@
       "platform": "ldxp",
       "name": "X岛",
       "province": "阿勒泰",
-      "sell_count": 19186,
+      "sell_count": 19231,
       "deposit_money": 2000,
       "fee_rate": 3,
       "buyer_pays_fee": true,
       "url": "https://wzyp.cn/shop/xxx",
       "item_count": 7,
       "in_stock_count": 4,
-      "latency_ms": 1072,
+      "latency_ms": 1060,
       "status": "ok"
     },
     {
@@ -159,7 +159,7 @@
       "url": "https://wzyp.cn/shop/V2YZIFWM",
       "item_count": 23,
       "in_stock_count": 18,
-      "latency_ms": 1085,
+      "latency_ms": 1126,
       "status": "ok"
     },
     {
@@ -168,14 +168,14 @@
       "platform": "ldxp",
       "name": "橘子Ai源头🍊越南成品号批发对接马：98qg3007",
       "province": "大阪",
-      "sell_count": 13804,
+      "sell_count": 13806,
       "deposit_money": 500,
       "fee_rate": 3,
       "buyer_pays_fee": true,
       "url": "https://wzyp.cn/shop/KFLA",
       "item_count": 21,
-      "in_stock_count": 10,
-      "latency_ms": 1057,
+      "in_stock_count": 11,
+      "latency_ms": 1148,
       "status": "ok"
     },
     {
@@ -184,14 +184,14 @@
       "platform": "ldxp",
       "name": "ai教父",
       "province": "未知",
-      "sell_count": 13017,
+      "sell_count": 13020,
       "deposit_money": 4380,
       "fee_rate": 3,
       "buyer_pays_fee": true,
       "url": "https://wzyp.cn/shop/AEUQ8PP3",
       "item_count": 100,
       "in_stock_count": 74,
-      "latency_ms": 1763,
+      "latency_ms": 1772,
       "status": "ok"
     },
     {
@@ -200,14 +200,14 @@
       "platform": "ldxp",
       "name": "古法手搓Plus，稳定渠道童叟无欺",
       "province": "昆明市",
-      "sell_count": 9889,
+      "sell_count": 9890,
       "deposit_money": 100,
       "fee_rate": 3,
       "buyer_pays_fee": true,
       "url": "https://wzyp.cn/shop/FTIWLFHQ",
-      "item_count": 22,
-      "in_stock_count": 21,
-      "latency_ms": 1092,
+      "item_count": 21,
+      "in_stock_count": 20,
+      "latency_ms": 1074,
       "status": "ok"
     },
     {
@@ -216,14 +216,14 @@
       "platform": "ldxp",
       "name": "琪琪科技",
       "province": "上海市",
-      "sell_count": 8937,
+      "sell_count": 8938,
       "deposit_money": 300,
       "fee_rate": 3,
       "buyer_pays_fee": true,
       "url": "https://wzyp.cn/shop/ZPISRC7G",
       "item_count": 73,
-      "in_stock_count": 47,
-      "latency_ms": 1636,
+      "in_stock_count": 48,
+      "latency_ms": 1666,
       "status": "ok"
     },
     {
@@ -232,14 +232,14 @@
       "platform": "ldxp",
       "name": "曼波AI",
       "province": "佛山市",
-      "sell_count": 7684,
+      "sell_count": 7693,
       "deposit_money": 100,
       "fee_rate": 3,
       "buyer_pays_fee": true,
       "url": "https://wzyp.cn/shop/3F5YOW2H",
-      "item_count": 35,
-      "in_stock_count": 31,
-      "latency_ms": 1145,
+      "item_count": 34,
+      "in_stock_count": 29,
+      "latency_ms": 1171,
       "status": "ok"
     },
     {
@@ -255,7 +255,7 @@
       "url": "https://wzyp.cn/shop/yuaotian",
       "item_count": 10,
       "in_stock_count": 9,
-      "latency_ms": 1021,
+      "latency_ms": 1838,
       "status": "ok"
     },
     {
@@ -264,14 +264,14 @@
       "platform": "ldxp",
       "name": "沐风AI codex源头 诚招代理",
       "province": "杭州市",
-      "sell_count": 5754,
+      "sell_count": 5766,
       "deposit_money": 300,
       "fee_rate": 3,
       "buyer_pays_fee": true,
       "url": "https://wzyp.cn/shop/aimfshop",
       "item_count": 32,
       "in_stock_count": 30,
-      "latency_ms": 1075,
+      "latency_ms": 1101,
       "status": "ok"
     },
     {
@@ -280,14 +280,14 @@
       "platform": "ldxp",
       "name": "玩去了的AI提效工具店",
       "province": "上海市",
-      "sell_count": 4490,
+      "sell_count": 4494,
       "deposit_money": 500,
       "fee_rate": 3,
       "buyer_pays_fee": true,
       "url": "https://wzyp.cn/shop/IRPBFS50",
       "item_count": 73,
-      "in_stock_count": 39,
-      "latency_ms": 1654,
+      "in_stock_count": 41,
+      "latency_ms": 1688,
       "status": "ok"
     },
     {
@@ -296,14 +296,14 @@
       "platform": "ldxp",
       "name": "AI 源头渠道",
       "province": "成都市",
-      "sell_count": 3893,
+      "sell_count": 3895,
       "deposit_money": 100,
       "fee_rate": 3,
       "buyer_pays_fee": true,
       "url": "https://wzyp.cn/shop/Aileader",
       "item_count": 35,
-      "in_stock_count": 20,
-      "latency_ms": 1116,
+      "in_stock_count": 21,
+      "latency_ms": 1152,
       "status": "ok"
     },
     {
@@ -317,9 +317,9 @@
       "fee_rate": 3,
       "buyer_pays_fee": true,
       "url": "https://wzyp.cn/shop/Lucoo",
-      "item_count": 49,
-      "in_stock_count": 36,
-      "latency_ms": 1171,
+      "item_count": 48,
+      "in_stock_count": 35,
+      "latency_ms": 1193,
       "status": "ok"
     },
     {
@@ -335,7 +335,7 @@
       "url": "https://wzyp.cn/shop/yukkcat",
       "item_count": 9,
       "in_stock_count": 9,
-      "latency_ms": 1060,
+      "latency_ms": 1049,
       "status": "ok"
     },
     {
@@ -351,7 +351,7 @@
       "url": "https://wzyp.cn/shop/EIPG9I9L",
       "item_count": 1,
       "in_stock_count": 0,
-      "latency_ms": 1024,
+      "latency_ms": 1061,
       "status": "ok"
     },
     {
@@ -360,14 +360,14 @@
       "platform": "ldxp",
       "name": "圣域",
       "province": "北京市",
-      "sell_count": 222,
+      "sell_count": 223,
       "deposit_money": 0,
       "fee_rate": 3,
       "buyer_pays_fee": true,
       "url": "https://wzyp.cn/shop/16UJ4RPB",
       "item_count": 24,
-      "in_stock_count": 18,
-      "latency_ms": 1101,
+      "in_stock_count": 19,
+      "latency_ms": 1085,
       "status": "ok"
     },
     {
@@ -382,8 +382,8 @@
       "buyer_pays_fee": true,
       "url": "https://wzyp.cn/shop/ODI7TT6O",
       "item_count": 67,
-      "in_stock_count": 16,
-      "latency_ms": 1623,
+      "in_stock_count": 18,
+      "latency_ms": 1644,
       "status": "ok"
     },
     {
@@ -392,14 +392,14 @@
       "platform": "ldxp",
       "name": "商家6725",
       "province": "未知",
-      "sell_count": 91,
+      "sell_count": 93,
       "deposit_money": 100,
       "fee_rate": 3,
       "buyer_pays_fee": true,
       "url": "https://wzyp.cn/shop/C3C5NVNK",
-      "item_count": 42,
-      "in_stock_count": 28,
-      "latency_ms": 1087,
+      "item_count": 41,
+      "in_stock_count": 26,
+      "latency_ms": 1134,
       "status": "ok"
     },
     {
@@ -415,7 +415,7 @@
       "url": "https://wzyp.cn/shop/I4YI17O4",
       "item_count": 47,
       "in_stock_count": 46,
-      "latency_ms": 1145,
+      "latency_ms": 1157,
       "status": "ok"
     },
     {
@@ -431,7 +431,7 @@
       "url": "https://wzyp.cn/shop/S1024F64",
       "item_count": 2,
       "in_stock_count": 2,
-      "latency_ms": 1035,
+      "latency_ms": 1036,
       "status": "ok"
     },
     {
@@ -447,7 +447,7 @@
       "url": "https://wzyp.cn/shop/XBXEDJWO",
       "item_count": 16,
       "in_stock_count": 5,
-      "latency_ms": 1069,
+      "latency_ms": 1094,
       "status": "ok"
     }
   ],

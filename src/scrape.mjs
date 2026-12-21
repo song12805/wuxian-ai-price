@@ -2,6 +2,9 @@ import fs from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { scrapeLdxpShop } from "./adapters/ldxp.mjs";
+import { scrapeDujiaokaShop } from "./adapters/dujiaoka.mjs";
+import { outbound } from "./outbound.mjs";
+import { beijingDay, loadHistory, recordDay, saveHistory } from "./history.mjs";
 import { classifyItem } from "./classifier.mjs";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
@@ -12,6 +15,7 @@ const SKU_DIR = path.join(API_DIR, "sku");
 
 const ADAPTERS = {
   ldxp: scrapeLdxpShop,
+  dujiaoka: scrapeDujiaokaShop,
 };
 
 const USD_TO_CNY = 7.25;
@@ -38,8 +42,9 @@ async function main() {
     }
     try {
       const res = await adapter(cfg);
-      shops.push(res.shop);
-      allItems.push(...res.items);
+      const items = res.items.map(item => outbound(item, cfg));
+      shops.push(outbound(res.shop, cfg));
+      allItems.push(...items);
       console.log(
         `[OK] ${res.shop.name} (${cfg.platform}) — ${res.items.length} items (${res.shop.in_stock_count} in stock), fee ${res.shop.fee_rate}%, ${res.shop.latency_ms}ms`
       );
@@ -184,6 +189,10 @@ async function main() {
     JSON.stringify({ generated_at: generatedAt, generated_cst: generatedCst, shops, errors }, null, 2),
     "utf8"
   );
+
+  const historyFile = path.join(OUT_DIR, "history.json");
+  const history = await loadHistory(historyFile, indexPayload);
+  await saveHistory(historyFile, recordDay(history, skuSummaries, beijingDay(generatedAt)));
 
   // 生成 llms.txt（供大模型 / AI 搜索直接读取）
   const llmsLines = [

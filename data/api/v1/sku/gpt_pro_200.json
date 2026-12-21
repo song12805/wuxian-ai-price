@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-21T14:53:49.456Z",
-  "generated_cst": "2026/12/21 22:53",
+  "generated_at": "2026-12-21T16:30:50.625Z",
+  "generated_cst": "2026/12/22 00:30",
   "sku": "gpt_pro_200",
   "category": "gpt",
   "category_name": "ChatGPT / OpenAI",
@@ -644,7 +644,7 @@
       "buyer_pays_fee": true,
       "final_price": 1297.8,
       "pay_mode": "rmb",
-      "stock_count": 78,
+      "stock_count": 77,
       "in_stock": true,
       "stock_label": "在售",
       "url": "https://wzyp.cn/item/ch69ms",
