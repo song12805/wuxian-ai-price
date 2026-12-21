@@ -1,4 +1,5 @@
 import fs from "node:fs/promises";
+import crypto from "node:crypto";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -60,7 +61,10 @@ function calcMedian(nums) {
   return s.length % 2 ? s[mid] : Number(((s[mid - 1] + s[mid]) / 2).toFixed(2));
 }
 
+let ASSET_VER = "1";
+
 function layout({ title, description, canonical, activeNav, meta, body, jsonLd }) {
+  const assetVer = ASSET_VER;
   const ldScript = jsonLd
     ? `<script type="application/ld+json">${JSON.stringify(jsonLd)}</script>`
     : "";
@@ -77,7 +81,7 @@ function layout({ title, description, canonical, activeNav, meta, body, jsonLd }
   <meta property="og:description" content="${esc(description)}" />
   <meta property="og:url" content="${SITE_URL}${canonical}" />
   <meta property="og:type" content="website" />
-  <link rel="stylesheet" href="/assets/styles.css" />
+  <link rel="stylesheet" href="/assets/styles.css?v=${assetVer}" />
   ${ldScript}
 </head>
 <body>
@@ -141,7 +145,7 @@ function layout({ title, description, canonical, activeNav, meta, body, jsonLd }
     </div>
   </div>
 
-  <script src="/assets/app.js" defer></script>
+  <script src="/assets/app.js?v=${assetVer}" defer></script>
 </body>
 </html>`;
 }
@@ -243,6 +247,9 @@ async function main() {
   await fs.mkdir(DIST_DIR, { recursive: true });
 
   await copyDir(path.join(ROOT, "src", "assets"), path.join(DIST_DIR, "assets"));
+  const cssRaw = await fs.readFile(path.join(ROOT, "src", "assets", "styles.css"), "utf8");
+  const jsRaw = await fs.readFile(path.join(ROOT, "src", "assets", "app.js"), "utf8");
+  ASSET_VER = crypto.createHash("sha256").update(cssRaw + jsRaw).digest("hex").slice(0, 8);
   await copyDir(path.join(DATA_DIR, "api"), path.join(DIST_DIR, "api"));
   await fs.copyFile(path.join(DATA_DIR, "llms.txt"), path.join(DIST_DIR, "llms.txt"));
 
