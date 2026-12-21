@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-21T16:30:50.625Z",
-  "generated_cst": "2026/12/22 00:30",
-  "duration_ms": 53148,
+  "generated_at": "2026-12-21T16:50:33.252Z",
+  "generated_cst": "2026/12/22 00:50",
+  "duration_ms": 60212,
   "stats": {
     "shops_configured": 28,
     "shops_ok": 28,
     "shops_failed": 0,
     "success_rate": 100,
     "raw_items": 1065,
-    "matched_items": 677,
-    "active_skus": 20
+    "matched_items": 707,
+    "active_skus": 21
   },
   "skus": [
     {
@@ -32,10 +32,10 @@
     },
     {
       "sku": "gpt_otp",
-      "category": "gpt",
-      "category_name": "ChatGPT / OpenAI",
+      "category": "otp",
+      "category_name": "海外接码",
       "name": "ChatGPT / Codex 接码",
-      "desc": "仅为短信验证服务。不要将个人账号验证码或恢复信息交给商家。",
+      "desc": "OpenAI / ChatGPT / Codex 注册与二验海外手机号短信接码。",
       "official_usd": null,
       "official_cny": null,
       "lowest_price": 1.02,
@@ -47,6 +47,42 @@
       "total_shops": 2,
       "in_stock_offers": 2,
       "total_offers": 3
+    },
+    {
+      "sku": "claude_otp",
+      "category": "otp",
+      "category_name": "海外接码",
+      "name": "Claude 短信接码",
+      "desc": "Claude 注册与验证专用海外手机号短信接码服务。",
+      "official_usd": null,
+      "official_cny": null,
+      "lowest_price": null,
+      "lowest_shop": null,
+      "lowest_url": null,
+      "avg_price": null,
+      "save_percent": null,
+      "in_stock_shops": 0,
+      "total_shops": 0,
+      "in_stock_offers": 0,
+      "total_offers": 0
+    },
+    {
+      "sku": "google_otp",
+      "category": "otp",
+      "category_name": "海外接码",
+      "name": "Google / Gemini 接码",
+      "desc": "Google / Gmail / Gemini 账号注册与安全验证短信接码。",
+      "official_usd": null,
+      "official_cny": null,
+      "lowest_price": null,
+      "lowest_shop": null,
+      "lowest_url": null,
+      "avg_price": null,
+      "save_percent": null,
+      "in_stock_shops": 0,
+      "total_shops": 0,
+      "in_stock_offers": 0,
+      "total_offers": 0
     },
     {
       "sku": "gpt_free",
@@ -167,7 +203,7 @@
       "lowest_price": 2.47,
       "lowest_shop": "ai教父",
       "lowest_url": "https://wzyp.cn/item/3n4ct2",
-      "avg_price": 19.49,
+      "avg_price": 19.48,
       "save_percent": null,
       "in_stock_shops": 10,
       "total_shops": 13,
@@ -239,7 +275,7 @@
       "lowest_price": 1.22,
       "lowest_shop": "琪琪科技",
       "lowest_url": "https://wzyp.cn/item/whs43o",
-      "avg_price": 100.68,
+      "avg_price": 100.67,
       "save_percent": null,
       "in_stock_shops": 15,
       "total_shops": 15,
@@ -355,9 +391,27 @@
       "total_offers": 8
     },
     {
+      "sku": "muse_account",
+      "category": "muse",
+      "category_name": "Muse AI",
+      "name": "Muse AI 成品号 / 额度号",
+      "desc": "Muse AI 成品账号与不同 Token 额度档位，下单前核对额度与质保说明。",
+      "official_usd": null,
+      "official_cny": null,
+      "lowest_price": 1.81,
+      "lowest_shop": "金幺の小店",
+      "lowest_url": "https://wzyp.cn/item/auke8x",
+      "avg_price": 15.57,
+      "save_percent": null,
+      "in_stock_shops": 10,
+      "total_shops": 11,
+      "in_stock_offers": 21,
+      "total_offers": 30
+    },
+    {
       "sku": "cursor_pro",
       "category": "other",
-      "category_name": "AI 编程与周边",
+      "category_name": "其他 AI 周边",
       "name": "Cursor Pro / 额度号",
       "desc": "AI 代码编辑器 Cursor Pro 订阅、成品号或额度包。",
       "official_usd": 20,
@@ -374,8 +428,8 @@
     },
     {
       "sku": "mail_account",
-      "category": "other",
-      "category_name": "AI 编程与周边",
+      "category": "mail",
+      "category_name": "海外邮箱",
       "name": "海外邮箱成品号 (Gmail/Outlook)",
       "desc": "用于注册与绑定海外 AI 服务的 Gmail / Outlook / 微软邮箱成品号。",
       "official_usd": null,
@@ -386,16 +440,16 @@
       "avg_price": 10.26,
       "save_percent": null,
       "in_stock_shops": 14,
-      "total_shops": 16,
+      "total_shops": 15,
       "in_stock_offers": 45,
-      "total_offers": 75
+      "total_offers": 73
     },
     {
       "sku": "ai_otp",
-      "category": "other",
-      "category_name": "AI 编程与周边",
-      "name": "AI 短信接码服务",
-      "desc": "OpenAI / Claude / Google / Cursor 注册与二验海外手机号接码。",
+      "category": "otp",
+      "category_name": "海外接码",
+      "name": "通用 / Cursor / 其他 AI 接码",
+      "desc": "Cursor、Meta、PayPal 等海外 AI 与周边平台通用短信接码服务。",
       "official_usd": null,
       "official_cny": null,
       "lowest_price": 9.27,
@@ -406,7 +460,7 @@
       "in_stock_shops": 2,
       "total_shops": 2,
       "in_stock_offers": 5,
-      "total_offers": 26
+      "total_offers": 28
     }
   ],
   "errors": []

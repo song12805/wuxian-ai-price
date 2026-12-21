@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-21T16:30:50.625Z",
-  "generated_cst": "2026/12/22 00:30",
+  "generated_at": "2026-12-21T16:50:33.252Z",
+  "generated_cst": "2026/12/22 00:50",
   "sku": "ai_otp",
-  "category": "other",
-  "category_name": "AI 编程与周边",
-  "name": "AI 短信接码服务",
-  "desc": "OpenAI / Claude / Google / Cursor 注册与二验海外手机号接码。",
+  "category": "otp",
+  "category_name": "海外接码",
+  "name": "通用 / Cursor / 其他 AI 接码",
+  "desc": "Cursor、Meta、PayPal 等海外 AI 与周边平台通用短信接码服务。",
   "official_usd": null,
   "official_cny": null,
   "lowest_price": 9.27,
@@ -16,7 +16,7 @@
   "in_stock_shops": 2,
   "total_shops": 2,
   "in_stock_offers": 5,
-  "total_offers": 26,
+  "total_offers": 28,
   "offers": [
     {
       "shop_id": "ldxp-yukkcat",
@@ -84,9 +84,9 @@
       "buyer_pays_fee": true,
       "final_price": 56.65,
       "pay_mode": "rmb",
-      "stock_count": 28,
+      "stock_count": 27,
       "in_stock": true,
-      "stock_label": "库存 28",
+      "stock_label": "库存 27",
       "url": "https://wzyp.cn/item/72u7sr",
       "tags": []
     },
@@ -124,6 +124,24 @@
       "in_stock": false,
       "stock_label": "缺货",
       "url": "https://wzyp.cn/item/c3fk2v",
+      "tags": []
+    },
+    {
+      "shop_id": "ldxp-V4E0E6T7",
+      "shop_name": "Chineseworkshops",
+      "platform": "ldxp",
+      "goods_key": "3w8ww6",
+      "title": "非轮转长效车 | 谷歌邮箱+账密2fa | 1x team 不保降智限流【非出租席位】",
+      "category_raw": "自营 | team  |  已接码",
+      "list_price": 12,
+      "fee_rate": 3,
+      "buyer_pays_fee": true,
+      "final_price": 12.36,
+      "pay_mode": "rmb",
+      "stock_count": 0,
+      "in_stock": false,
+      "stock_label": "缺货",
+      "url": "https://wzyp.cn/item/3w8ww6",
       "tags": []
     },
     {
@@ -306,6 +324,24 @@
       "in_stock": false,
       "stock_label": "缺货",
       "url": "https://wzyp.cn/item/8ux4vt",
+      "tags": []
+    },
+    {
+      "shop_id": "ldxp-V4E0E6T7",
+      "shop_name": "Chineseworkshops",
+      "platform": "ldxp",
+      "goods_key": "ozqmr8",
+      "title": "Team 5x 长效车｜不踢不拉｜发账密2fa ｜极品gmail邮箱｜不保降智限流｜额度500-1000刀",
+      "category_raw": "自营 | team  |  已接码",
+      "list_price": 40,
+      "fee_rate": 3,
+      "buyer_pays_fee": true,
+      "final_price": 41.2,
+      "pay_mode": "rmb",
+      "stock_count": 0,
+      "in_stock": false,
+      "stock_label": "缺货",
+      "url": "https://wzyp.cn/item/ozqmr8",
       "tags": []
     },
     {

@@ -19,11 +19,14 @@ const SITE_NAME = "无限比价";
 let ASSET_VER = "1";
 
 const CATEGORIES = [
-  { id: "gpt", name: "ChatGPT", full: "ChatGPT / OpenAI" },
+  { id: "gpt", name: "GPT", full: "ChatGPT / OpenAI" },
   { id: "gemini", name: "Gemini", full: "Google Gemini" },
   { id: "claude", name: "Claude", full: "Anthropic Claude" },
   { id: "grok", name: "Grok", full: "xAI Grok" },
-  { id: "other", name: "编程与周边", full: "AI 编程与周边" },
+  { id: "muse", name: "Muse", full: "Muse AI" },
+  { id: "mail", name: "邮箱", full: "海外邮箱成品号" },
+  { id: "otp", name: "接码", full: "AI 海外短信接码" },
+  { id: "other", name: "其他", full: "其他 AI 周边" },
 ];
 
 // Small inline drawings keep the brand and controls available offline.
@@ -53,6 +56,9 @@ function productIcon(category) {
     gemini: '<path d="M16 0Q18 14 32 16 18 18 16 32 14 18 0 16 14 14 16 0"/>',
     claude: '<path d="M16 1v30M1 16h30M3 8l26 16M8 3l16 26M3 24 29 8M8 29 24 3" stroke="currentColor" stroke-width="3"/>',
     grok: '<path d="M3 3h8l18 26h-8ZM4 29 13 18M19 14 28 3" stroke="currentColor" stroke-width="2.5" fill="none"/>',
+    muse: '<path d="M4 23V11l5 9 5-9v12m5-10 4 10 5-10" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>',
+    mail: '<rect x="3" y="6" width="26" height="20" rx="3.5" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M4 8l12 9 12-9" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/>',
+    otp: '<rect x="8" y="3" width="16" height="26" rx="3.5" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M13 24h6M12 10h8M12 15h5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>',
     other: '<path d="m10 8-8 8 8 8m12-16 8 8-8 8M19 3l-6 26" fill="none" stroke="currentColor" stroke-width="3"/>',
   };
   return `<span class="mark ${category}"><svg aria-hidden="true" viewBox="0 0 32 32" fill="currentColor">${marks[category]}</svg></span>`;

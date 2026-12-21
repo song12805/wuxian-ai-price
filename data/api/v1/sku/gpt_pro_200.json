@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-21T16:30:50.625Z",
-  "generated_cst": "2026/12/22 00:30",
+  "generated_at": "2026-12-21T16:50:33.252Z",
+  "generated_cst": "2026/12/22 00:50",
   "sku": "gpt_pro_200",
   "category": "gpt",
   "category_name": "ChatGPT / OpenAI",
@@ -70,9 +70,9 @@
       "buyer_pays_fee": true,
       "final_price": 1076.09,
       "pay_mode": "rmb",
-      "stock_count": 165,
+      "stock_count": 164,
       "in_stock": true,
-      "stock_label": "库存 165",
+      "stock_label": "库存 164",
       "url": "https://wzyp.cn/item/y1lmx8",
       "tags": []
     },
@@ -262,9 +262,9 @@
       "buyer_pays_fee": true,
       "final_price": 1117.55,
       "pay_mode": "rmb",
-      "stock_count": 165,
+      "stock_count": 164,
       "in_stock": true,
-      "stock_label": "库存 165",
+      "stock_label": "库存 164",
       "url": "https://wzyp.cn/item/ar5ad4",
       "tags": []
     },

@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-21T16:30:50.625Z",
-  "generated_cst": "2026/12/22 00:30",
+  "generated_at": "2026-12-21T16:50:33.252Z",
+  "generated_cst": "2026/12/22 00:50",
   "sku": "gpt_pro_100",
   "category": "gpt",
   "category_name": "ChatGPT / OpenAI",
@@ -207,7 +207,7 @@
       "buyer_pays_fee": true,
       "final_price": 690.1,
       "pay_mode": "rmb",
-      "stock_count": 2,
+      "stock_count": 1,
       "in_stock": true,
       "stock_label": "在售",
       "url": "https://wzyp.cn/item/twn3jb",

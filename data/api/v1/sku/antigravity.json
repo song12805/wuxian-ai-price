@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-21T16:30:50.625Z",
-  "generated_cst": "2026/12/22 00:30",
+  "generated_at": "2026-12-21T16:50:33.252Z",
+  "generated_cst": "2026/12/22 00:50",
   "sku": "antigravity",
   "category": "gemini",
   "category_name": "Google Gemini",
@@ -30,7 +30,7 @@
       "buyer_pays_fee": true,
       "final_price": 50.98,
       "pay_mode": "rmb",
-      "stock_count": 44,
+      "stock_count": 144,
       "in_stock": true,
       "stock_label": "在售",
       "url": "https://wzyp.cn/item/z4ziqk",

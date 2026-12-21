@@ -314,6 +314,9 @@ td, th { border-top: 1px solid var(--rule) }
 .gemini { background: #eaf1ff; color: #537be7 }
 .claude { background: var(--peach); color: var(--rust) }
 .grok { background: var(--ink); color: white }
+.muse { background: #eef2ff; color: #4338ca }
+.mail { background: #e0f2fe; color: #0369a1 }
+.otp { background: #fce7f3; color: #be185d }
 .low { white-space: nowrap }
 .low strong, .cost strong, .best-price { font-weight: 800; font-size: 24px; letter-spacing: -.025em; color: var(--brand) }
 .low .cur, .low .dec { font-size: .76em }
