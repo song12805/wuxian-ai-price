@@ -39,9 +39,9 @@ test("7 / 14 day windows, one point, gaps and daily versus window change", () =>
   assert.match(highlights([s]), /Top 3/);
 });
 
-test("22 SKU rules, specific listings win over broad categories", () => {
+test("25 SKU rules, specific listings win over broad categories", () => {
   const rules = JSON.parse(read("config/skus.json"));
-  assert.equal(new Set(rules.map(r=>r.sku)).size,22);
+  assert.equal(new Set(rules.map(r=>r.sku)).size,25);
   for (const [title,sku] of [
     ["Google Antigravity 反重力账号","antigravity"],["Plus 半价直充","gpt_plus_half"],
     ["Codex 接码","gpt_otp"],["ChatGPT 免费普号","gpt_free"],["Claude 普号","claude_free"],
@@ -104,7 +104,7 @@ test("isolated offline build, SEO, missing history, campaigns and sponsorship is
   assert.match(home,/首日建档/);
   assert.doesNotMatch(home,/class="sponsor"/);
   const paths = [...output("sitemap.xml").matchAll(/<loc>https:\/\/wuxian66\.com([^<]+)<\/loc>/g)].map(m=>m[1]);
-  assert.equal(new Set(paths).size,41);
+  assert.equal(new Set(paths).size,47);
   const search = JSON.parse(output("search-index.json"));
   const llms = output("llms.txt");
   for (const route of paths) {
@@ -151,8 +151,8 @@ test("scrape through a local public shop twice, build and preserve data on total
   price = 50;
   await run("scrape");
   await run("build");
-  assert.equal(data("api/v1/index").skus.length,22);
-  assert.equal(Object.keys(data("history")).length,22);
+  assert.equal(data("api/v1/index").skus.length,25);
+  assert.equal(Object.keys(data("history")).length,25);
   assert.deepEqual(data("history").gpt_plus_half,[{date:beijingDay(),min:51,avg:51,shops:1}]);
   const [offer] = data("api/v1/sku/gpt_plus_half").offers;
   assert.equal(offer.url, url+"/buy/1?ref=local");

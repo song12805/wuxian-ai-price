@@ -461,18 +461,25 @@ async function main() {
     }
 
     const skuBody = `
-      <div class="sibling-bar" aria-label="同品类规格切换">
-        <a class="sib-pill" href="/">← 全部</a>
-        ${catSkus
-          .map(
-            (s) => `<a class="sib-pill" ${s.sku === skuData.sku ? 'aria-current="page"' : ""} href="/sku/${esc(s.sku)}/">
-              <span>${esc(s.name.replace(/^ChatGPT |^OpenAI /, ""))}</span>
-              <span class="sib-p">${s.lowest_price != null ? `¥${s.lowest_price.toFixed(2)}` : "—"}</span>
-            </a>`
-          )
-          .join("")}
-      </div>
+      <div class="sku-layout">
+        <aside class="sku-sidebar" aria-label="同品类规格导航">
+          <div class="sku-sidebar-head">
+            <a class="sku-back" href="/">← 全部行情</a>
+            <span class="sku-cat-label">${esc(skuData.category_name)}</span>
+          </div>
+          <nav class="sibling-bar" aria-label="同品类规格切换">
+            ${catSkus
+              .map(
+                (s) => `<a class="sib-pill" ${s.sku === skuData.sku ? 'aria-current="page"' : ""} href="/sku/${esc(s.sku)}/">
+                  <span class="sib-name">${esc(s.name.replace(/^ChatGPT |^OpenAI |^Google |^Anthropic /, ""))}</span>
+                  <span class="sib-p">${s.lowest_price != null ? `¥${s.lowest_price.toFixed(2)}` : "—"}</span>
+                </a>`
+              )
+              .join("")}
+          </nav>
+        </aside>
 
+        <div class="sku-main">
       <section class="detail-hero">
         <div class="detail-main-card">
           <div style="margin-bottom:8px"><span class="cat-tag">${esc(skuData.category_name)}</span></div>
@@ -526,6 +533,8 @@ async function main() {
         ${offersTable(skuData.offers, shopMap, true)}
         <div class="empty" hidden>${skuData.pending ? "首次采集后将显示店铺报价。" : "暂无匹配报价"} <button type="button" ${skuData.pending ? "hidden" : ""}>清空筛选</button></div>
       </section>
+        </div>
+      </div>
     `;
 
     await writeHtml(
