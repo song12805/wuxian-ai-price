@@ -11,22 +11,6 @@
     try { localStorage.setItem("wx_theme", next); } catch { /* Storage may be disabled. */ }
   });
 
-  for (const current of document.querySelectorAll('[aria-current="page"]')) {
-    const bar = current.parentElement;
-    if (bar.scrollWidth > bar.clientWidth) {
-      bar.scrollLeft = current.getBoundingClientRect().left - bar.getBoundingClientRect().left
-        + (current.offsetWidth - bar.clientWidth) / 2;
-    }
-  }
-
-  // Preserve the column labels when informational tables stack on narrow screens.
-  for (const table of document.querySelectorAll(".table-wrap table")) {
-    const headings = [...table.tHead.rows[0].cells].map(th => th.textContent);
-    for (const row of table.tBodies[0].rows) {
-      for (const cell of row.cells) cell.dataset.label = headings[cell.cellIndex];
-    }
-  }
-
   // Match multiple terms even if there are extra words between them.
   function matches(text, query) {
     const haystack = text.toLowerCase();
@@ -108,150 +92,247 @@
     }
   }
 
-
-  const board = $("#relay-rows");
-  if (board) {
-    const { rows, models, exchange } = JSON.parse($("#relay-data").textContent);
-    const elements = new Map([...board.rows].map(row => [row.dataset.slug, row]));
-    const sort = $("#relay-sort");
-    const model = $("#model");
-    const fields = [...document.querySelectorAll(".calc-fields input")];
-    const result = $("#costs");
-    let filterKey = "all";
-    let visible = rows;
-
-    function estimate() {
-      if (fields.some(field => !field.validity.valid)) {
-        result.textContent = "请在三项费用与用量中输入 0 至 1 亿之间的数字。";
-        return;
+  function initPage() {
+    for (const current of document.querySelectorAll('[aria-current="page"]')) {
+      const bar = current.parentElement;
+      if (bar && bar.scrollWidth > bar.clientWidth) {
+        bar.scrollLeft = current.getBoundingClientRect().left - bar.getBoundingClientRect().left
+          + (current.offsetWidth - bar.clientWidth) / 2;
       }
-      const [input, output, monthly] = fields.map(field => field.valueAsNumber);
-      const cost = ([i,o]) => input * i + output * o;
-      const official = cost(models[model.value].usd) * exchange;
-      const quotes = visible.filter(r => r.models[model.value])
-        .map(r => ({name:r.name, price:cost(r.models[model.value])}))
-        .sort((a,b) => a.price - b.price);
-      const best = quotes[0];
-      const totals = [
-        ["官方 API", official], [best ? "中转站 · " + best.name : "中转站暂无同款", best?.price], ["订阅月卡", monthly],
-      ];
-      const min = Math.min(...totals.map(([,v]) => v ?? Infinity));
-      result.replaceChildren();
-      for (const [label, value] of totals) {
-        const box = document.createElement("div");
-        const amount = document.createElement("strong");
-        if (value != null && value.toFixed(2) === min.toFixed(2)) {
-          box.className = "cheapest";
-          box.append("最低 · ");
+    }
+
+    // Preserve the column labels when informational tables stack on narrow screens.
+    for (const table of document.querySelectorAll(".table-wrap table")) {
+      const headings = [...table.tHead.rows[0].cells].map(th => th.textContent);
+      for (const row of table.tBodies[0].rows) {
+        for (const cell of row.cells) cell.dataset.label = headings[cell.cellIndex];
+      }
+    }
+
+    const board = $("#relay-rows");
+    if (board) {
+      const { rows, models, exchange } = JSON.parse($("#relay-data").textContent);
+      const elements = new Map([...board.rows].map(row => [row.dataset.slug, row]));
+      const sort = $("#relay-sort");
+      const model = $("#model");
+      const fields = [...document.querySelectorAll(".calc-fields input")];
+      const result = $("#costs");
+      let filterKey = "all";
+      let visible = rows;
+
+      function estimate() {
+        if (fields.some(field => !field.validity.valid)) {
+          result.textContent = "请在三项费用与用量中输入 0 至 1 亿之间的数字。";
+          return;
         }
-        amount.textContent = value == null ? "—" : "¥" + value.toFixed(2);
-        box.append(label, amount);
-        result.append(box);
+        const [inputVal, outputVal, monthly] = fields.map(field => field.valueAsNumber);
+        const cost = ([i, o]) => inputVal * i + outputVal * o;
+        const official = cost(models[model.value].usd) * exchange;
+        const quotes = visible.filter(r => r.models[model.value])
+          .map(r => ({ name: r.name, price: cost(r.models[model.value]) }))
+          .sort((a, b) => a.price - b.price);
+        const best = quotes[0];
+        const totals = [
+          ["官方 API", official], [best ? "中转站 · " + best.name : "中转站暂无同款", best?.price], ["订阅月卡", monthly],
+        ];
+        const min = Math.min(...totals.map(([, v]) => v ?? Infinity));
+        result.replaceChildren();
+        for (const [label, value] of totals) {
+          const box = document.createElement("div");
+          const amount = document.createElement("strong");
+          if (value != null && value.toFixed(2) === min.toFixed(2)) {
+            box.className = "cheapest";
+            box.append("最低 · ");
+          }
+          amount.textContent = value == null ? "—" : "¥" + value.toFixed(2);
+          box.append(label, amount);
+          result.append(box);
+        }
       }
-    }
 
-    function updateBoard() {
-      const compare = {
-        score: (a,b) => b.score - a.score,
-        multiplier: (a,b) => a.multiplier - b.multiplier,
-        claude: (a,b) => (a.models.claude?.[0] ?? Infinity) - (b.models.claude?.[0] ?? Infinity),
-      };
-      visible = rows.filter(row => filterKey === "all" || row[filterKey]).sort(compare[sort.value]);
-      board.replaceChildren(...visible.map(row => elements.get(row.slug)));
-      estimate();
-    }
-    bindFilters("[data-relay]", button => {
-      filterKey = button.dataset.relay;
+      function updateBoard() {
+        const compare = {
+          score: (a, b) => b.score - a.score,
+          multiplier: (a, b) => a.multiplier - b.multiplier,
+          claude: (a, b) => (a.models.claude?.[0] ?? Infinity) - (b.models.claude?.[0] ?? Infinity),
+        };
+        visible = rows.filter(row => filterKey === "all" || row[filterKey]).sort(compare[sort.value]);
+        board.replaceChildren(...visible.map(row => elements.get(row.slug)));
+        estimate();
+      }
+      bindFilters("[data-relay]", button => {
+        filterKey = button.dataset.relay;
+        updateBoard();
+      });
+      for (const field of fields) field.addEventListener("input", estimate);
+      model.addEventListener("change", estimate);
+      sort.addEventListener("change", updateBoard);
       updateBoard();
-    });
-    for (const field of fields) field.addEventListener("input", estimate);
-    model.addEventListener("change", estimate);
-    sort.addEventListener("change", updateBoard);
-    updateBoard();
+    }
+
+    const market = $("#market-table");
+    if (market) {
+      const groups = [...market.tBodies];
+      const sort = $("#home-sort");
+      const query = $("#home-kw");
+      let category = "all";
+      function filter() {
+        const bySpec = groups.some(group => matches(group.dataset.spec, query.value));
+        for (const group of groups) {
+          const { cat, spec, stores } = group.dataset;
+          const search = bySpec ? spec : spec + " " + stores;
+          group.hidden = (category !== "all" && cat !== category) || !matches(search, query.value);
+        }
+        $(".empty").hidden = groups.some(group => !group.hidden);
+      }
+
+      function reorder() {
+        const order = {
+          "price-asc": (a, b) => a.dataset.price - b.dataset.price,
+          "save-desc": (a, b) => b.dataset.save - a.dataset.save,
+          "shops-desc": (a, b) => b.dataset.shops - a.dataset.shops,
+        }[sort.value];
+        market.append(...(order ? [...groups].sort(order) : groups));
+      }
+
+      market.addEventListener("click", e => {
+        const row = e.target.closest(".summary");
+        const button = row?.querySelector("button");
+        if (!button || e.target.closest("a")) return;
+        const panel = document.getElementById(button.getAttribute("aria-controls"));
+        const open = button.getAttribute("aria-expanded") !== "true";
+        row.parentElement.classList.toggle("expanded", open);
+        button.setAttribute("aria-expanded", open);
+        button.querySelector("span").textContent = open ? "收起低价" : "展开低价";
+        panel.inert = !open;
+      });
+
+      bindFilters("[data-cat-tab]", button => {
+        category = button.dataset.catTab;
+        filter();
+      });
+      query.addEventListener("input", filter);
+      sort.addEventListener("change", reorder);
+      $(".empty button").addEventListener("click", () => {
+        query.value = "";
+        $('[data-cat-tab="all"]')?.click();
+        filter();
+        query.focus();
+      });
+      reorder();
+      filter();
+    }
+
+    const offers = $("#offer-table-body");
+    if (offers) {
+      const stock = $("#filter-instock");
+      const query = $("#filter-kw");
+      let tag = "ALL";
+      function filter() {
+        let shown = 0;
+        for (const row of offers.rows) {
+          const { instock, tags, text } = row.dataset;
+          row.hidden = (stock.checked && instock !== "1") ||
+            (tag !== "ALL" && !tags.split("|").includes(tag)) || !matches(text, query.value);
+          if (!row.hidden) shown++;
+        }
+        $("#offer-visible-count").textContent = shown;
+        $(".empty").hidden = shown > 0;
+      }
+      bindFilters("[data-tag-filter]", button => {
+        tag = button.dataset.tagFilter;
+        filter();
+      });
+      query.addEventListener("input", filter);
+      stock.addEventListener("change", filter);
+      $(".empty button").addEventListener("click", () => {
+        query.value = "";
+        stock.checked = false;
+        $('[data-tag-filter="ALL"]').click();
+        query.focus();
+      });
+      filter();
+    }
   }
 
-  const market = $("#market-table");
-  if (market) {
-    const groups = [...market.tBodies];
-    const sort = $("#home-sort");
-    const query = $("#home-kw");
-    let category = "all";
-    function filter() {
-      // Some merchants include product terms such as Plus and Gemini in their names.
-      const bySpec = groups.some(group => matches(group.dataset.spec, query.value));
-      for (const group of groups) {
-        const { cat, spec, stores } = group.dataset;
-        const search = bySpec ? spec : spec + " " + stores;
-        group.hidden = (category !== "all" && cat !== category) || !matches(search, query.value);
-      }
-      $(".empty").hidden = groups.some(group => !group.hidden);
-    }
+  initPage();
 
-    function reorder() {
-      const order = {
-        "price-asc": (a, b) => a.dataset.price - b.dataset.price,
-        "save-desc": (a, b) => b.dataset.save - a.dataset.save,
-        "shops-desc": (a, b) => b.dataset.shops - a.dataset.shops,
-      }[sort.value];
-      market.append(...(order ? [...groups].sort(order) : groups));
-    }
+  // Instant soft navigation + background prefetch for top nav tabs & internal pages.
+  const pageCache = new Map();
+  const isSoftLink = a => {
+    if (!a || a.target || a.hasAttribute("download")) return false;
+    const url = new URL(a.href, location.href);
+    if (url.origin !== location.origin) return false;
+    if (url.pathname.endsWith(".json") || url.pathname.endsWith(".txt") || url.pathname.endsWith(".xml")) return false;
+    return true;
+  };
 
-    market.addEventListener("click", e => {
-      const row = e.target.closest(".summary");
-      const button = row?.querySelector("button");
-      if (!button || e.target.closest("a")) return;
-      const panel = document.getElementById(button.getAttribute("aria-controls"));
-      const open = button.getAttribute("aria-expanded") !== "true";
-      row.parentElement.classList.toggle("expanded", open);
-      button.setAttribute("aria-expanded", open);
-      button.querySelector("span").textContent = open ? "收起低价" : "展开低价";
-      panel.inert = !open;
-    });
-
-    bindFilters("[data-cat-tab]", button => {
-      category = button.dataset.catTab;
-      filter();
-    });
-    query.addEventListener("input", filter);
-    sort.addEventListener("change", reorder);
-    $(".empty button").addEventListener("click", () => {
-      query.value = "";
-      $('[data-cat-tab="all"]')?.click();
-      filter();
-      query.focus();
-    });
-    reorder();
-    filter();
+  function prefetch(url) {
+    const key = new URL(url, location.href).pathname;
+    if (pageCache.has(key)) return pageCache.get(key);
+    const promise = fetch(key, { headers: { "X-Requested-With": "pjax" } })
+      .then(r => (r.ok ? r.text() : Promise.reject()))
+      .catch(() => { pageCache.delete(key); return null; });
+    pageCache.set(key, promise);
+    return promise;
   }
 
-  const offers = $("#offer-table-body");
-  if (offers) {
-    const stock = $("#filter-instock");
-    const query = $("#filter-kw");
-    let tag = "ALL";
-    function filter() {
-      let shown = 0;
-      for (const row of offers.rows) {
-        const { instock, tags, text } = row.dataset;
-        row.hidden = (stock.checked && instock !== "1") ||
-          (tag !== "ALL" && !tags.split("|").includes(tag)) || !matches(text, query.value);
-        if (!row.hidden) shown++;
-      }
-      $("#offer-visible-count").textContent = shown;
-      $(".empty").hidden = shown > 0;
+  async function softNavigate(href, push = true) {
+    const target = new URL(href, location.href);
+    if (target.pathname === location.pathname && target.hash) {
+      const el = document.getElementById(target.hash.slice(1));
+      if (el) el.scrollIntoView({ behavior: "smooth" });
+      return;
     }
-    bindFilters("[data-tag-filter]", button => {
-      tag = button.dataset.tagFilter;
-      filter();
-    });
-    query.addEventListener("input", filter);
-    stock.addEventListener("change", filter);
-    $(".empty button").addEventListener("click", () => {
-      query.value = "";
-      stock.checked = false;
-      $('[data-tag-filter="ALL"]').click();
-      query.focus();
-    });
-    filter();
+    const html = await prefetch(target.pathname);
+    if (!html) { location.href = href; return; }
+    const doc = new DOMParser().parseFromString(html, "text/html");
+    const nextMain = doc.querySelector("main.shell");
+    const curMain = $("main.shell");
+    if (!nextMain || !curMain) { location.href = href; return; }
+
+    document.title = doc.title;
+    curMain.replaceWith(nextMain);
+
+    const nextNav = doc.querySelector("nav.nav-pills");
+    const curNav = $("nav.nav-pills");
+    if (nextNav && curNav) curNav.replaceWith(nextNav);
+
+    if (push) history.pushState(null, "", target.pathname + target.search + target.hash);
+    if (modal.open) modal.close();
+    if (target.hash) {
+      document.getElementById(target.hash.slice(1))?.scrollIntoView();
+    } else {
+      window.scrollTo(0, 0);
+    }
+    initPage();
+  }
+
+  document.addEventListener("click", e => {
+    if (e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+    const link = e.target.closest("a");
+    if (!isSoftLink(link)) return;
+    e.preventDefault();
+    softNavigate(link.href, true);
+  });
+
+  document.addEventListener("pointerenter", e => {
+    const link = e.target.closest?.("a");
+    if (isSoftLink(link)) prefetch(link.href);
+  }, true);
+
+  window.addEventListener("popstate", () => softNavigate(location.href, false));
+
+  // Warm up all 6 top nav tabs silently after initial paint for 0ms switching.
+  const warmTopNav = () => {
+    for (const a of document.querySelectorAll("nav.nav-pills a")) {
+      const p = new URL(a.href, location.href).pathname;
+      if (p !== location.pathname) prefetch(p);
+    }
+  };
+  if ("requestIdleCallback" in window) {
+    requestIdleCallback(warmTopNav, { timeout: 1500 });
+  } else {
+    setTimeout(warmTopNav, 400);
   }
 })();
