@@ -36,7 +36,12 @@ async function postJson(path, body, token, { timeoutMs = 15000, maxRetries = 3 }
       if (!res.ok) {
         throw new Error(`HTTP ${res.status} on ${path}`);
       }
-      const json = await res.json();
+      const ctype = res.headers.get("content-type") || "";
+      const rawText = await res.text();
+      if (!ctype.includes("json") && rawText.trimStart().startsWith("<")) {
+        throw new Error(`Rate-limited / HTML challenge returned on ${path}`);
+      }
+      const json = JSON.parse(rawText);
       if (json.code !== 1) {
         throw new Error(`API error on ${path}: ${json.msg || "unknown"}`);
       }
