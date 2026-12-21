@@ -20,7 +20,51 @@ const CATEGORIES = [
   { id: "other", name: "编程与周边", full: "AI 编程与周边" },
 ];
 
-const SPOTLIGHT_SKUS = ["gpt_plus_topup", "gpt_pro_200", "gemini_pro", "claude_max"];
+// Small inline drawings keep the brand and controls available offline.
+const paths = {
+  moon: "M20.8 14A9 9 0 0 1 10 3.2 9 9 0 1 0 20.8 14Z",
+  sun: "M17 12a5 5 0 1 1-10 0 5 5 0 1 1 10 0M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5",
+  search: "M17.5 10a7.5 7.5 0 1 1-15 0 7.5 7.5 0 0 1 15 0ZM16 16l5 5",
+  shop: "M4 11v10h16V11M2 9l2-6h16l2 6a3.34 3.34 0 0 1-6.67 0 3.33 3.33 0 0 1-6.66 0A3.34 3.34 0 0 1 2 9ZM9 21v-6h6v6",
+  box: "M3 7l9-5 9 5v10l-9 5-9-5ZM3 7l9 5 9-5M12 12v10M7.5 4.5l9 5v4",
+  layers: "M2 7l10-5 10 5-10 5ZM2 12l10 5 10-5M2 17l10 5 10-5",
+  pulse: "M2 12h5l3-9 4 18 3-9h5",
+  sort: "M7 20V4L3 8m4-4 4 4m6-4v16l4-4m-4 4-4-4",
+  down: "M6 9l6 6 6-6",
+  clock: "M21 12a9 9 0 1 1-18 0 9 9 0 1 1 18 0ZM12 7v5l3 2",
+};
+
+function icon(name) {
+  return `<svg class="icon ${name}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${paths[name]}"/></svg>`;
+}
+
+const mascot = `<svg class="avatar" viewBox="0 0 56 56" aria-hidden="true">
+  <g stroke="#594634" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round">
+    <path fill="#829964" d="M12 56Q13 41 28 41T44 56"/>
+    <path fill="#fff9ee" d="m20 44 3 8 5-4 5 4 3-8"/>
+    <path fill="#fffaf0" d="M10 33Q1 30 7 23 2 16 13 14q-1-6 7-5 3-7 12-2 9-2 10 6 10 0 8 10 5 7-3 10 0 8-12 7H16q-8 0-6-7Z"/>
+    <path fill="#ffdfbc" d="M12 28Q5 27 10 35l4 1C19 49 39 47 43 35Q53 32 45 27q-8-2-9-9-6 7-13 3l1-4q-7 9-12 8Z"/>
+    <path d="M12 29h32" stroke-width="2"/>
+    <g fill="#ffebd7" stroke-width="2.4"><circle cx="19.5" cy="30" r="6.5"/><circle cx="36.5" cy="30" r="6.5"/></g>
+    <path d="M20 29v2m16-2v2" stroke-width="3"/><path d="M25 38q3 3 6 0" fill="none"/>
+    <path stroke="#ef9774" stroke-width="2.5" d="M15 37h3m20 0h3"/>
+    <path fill="#91b772" d="M35 10Q34 2 28 2q-1 6 7 8 7-9 13-6-1 6-13 6Z"/>
+    <path fill="#ffce43" d="M39 11q-3-5 2-5 4 0 3 4 7-2 5 3l-4 2q2 7-4 4l-1-3q-7 3-5-3Z"/>
+    <circle cx="42" cy="13" r="2" fill="white"/>
+  </g></svg>`;
+
+function productIcon(category) {
+  const marks = {
+    gpt: Array.from({length: 6}, (_, i) =>
+      `<path transform="rotate(${i * 60} 16 16)" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" d="M10.3 19.3V9.8a7.1 7.1 0 0 1 13.1-3.7L24 7.2M10.3 12.7l8.3-4.8"/>`).join(""),
+    gemini: '<path d="M16 0Q18 14 32 16 18 18 16 32 14 18 0 16 14 14 16 0"/>',
+    claude: '<path d="M16 1v30M1 16h30M3 8l26 16M8 3l16 26M3 24 29 8M8 29 24 3" stroke="currentColor" stroke-width="3"/>',
+    grok: '<path d="M3 3h8l18 26h-8ZM4 29 13 18M19 14 28 3" stroke="currentColor" stroke-width="2.5" fill="none"/>',
+    other: '<path d="m10 8-8 8 8 8m12-16 8 8-8 8M19 3l-6 26" fill="none" stroke="currentColor" stroke-width="3"/>',
+  };
+  return `<span class="mark ${category}"><svg aria-hidden="true" viewBox="0 0 32 32" fill="currentColor">${marks[category]}</svg></span>`;
+}
+
 
 function esc(s) {
   return String(s ?? "")
@@ -62,12 +106,13 @@ function layout({ title, description, canonical, activeNav, meta, body, jsonLd }
     ? `<script type="application/ld+json">${JSON.stringify(jsonLd)}</script>`
     : "";
 
+  const symbols = { gpt: "💬", gemini: "✦", claude: "✴", grok: "✕", other: "🛠" };
   const navLinks = [
-    { href: "/", label: "行情大厅", key: "home" },
-    { href: "/shops/", label: "店铺库", key: "shops" },
-    { href: "/status/", label: "采集监控", key: "status" },
-    { href: "/guides/", label: "避坑指南", key: "guides" },
-    { href: "/about/", label: "关于", key: "about" },
+    { href: "/", label: "🏠 全部行情", key: "home" },
+    ...CATEGORIES.map(c => ({ href: `/c/${c.id}/`, label: `${symbols[c.id]} ${c.name}`, key: c.id })),
+    { href: "/shops/", label: "🏪 店铺库", key: "shops" },
+    { href: "/status/", label: "📡 采集监控", key: "status" },
+    { href: "/guides/", label: "📖 避坑指南", key: "guides" },
   ];
 
   return `<!DOCTYPE html>
@@ -82,37 +127,34 @@ function layout({ title, description, canonical, activeNav, meta, body, jsonLd }
   <meta property="og:description" content="${esc(description)}" />
   <meta property="og:url" content="${SITE_URL}${canonical}" />
   <meta property="og:type" content="website" />
+  <script>
+    try {
+      const theme = localStorage.getItem("wx_theme");
+      if (theme === "dark" || (!theme && matchMedia("(prefers-color-scheme: dark)").matches))
+        document.documentElement.dataset.theme = "dark";
+    } catch {}
+  </script>
   <link rel="stylesheet" href="/assets/styles.css?v=${ASSET_VER}" />
   ${ldScript}
 </head>
 <body>
   <header class="navbar">
-    <div class="navbar-inner">
-      <div class="nav-left">
+    <div class="shell">
+      <div class="navbar-inner">
         <a class="logo" href="/">
-          <span class="logo-badge">∞</span>
-          <span>${SITE_NAME}</span>
+          ${mascot}
+          <span><strong>无限 <b>∞</b></strong><small>AI 订阅比价 · 实时到手价</small></span>
         </a>
-        <nav class="nav-pills" aria-label="主导航">
-          ${navLinks
-            .map(
-              (n) =>
-                `<a class="nav-pill${activeNav === n.key ? " active" : ""}" href="${n.href}">${esc(n.label)}</a>`
-            )
-            .join("")}
-        </nav>
-      </div>
-      <div class="nav-right">
         <a class="live-chip" href="/status/" title="最近同步时间：${esc(meta.generated_cst)}">
-          <span class="live-dot"></span>
-          <span>${meta.stats.shops_ok} 店实时同步</span>
+          ⚡ ${meta.stats.shops_ok} 家店<span> · 已更新</span>
         </a>
-        <button id="search-open" class="search-btn" type="button">
-          <span>搜索模型 / 店铺…</span>
-          <span class="kbd">⌘K</span>
-        </button>
-        <button id="theme-toggle" class="theme-btn" type="button" title="切换亮/暗色">☾</button>
+        <button id="theme-toggle" type="button" aria-label="切换亮暗主题" title="切换亮暗主题">${icon("moon")}${icon("sun")}</button>
+        <button id="search-open" type="button" aria-label="全局搜索">${icon("search")}<span>搜索</span><kbd>⌘K</kbd></button>
+        <a class="main-link" href="https://wuxian-ai.top/" target="_blank" rel="noopener">主站<span> wuxian-ai.top</span> ↗</a>
       </div>
+      <nav class="nav-pills" aria-label="主导航">
+        ${navLinks.map(n => `<a href="${n.href}"${activeNav === n.key ? ' aria-current="page"' : ""}>${esc(n.label)}</a>`).join("")}
+      </nav>
     </div>
   </header>
 
@@ -136,52 +178,132 @@ function layout({ title, description, canonical, activeNav, meta, body, jsonLd }
     </div>
   </footer>
 
-  <div id="search-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-label="全局搜索">
+  <dialog id="search-modal" aria-label="全局搜索">
     <div class="modal-box">
-      <input id="search-input" class="modal-input" type="search" placeholder="搜索套餐（如 Plus 直充、Pro 200、Gemini）或店铺名称…" autocomplete="off" />
-      <div id="search-results" class="modal-results"></div>
+      <div class="modal-row">
+        ${icon("search")}
+        <input id="search-input" type="search" aria-label="搜索套餐或店铺" placeholder="搜索套餐或店铺名称…" autocomplete="off" autofocus />
+        <button type="button" aria-label="关闭搜索">×</button>
+      </div>
+      <div id="search-results" aria-live="polite"></div>
     </div>
-  </div>
+  </dialog>
 
   <script src="/assets/app.js?v=${ASSET_VER}" defer></script>
 </body>
 </html>`;
 }
 
-function renderSkuCard(s) {
-  // 计算价格区间条百分比（最低价占均价/官价的比例，越低说明性价比越高）
-  const refMax = Math.max(s.official_cny || 0, s.avg_price || 0, s.lowest_price || 1);
-  const fillPct =
-    s.lowest_price != null ? Math.max(12, Math.min(95, Math.round((s.lowest_price / refMax) * 100))) : 0;
+function renderOffer(o, idx, shopMap) {
+  const sales = shopMap.get(o.shop_id)?.sell_count;
+  const tags = o.tags || [];
+  return `<tr data-instock="${Number(o.in_stock)}" data-tags="${esc(tags.join("|"))}" data-text="${esc(o.shop_name + " " + o.title)}">
+    <td class="rank"><span class="rank-badge${idx < 3 && o.in_stock ? " top" : ""}">${String(idx + 1).padStart(2, "0")}</span></td>
+    <td class="merchant"><strong>${esc(o.shop_name)}</strong><small>销量 ${sales == null ? "—" : fmtCount(sales)}</small></td>
+    <td class="goods">${esc(o.title)}
+      <div class="tag-list">${tags.map(t => `<span class="${tagClass(t)}">${esc(t)}</span>`).join("")}
+        ${tags.some(t => /质保|仅保/.test(t)) ? "" : '<span class="tag">质保未标注</span>'}
+      </div>
+    </td>
+    <td class="stock">${esc(o.stock_label)}</td>
+    <td class="cost"><strong>¥${o.final_price.toFixed(2)}</strong>
+      <small>标价 ¥${o.list_price.toFixed(2)} ${o.buyer_pays_fee ? `+ ${o.fee_rate}%` : "免手续费"}</small>
+    </td>
+    <td class="buy">${o.in_stock ? `<a class="btn-soft" href="${esc(o.url)}" target="_blank" rel="nofollow noopener noreferrer">直达购买 ↗</a>` : "缺货"}</td>
+  </tr>`;
+}
 
-  return `<a class="sku-card" href="/sku/${esc(s.sku)}/"
-      data-cat="${esc(s.category)}"
-      data-price="${s.lowest_price ?? 999999}"
-      data-save="${s.save_percent ?? 0}"
-      data-shops="${s.in_stock_shops}"
-      data-search="${esc(s.name + " " + s.category_name + " " + (s.lowest_shop || ""))}">
-    <div class="sku-card-head">
-      <span class="cat-tag">${esc(s.category_name)}</span>
-      ${s.save_percent > 0 ? `<span class="save-pill">省 ${s.save_percent}%</span>` : `<span class="mono" style="font-size:11.5px;color:var(--text-faint)">${s.in_stock_offers} 条报价</span>`}
-    </div>
-    <h3 class="sku-card-title">${esc(s.name)}</h3>
-    <p class="sku-card-desc">${esc(s.desc)}</p>
-    <div class="sku-price-block">
-      <div class="sku-big-price">${fmtPriceSplit(s.lowest_price)}</div>
-      <div class="sku-avg-ref">${s.avg_price != null ? `均 ¥${Math.round(s.avg_price)}` : ""}</div>
-    </div>
-    <div class="range-bar-wrap">
-      <div class="range-track"><div class="range-fill" style="width:${fillPct}%"></div></div>
-      <div class="range-labels">
-        <span>低 ${s.lowest_price != null ? `¥${Math.round(s.lowest_price)}` : "—"}</span>
-        <span>${s.official_cny ? `官价 ≈ ¥${s.official_cny}` : s.avg_price != null ? `均价 ¥${Math.round(s.avg_price)}` : "—"}</span>
+function offersTable(offers, shopMap, detail = false) {
+  return `<table class="offers" aria-label="${detail ? "全部报价" : "现货低价店铺"}">
+    <thead><tr><th>排名</th><th>店铺</th><th>商品与保障标签</th><th>库存</th><th>到手价（含手续费）</th><th>购买</th></tr></thead>
+    <tbody${detail ? ' id="offer-table-body"' : ""}>
+      ${offers.map((o, i) => renderOffer(o, i, shopMap)).join("")}
+    </tbody>
+  </table>`;
+}
+
+function renderSkuRow(s, shopMap) {
+  // The scraper orders offers by stock, then final price. Keep each shop's first available offer.
+  const shops = new Set();
+  const top = [];
+  for (const o of s.offers) {
+    if (!o.in_stock || shops.has(o.shop_id)) continue;
+    shops.add(o.shop_id);
+    top.push(o);
+    if (top.length === 3) break;
+  }
+  const names = new Set(s.offers.map(o => o.shop_name));
+  const id = esc(s.sku);
+  const price = value => value == null ? "—" : `¥${value.toFixed(2)}`;
+  return `<tbody data-cat="${esc(s.category)}" data-price="${s.lowest_price ?? "Infinity"}"
+    data-save="${s.save_percent ?? 0}" data-shops="${s.in_stock_shops}"
+    data-spec="${esc(s.name + " " + s.category_name)}" data-stores="${esc([...names].join(" "))}">
+    <tr class="summary${top.length ? " expandable" : ""}">
+      <td class="product"><div>${productIcon(s.category)}
+        <div><strong title="${esc(s.desc)}">${esc(s.name)}</strong>
+          <small title="${esc(s.lowest_shop)}">${icon("shop")}${esc(s.lowest_shop || "暂无现货")}</small>
+        </div></div>
+      </td>
+      <td class="low"><strong>${fmtPriceSplit(s.lowest_price)}</strong>${s.save_percent > 0 ? `<span class="save-pill">省 ${s.save_percent}%</span>` : ""}</td>
+      <td class="average">${price(s.avg_price)}</td>
+      <td class="official">${price(s.official_cny)}</td>
+      <td class="availability"><span class="${top.length ? "stock" : ""}">${s.in_stock_shops}</span> / ${s.total_shops} 家</td>
+      <td class="actions">
+        ${top.length ? `<button type="button" aria-expanded="false" aria-controls="deals-${id}" aria-description="${esc(s.name)}"><span>展开低价</span>${icon("down")}</button>` : ""}
+        <a href="/sku/${id}/">全部 ${s.total_shops} 家 →</a>
+      </td>
+    </tr>
+    ${top.length ? `<tr class="drawer"><td colspan="6">
+      <div class="reveal" id="deals-${id}" inert><div>
+        <div class="deals">${offersTable(top, shopMap)}</div>
+      </div></div>
+    </td></tr>` : ""}
+  </tbody>`;
+}
+
+function workbench(skus, shopMap, all = false) {
+  const filters = [{id: "all", name: "全部"}, ...CATEGORIES];
+  return `<section class="offer-panel market" aria-label="订阅比价工作台">
+    <div class="toolbar">
+      ${all ? `<div class="chip-list" aria-label="筛选品类">
+        ${filters.map(c => `<button type="button" data-cat-tab="${c.id}" aria-pressed="${c.id === "all"}">${esc(c.name)}</button>`).join("")}
+      </div>` : `<strong>全部规格 · ${skus.length}</strong>`}
+      <div class="controls">
+        <label class="field">${icon("search")}<input id="home-kw" type="search" placeholder="搜索规格、店名…" aria-label="搜索规格或店名" /></label>
+        <label class="field sort">${icon("sort")}<select id="home-sort" aria-label="排序方式">
+          <option value="default">默认排序</option>
+          <option value="price-asc">最低价优先</option>
+          <option value="save-desc">省钱比例</option>
+          <option value="shops-desc">有货店数</option>
+        </select>${icon("down")}</label>
       </div>
     </div>
-    <div class="sku-card-foot">
-      <span style="overflow:hidden;text-overflow:ellipsis;white-space:nowrap">${s.lowest_shop ? esc(s.lowest_shop) : "暂无现货"}</span>
-      <span class="stock-pill${s.in_stock_shops > 0 ? "" : " empty"}">${s.in_stock_shops}/${s.total_shops} 店有货 →</span>
+    <table id="market-table" aria-label="订阅规格与价格">
+      <thead><tr><th>订阅规格 / 最低价店铺</th><th>最低到手价 <span>含手续费</span></th><th>市场均价</th><th>官方参考价</th><th>有货店铺</th><th>快速比价</th></tr></thead>
+      ${skus.map(s => renderSkuRow(s, shopMap)).join("")}
+    </table>
+    <div class="empty" hidden>未找到匹配的规格 <button type="button">清空筛选</button></div>
+  </section>`;
+}
+
+function hero(indexData, shops) {
+  const metrics = [
+    ["shop", "在线店铺", indexData.stats.shops_ok, "家"],
+    ["box", "在售商品", shops.reduce((n, s) => n + s.in_stock_count, 0), "件"],
+    ["layers", "覆盖规格", indexData.skus.length, "种"],
+    ["pulse", "采集成功率", indexData.stats.success_rate, "%"],
+  ];
+  return `<section class="welcome">
+    <div>
+      <div class="eyebrow">🌼 无限∞ 旗下 · 实时 AI 订阅比价工具</div>
+      <h1>把全网 AI 订阅底价，<br><em>算清手续费摆在你手边</em><svg viewBox="0 0 36 36" aria-hidden="true"><path d="M14 1Q15 14 26 15Q15 16 14 29Q13 16 2 15Q13 14 14 1ZM28 19Q29 26 35 27Q29 28 28 35Q27 28 21 27Q27 26 28 19Z"/></svg></h1>
     </div>
-  </a>`;
+    <div class="metrics">
+      ${metrics.map(([key,label,value,unit]) => `<div class="metric">
+        <div>${icon(key)}${label}</div><strong>${value}</strong><small>${unit}</small>
+      </div>`).join("")}
+    </div>
+  </section>`;
 }
 
 async function writeHtml(relPath, html) {
@@ -223,61 +345,14 @@ async function main() {
 
   const sitemapUrls = ["/", "/shops/", "/status/", "/guides/", "/about/"];
 
-  // 精选 4 张顶部核心行情卡
-  const spotlights = SPOTLIGHT_SKUS.map((id) => indexData.skus.find((s) => s.sku === id)).filter(Boolean);
+  const skus = await Promise.all(indexData.skus.map(async ({sku}) =>
+    JSON.parse(await fs.readFile(path.join(DATA_DIR, "api", "v1", "sku", `${sku}.json`), "utf8"))
+  ));
 
-  // 1. 首页 index.html（原创 Bento Spotlight + 分段标签卡片网格 + 价格区间条）
   const homeBody = `
-    <div class="hero-banner">
-      <div>
-        <h1>AI 订阅全网实时到手价</h1>
-        <p>实时聚合 ${indexData.stats.shops_ok} 家发卡店铺 · ${indexData.stats.raw_items} 件在售商品 · 自动计入支付通道费并过滤缺货虚标</p>
-      </div>
-      <div class="mono" style="font-size:12px;color:var(--text-faint)">
-        更新于 ${esc(indexData.generated_cst)} (UTC+8)
-      </div>
-    </div>
-
-    <section class="spotlight-grid" aria-label="热门底价速览">
-      ${spotlights
-        .map(
-          (s) => `<a class="spotlight-card" href="/sku/${esc(s.sku)}/">
-            <div class="spot-top">
-              <span class="spot-cat">${esc(s.category_name)}</span>
-              ${s.save_percent > 0 ? `<span class="save-pill">省 ${s.save_percent}%</span>` : ""}
-            </div>
-            <div class="spot-title">${esc(s.name)}</div>
-            <div class="spot-price-row">
-              <span class="spot-price">${s.lowest_price != null ? `¥${Number(s.lowest_price).toFixed(2)}` : "—"}</span>
-              <span class="spot-shop">${esc(s.lowest_shop || "暂无现货")}</span>
-            </div>
-          </a>`
-        )
-        .join("")}
-    </section>
-
-    <div class="toolbar">
-      <div class="seg-tabs" role="tablist">
-        <button class="seg-tab active" type="button" data-cat-tab="all">全部 (${indexData.skus.length})</button>
-        ${CATEGORIES.map((c) => {
-          const cnt = indexData.skus.filter((s) => s.category === c.id).length;
-          return `<button class="seg-tab" type="button" data-cat-tab="${c.id}">${esc(c.name)} (${cnt})</button>`;
-        }).join("")}
-      </div>
-      <div class="toolbar-controls">
-        <input id="home-kw" class="ctrl-input" type="search" placeholder="快速过滤规格…" />
-        <select id="home-sort" class="ctrl-select" aria-label="排序方式">
-          <option value="default">默认排序</option>
-          <option value="price-asc">按最低价升序</option>
-          <option value="save-desc">按省钱比例</option>
-          <option value="shops-desc">按有货店数</option>
-        </select>
-      </div>
-    </div>
-
-    <section id="home-sku-grid" class="sku-grid">
-      ${indexData.skus.map(renderSkuCard).join("")}
-    </section>
+    ${hero(indexData, shopsData.shops)}
+    ${workbench(skus, shopMap, true)}
+    <div class="update-note">${icon("clock")} 更新于 ${esc(indexData.generated_cst)}（北京时间）</div>
 
     <section class="bottom-bento">
       <div class="bento-box">
@@ -331,18 +406,16 @@ async function main() {
   // 2. 分类专页 /c/<cat>/index.html（保留独立 SEO 入口）
   for (const cat of CATEGORIES) {
     sitemapUrls.push(`/c/${cat.id}/`);
-    const catSkus = indexData.skus.filter((s) => s.category === cat.id);
+    const catSkus = skus.filter((s) => s.category === cat.id);
     const catBody = `
       <div class="hero-banner">
         <div>
           <h1>${esc(cat.full)} 实时比价</h1>
-          <p>共 ${catSkus.length} 种细分规格，按含手续费真实到手价实时排序。</p>
+          <p>共 ${catSkus.length} 种细分规格，展开查看含手续费的最低现货报价。</p>
         </div>
         <a class="btn-soft" href="/">← 返回全部行情</a>
       </div>
-      <section class="sku-grid">
-        ${catSkus.map(renderSkuCard).join("")}
-      </section>
+      ${workbench(catSkus, shopMap)}
     `;
     await writeHtml(
       `c/${cat.id}/index.html`,
@@ -350,7 +423,7 @@ async function main() {
         title: `${cat.full} 实时比价`,
         description: `${cat.full} 卡网实时比价，共 ${catSkus.length} 种规格。`,
         canonical: `/c/${cat.id}/`,
-        activeNav: "home",
+        activeNav: cat.id,
         meta: indexData,
         body: catBody,
       })
@@ -358,11 +431,8 @@ async function main() {
   }
 
   // 3. 单品比价详情页 /sku/<sku>/index.html（顶部横向切换胶囊 + 左右分栏最佳底价聚焦卡 + 清爽报价表）
-  for (const skuSummary of indexData.skus) {
-    sitemapUrls.push(`/sku/${skuSummary.sku}/`);
-    const skuData = JSON.parse(
-      await fs.readFile(path.join(DATA_DIR, "api", "v1", "sku", `${skuSummary.sku}.json`), "utf8")
-    );
+  for (const skuData of skus) {
+    sitemapUrls.push(`/sku/${skuData.sku}/`);
     const catSkus = indexData.skus.filter((s) => s.category === skuData.category);
     const inStockOffers = skuData.offers.filter((o) => o.in_stock);
     const bestOffer = inStockOffers[0] || null;
@@ -376,42 +446,14 @@ async function main() {
       }
     }
 
-    const offerRows = skuData.offers
-      .map((o, idx) => {
-        const shopInfo = shopMap.get(o.shop_id);
-        const tagsHtml = (o.tags || []).map((t) => `<span class="${tagClass(t)}">${esc(t)}</span>`).join("");
-        return `<tr data-instock="${o.in_stock ? "1" : "0"}" data-tags="${esc((o.tags || []).join("|"))}" data-text="${esc(o.shop_name + " " + o.title)}">
-          <td style="width:44px"><span class="rank-badge${idx < 3 && o.in_stock ? " top" : ""}">${String(idx + 1).padStart(2, "0")}</span></td>
-          <td style="min-width:140px">
-            <div style="font-weight:700">${esc(o.shop_name)}</div>
-            <div class="mono" style="font-size:11.5px;color:var(--text-faint)">${shopInfo ? `销量 ${fmtCount(shopInfo.sell_count)}` : ""}</div>
-          </td>
-          <td style="max-width:420px">
-            <div style="font-weight:500;color:var(--text-2)">${esc(o.title)}</div>
-            ${tagsHtml ? `<div class="tag-list">${tagsHtml}</div>` : ""}
-          </td>
-          <td class="mono" style="white-space:nowrap">
-            <span style="color:${o.in_stock ? "var(--teal)" : "var(--text-faint)"};font-weight:600">● ${esc(o.stock_label)}</span>
-          </td>
-          <td class="mono" style="text-align:right;white-space:nowrap">
-            <div style="font-size:16px;font-weight:800;color:${o.in_stock ? "var(--brand)" : "var(--text-faint)"}">¥${o.final_price.toFixed(2)}</div>
-            <div style="font-size:11px;color:var(--text-faint)">标 ¥${o.list_price.toFixed(2)}${o.buyer_pays_fee ? ` + ${o.fee_rate}%` : " 免手续费"}</div>
-          </td>
-          <td style="text-align:right">
-            <a class="btn-soft${o.in_stock ? "" : " oos"}" href="${esc(o.url)}" target="_blank" rel="nofollow noopener noreferrer">${o.in_stock ? "直达购买 ↗" : "缺货"}</a>
-          </td>
-        </tr>`;
-      })
-      .join("");
-
     const skuBody = `
       <div class="sibling-bar" aria-label="同品类规格切换">
         <a class="sib-pill" href="/">← 全部</a>
         ${catSkus
           .map(
-            (s) => `<a class="sib-pill${s.sku === skuData.sku ? " active" : ""}" href="/sku/${esc(s.sku)}/">
+            (s) => `<a class="sib-pill" ${s.sku === skuData.sku ? 'aria-current="page"' : ""} href="/sku/${esc(s.sku)}/">
               <span>${esc(s.name.replace(/^ChatGPT |^OpenAI /, ""))}</span>
-              <span class="sib-p">${s.lowest_price != null ? `¥${Math.round(s.lowest_price)}` : "—"}</span>
+              <span class="sib-p">${s.lowest_price != null ? `¥${s.lowest_price.toFixed(2)}` : "—"}</span>
             </a>`
           )
           .join("")}
@@ -423,16 +465,16 @@ async function main() {
           <h1>${esc(skuData.name)}</h1>
           <p>${esc(skuData.desc)}</p>
           <div class="kpi-row">
-            <div><div class="kpi-label">中位到手价</div><div class="kpi-val">${medianPrice != null ? `¥${Math.round(medianPrice)}` : "—"}</div></div>
-            <div><div class="kpi-label">最高报价</div><div class="kpi-val">${maxPrice != null ? `¥${Math.round(maxPrice)}` : "—"}</div></div>
+            <div><div class="kpi-label">中位到手价</div><div class="kpi-val">${medianPrice != null ? `¥${medianPrice.toFixed(2)}` : "—"}</div></div>
+            <div><div class="kpi-label">最高报价</div><div class="kpi-val">${maxPrice != null ? `¥${maxPrice.toFixed(2)}` : "—"}</div></div>
             <div><div class="kpi-label">有货店铺</div><div class="kpi-val">${skuData.in_stock_shops} / ${skuData.total_shops}</div></div>
-            ${skuData.official_cny ? `<div><div class="kpi-label">官方参考价</div><div class="kpi-val">¥${skuData.official_cny}</div></div>` : ""}
+            <div><div class="kpi-label">官方参考价</div><div class="kpi-val">${skuData.official_cny ? `¥${skuData.official_cny}` : "—"}</div></div>
           </div>
         </div>
 
         <div class="best-deal-card">
           <div style="display:flex;justify-content:space-between;align-items:center">
-            <span class="best-label">★ 当前全网最低现货</span>
+            <span class="best-label">🏆 当前全网最低现货</span>
             ${skuData.save_percent > 0 ? `<span class="save-pill">比官价省 ${skuData.save_percent}%</span>` : ""}
           </div>
           ${
@@ -450,48 +492,33 @@ async function main() {
       <section class="offer-panel">
         <div class="offer-toolbar">
           <div class="chip-list">
-            <button class="fchip active" type="button" data-tag-filter="ALL">全部 (${skuData.offers.length})</button>
+            <button aria-pressed="true" type="button" data-tag-filter="ALL">全部 (${skuData.offers.length})</button>
             ${[...tagCounts.entries()]
               .sort((a, b) => b[1] - a[1])
-              .map(([t, cnt]) => `<button class="fchip" type="button" data-tag-filter="${esc(t)}">${esc(t)} (${cnt})</button>`)
+              .map(([t, cnt]) => `<button aria-pressed="false" type="button" data-tag-filter="${esc(t)}">${esc(t)} (${cnt})</button>`)
               .join("")}
           </div>
-          <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap">
-            <label style="display:inline-flex;align-items:center;gap:6px;font-size:12.5px;color:var(--text-muted);cursor:pointer">
-              <input id="filter-instock" type="checkbox" ${skuData.in_stock_offers > 0 ? "checked" : ""} />
+          <div class="controls">
+            <label class="instock">
+              <input id="filter-instock" type="checkbox" ${inStockOffers.length ? "checked" : ""} />
               仅看有货
             </label>
-            <input id="filter-kw" class="ctrl-input" style="height:32px" type="search" placeholder="筛选店铺或关键词…" />
-            <span class="mono" style="font-size:12px;color:var(--text-faint)">共 <strong id="offer-visible-count">${skuData.offers.length}</strong> 条</span>
+            <label class="field">${icon("search")}<input id="filter-kw" type="search" aria-label="筛选店铺或关键词" placeholder="筛选店铺或关键词…" /></label>
+            <span aria-live="polite">共 <strong id="offer-visible-count">${skuData.offers.length}</strong> 条</span>
           </div>
         </div>
-        <div class="table-wrap">
-          <table>
-            <thead>
-              <tr>
-                <th>排名</th>
-                <th>店铺</th>
-                <th>商品与保障标签</th>
-                <th>库存</th>
-                <th style="text-align:right">真实到手价</th>
-                <th style="text-align:right">直达</th>
-              </tr>
-            </thead>
-            <tbody id="offer-table-body">
-              ${offerRows || '<tr><td colspan="6" style="text-align:center;color:var(--text-faint);padding:32px">当前暂无报价</td></tr>'}
-            </tbody>
-          </table>
-        </div>
+        ${offersTable(skuData.offers, shopMap, true)}
+        <div class="empty" hidden>暂无匹配报价 <button type="button">清空筛选</button></div>
       </section>
     `;
 
     await writeHtml(
-      `sku/${skuSummary.sku}/index.html`,
+      `sku/${skuData.sku}/index.html`,
       layout({
         title: `${skuData.name} 低至 ${skuData.lowest_price != null ? `¥${skuData.lowest_price}` : "暂无现货"}`,
         description: `${skuData.name} 实时卡网比价，${skuData.in_stock_shops} 家有货，最低含手续费到手价 ${skuData.lowest_price != null ? `¥${skuData.lowest_price}` : "暂无"}。`,
-        canonical: `/sku/${skuSummary.sku}/`,
-        activeNav: "home",
+        canonical: `/sku/${skuData.sku}/`,
+        activeNav: skuData.category,
         meta: indexData,
         body: skuBody,
       })
@@ -532,7 +559,7 @@ async function main() {
                   <td><span class="tag">${esc(s.platform.toUpperCase())}</span></td>
                   <td class="mono" style="text-align:right;font-weight:700">${fmtCount(s.sell_count)}</td>
                   <td class="mono" style="text-align:right;color:var(--text-muted)">${s.buyer_pays_fee ? `买家 ${s.fee_rate}%` : "0%"}</td>
-                  <td class="mono" style="text-align:right"><strong>${s.in_stock_count}</strong> / ${s.item_count}</td>
+                  <td class="mono" style="text-align:right"><span><strong>${s.in_stock_count}</strong> / ${s.item_count}</span></td>
                   <td style="text-align:right"><a class="btn-soft" href="${esc(s.url)}" target="_blank" rel="nofollow noopener noreferrer">进店 ↗</a></td>
                 </tr>`
               )

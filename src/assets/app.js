@@ -1,167 +1,189 @@
-(function () {
-  // 1. Theme toggle
+(() => {
+  const $ = selector => document.querySelector(selector);
   const root = document.documentElement;
-  const saved = localStorage.getItem("wx_theme");
-  if (saved === "dark" || (!saved && window.matchMedia("(prefers-color-scheme: dark)").matches)) {
-    root.setAttribute("data-theme", "dark");
-  }
-  const themeBtn = document.getElementById("theme-toggle");
-  if (themeBtn) {
-    const syncIcon = () => {
-      themeBtn.textContent = root.getAttribute("data-theme") === "dark" ? "☀" : "☾";
-    };
-    syncIcon();
-    themeBtn.addEventListener("click", () => {
-      const next = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
-      root.setAttribute("data-theme", next);
-      localStorage.setItem("wx_theme", next);
-      syncIcon();
-    });
-  }
+  const theme = $("#theme-toggle");
+  const syncTheme = () => theme.setAttribute("aria-pressed", root.dataset.theme === "dark");
+  syncTheme();
+  theme.addEventListener("click", () => {
+    const next = root.dataset.theme === "dark" ? "light" : "dark";
+    root.dataset.theme = next;
+    syncTheme();
+    try { localStorage.setItem("wx_theme", next); } catch { /* Storage may be disabled. */ }
+  });
 
-  // 2. Global Cmd+K Search Modal
-  const modal = document.getElementById("search-modal");
-  const openBtn = document.getElementById("search-open");
-  const input = document.getElementById("search-input");
-  const resultsEl = document.getElementById("search-results");
-  let searchData = null;
-
-  async function ensureSearchData() {
-    if (searchData) return searchData;
-    try {
-      const r = await fetch("/search-index.json");
-      searchData = await r.json();
-    } catch {
-      searchData = [];
+  for (const current of document.querySelectorAll('[aria-current="page"]')) {
+    const bar = current.parentElement;
+    if (bar.scrollWidth > bar.clientWidth) {
+      bar.scrollLeft = current.getBoundingClientRect().left - bar.getBoundingClientRect().left
+        + (current.offsetWidth - bar.clientWidth) / 2;
     }
-    return searchData;
   }
 
-  function renderSearch(q) {
-    if (!resultsEl || !searchData) return;
-    const kw = (q || "").trim().toLowerCase();
-    const list = kw
-      ? searchData.filter((x) => (x.name + " " + x.sub + " " + x.type).toLowerCase().includes(kw)).slice(0, 12)
-      : searchData.slice(0, 10);
-    if (!list.length) {
-      resultsEl.innerHTML = '<div style="padding:18px;text-align:center;color:var(--text-faint);font-size:13px;">未找到匹配的商品或店铺</div>';
-      return;
+  // Preserve the column labels when informational tables stack on narrow screens.
+  for (const table of document.querySelectorAll(".table-wrap table")) {
+    const headings = [...table.tHead.rows[0].cells].map(th => th.textContent);
+    for (const row of table.tBodies[0].rows) {
+      for (const cell of row.cells) cell.dataset.label = headings[cell.cellIndex];
     }
-    resultsEl.innerHTML = list
-      .map(
-        (x) =>
-          `<a class="search-item" href="${x.url}">
-            <div>
-              <div style="font-weight:600">${x.name}</div>
-              <div style="font-size:12px;color:var(--text-faint)">${x.sub}</div>
-            </div>
-            <span class="tag ${x.type === "SKU" ? "good" : ""}">${x.price || x.type}</span>
-          </a>`
-      )
-      .join("");
+  }
+
+  // Match multiple terms even if there are extra words between them.
+  function matches(text, query) {
+    const haystack = text.toLowerCase();
+    return query.toLowerCase().trim().split(/\s+/).every(term => haystack.includes(term));
+  }
+
+  const modal = $("#search-modal");
+  const input = $("#search-input");
+  const results = $("#search-results");
+  let index;
+  function renderSearch() {
+    if (!index) return;
+    const items = index.filter(x => matches([x.name, x.sub, x.type].join(" "), input.value)).slice(0, 12);
+    results.replaceChildren();
+    if (!items.length) results.textContent = "未找到匹配的商品或店铺";
+    for (const item of items) {
+      const link = document.createElement("a");
+      link.href = item.url;
+      link.innerHTML = '<div><strong></strong><small></small></div><span class="tag good"></span>';
+      link.querySelector("strong").textContent = item.name;
+      link.querySelector("small").textContent = item.sub;
+      link.querySelector(".tag").textContent = item.price || item.type;
+      results.append(link);
+    }
+    results.scrollTop = 0;
   }
 
   async function openSearch() {
-    if (!modal) return;
-    modal.classList.add("open");
-    await ensureSearchData();
-    renderSearch(input ? input.value : "");
-    if (input) input.focus();
+    if (modal.open) return input.select();
+    modal.showModal();
+    input.select();
+    if (!index) {
+      results.textContent = "正在加载搜索索引…";
+      try {
+        const response = await fetch("/search-index.json");
+        if (!response.ok) throw new Error();
+        index = await response.json();
+      } catch {
+        results.textContent = "加载失败，请关闭后重新打开搜索";
+        return;
+      }
+    }
+    renderSearch();
   }
-  if (openBtn) openBtn.addEventListener("click", openSearch);
-  if (modal) {
-    modal.addEventListener("click", (e) => {
-      if (e.target === modal) modal.classList.remove("open");
-    });
-  }
-  if (input) input.addEventListener("input", () => renderSearch(input.value));
-  document.addEventListener("keydown", (e) => {
+
+  $("#search-open").addEventListener("click", openSearch);
+  modal.addEventListener("click", e => {
+    if (e.target === modal || e.target.closest("button")) modal.close();
+  });
+  input.addEventListener("input", renderSearch);
+  document.addEventListener("keydown", e => {
     if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === "k") {
       e.preventDefault();
       openSearch();
-    } else if (e.key === "Escape" && modal) {
-      modal.classList.remove("open");
+    } else if (modal.open && !e.isComposing) {
+      const links = [...results.querySelectorAll("a")];
+      if (e.key === "Enter" && e.target === input) links[0]?.click();
+      if (e.key === "ArrowDown" || e.key === "ArrowUp") {
+        e.preventDefault();
+        const i = links.indexOf(e.target) + (e.key === "ArrowDown" ? 1 : -1);
+        (links[i] || input).focus();
+      }
     }
   });
 
-  // 3. Homepage Interactive Category Tabs + Sort + Filter
-  const skuGrid = document.getElementById("home-sku-grid");
-  if (skuGrid) {
-    const cards = Array.from(skuGrid.querySelectorAll(".sku-card"));
-    const tabs = Array.from(document.querySelectorAll("[data-cat-tab]"));
-    const sortSel = document.getElementById("home-sort");
-    const homeKw = document.getElementById("home-kw");
-    let activeCat = "all";
-
-    function updateGrid() {
-      const kw = (homeKw ? homeKw.value : "").trim().toLowerCase();
-      const sortBy = sortSel ? sortSel.value : "default";
-
-      const visible = cards.filter((c) => {
-        const okCat = activeCat === "all" || c.dataset.cat === activeCat;
-        const okKw = !kw || (c.dataset.search || "").toLowerCase().includes(kw);
-        c.style.display = okCat && okKw ? "" : "none";
-        return okCat && okKw;
-      });
-
-      if (sortBy !== "default") {
-        visible.sort((a, b) => {
-          if (sortBy === "price-asc") return Number(a.dataset.price) - Number(b.dataset.price);
-          if (sortBy === "save-desc") return Number(b.dataset.save) - Number(a.dataset.save);
-          if (sortBy === "shops-desc") return Number(b.dataset.shops) - Number(a.dataset.shops);
-          return 0;
-        });
-        for (const c of visible) skuGrid.appendChild(c);
-      }
-    }
-
-    for (const tab of tabs) {
-      tab.addEventListener("click", () => {
-        tabs.forEach((t) => t.classList.remove("active"));
-        tab.classList.add("active");
-        activeCat = tab.dataset.catTab;
-        updateGrid();
+  function bindFilters(selector, onChange) {
+    const buttons = [...document.querySelectorAll(selector)];
+    for (const button of buttons) {
+      button.addEventListener("click", () => {
+        for (const b of buttons) b.setAttribute("aria-pressed", b === button);
+        onChange(button);
       });
     }
-    if (sortSel) sortSel.addEventListener("change", updateGrid);
-    if (homeKw) homeKw.addEventListener("input", updateGrid);
   }
 
-  // 4. SKU Detail Offer Filter
-  const offerBody = document.getElementById("offer-table-body");
-  if (offerBody) {
-    const rows = Array.from(offerBody.querySelectorAll("tr"));
-    const stockCheck = document.getElementById("filter-instock");
-    const kwInput = document.getElementById("filter-kw");
-    const chips = Array.from(document.querySelectorAll("[data-tag-filter]"));
-    const countLabel = document.getElementById("offer-visible-count");
-    let activeTag = "ALL";
-
-    function applyFilter() {
-      const onlyStock = stockCheck ? stockCheck.checked : false;
-      const kw = (kwInput ? kwInput.value : "").trim().toLowerCase();
-      let shown = 0;
-      for (const tr of rows) {
-        const inStock = tr.dataset.instock === "1";
-        const tags = (tr.dataset.tags || "").split("|");
-        const text = (tr.dataset.text || "").toLowerCase();
-        const visible = (!onlyStock || inStock) && (activeTag === "ALL" || tags.includes(activeTag)) && (!kw || text.includes(kw));
-        tr.style.display = visible ? "" : "none";
-        if (visible) shown++;
+  const market = $("#market-table");
+  if (market) {
+    const groups = [...market.tBodies];
+    const sort = $("#home-sort");
+    const query = $("#home-kw");
+    let category = "all";
+    function filter() {
+      // Some merchants include product terms such as Plus and Gemini in their names.
+      const bySpec = groups.some(group => matches(group.dataset.spec, query.value));
+      for (const group of groups) {
+        const { cat, spec, stores } = group.dataset;
+        const search = bySpec ? spec : spec + " " + stores;
+        group.hidden = (category !== "all" && cat !== category) || !matches(search, query.value);
       }
-      if (countLabel) countLabel.textContent = String(shown);
+      $(".empty").hidden = groups.some(group => !group.hidden);
     }
 
-    if (stockCheck) stockCheck.addEventListener("change", applyFilter);
-    if (kwInput) kwInput.addEventListener("input", applyFilter);
-    for (const chip of chips) {
-      chip.addEventListener("click", () => {
-        chips.forEach((c) => c.classList.remove("active"));
-        chip.classList.add("active");
-        activeTag = chip.dataset.tagFilter;
-        applyFilter();
-      });
+    function reorder() {
+      const order = {
+        "price-asc": (a, b) => a.dataset.price - b.dataset.price,
+        "save-desc": (a, b) => b.dataset.save - a.dataset.save,
+        "shops-desc": (a, b) => b.dataset.shops - a.dataset.shops,
+      }[sort.value];
+      market.append(...(order ? [...groups].sort(order) : groups));
     }
-    applyFilter();
+
+    market.addEventListener("click", e => {
+      const row = e.target.closest(".summary");
+      const button = row?.querySelector("button");
+      if (!button || e.target.closest("a")) return;
+      const panel = document.getElementById(button.getAttribute("aria-controls"));
+      const open = button.getAttribute("aria-expanded") !== "true";
+      row.parentElement.classList.toggle("expanded", open);
+      button.setAttribute("aria-expanded", open);
+      button.querySelector("span").textContent = open ? "收起低价" : "展开低价";
+      panel.inert = !open;
+    });
+
+    bindFilters("[data-cat-tab]", button => {
+      category = button.dataset.catTab;
+      filter();
+    });
+    query.addEventListener("input", filter);
+    sort.addEventListener("change", reorder);
+    $(".empty button").addEventListener("click", () => {
+      query.value = "";
+      $('[data-cat-tab="all"]')?.click();
+      filter();
+      query.focus();
+    });
+    reorder();
+    filter();
+  }
+
+  const offers = $("#offer-table-body");
+  if (offers) {
+    const stock = $("#filter-instock");
+    const query = $("#filter-kw");
+    let tag = "ALL";
+    function filter() {
+      let shown = 0;
+      for (const row of offers.rows) {
+        const { instock, tags, text } = row.dataset;
+        row.hidden = (stock.checked && instock !== "1") ||
+          (tag !== "ALL" && !tags.split("|").includes(tag)) || !matches(text, query.value);
+        if (!row.hidden) shown++;
+      }
+      $("#offer-visible-count").textContent = shown;
+      $(".empty").hidden = shown > 0;
+    }
+    bindFilters("[data-tag-filter]", button => {
+      tag = button.dataset.tagFilter;
+      filter();
+    });
+    query.addEventListener("input", filter);
+    stock.addEventListener("change", filter);
+    $(".empty button").addEventListener("click", () => {
+      query.value = "";
+      stock.checked = false;
+      $('[data-tag-filter="ALL"]').click();
+      query.focus();
+    });
+    filter();
   }
 })();
