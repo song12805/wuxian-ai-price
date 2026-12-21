@@ -19,7 +19,7 @@
     });
   }
 
-  // 2. Search Modal (Cmd+K / Ctrl+K)
+  // 2. Global Cmd+K Search Modal
   const modal = document.getElementById("search-modal");
   const openBtn = document.getElementById("search-open");
   const input = document.getElementById("search-input");
@@ -43,8 +43,8 @@
     const list = kw
       ? searchData.filter((x) => (x.name + " " + x.sub + " " + x.type).toLowerCase().includes(kw)).slice(0, 12)
       : searchData.slice(0, 10);
-    if (list.length === 0) {
-      resultsEl.innerHTML = '<div style="padding:18px;text-align:center;color:var(--text-faint);font-size:13px;">没有找到匹配的商品或店铺</div>';
+    if (!list.length) {
+      resultsEl.innerHTML = '<div style="padding:18px;text-align:center;color:var(--text-faint);font-size:13px;">未找到匹配的商品或店铺</div>';
       return;
     }
     resultsEl.innerHTML = list
@@ -55,7 +55,7 @@
               <div style="font-weight:600">${x.name}</div>
               <div style="font-size:12px;color:var(--text-faint)">${x.sub}</div>
             </div>
-            <span class="badge ${x.type === "SKU" ? "badge-blue" : "badge-gray"}">${x.price || x.type}</span>
+            <span class="tag ${x.type === "SKU" ? "good" : ""}">${x.price || x.type}</span>
           </a>`
       )
       .join("");
@@ -68,35 +68,72 @@
     renderSearch(input ? input.value : "");
     if (input) input.focus();
   }
-  function closeSearch() {
-    if (modal) modal.classList.remove("open");
-  }
-
   if (openBtn) openBtn.addEventListener("click", openSearch);
   if (modal) {
     modal.addEventListener("click", (e) => {
-      if (e.target === modal) closeSearch();
+      if (e.target === modal) modal.classList.remove("open");
     });
   }
-  if (input) {
-    input.addEventListener("input", () => renderSearch(input.value));
-  }
+  if (input) input.addEventListener("input", () => renderSearch(input.value));
   document.addEventListener("keydown", (e) => {
     if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === "k") {
       e.preventDefault();
       openSearch();
-    } else if (e.key === "Escape") {
-      closeSearch();
+    } else if (e.key === "Escape" && modal) {
+      modal.classList.remove("open");
     }
   });
 
-  // 3. SKU Detail Page Client-Side Filter
-  const offerTable = document.getElementById("offer-table-body");
-  if (offerTable) {
-    const rows = Array.from(offerTable.querySelectorAll("tr"));
+  // 3. Homepage Interactive Category Tabs + Sort + Filter
+  const skuGrid = document.getElementById("home-sku-grid");
+  if (skuGrid) {
+    const cards = Array.from(skuGrid.querySelectorAll(".sku-card"));
+    const tabs = Array.from(document.querySelectorAll("[data-cat-tab]"));
+    const sortSel = document.getElementById("home-sort");
+    const homeKw = document.getElementById("home-kw");
+    let activeCat = "all";
+
+    function updateGrid() {
+      const kw = (homeKw ? homeKw.value : "").trim().toLowerCase();
+      const sortBy = sortSel ? sortSel.value : "default";
+
+      const visible = cards.filter((c) => {
+        const okCat = activeCat === "all" || c.dataset.cat === activeCat;
+        const okKw = !kw || (c.dataset.search || "").toLowerCase().includes(kw);
+        c.style.display = okCat && okKw ? "" : "none";
+        return okCat && okKw;
+      });
+
+      if (sortBy !== "default") {
+        visible.sort((a, b) => {
+          if (sortBy === "price-asc") return Number(a.dataset.price) - Number(b.dataset.price);
+          if (sortBy === "save-desc") return Number(b.dataset.save) - Number(a.dataset.save);
+          if (sortBy === "shops-desc") return Number(b.dataset.shops) - Number(a.dataset.shops);
+          return 0;
+        });
+        for (const c of visible) skuGrid.appendChild(c);
+      }
+    }
+
+    for (const tab of tabs) {
+      tab.addEventListener("click", () => {
+        tabs.forEach((t) => t.classList.remove("active"));
+        tab.classList.add("active");
+        activeCat = tab.dataset.catTab;
+        updateGrid();
+      });
+    }
+    if (sortSel) sortSel.addEventListener("change", updateGrid);
+    if (homeKw) homeKw.addEventListener("input", updateGrid);
+  }
+
+  // 4. SKU Detail Offer Filter
+  const offerBody = document.getElementById("offer-table-body");
+  if (offerBody) {
+    const rows = Array.from(offerBody.querySelectorAll("tr"));
     const stockCheck = document.getElementById("filter-instock");
     const kwInput = document.getElementById("filter-kw");
-    const tagPills = Array.from(document.querySelectorAll("[data-tag-filter]"));
+    const chips = Array.from(document.querySelectorAll("[data-tag-filter]"));
     const countLabel = document.getElementById("offer-visible-count");
     let activeTag = "ALL";
 
@@ -108,10 +145,7 @@
         const inStock = tr.dataset.instock === "1";
         const tags = (tr.dataset.tags || "").split("|");
         const text = (tr.dataset.text || "").toLowerCase();
-        const okStock = !onlyStock || inStock;
-        const okTag = activeTag === "ALL" || tags.includes(activeTag);
-        const okKw = !kw || text.includes(kw);
-        const visible = okStock && okTag && okKw;
+        const visible = (!onlyStock || inStock) && (activeTag === "ALL" || tags.includes(activeTag)) && (!kw || text.includes(kw));
         tr.style.display = visible ? "" : "none";
         if (visible) shown++;
       }
@@ -120,11 +154,11 @@
 
     if (stockCheck) stockCheck.addEventListener("change", applyFilter);
     if (kwInput) kwInput.addEventListener("input", applyFilter);
-    for (const pill of tagPills) {
-      pill.addEventListener("click", () => {
-        tagPills.forEach((p) => p.classList.remove("active"));
-        pill.classList.add("active");
-        activeTag = pill.dataset.tagFilter;
+    for (const chip of chips) {
+      chip.addEventListener("click", () => {
+        chips.forEach((c) => c.classList.remove("active"));
+        chip.classList.add("active");
+        activeTag = chip.dataset.tagFilter;
         applyFilter();
       });
     }
