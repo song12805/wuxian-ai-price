@@ -7,6 +7,7 @@
   "scripts": {
     "test": "node --test",
     "scrape": "node src/scrape.mjs",
+    "scrape:top": "node src/scrape.mjs --top-only --delay=700",
     "build": "node src/build.mjs",
     "all": "npm run scrape && npm run build"
   },

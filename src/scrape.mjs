@@ -26,7 +26,7 @@ const USD_TO_CNY = 7.25;
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
 function parseOptions(args) {
-  let platform, delay = 600;
+  let platform, delay = 600, topOnly = false;
   for (const arg of args) {
     if (arg.startsWith("--platform=")) {
       platform = arg.slice("--platform=".length);
@@ -34,11 +34,61 @@ function parseOptions(args) {
     } else if (/^--delay=\d+$/.test(arg)) {
       delay = Number(arg.slice("--delay=".length));
       if (delay > 2147483647) throw new Error("Delay exceeds timer limit");
+    } else if (arg === "--top-only") {
+      topOnly = true;
     } else {
       throw new Error("Invalid scrape option: " + arg);
     }
   }
-  return { platform, delay };
+  return { platform, delay, topOnly };
+}
+
+/**
+ * 低价优先采集规则：
+ * 1. 读取上次采集快照，统计每家店在各 SKU 有货报价中进入前 3 名的次数（#1 +10分、#2 +5分、#3 +3分）；
+ * 2. 手动标记 priority: "high" 的店铺 +100 分；
+ * 3. 按低价权重降序排列采集队列，确保低价源头店铺始终最先刷新；
+ * 4. 传入 --top-only 时仅极速复查低价前 3 店铺，其余店铺由保底合并逻辑自动保留。
+ */
+async function prioritizeTargets(targets, skuRules) {
+  const scores = new Map();
+  const top1Counts = new Map();
+  const top3Counts = new Map();
+
+  for (const rule of skuRules) {
+    const snap = await readSnapshot(path.join(SKU_DIR, `${rule.sku}.json`));
+    if (!snap || !Array.isArray(snap.offers)) continue;
+    const seenShops = [];
+    for (const o of snap.offers) {
+      if (!o.in_stock || seenShops.includes(o.shop_id)) continue;
+      seenShops.push(o.shop_id);
+      const rank = seenShops.length;
+      const pts = rank === 1 ? 10 : rank === 2 ? 5 : 3;
+      scores.set(o.shop_id, (scores.get(o.shop_id) || 0) + pts);
+      top3Counts.set(o.shop_id, (top3Counts.get(o.shop_id) || 0) + 1);
+      if (rank === 1) top1Counts.set(o.shop_id, (top1Counts.get(o.shop_id) || 0) + 1);
+      if (rank >= 3) break;
+    }
+  }
+
+  const priorShops = await readSnapshot(path.join(API_DIR, "shops.json"));
+  const sellMap = new Map((priorShops?.shops || []).map((s) => [s.id, Number(s.sell_count || 0)]));
+
+  const ranked = targets.map((cfg, idx) => {
+    const manualBonus = cfg.priority === "high" ? 100 : 0;
+    const score = (scores.get(cfg.id) || 0) + manualBonus;
+    return {
+      cfg,
+      idx,
+      score,
+      top1: top1Counts.get(cfg.id) || 0,
+      top3: top3Counts.get(cfg.id) || 0,
+      sell: sellMap.get(cfg.id) || 0,
+    };
+  });
+
+  ranked.sort((a, b) => b.score - a.score || b.sell - a.sell || a.idx - b.idx);
+  return ranked;
 }
 
 async function readSnapshot(file) {
@@ -80,7 +130,7 @@ async function restoreSnapshot(config, shops, buckets, errors) {
 
 async function main() {
   const startedAll = Date.now();
-  const { platform, delay } = parseOptions(process.argv.slice(2));
+  const { platform, delay, topOnly } = parseOptions(process.argv.slice(2));
   const shopsCfg = JSON.parse(
     await fs.readFile(path.join(ROOT, "config", "shops.json"), "utf8")
   );
@@ -88,8 +138,16 @@ async function main() {
     await fs.readFile(path.join(ROOT, "config", "skus.json"), "utf8")
   );
 
-  const targets = shopsCfg.filter(cfg => !platform || cfg.platform === platform);
-  if (!targets.length) throw new Error("No configured shops for " + (platform || "this run"));
+  const filtered = shopsCfg.filter(cfg => !platform || cfg.platform === platform);
+  if (!filtered.length) throw new Error("No configured shops for " + (platform || "this run"));
+
+  const ranked = await prioritizeTargets(filtered, skuRules);
+  const priorityCount = ranked.filter((r) => r.score > 0).length;
+  const selected = topOnly && priorityCount > 0 ? ranked.filter((r) => r.score > 0) : ranked;
+  const targets = selected.map((r) => r.cfg);
+  console.log(
+    `[PRIORITY] 低价优先队列已排序：${priorityCount} 家低价源头店置顶（本轮采集 ${targets.length}/${filtered.length} 家${topOnly ? "，仅低价复查模式" : ""}）`
+  );
   const shops = [];
   const allItems = [];
   const errors = [];
