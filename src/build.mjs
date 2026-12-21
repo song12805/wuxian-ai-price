@@ -91,15 +91,15 @@ function layout({ title, description, canonical, activeNav, meta, body, jsonLd }
     ? `<script type="application/ld+json">${json(jsonLd)}</script>`
     : "";
 
-  const symbols = { gpt: "💬", gemini: "✦", claude: "✴", grok: "✕", other: "🛠" };
   const navLinks = [
-    { href: "/", label: "🏠 全部行情", key: "home" },
-    ...CATEGORIES.map(c => ({ href: `/c/${c.id}/`, label: `${symbols[c.id]} ${c.name}`, key: c.id })),
-    { href: "/relay/", label: "⚡ 中转站", key: "relay" },
+    { href: "/", label: "🏠 订阅比价", key: "home" },
+    { href: "/relay/", label: "⚡ API 中转站", key: "relay" },
     { href: "/shops/", label: "🏪 店铺库", key: "shops" },
     { href: "/status/", label: "📡 采集监控", key: "status" },
     { href: "/guides/", label: "📖 避坑指南", key: "guides" },
+    { href: "/submit/", label: "🤝 收录与合作", key: "submit" },
   ];
+  const resolvedNav = CATEGORIES.some(c => c.id === activeNav) ? "home" : activeNav;
 
   return `<!DOCTYPE html>
 <html lang="zh-CN">
@@ -140,7 +140,7 @@ function layout({ title, description, canonical, activeNav, meta, body, jsonLd }
         <a class="main-link" href="https://wuxian-ai.top/" target="_blank" rel="noopener">主站<span> wuxian-ai.top</span> ↗</a>
       </div>
       <nav class="nav-pills" aria-label="主导航">
-        ${navLinks.map(n => `<a href="${n.href}"${activeNav === n.key ? ' aria-current="page"' : ""}>${esc(n.label)}</a>`).join("")}
+        ${navLinks.map(n => `<a href="${n.href}"${resolvedNav === n.key ? ' aria-current="page"' : ""}>${esc(n.label)}</a>`).join("")}
       </nav>
     </div>
   </header>
