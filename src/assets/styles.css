@@ -97,9 +97,12 @@ h1, h2, strong { font-weight: 750 }
 .logo { margin-right: auto; gap: 10px; line-height: 1.25 }
 .avatar {
   width: 46px;
+  height: 46px;
+  object-fit: cover;
+  display: block;
   background: #fcfaf2;
-  border-radius: 16px;
-  border: 1px solid #b5cdaa;
+  border-radius: 50%;
+  border: 1.5px solid #b5cdaa;
   box-shadow: var(--lift);
 }
 .logo strong { color: var(--deep); font-size: 21px }
@@ -500,7 +503,7 @@ body:has(dialog[open]) { overflow: hidden }
   .navbar-inner > :not(.logo) { height: 35px; padding-inline: 8px; border-radius: 11px; font-size: 12px }
   .navbar-inner #theme-toggle, .navbar-inner #search-open { width: 35px; padding: 0 }
   .navbar-inner .live-chip span, #search-open span, kbd { display: none }
-  .avatar { width: 38px; border-radius: 12px }
+  .avatar { width: 38px; height: 38px; border-radius: 50% }
   .logo { gap: 6px }
   .logo small { font-size: 10px }
   .logo strong { font-size: 17px }
@@ -591,7 +594,7 @@ body:has(dialog[open]) { overflow: hidden }
 @media (max-width: 380px) {
   .logo small { display: none }
   .logo { gap: 4px }
-  .avatar { width: 32px }
+  .avatar { width: 32px; height: 32px }
   .navbar-inner { gap: 3px }
   .navbar-inner .main-link { padding-inline: 5px }
   .summary { padding-inline: 10px }

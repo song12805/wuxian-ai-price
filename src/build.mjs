@@ -38,20 +38,7 @@ function icon(name) {
   return `<svg class="icon ${name}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${paths[name]}"/></svg>`;
 }
 
-const mascot = `<svg class="avatar" viewBox="0 0 56 56" aria-hidden="true">
-  <g stroke="#594634" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round">
-    <path fill="#829964" d="M12 56Q13 41 28 41T44 56"/>
-    <path fill="#fff9ee" d="m20 44 3 8 5-4 5 4 3-8"/>
-    <path fill="#fffaf0" d="M10 33Q1 30 7 23 2 16 13 14q-1-6 7-5 3-7 12-2 9-2 10 6 10 0 8 10 5 7-3 10 0 8-12 7H16q-8 0-6-7Z"/>
-    <path fill="#ffdfbc" d="M12 28Q5 27 10 35l4 1C19 49 39 47 43 35Q53 32 45 27q-8-2-9-9-6 7-13 3l1-4q-7 9-12 8Z"/>
-    <path d="M12 29h32" stroke-width="2"/>
-    <g fill="#ffebd7" stroke-width="2.4"><circle cx="19.5" cy="30" r="6.5"/><circle cx="36.5" cy="30" r="6.5"/></g>
-    <path d="M20 29v2m16-2v2" stroke-width="3"/><path d="M25 38q3 3 6 0" fill="none"/>
-    <path stroke="#ef9774" stroke-width="2.5" d="M15 37h3m20 0h3"/>
-    <path fill="#91b772" d="M35 10Q34 2 28 2q-1 6 7 8 7-9 13-6-1 6-13 6Z"/>
-    <path fill="#ffce43" d="M39 11q-3-5 2-5 4 0 3 4 7-2 5 3l-4 2q2 7-4 4l-1-3q-7 3-5-3Z"/>
-    <circle cx="42" cy="13" r="2" fill="white"/>
-  </g></svg>`;
+const mascot = `<img class="avatar" src="/assets/avatar.jpg" alt="无限∞" width="46" height="46" />`;
 
 function productIcon(category) {
   const marks = {
@@ -123,6 +110,7 @@ function layout({ title, description, canonical, activeNav, meta, body, jsonLd }
   <title>${esc(title)} · ${SITE_NAME}</title>
   <meta name="description" content="${esc(description)}" />
   <link rel="canonical" href="${SITE_URL}${canonical}" />
+  <link rel="icon" type="image/jpeg" href="/assets/avatar.jpg" />
   <meta property="og:title" content="${esc(title)} · ${SITE_NAME}" />
   <meta property="og:description" content="${esc(description)}" />
   <meta property="og:url" content="${SITE_URL}${canonical}" />
