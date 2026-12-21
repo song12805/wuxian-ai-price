@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-21T16:50:33.252Z",
-  "generated_cst": "2026/12/22 00:50",
+  "generated_at": "2026-12-21T17:31:24.495Z",
+  "generated_cst": "2026/12/22 01:31",
   "sku": "gpt_pro_200",
   "category": "gpt",
   "category_name": "ChatGPT / OpenAI",
@@ -8,16 +8,34 @@
   "desc": "官方 $200 档高配 Pro 会员（部分卡网标 20X），重度开发者与高频任务主力档位。",
   "official_usd": 200,
   "official_cny": 1450,
-  "lowest_price": 1030,
-  "lowest_shop": "沐风AI codex源头 诚招代理",
-  "lowest_url": "https://wzyp.cn/item/vff059",
-  "avg_price": 1193.34,
-  "save_percent": 29,
-  "in_stock_shops": 18,
-  "total_shops": 18,
-  "in_stock_offers": 37,
-  "total_offers": 40,
+  "lowest_price": 678.77,
+  "lowest_shop": "源头AI - Bot",
+  "lowest_url": "https://wzyp.cn/item/pyz8em",
+  "avg_price": 1176,
+  "save_percent": 53,
+  "in_stock_shops": 27,
+  "total_shops": 27,
+  "in_stock_offers": 59,
+  "total_offers": 62,
   "offers": [
+    {
+      "shop_id": "ldxp-A8KYS0FY",
+      "shop_name": "源头AI - Bot",
+      "platform": "ldxp",
+      "goods_key": "pyz8em",
+      "title": "Codex Pro 5X 【保订阅~智利/埃及卡冲】支持续费（不支持升级菲区20x）",
+      "category_raw": "OpenAI Pro 代充",
+      "list_price": 659,
+      "fee_rate": 3,
+      "buyer_pays_fee": true,
+      "final_price": 678.77,
+      "pay_mode": "rmb",
+      "stock_count": 629,
+      "in_stock": true,
+      "stock_label": "在售",
+      "url": "https://wzyp.cn/item/pyz8em",
+      "tags": []
+    },
     {
       "shop_id": "ldxp-aimfshop",
       "shop_name": "沐风AI codex源头 诚招代理",
@@ -59,6 +77,27 @@
       ]
     },
     {
+      "shop_id": "ldxp-IY16OXB7",
+      "shop_name": "Ai小铺-源头供货-招代理-分销码：k6u37bm4",
+      "platform": "ldxp",
+      "goods_key": "hbg2x7",
+      "title": "菲区卡充  Pro 20X 官方直充 月卡 【质保订阅30天】 CDK 直冲",
+      "category_raw": "官方直冲-PRO会员充值",
+      "list_price": 1030,
+      "fee_rate": 3,
+      "buyer_pays_fee": true,
+      "final_price": 1060.9,
+      "pay_mode": "rmb",
+      "stock_count": 1,
+      "in_stock": true,
+      "stock_label": "在售",
+      "url": "https://wzyp.cn/item/hbg2x7",
+      "tags": [
+        "质保30天",
+        "自有号直充"
+      ]
+    },
+    {
       "shop_id": "ldxp-oiai",
       "shop_name": "Oiai",
       "platform": "ldxp",
@@ -74,6 +113,24 @@
       "in_stock": true,
       "stock_label": "库存 164",
       "url": "https://wzyp.cn/item/y1lmx8",
+      "tags": []
+    },
+    {
+      "shop_id": "ldxp-NIFGEAC5",
+      "shop_name": "AI_Plan",
+      "platform": "ldxp",
+      "goods_key": "53kkrs",
+      "title": "OpenAI  Pro200刀正价充值【菲律宾渠道】【支持充值，升级和提前续费】【质保一个月】【可开票】",
+      "category_raw": "G  代充",
+      "list_price": 1045,
+      "fee_rate": 3,
+      "buyer_pays_fee": true,
+      "final_price": 1076.35,
+      "pay_mode": "rmb",
+      "stock_count": 164,
+      "in_stock": true,
+      "stock_label": "库存 164",
+      "url": "https://wzyp.cn/item/53kkrs",
       "tags": []
     },
     {
@@ -113,6 +170,24 @@
       "tags": []
     },
     {
+      "shop_id": "ldxp-A8KYS0FY",
+      "shop_name": "源头AI - Bot",
+      "platform": "ldxp",
+      "goods_key": "p4oexm",
+      "title": "【菲区卡冲 | 质保订阅】卡充Codex Pro 200 CDK 官网正规充值 20x",
+      "category_raw": "OpenAI Pro 代充",
+      "list_price": 1059,
+      "fee_rate": 3,
+      "buyer_pays_fee": true,
+      "final_price": 1090.77,
+      "pay_mode": "rmb",
+      "stock_count": 17,
+      "in_stock": true,
+      "stock_label": "库存 17",
+      "url": "https://wzyp.cn/item/p4oexm",
+      "tags": []
+    },
+    {
       "shop_id": "ldxp-C3C5NVNK",
       "shop_name": "商家6725",
       "platform": "ldxp",
@@ -131,6 +206,78 @@
       "tags": [
         "质保30天"
       ]
+    },
+    {
+      "shop_id": "ldxp-mugua",
+      "shop_name": "木瓜小铺",
+      "platform": "ldxp",
+      "goods_key": "661s85",
+      "title": "【菲区】卡充Codex Pro 20x （$200） CDK 官网正规充值",
+      "category_raw": "Codex",
+      "list_price": 1060,
+      "fee_rate": 3,
+      "buyer_pays_fee": true,
+      "final_price": 1091.8,
+      "pay_mode": "rmb",
+      "stock_count": 6,
+      "in_stock": true,
+      "stock_label": "在售",
+      "url": "https://wzyp.cn/item/661s85",
+      "tags": []
+    },
+    {
+      "shop_id": "ldxp-mugua",
+      "shop_name": "木瓜小铺",
+      "platform": "ldxp",
+      "goods_key": "c0towq",
+      "title": "【官方充值】菲区 Codex Pro 20x（$200) CDK 卡充临期续费专用自动换绑卡续订（只限三天内到期账号）",
+      "category_raw": "Codex",
+      "list_price": 1060,
+      "fee_rate": 3,
+      "buyer_pays_fee": true,
+      "final_price": 1091.8,
+      "pay_mode": "rmb",
+      "stock_count": 9,
+      "in_stock": true,
+      "stock_label": "在售",
+      "url": "https://wzyp.cn/item/c0towq",
+      "tags": []
+    },
+    {
+      "shop_id": "ldxp-A8KYS0FY",
+      "shop_name": "源头AI - Bot",
+      "platform": "ldxp",
+      "goods_key": "rq8ty7",
+      "title": "【菲区】卡充Codex Pro 20x （$200） CDK 官网正规充值",
+      "category_raw": "OpenAI Pro 代充",
+      "list_price": 1066,
+      "fee_rate": 3,
+      "buyer_pays_fee": true,
+      "final_price": 1097.98,
+      "pay_mode": "rmb",
+      "stock_count": 6,
+      "in_stock": true,
+      "stock_label": "在售",
+      "url": "https://wzyp.cn/item/rq8ty7",
+      "tags": []
+    },
+    {
+      "shop_id": "ldxp-A8KYS0FY",
+      "shop_name": "源头AI - Bot",
+      "platform": "ldxp",
+      "goods_key": "mivshy",
+      "title": "【官方充值】菲区 Codex Pro 20x（$200) CDK 卡充临期续费专用自动换绑卡续订（只限三天内到期账号）",
+      "category_raw": "OpenAI Pro 代充",
+      "list_price": 1066,
+      "fee_rate": 3,
+      "buyer_pays_fee": true,
+      "final_price": 1097.98,
+      "pay_mode": "rmb",
+      "stock_count": 9,
+      "in_stock": true,
+      "stock_label": "在售",
+      "url": "https://wzyp.cn/item/mivshy",
+      "tags": []
     },
     {
       "shop_id": "ldxp-mirage",
@@ -269,6 +416,24 @@
       "tags": []
     },
     {
+      "shop_id": "ldxp-pricememo",
+      "shop_name": "彩头AI",
+      "platform": "ldxp",
+      "goods_key": "pfjcs8",
+      "title": "OpenAI  Pro200刀正价充值【菲律宾渠道】【支持充值，升级和提前续费】【质保一个月】【可开票】",
+      "category_raw": "ChatG Pro 专区",
+      "list_price": 1094.5,
+      "fee_rate": 3,
+      "buyer_pays_fee": true,
+      "final_price": 1127.34,
+      "pay_mode": "rmb",
+      "stock_count": 164,
+      "in_stock": true,
+      "stock_label": "库存 164",
+      "url": "https://wzyp.cn/item/pfjcs8",
+      "tags": []
+    },
+    {
       "shop_id": "ldxp-AEUQ8PP3",
       "shop_name": "ai教父",
       "platform": "ldxp",
@@ -323,6 +488,42 @@
       "tags": []
     },
     {
+      "shop_id": "ldxp-A8KYS0FY",
+      "shop_name": "源头AI - Bot",
+      "platform": "ldxp",
+      "goods_key": "tubac0",
+      "title": "【正规秒充】G pro20x 新开官方充值",
+      "category_raw": "OpenAI Pro 代充",
+      "list_price": 1100,
+      "fee_rate": 3,
+      "buyer_pays_fee": true,
+      "final_price": 1133,
+      "pay_mode": "rmb",
+      "stock_count": 1991,
+      "in_stock": true,
+      "stock_label": "在售",
+      "url": "https://wzyp.cn/item/tubac0",
+      "tags": []
+    },
+    {
+      "shop_id": "ldxp-ULOOBF79",
+      "shop_name": "企业级AI交易平台",
+      "platform": "ldxp",
+      "goods_key": "lblkrr",
+      "title": "G pro20x 官方正价开通（可成品带rt）",
+      "category_raw": "G 系列",
+      "list_price": 1100,
+      "fee_rate": 3,
+      "buyer_pays_fee": true,
+      "final_price": 1133,
+      "pay_mode": "rmb",
+      "stock_count": 999,
+      "in_stock": true,
+      "stock_label": "在售",
+      "url": "https://wzyp.cn/item/lblkrr",
+      "tags": []
+    },
+    {
       "shop_id": "ldxp-pixelshop",
       "shop_name": "Gemini源头供货商",
       "platform": "ldxp",
@@ -339,6 +540,26 @@
       "stock_label": "在售",
       "url": "https://wzyp.cn/item/6qws3q",
       "tags": []
+    },
+    {
+      "shop_id": "ldxp-A8KYS0FY",
+      "shop_name": "源头AI - Bot",
+      "platform": "ldxp",
+      "goods_key": "zc4rep",
+      "title": "🛡️OpenAI pro200 订阅充自己账号（200美元pro月度订阅）【质保30天订阅】",
+      "category_raw": "OpenAI Pro 代充",
+      "list_price": 1114,
+      "fee_rate": 3,
+      "buyer_pays_fee": true,
+      "final_price": 1147.42,
+      "pay_mode": "rmb",
+      "stock_count": 27,
+      "in_stock": true,
+      "stock_label": "在售",
+      "url": "https://wzyp.cn/item/zc4rep",
+      "tags": [
+        "质保30天"
+      ]
     },
     {
       "shop_id": "ldxp-KFLA",
@@ -375,6 +596,26 @@
       "stock_label": "在售",
       "url": "https://wzyp.cn/item/7g10qv",
       "tags": []
+    },
+    {
+      "shop_id": "ldxp-pricememo",
+      "shop_name": "彩头AI",
+      "platform": "ldxp",
+      "goods_key": "39zt89",
+      "title": "🔥（质保30天）Pro200 OpenAI 200美刀会员",
+      "category_raw": "ChatG Pro 专区",
+      "list_price": 1122,
+      "fee_rate": 3,
+      "buyer_pays_fee": true,
+      "final_price": 1155.66,
+      "pay_mode": "rmb",
+      "stock_count": 11,
+      "in_stock": true,
+      "stock_label": "在售",
+      "url": "https://wzyp.cn/item/39zt89",
+      "tags": [
+        "质保30天"
+      ]
     },
     {
       "shop_id": "ldxp-I4YI17O4",
@@ -435,6 +676,24 @@
       ]
     },
     {
+      "shop_id": "ldxp-CA1AHXEC",
+      "shop_name": "知识平权ai小店铺",
+      "platform": "ldxp",
+      "goods_key": "c0vjzr",
+      "title": "【知识平权ai】卡充Codex Pro 10x （$200） CDK 官网正规充值 找客服不用手续费",
+      "category_raw": "G一个月（带质保，不是黑充！！！）大额联系客服下单免手续费",
+      "list_price": 1140,
+      "fee_rate": 3,
+      "buyer_pays_fee": true,
+      "final_price": 1174.2,
+      "pay_mode": "rmb",
+      "stock_count": 218,
+      "in_stock": true,
+      "stock_label": "在售",
+      "url": "https://wzyp.cn/item/c0vjzr",
+      "tags": []
+    },
+    {
       "shop_id": "ldxp-KFLA",
       "shop_name": "橘子Ai源头🍊越南成品号批发对接马：98qg3007",
       "platform": "ldxp",
@@ -473,6 +732,47 @@
       "tags": [
         "质保30天",
         "自有号直充"
+      ]
+    },
+    {
+      "shop_id": "ldxp-8PYPONF6",
+      "shop_name": "ikun",
+      "platform": "ldxp",
+      "goods_key": "m6nah6",
+      "title": "【质保30天】G Pro 20x 1个月【官方代充】【正规卡冲】【手动代充】",
+      "category_raw": "G-PLUS",
+      "list_price": 1155,
+      "fee_rate": 3,
+      "buyer_pays_fee": true,
+      "final_price": 1189.65,
+      "pay_mode": "rmb",
+      "stock_count": 27,
+      "in_stock": true,
+      "stock_label": "在售",
+      "url": "https://wzyp.cn/item/m6nah6",
+      "tags": [
+        "质保30天",
+        "自有号直充"
+      ]
+    },
+    {
+      "shop_id": "ldxp-pricememo",
+      "shop_name": "彩头AI",
+      "platform": "ldxp",
+      "goods_key": "wvsy2u",
+      "title": "🛡️OpenAI pro200 订阅充自己账号（200美元pro月度订阅）【质保30天订阅】",
+      "category_raw": "ChatG Plus 专区",
+      "list_price": 1160.5,
+      "fee_rate": 3,
+      "buyer_pays_fee": true,
+      "final_price": 1195.32,
+      "pay_mode": "rmb",
+      "stock_count": 27,
+      "in_stock": true,
+      "stock_label": "在售",
+      "url": "https://wzyp.cn/item/wvsy2u",
+      "tags": [
+        "质保30天"
       ]
     },
     {
@@ -516,6 +816,24 @@
       ]
     },
     {
+      "shop_id": "ldxp-A8KYS0FY",
+      "shop_name": "源头AI - Bot",
+      "platform": "ldxp",
+      "goods_key": "78nx7t",
+      "title": "Codex Pro 20X 【官渠卡充】（菲区卡充）【任何号可开】支持老号续费～",
+      "category_raw": "OpenAI Pro 代充",
+      "list_price": 1179,
+      "fee_rate": 3,
+      "buyer_pays_fee": true,
+      "final_price": 1214.37,
+      "pay_mode": "rmb",
+      "stock_count": 1032,
+      "in_stock": true,
+      "stock_label": "在售",
+      "url": "https://wzyp.cn/item/78nx7t",
+      "tags": []
+    },
+    {
       "shop_id": "ldxp-xxx",
       "shop_name": "X岛",
       "platform": "ldxp",
@@ -533,6 +851,47 @@
       "url": "https://wzyp.cn/item/jxme2a",
       "tags": [
         "自有号直充"
+      ]
+    },
+    {
+      "shop_id": "ldxp-pricememo",
+      "shop_name": "彩头AI",
+      "platform": "ldxp",
+      "goods_key": "4kbphf",
+      "title": "Codex Pro200 20x 质保30天 官网直充 | 卡充 |  OpenAI",
+      "category_raw": "ChatG Pro 专区",
+      "list_price": 1182.5,
+      "fee_rate": 3,
+      "buyer_pays_fee": true,
+      "final_price": 1217.98,
+      "pay_mode": "rmb",
+      "stock_count": 11,
+      "in_stock": true,
+      "stock_label": "在售",
+      "url": "https://wzyp.cn/item/4kbphf",
+      "tags": [
+        "质保30天",
+        "自有号直充"
+      ]
+    },
+    {
+      "shop_id": "ldxp-A8KYS0FY",
+      "shop_name": "源头AI - Bot",
+      "platform": "ldxp",
+      "goods_key": "20uagk",
+      "title": "Codex Pro 20X（200 刀套餐）【独享成品号-谷歌邮箱】（带官方账单）【质保订阅】（支持续费～支持换绑）",
+      "category_raw": "OpenAI Pro 代充",
+      "list_price": 1199,
+      "fee_rate": 3,
+      "buyer_pays_fee": true,
+      "final_price": 1234.97,
+      "pay_mode": "rmb",
+      "stock_count": 1094,
+      "in_stock": true,
+      "stock_label": "在售",
+      "url": "https://wzyp.cn/item/20uagk",
+      "tags": [
+        "独享成品号"
       ]
     },
     {
@@ -613,6 +972,24 @@
       ]
     },
     {
+      "shop_id": "ldxp-A8KYS0FY",
+      "shop_name": "源头AI - Bot",
+      "platform": "ldxp",
+      "goods_key": "l73pgo",
+      "title": "【可开发票】Pro $200 原20x 官方充值 CDK（极速到账 / 官方正规流水）",
+      "category_raw": "OpenAI Pro 代充",
+      "list_price": 1245,
+      "fee_rate": 3,
+      "buyer_pays_fee": true,
+      "final_price": 1282.35,
+      "pay_mode": "rmb",
+      "stock_count": 71,
+      "in_stock": true,
+      "stock_label": "在售",
+      "url": "https://wzyp.cn/item/l73pgo",
+      "tags": []
+    },
+    {
       "shop_id": "ldxp-V2YZIFWM",
       "shop_name": "哇咔咔的AI小店",
       "platform": "ldxp",
@@ -653,6 +1030,26 @@
       ]
     },
     {
+      "shop_id": "ldxp-025250",
+      "shop_name": "小木AI 【源头招代理】",
+      "platform": "ldxp",
+      "goods_key": "ae7fnk",
+      "title": "【官方代充】Codex Pro 20x 200刀 月卡（源头代充）",
+      "category_raw": "Codex",
+      "list_price": 1300,
+      "fee_rate": 3,
+      "buyer_pays_fee": true,
+      "final_price": 1339,
+      "pay_mode": "rmb",
+      "stock_count": 1,
+      "in_stock": true,
+      "stock_label": "在售",
+      "url": "https://wzyp.cn/item/ae7fnk",
+      "tags": [
+        "自有号直充"
+      ]
+    },
+    {
       "shop_id": "ldxp-yuaotian",
       "shop_name": "煎饼果子（86）",
       "platform": "ldxp",
@@ -668,6 +1065,26 @@
       "in_stock": true,
       "stock_label": "在售",
       "url": "https://wzyp.cn/item/izfuna",
+      "tags": [
+        "自有号直充"
+      ]
+    },
+    {
+      "shop_id": "ldxp-A8KYS0FY",
+      "shop_name": "源头AI - Bot",
+      "platform": "ldxp",
+      "goods_key": "65f04p",
+      "title": "Codex Pro 20x代充月卡CDK【IOS渠道、质保订阅～】任何账号可充！（支持新号）有凭证，秒兑换！",
+      "category_raw": "OpenAI Pro 代充",
+      "list_price": 1359,
+      "fee_rate": 3,
+      "buyer_pays_fee": true,
+      "final_price": 1399.77,
+      "pay_mode": "rmb",
+      "stock_count": 1057,
+      "in_stock": true,
+      "stock_label": "在售",
+      "url": "https://wzyp.cn/item/65f04p",
       "tags": [
         "自有号直充"
       ]

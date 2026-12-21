@@ -139,7 +139,7 @@ function layout({ title, description, canonical, activeNav, meta, body, jsonLd }
           <span><strong>无限 <b>∞</b></strong><small>AI 订阅比价 · 实时到手价</small></span>
         </a>
         <a class="live-chip" href="/status/" title="最近同步时间：${esc(meta.generated_cst)}">
-          ⚡ ${meta.stats.shops_ok} 家店<span> · 已更新</span>
+          ⚡ ${meta.stats.shops_available ?? meta.stats.shops_ok} 家店<span> · 已更新</span>
         </a>
         <button id="theme-toggle" type="button" aria-label="切换亮暗主题" title="切换亮暗主题">${icon("moon")}${icon("sun")}</button>
         <button id="search-open" type="button" aria-label="全局搜索">${icon("search")}<span>搜索</span><kbd>⌘K</kbd></button>
@@ -190,11 +190,12 @@ function layout({ title, description, canonical, activeNav, meta, body, jsonLd }
 }
 
 function renderOffer(o, idx, shopMap) {
-  const sales = shopMap.get(o.shop_id)?.sell_count;
+  const shop = shopMap.get(o.shop_id);
+  const sales = shop?.sell_count;
   const tags = o.tags || [];
   return `<tr data-instock="${Number(o.in_stock)}" data-tags="${esc(tags.join("|"))}" data-text="${esc(o.shop_name + " " + o.title)}">
     <td class="rank"><span class="rank-badge${idx < 3 && o.in_stock ? " top" : ""}">${String(idx + 1).padStart(2, "0")}</span></td>
-    <td class="merchant"><strong>${esc(o.shop_name)}</strong><small>销量 ${sales == null ? "—" : fmtCount(sales)}</small></td>
+    <td class="merchant"><strong>${esc(o.shop_name)}</strong><small>销量 ${sales == null ? "—" : fmtCount(sales)}${shop?.last_success_at ? " · 历史报价" : ""}</small></td>
     <td class="goods">${esc(o.title)}
       <div class="tag-list">${tags.map(t => `<span class="${tagClass(t)}">${esc(t)}</span>`).join("")}
         ${tags.some(t => /质保|仅保/.test(t)) ? "" : '<span class="tag">质保未标注</span>'}
@@ -284,7 +285,7 @@ function workbench(skus, shopMap, all = false) {
 
 function hero(indexData, shops) {
   const metrics = [
-    ["shop", "在线店铺", indexData.stats.shops_ok, "家"],
+    ["shop", "在线店铺", shops.length, "家"],
     ["box", "在售商品", shops.reduce((n, s) => n + s.in_stock_count, 0), "件"],
     ["layers", "覆盖规格", indexData.skus.length, "种"],
     ["pulse", "采集成功率", indexData.stats.success_rate, "%"],
@@ -334,6 +335,7 @@ async function main() {
   const history = await loadHistory(path.join(DATA_DIR, "history.json"), indexData);
   shopsData.shops = shopsData.shops.map(s => outbound(s, campaigns.get(s.id)));
   const shopMap = new Map(shopsData.shops.map((s) => [s.id, s]));
+  const attempted = indexData.stats.shops_attempted ?? indexData.stats.shops_configured;
 
   await fs.rm(DIST_DIR, { recursive: true, force: true });
   await fs.mkdir(DIST_DIR, { recursive: true });
@@ -393,7 +395,7 @@ async function main() {
             <a class="bento-more" href="/status/">监控明细 →</a>
           </div>
           <p style="margin:0;font-size:13px;color:var(--text-muted)">
-            最近一轮共巡检 <strong>${indexData.stats.shops_configured}</strong> 家店铺，成功率 <strong style="color:var(--teal)">${indexData.stats.success_rate}%</strong>，全量耗时 <strong>${(indexData.duration_ms / 1000).toFixed(1)}s</strong>。
+            最近一轮共巡检 <strong>${attempted}</strong> 家店铺，成功率 <strong style="color:var(--teal)">${indexData.stats.success_rate}%</strong>，采集耗时 <strong>${(indexData.duration_ms / 1000).toFixed(1)}s</strong>。
           </p>
         </div>
         <div style="display:flex;gap:10px;flex-wrap:wrap">
@@ -409,7 +411,7 @@ async function main() {
     "index.html",
     layout({
       title: "AI 订阅全网实时到手价",
-      description: `聚合 ${indexData.stats.shops_ok} 家发卡网公开报价，覆盖 ChatGPT、Gemini、Claude、Grok 等 ${indexData.skus.length} 种规格，自动含手续费实时比价。`,
+      description: `聚合 ${shopsData.shops.length} 家发卡网公开报价，覆盖 ChatGPT、Gemini、Claude、Grok 等 ${indexData.skus.length} 种规格，自动含手续费实时比价。`,
       canonical: "/",
       activeNav: "home",
       meta: indexData,
@@ -608,9 +610,10 @@ async function main() {
   );
 
   // 5. 采集监控 /status/index.html
+  const freshShops = shopsData.shops.filter(s => !s.last_success_at);
   const avgLatency =
-    shopsData.shops.length > 0
-      ? Math.round(shopsData.shops.reduce((s, x) => s + (x.latency_ms || 0), 0) / shopsData.shops.length)
+    freshShops.length > 0
+      ? Math.round(freshShops.reduce((s, x) => s + (x.latency_ms || 0), 0) / freshShops.length)
       : 0;
   const statusBody = `
     <div class="hero-banner">
@@ -620,9 +623,9 @@ async function main() {
       </div>
     </div>
     <section class="spotlight-grid">
-      <div class="spotlight-card"><span class="spot-cat">本轮成功率</span><span class="spot-price" style="color:var(--teal)">${indexData.stats.success_rate}%</span><span class="spot-shop">${indexData.stats.shops_ok}/${indexData.stats.shops_configured} 正常</span></div>
+      <div class="spotlight-card"><span class="spot-cat">本轮成功率</span><span class="spot-price" style="color:var(--teal)">${indexData.stats.success_rate}%</span><span class="spot-shop">${indexData.stats.shops_ok}/${attempted} 正常</span></div>
       <div class="spotlight-card"><span class="spot-cat">平均单店耗时</span><span class="spot-price">${avgLatency}ms</span><span class="spot-shop">串行限速零干扰</span></div>
-      <div class="spotlight-card"><span class="spot-cat">全量采集耗时</span><span class="spot-price">${(indexData.duration_ms / 1000).toFixed(1)}s</span><span class="spot-shop">最近：${esc(indexData.generated_cst)}</span></div>
+      <div class="spotlight-card"><span class="spot-cat">本轮采集耗时</span><span class="spot-price">${(indexData.duration_ms / 1000).toFixed(1)}s</span><span class="spot-shop">最近：${esc(indexData.generated_cst)}</span></div>
       <div class="spotlight-card"><span class="spot-cat">覆盖货架商品</span><span class="spot-price">${indexData.stats.raw_items}</span><span class="spot-shop">归类 ${indexData.stats.matched_items} 条</span></div>
     </section>
     <section class="offer-panel">
@@ -635,9 +638,9 @@ async function main() {
                 (s) => `<tr>
                   <td style="font-weight:600">${esc(s.name)}</td>
                   <td><span class="tag">${esc(s.platform.toUpperCase())}</span></td>
-                  <td><span style="color:var(--teal);font-weight:600">● 正常</span></td>
+                  <td><span style="color:var(--teal);font-weight:600">● ${s.status === "fallback" ? "失败，沿用历史" : s.status === "skipped" ? "本轮未采集" : "正常"}</span></td>
                   <td class="mono" style="text-align:right">${s.item_count} 件 (${s.in_stock_count} 有货)</td>
-                  <td class="mono" style="text-align:right;color:var(--text-muted)">${s.latency_ms} ms</td>
+                  <td class="mono" style="text-align:right;color:var(--text-muted)">${s.last_success_at ? "—" : s.latency_ms + " ms"}</td>
                 </tr>`
               )
               .join("")}

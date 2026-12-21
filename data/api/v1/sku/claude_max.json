@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-21T16:50:33.252Z",
-  "generated_cst": "2026/12/22 00:50",
+  "generated_at": "2026-12-21T17:31:24.495Z",
+  "generated_cst": "2026/12/22 01:31",
   "sku": "claude_max",
   "category": "claude",
   "category_name": "Anthropic Claude",
@@ -11,12 +11,12 @@
   "lowest_price": 740.57,
   "lowest_shop": "ai教父",
   "lowest_url": "https://wzyp.cn/item/zvsolx",
-  "avg_price": 1449.93,
+  "avg_price": 1486.23,
   "save_percent": null,
-  "in_stock_shops": 6,
-  "total_shops": 7,
-  "in_stock_offers": 18,
-  "total_offers": 20,
+  "in_stock_shops": 10,
+  "total_shops": 11,
+  "in_stock_offers": 37,
+  "total_offers": 39,
   "offers": [
     {
       "shop_id": "ldxp-AEUQ8PP3",
@@ -39,6 +39,46 @@
       ]
     },
     {
+      "shop_id": "ldxp-A8KYS0FY",
+      "shop_name": "源头AI - Bot",
+      "platform": "ldxp",
+      "goods_key": "3rts4z",
+      "title": "Claude 5X【质保订阅】（IOS 渠道正价代充）",
+      "category_raw": "Claude",
+      "list_price": 788.61,
+      "fee_rate": 3,
+      "buyer_pays_fee": true,
+      "final_price": 812.27,
+      "pay_mode": "rmb",
+      "stock_count": 1041,
+      "in_stock": true,
+      "stock_label": "在售",
+      "url": "https://wzyp.cn/item/3rts4z",
+      "tags": [
+        "自有号直充"
+      ]
+    },
+    {
+      "shop_id": "ldxp-pricememo",
+      "shop_name": "彩头AI",
+      "platform": "ldxp",
+      "goods_key": "1nfixp",
+      "title": "Claude 5X【质保订阅】卡冲代充",
+      "category_raw": "Claude 专区",
+      "list_price": 828,
+      "fee_rate": 3,
+      "buyer_pays_fee": true,
+      "final_price": 852.84,
+      "pay_mode": "rmb",
+      "stock_count": 7,
+      "in_stock": true,
+      "stock_label": "在售",
+      "url": "https://wzyp.cn/item/1nfixp",
+      "tags": [
+        "自有号直充"
+      ]
+    },
+    {
       "shop_id": "ldxp-FTIWLFHQ",
       "shop_name": "古法手搓Plus，稳定渠道童叟无欺",
       "platform": "ldxp",
@@ -54,6 +94,86 @@
       "in_stock": true,
       "stock_label": "在售",
       "url": "https://wzyp.cn/item/tx6xyz",
+      "tags": [
+        "自有号直充"
+      ]
+    },
+    {
+      "shop_id": "ldxp-CA1AHXEC",
+      "shop_name": "知识平权ai小店铺",
+      "platform": "ldxp",
+      "goods_key": "n47u1r",
+      "title": "Claude 5X【质保订阅】（IOS 渠道正价代充）",
+      "category_raw": "Claude Pro",
+      "list_price": 841.5,
+      "fee_rate": 3,
+      "buyer_pays_fee": true,
+      "final_price": 866.75,
+      "pay_mode": "rmb",
+      "stock_count": 1041,
+      "in_stock": true,
+      "stock_label": "在售",
+      "url": "https://wzyp.cn/item/n47u1r",
+      "tags": [
+        "自有号直充"
+      ]
+    },
+    {
+      "shop_id": "ldxp-A8KYS0FY",
+      "shop_name": "源头AI - Bot",
+      "platform": "ldxp",
+      "goods_key": "3v88c8",
+      "title": "Claude 5X【质保订阅】卡付代充【虚拟卡，仅老号可用】——封号官方退款可按比例退款（需预定，急单不接！！）",
+      "category_raw": "Claude",
+      "list_price": 844,
+      "fee_rate": 3,
+      "buyer_pays_fee": true,
+      "final_price": 869.32,
+      "pay_mode": "rmb",
+      "stock_count": 17,
+      "in_stock": true,
+      "stock_label": "在售",
+      "url": "https://wzyp.cn/item/3v88c8",
+      "tags": [
+        "自有号直充"
+      ]
+    },
+    {
+      "shop_id": "ldxp-IY16OXB7",
+      "shop_name": "Ai小铺-源头供货-招代理-分销码：k6u37bm4",
+      "platform": "ldxp",
+      "goods_key": "1ofqbf",
+      "title": "Claude 5X【质保订阅】卡付代充【虚拟卡，仅老号可用】——封号官方退款可按比例退款（需预定，急单不接！！）",
+      "category_raw": "Claude",
+      "list_price": 869,
+      "fee_rate": 3,
+      "buyer_pays_fee": true,
+      "final_price": 895.07,
+      "pay_mode": "rmb",
+      "stock_count": 17,
+      "in_stock": true,
+      "stock_label": "在售",
+      "url": "https://wzyp.cn/item/1ofqbf",
+      "tags": [
+        "自有号直充"
+      ]
+    },
+    {
+      "shop_id": "ldxp-pricememo",
+      "shop_name": "彩头AI",
+      "platform": "ldxp",
+      "goods_key": "vrcvyp",
+      "title": "Claude 5X【质保订阅】（IOS 渠道正价代充）",
+      "category_raw": "Claude 专区",
+      "list_price": 879.75,
+      "fee_rate": 3,
+      "buyer_pays_fee": true,
+      "final_price": 906.14,
+      "pay_mode": "rmb",
+      "stock_count": 1041,
+      "in_stock": true,
+      "stock_label": "在售",
+      "url": "https://wzyp.cn/item/vrcvyp",
       "tags": [
         "自有号直充"
       ]
@@ -173,6 +293,104 @@
       ]
     },
     {
+      "shop_id": "ldxp-A8KYS0FY",
+      "shop_name": "源头AI - Bot",
+      "platform": "ldxp",
+      "goods_key": "70op1x",
+      "title": "Claude Max 5x 正规IOS渠道代充（质保订阅）",
+      "category_raw": "Claude",
+      "list_price": 1035,
+      "fee_rate": 3,
+      "buyer_pays_fee": true,
+      "final_price": 1066.05,
+      "pay_mode": "rmb",
+      "stock_count": 44,
+      "in_stock": true,
+      "stock_label": "在售",
+      "url": "https://wzyp.cn/item/70op1x",
+      "tags": [
+        "自有号直充"
+      ]
+    },
+    {
+      "shop_id": "ldxp-pricememo",
+      "shop_name": "彩头AI",
+      "platform": "ldxp",
+      "goods_key": "uik86e",
+      "title": "Claude max 5X代充（质保订阅1个月）",
+      "category_raw": "Claude 专区",
+      "list_price": 1092.5,
+      "fee_rate": 3,
+      "buyer_pays_fee": true,
+      "final_price": 1125.28,
+      "pay_mode": "rmb",
+      "stock_count": 353,
+      "in_stock": true,
+      "stock_label": "在售",
+      "url": "https://wzyp.cn/item/uik86e",
+      "tags": [
+        "自有号直充"
+      ]
+    },
+    {
+      "shop_id": "ldxp-A8KYS0FY",
+      "shop_name": "源头AI - Bot",
+      "platform": "ldxp",
+      "goods_key": "zhx7ms",
+      "title": "🥨Claude 6.25X【质保订阅】封号不保（母号被封/被退也不保）",
+      "category_raw": "Claude",
+      "list_price": 1169,
+      "fee_rate": 3,
+      "buyer_pays_fee": true,
+      "final_price": 1204.07,
+      "pay_mode": "rmb",
+      "stock_count": 22,
+      "in_stock": true,
+      "stock_label": "在售",
+      "url": "https://wzyp.cn/item/zhx7ms",
+      "tags": []
+    },
+    {
+      "shop_id": "ldxp-A8KYS0FY",
+      "shop_name": "源头AI - Bot",
+      "platform": "ldxp",
+      "goods_key": "di14tq",
+      "title": "Claude 5X【质保订阅】卡付代充【实体ka！！】——封号官方退款可按比例退款（需预定，急单不接！！）",
+      "category_raw": "Claude",
+      "list_price": 1259,
+      "fee_rate": 3,
+      "buyer_pays_fee": true,
+      "final_price": 1296.77,
+      "pay_mode": "rmb",
+      "stock_count": 32,
+      "in_stock": true,
+      "stock_label": "在售",
+      "url": "https://wzyp.cn/item/di14tq",
+      "tags": [
+        "自有号直充"
+      ]
+    },
+    {
+      "shop_id": "ldxp-pricememo",
+      "shop_name": "彩头AI",
+      "platform": "ldxp",
+      "goods_key": "9p91zm",
+      "title": "“交付较快，现货”claude 5x 官网售价100刀 成品号质保订阅不保封号 非速刷号，理论活30天",
+      "category_raw": "Claude 专区",
+      "list_price": 1380,
+      "fee_rate": 3,
+      "buyer_pays_fee": true,
+      "final_price": 1421.4,
+      "pay_mode": "rmb",
+      "stock_count": 6,
+      "in_stock": true,
+      "stock_label": "在售",
+      "url": "https://wzyp.cn/item/9p91zm",
+      "tags": [
+        "质保30天"
+      ]
+    },
+    {
       "shop_id": "ldxp-3F5YOW2H",
       "shop_name": "曼波AI",
       "platform": "ldxp",
@@ -231,6 +449,26 @@
       ]
     },
     {
+      "shop_id": "ldxp-A8KYS0FY",
+      "shop_name": "源头AI - Bot",
+      "platform": "ldxp",
+      "goods_key": "a9ff3s",
+      "title": "Claude 20X【质保订阅】（IOS 渠道正价代充）",
+      "category_raw": "Claude",
+      "list_price": 1620,
+      "fee_rate": 3,
+      "buyer_pays_fee": true,
+      "final_price": 1668.6,
+      "pay_mode": "rmb",
+      "stock_count": 1093,
+      "in_stock": true,
+      "stock_label": "在售",
+      "url": "https://wzyp.cn/item/a9ff3s",
+      "tags": [
+        "自有号直充"
+      ]
+    },
+    {
       "shop_id": "ldxp-oiai",
       "shop_name": "Oiai",
       "platform": "ldxp",
@@ -251,6 +489,26 @@
       ]
     },
     {
+      "shop_id": "ldxp-CA1AHXEC",
+      "shop_name": "知识平权ai小店铺",
+      "platform": "ldxp",
+      "goods_key": "bv6rgp",
+      "title": "Claude 20X【质保订阅】（IOS 渠道正价代充）",
+      "category_raw": "Claude Pro",
+      "list_price": 1650.24,
+      "fee_rate": 3,
+      "buyer_pays_fee": true,
+      "final_price": 1699.75,
+      "pay_mode": "rmb",
+      "stock_count": 1093,
+      "in_stock": true,
+      "stock_label": "在售",
+      "url": "https://wzyp.cn/item/bv6rgp",
+      "tags": [
+        "自有号直充"
+      ]
+    },
+    {
       "shop_id": "ldxp-oiai",
       "shop_name": "Oiai",
       "platform": "ldxp",
@@ -266,6 +524,26 @@
       "in_stock": true,
       "stock_label": "在售",
       "url": "https://wzyp.cn/item/7dtk2m",
+      "tags": [
+        "自有号直充"
+      ]
+    },
+    {
+      "shop_id": "ldxp-IY16OXB7",
+      "shop_name": "Ai小铺-源头供货-招代理-分销码：k6u37bm4",
+      "platform": "ldxp",
+      "goods_key": "ei3vug",
+      "title": "Claude 20X【质保订阅】卡充代充【虚拟卡，仅老号可用】——封号官方退款可按比例退款（需预定，急单不接！！）",
+      "category_raw": "Claude",
+      "list_price": 1789,
+      "fee_rate": 3,
+      "buyer_pays_fee": true,
+      "final_price": 1842.67,
+      "pay_mode": "rmb",
+      "stock_count": 50,
+      "in_stock": true,
+      "stock_label": "在售",
+      "url": "https://wzyp.cn/item/ei3vug",
       "tags": [
         "自有号直充"
       ]
@@ -347,6 +625,46 @@
       ]
     },
     {
+      "shop_id": "ldxp-A8KYS0FY",
+      "shop_name": "源头AI - Bot",
+      "platform": "ldxp",
+      "goods_key": "z7d8fr",
+      "title": "Claude 20X【质保订阅】卡充代充【实体 ka！！】——封号官方退款可按比例退款（需预定，急单不接！！）",
+      "category_raw": "Claude",
+      "list_price": 2179,
+      "fee_rate": 3,
+      "buyer_pays_fee": true,
+      "final_price": 2244.37,
+      "pay_mode": "rmb",
+      "stock_count": 1081,
+      "in_stock": true,
+      "stock_label": "在售",
+      "url": "https://wzyp.cn/item/z7d8fr",
+      "tags": [
+        "自有号直充"
+      ]
+    },
+    {
+      "shop_id": "ldxp-A8KYS0FY",
+      "shop_name": "源头AI - Bot",
+      "platform": "ldxp",
+      "goods_key": "8xz4s6",
+      "title": "Claude Max 20x 正规IOS渠道代充（质保订阅）",
+      "category_raw": "Claude",
+      "list_price": 2185,
+      "fee_rate": 3,
+      "buyer_pays_fee": true,
+      "final_price": 2250.55,
+      "pay_mode": "rmb",
+      "stock_count": 17,
+      "in_stock": true,
+      "stock_label": "在售",
+      "url": "https://wzyp.cn/item/8xz4s6",
+      "tags": [
+        "自有号直充"
+      ]
+    },
+    {
       "shop_id": "ldxp-3F5YOW2H",
       "shop_name": "曼波AI",
       "platform": "ldxp",
@@ -364,6 +682,66 @@
       "url": "https://wzyp.cn/item/wr8ceg",
       "tags": [
         "自有号直充"
+      ]
+    },
+    {
+      "shop_id": "ldxp-A8KYS0FY",
+      "shop_name": "源头AI - Bot",
+      "platform": "ldxp",
+      "goods_key": "7bsslh",
+      "title": "Claude 20X【质保订阅】卡充代充【虚拟卡，仅老号可用】——封号官方退款可按比例退款（需预定，急单不接！！）",
+      "category_raw": "Claude",
+      "list_price": 2403.34,
+      "fee_rate": 3,
+      "buyer_pays_fee": true,
+      "final_price": 2475.44,
+      "pay_mode": "rmb",
+      "stock_count": 50,
+      "in_stock": true,
+      "stock_label": "在售",
+      "url": "https://wzyp.cn/item/7bsslh",
+      "tags": [
+        "自有号直充"
+      ]
+    },
+    {
+      "shop_id": "ldxp-pricememo",
+      "shop_name": "彩头AI",
+      "platform": "ldxp",
+      "goods_key": "44dkae",
+      "title": "【claude code MAX20成品号】【 质保订阅30天】 【不质保封号】",
+      "category_raw": "Claude 专区",
+      "list_price": 2587.5,
+      "fee_rate": 3,
+      "buyer_pays_fee": true,
+      "final_price": 2665.13,
+      "pay_mode": "rmb",
+      "stock_count": 247,
+      "in_stock": true,
+      "stock_label": "在售",
+      "url": "https://wzyp.cn/item/44dkae",
+      "tags": [
+        "质保30天"
+      ]
+    },
+    {
+      "shop_id": "ldxp-A8KYS0FY",
+      "shop_name": "源头AI - Bot",
+      "platform": "ldxp",
+      "goods_key": "ak8no6",
+      "title": "Claude Max 5x 海外独享Mac 服务月卡 原生家宽IP 封号不质保 Claude Code",
+      "category_raw": "Claude",
+      "list_price": 2650,
+      "fee_rate": 3,
+      "buyer_pays_fee": true,
+      "final_price": 2729.5,
+      "pay_mode": "rmb",
+      "stock_count": 30,
+      "in_stock": true,
+      "stock_label": "在售",
+      "url": "https://wzyp.cn/item/ak8no6",
+      "tags": [
+        "独享成品号"
       ]
     },
     {

@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-21T16:50:33.252Z",
-  "generated_cst": "2026/12/22 00:50",
+  "generated_at": "2026-12-21T17:31:24.495Z",
+  "generated_cst": "2026/12/22 01:31",
   "sku": "gemini_ultra",
   "category": "gemini",
   "category_name": "Google Gemini",
@@ -11,12 +11,12 @@
   "lowest_price": 62.49,
   "lowest_shop": "琪琪科技",
   "lowest_url": "https://wzyp.cn/item/62wl16",
-  "avg_price": 1006.28,
+  "avg_price": 1018.36,
   "save_percent": 91,
-  "in_stock_shops": 8,
-  "total_shops": 8,
-  "in_stock_offers": 18,
-  "total_offers": 19,
+  "in_stock_shops": 9,
+  "total_shops": 11,
+  "in_stock_offers": 23,
+  "total_offers": 29,
   "offers": [
     {
       "shop_id": "ldxp-ZPISRC7G",
@@ -113,6 +113,24 @@
       "tags": [
         "自有号直充"
       ]
+    },
+    {
+      "shop_id": "ldxp-A8KYS0FY",
+      "shop_name": "源头AI - Bot",
+      "platform": "ldxp",
+      "goods_key": "ritejm",
+      "title": "Google AI Ultra 5x充值 质保订阅 （ios渠道）",
+      "category_raw": "Gemini反重力",
+      "list_price": 699,
+      "fee_rate": 3,
+      "buyer_pays_fee": true,
+      "final_price": 719.97,
+      "pay_mode": "rmb",
+      "stock_count": 90,
+      "in_stock": true,
+      "stock_label": "在售",
+      "url": "https://wzyp.cn/item/ritejm",
+      "tags": []
     },
     {
       "shop_id": "ldxp-FTIWLFHQ",
@@ -216,6 +234,47 @@
       ]
     },
     {
+      "shop_id": "ldxp-A8KYS0FY",
+      "shop_name": "源头AI - Bot",
+      "platform": "ldxp",
+      "goods_key": "nz53c1",
+      "title": "【美区代充】Gemini Ultra 5X 100$一个月 20TB 正价卡充 一卡一绑 质保30天（可开票）",
+      "category_raw": "Gemini反重力",
+      "list_price": 745,
+      "fee_rate": 3,
+      "buyer_pays_fee": true,
+      "final_price": 767.35,
+      "pay_mode": "rmb",
+      "stock_count": 10,
+      "in_stock": true,
+      "stock_label": "在售",
+      "url": "https://wzyp.cn/item/nz53c1",
+      "tags": [
+        "质保30天",
+        "自有号直充"
+      ]
+    },
+    {
+      "shop_id": "ldxp-A8KYS0FY",
+      "shop_name": "源头AI - Bot",
+      "platform": "ldxp",
+      "goods_key": "oql8la",
+      "title": "Google AI Ultra 5x  正价代充一个月【质保订阅】",
+      "category_raw": "Gemini反重力",
+      "list_price": 787.5,
+      "fee_rate": 3,
+      "buyer_pays_fee": true,
+      "final_price": 811.13,
+      "pay_mode": "rmb",
+      "stock_count": 3,
+      "in_stock": true,
+      "stock_label": "在售",
+      "url": "https://wzyp.cn/item/oql8la",
+      "tags": [
+        "自有号直充"
+      ]
+    },
+    {
       "shop_id": "ldxp-oiai",
       "shop_name": "Oiai",
       "platform": "ldxp",
@@ -312,6 +371,26 @@
       "tags": []
     },
     {
+      "shop_id": "ldxp-A8KYS0FY",
+      "shop_name": "源头AI - Bot",
+      "platform": "ldxp",
+      "goods_key": "grtcww",
+      "title": "Google AI Ultra 20x充值 质保订阅30天",
+      "category_raw": "Gemini反重力",
+      "list_price": 1428,
+      "fee_rate": 3,
+      "buyer_pays_fee": true,
+      "final_price": 1470.84,
+      "pay_mode": "rmb",
+      "stock_count": 129,
+      "in_stock": true,
+      "stock_label": "在售",
+      "url": "https://wzyp.cn/item/grtcww",
+      "tags": [
+        "质保30天"
+      ]
+    },
+    {
       "shop_id": "ldxp-AEUQ8PP3",
       "shop_name": "ai教父",
       "platform": "ldxp",
@@ -347,6 +426,27 @@
       "in_stock": true,
       "stock_label": "在售",
       "url": "https://wzyp.cn/item/kzmrf2",
+      "tags": [
+        "质保30天",
+        "自有号直充"
+      ]
+    },
+    {
+      "shop_id": "ldxp-A8KYS0FY",
+      "shop_name": "源头AI - Bot",
+      "platform": "ldxp",
+      "goods_key": "d4fs68",
+      "title": "【美区代充】Gemini Ultra 20X 30TB 200$一个月 正价卡充 一卡一绑 质保30天（可开票）",
+      "category_raw": "Gemini反重力",
+      "list_price": 1495,
+      "fee_rate": 3,
+      "buyer_pays_fee": true,
+      "final_price": 1539.85,
+      "pay_mode": "rmb",
+      "stock_count": 8,
+      "in_stock": true,
+      "stock_label": "在售",
+      "url": "https://wzyp.cn/item/d4fs68",
       "tags": [
         "质保30天",
         "自有号直充"
@@ -389,6 +489,100 @@
       "in_stock": false,
       "stock_label": "缺货",
       "url": "https://wzyp.cn/item/vtnpp7",
+      "tags": []
+    },
+    {
+      "shop_id": "ldxp-IY16OXB7",
+      "shop_name": "Ai小铺-源头供货-招代理-分销码：k6u37bm4",
+      "platform": "ldxp",
+      "goods_key": "ijq937",
+      "title": "Gemini Ultra 5x 官方自助充值",
+      "category_raw": "Gemini",
+      "list_price": 660,
+      "fee_rate": 3,
+      "buyer_pays_fee": true,
+      "final_price": 679.8,
+      "pay_mode": "rmb",
+      "stock_count": 0,
+      "in_stock": false,
+      "stock_label": "缺货",
+      "url": "https://wzyp.cn/item/ijq937",
+      "tags": []
+    },
+    {
+      "shop_id": "ldxp-A8KYS0FY",
+      "shop_name": "源头AI - Bot",
+      "platform": "ldxp",
+      "goods_key": "jxtr5u",
+      "title": "Gemini ultra 20X 独享1个月Admin （仅质保订阅25天）",
+      "category_raw": "Gemini反重力",
+      "list_price": 848,
+      "fee_rate": 3,
+      "buyer_pays_fee": true,
+      "final_price": 873.44,
+      "pay_mode": "rmb",
+      "stock_count": 0,
+      "in_stock": false,
+      "stock_label": "缺货",
+      "url": "https://wzyp.cn/item/jxtr5u",
+      "tags": [
+        "独享成品号"
+      ]
+    },
+    {
+      "shop_id": "ldxp-ULOOBF79",
+      "shop_name": "企业级AI交易平台",
+      "platform": "ldxp",
+      "goods_key": "3umciv",
+      "title": "Gemini ultra 20X 独享1个月Admin （仅质保订阅25天）",
+      "category_raw": "Gemini Ultra",
+      "list_price": 866.8,
+      "fee_rate": 3,
+      "buyer_pays_fee": true,
+      "final_price": 892.8,
+      "pay_mode": "rmb",
+      "stock_count": 0,
+      "in_stock": false,
+      "stock_label": "缺货",
+      "url": "https://wzyp.cn/item/3umciv",
+      "tags": [
+        "独享成品号"
+      ]
+    },
+    {
+      "shop_id": "ldxp-IY16OXB7",
+      "shop_name": "Ai小铺-源头供货-招代理-分销码：k6u37bm4",
+      "platform": "ldxp",
+      "goods_key": "aqkzpu",
+      "title": "Gemini Ultra 20x 官方自助充值",
+      "category_raw": "Gemini",
+      "list_price": 1365,
+      "fee_rate": 3,
+      "buyer_pays_fee": true,
+      "final_price": 1405.95,
+      "pay_mode": "rmb",
+      "stock_count": 0,
+      "in_stock": false,
+      "stock_label": "缺货",
+      "url": "https://wzyp.cn/item/aqkzpu",
+      "tags": []
+    },
+    {
+      "shop_id": "ldxp-A8KYS0FY",
+      "shop_name": "源头AI - Bot",
+      "platform": "ldxp",
+      "goods_key": "q928jv",
+      "title": "Gemini Ultra 20x 官方自助充值",
+      "category_raw": "Gemini反重力",
+      "list_price": 1395,
+      "fee_rate": 3,
+      "buyer_pays_fee": true,
+      "final_price": 1436.85,
+      "pay_mode": "rmb",
+      "stock_count": 0,
+      "in_stock": false,
+      "stock_label": "缺货",
+      "url": "https://wzyp.cn/item/q928jv",
       "tags": []
     }
   ]

@@ -3,6 +3,8 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { scrapeLdxpShop } from "./adapters/ldxp.mjs";
 import { scrapeDujiaokaShop } from "./adapters/dujiaoka.mjs";
+import { scrape16688Shop } from "./adapters/s16688.mjs";
+import { scrapeAcgfakaShop } from "./adapters/acgfaka.mjs";
 import { outbound } from "./outbound.mjs";
 import { beijingDay, loadHistory, recordDay, saveHistory } from "./history.mjs";
 import { classifyItem } from "./classifier.mjs";
@@ -16,13 +18,69 @@ const SKU_DIR = path.join(API_DIR, "sku");
 const ADAPTERS = {
   ldxp: scrapeLdxpShop,
   dujiaoka: scrapeDujiaokaShop,
+  "16688": scrape16688Shop,
+  acgfaka: scrapeAcgfakaShop,
 };
 
 const USD_TO_CNY = 7.25;
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
+function parseOptions(args) {
+  let platform, delay = 600;
+  for (const arg of args) {
+    if (arg.startsWith("--platform=")) {
+      platform = arg.slice("--platform=".length);
+      if (!Object.hasOwn(ADAPTERS, platform)) throw new Error("Unsupported platform: " + platform);
+    } else if (/^--delay=\d+$/.test(arg)) {
+      delay = Number(arg.slice("--delay=".length));
+      if (delay > 2147483647) throw new Error("Delay exceeds timer limit");
+    } else {
+      throw new Error("Invalid scrape option: " + arg);
+    }
+  }
+  return { platform, delay };
+}
+
+async function readSnapshot(file) {
+  try {
+    return JSON.parse(await fs.readFile(file, "utf8"));
+  } catch (err) {
+    if (err.code === "ENOENT") return null;
+    throw err;
+  }
+}
+
+// Only reuse configured shops without a fresh result. Keep their original SKU assignments.
+async function restoreSnapshot(config, shops, buckets, errors) {
+  const pending = new Map(config.map(cfg => [cfg.id, cfg.platform]));
+  for (const shop of shops) pending.delete(shop.id);
+  if (!pending.size) return;
+  const prior = await readSnapshot(path.join(API_DIR, "shops.json"));
+  if (!prior) return;
+  const failed = new Set(errors.map(e => e.shop_id));
+  const restored = new Set();
+  for (const shop of prior.shops) {
+    if (!pending.has(shop.id) || pending.get(shop.id) !== shop.platform) continue;
+    shops.push({
+      ...shop, status: failed.has(shop.id) ? "fallback" : "skipped",
+      last_success_at: shop.last_success_at || prior.generated_at,
+    });
+    restored.add(shop.id);
+    pending.delete(shop.id);
+  }
+  if (!restored.size) return;
+  for (const bucket of buckets.values()) {
+    const previous = await readSnapshot(path.join(SKU_DIR, bucket.sku + ".json"));
+    if (!previous) continue;
+    for (const offer of previous.offers) {
+      if (restored.has(offer.shop_id)) bucket.offers.push(offer);
+    }
+  }
+}
+
 async function main() {
   const startedAll = Date.now();
+  const { platform, delay } = parseOptions(process.argv.slice(2));
   const shopsCfg = JSON.parse(
     await fs.readFile(path.join(ROOT, "config", "shops.json"), "utf8")
   );
@@ -30,21 +88,21 @@ async function main() {
     await fs.readFile(path.join(ROOT, "config", "skus.json"), "utf8")
   );
 
+  const targets = shopsCfg.filter(cfg => !platform || cfg.platform === platform);
+  if (!targets.length) throw new Error("No configured shops for " + (platform || "this run"));
   const shops = [];
   const allItems = [];
   const errors = [];
 
-  for (const cfg of shopsCfg) {
-    const adapter = ADAPTERS[cfg.platform];
-    if (!adapter) {
-      errors.push({ shop_id: cfg.id, platform: cfg.platform, error: `Unsupported platform: ${cfg.platform}` });
-      continue;
-    }
+  for (const [i, cfg] of targets.entries()) {
+    if (i && delay) await sleep(delay);
     try {
+      if (!Object.hasOwn(ADAPTERS, cfg.platform)) throw new Error("Unsupported platform: " + cfg.platform);
+      const adapter = ADAPTERS[cfg.platform];
       const res = await adapter(cfg);
       const items = res.items.map(item => outbound(item, cfg));
       shops.push(outbound(res.shop, cfg));
-      allItems.push(...items);
+      for (const item of items) allItems.push(item);
       console.log(
         `[OK] ${res.shop.name} (${cfg.platform}) — ${res.items.length} items (${res.shop.in_stock_count} in stock), fee ${res.shop.fee_rate}%, ${res.shop.latency_ms}ms`
       );
@@ -52,15 +110,13 @@ async function main() {
       errors.push({ shop_id: cfg.id, token: cfg.token, platform: cfg.platform, name: cfg.note || cfg.id, error: err.message });
       console.error(`[FAIL] ${cfg.id}: ${err.message}`);
     }
-    await sleep(600);
   }
 
   if (shops.length === 0) {
     throw new Error("All shops failed to scrape; aborting to preserve existing data.");
   }
 
-  // 按销量降序排列店铺
-  shops.sort((a, b) => b.sell_count - a.sell_count);
+  const succeeded = shops.length;
 
   const skuBuckets = new Map();
   for (const rule of skuRules) {
@@ -76,17 +132,19 @@ async function main() {
     });
   }
 
-  let matchedCount = 0;
   for (const item of allItems) {
     const match = classifyItem(item, skuRules);
     if (!match) continue;
-    matchedCount += 1;
     skuBuckets.get(match.sku).offers.push({
       ...item,
       tags: match.tags,
     });
   }
 
+  await restoreSnapshot(shopsCfg, shops, skuBuckets, errors);
+  shops.sort((a, b) => b.sell_count - a.sell_count);
+  const rawCount = shops.reduce((sum, shop) => sum + shop.item_count, 0);
+  const matchedCount = [...skuBuckets.values()].reduce((sum, bucket) => sum + bucket.offers.length, 0);
   const skuSummaries = [];
   await fs.mkdir(SKU_DIR, { recursive: true });
 
@@ -168,10 +226,13 @@ async function main() {
     duration_ms: Date.now() - startedAll,
     stats: {
       shops_configured: shopsCfg.length,
-      shops_ok: shops.length,
+      shops_attempted: targets.length,
+      shops_ok: succeeded,
       shops_failed: errors.length,
-      success_rate: Number(((shops.length / Math.max(1, shopsCfg.length)) * 100).toFixed(1)),
-      raw_items: allItems.length,
+      shops_available: shops.length,
+      shops_fallback: shops.filter(shop => shop.status === "fallback").length,
+      success_rate: Number(((succeeded / targets.length) * 100).toFixed(1)),
+      raw_items: rawCount,
       matched_items: matchedCount,
       active_skus: skuSummaries.filter((s) => s.in_stock_offers > 0).length,
     },
@@ -198,7 +259,7 @@ async function main() {
   const llmsLines = [
     "# 无限 AI 比价 (Wuxian AI Price) - 实时订阅与卡网到手价索引",
     "",
-    `> 更新时间：${generatedCst} (北京时间) | 覆盖 ${shops.length} 家在售店铺、${allItems.length} 件公开货架商品，统一按「标价 + 最低人民币支付手续费」折算真实到手价，有货优先排序。`,
+    `> 更新时间：${generatedCst} (北京时间) | 覆盖 ${shops.length} 家在售店铺、${rawCount} 件公开货架商品，统一按「标价 + 最低人民币支付手续费」折算真实到手价，有货优先排序。`,
     "",
     "## 实时最低到手价速查",
     "",
@@ -221,9 +282,9 @@ async function main() {
   );
   await fs.writeFile(path.join(OUT_DIR, "llms.txt"), llmsLines.join("\n"), "utf8");
 
-  console.log("\n=== 全量采集汇总 ===");
+  console.log("\n=== 采集汇总 ===");
   console.log(
-    `成功店铺: ${shops.length}/${shopsCfg.length} (${indexPayload.stats.success_rate}%) | 原始商品: ${allItems.length} | 归类成功: ${matchedCount} | 耗时: ${indexPayload.duration_ms}ms`
+    `成功店铺: ${succeeded}/${targets.length} (${indexPayload.stats.success_rate}%) | 失败回退: ${indexPayload.stats.shops_fallback} | 合并后店铺: ${shops.length} | 原始商品: ${rawCount} | 归类成功: ${matchedCount} | 耗时: ${indexPayload.duration_ms}ms`
   );
   for (const s of skuSummaries) {
     console.log(

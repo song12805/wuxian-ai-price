@@ -109,7 +109,10 @@ export async function scrapeLdxpShop(shopCfg) {
       token
     );
     total = Number(page.total || 0);
-    const list = Array.isArray(page.list) ? page.list : [];
+    const list = page.list;
+    if (!Array.isArray(list) || (!list.length && total > rawGoods.length)) {
+      throw new Error("Invalid or incomplete ldxp goods list");
+    }
     rawGoods.push(...list);
     if (list.length < pageSize) break;
     current += 1;

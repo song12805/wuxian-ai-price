@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-21T16:50:33.252Z",
-  "generated_cst": "2026/12/22 00:50",
+  "generated_at": "2026-12-21T17:31:24.495Z",
+  "generated_cst": "2026/12/22 01:31",
   "sku": "gpt_plus_month",
   "category": "gpt",
   "category_name": "ChatGPT / OpenAI",
@@ -11,12 +11,12 @@
   "lowest_price": 27.24,
   "lowest_shop": "ai教父",
   "lowest_url": "https://wzyp.cn/item/zuemu9",
-  "avg_price": 80.01,
+  "avg_price": 83.38,
   "save_percent": 81,
-  "in_stock_shops": 17,
-  "total_shops": 19,
-  "in_stock_offers": 42,
-  "total_offers": 67,
+  "in_stock_shops": 22,
+  "total_shops": 24,
+  "in_stock_offers": 62,
+  "total_offers": 92,
   "offers": [
     {
       "shop_id": "ldxp-AEUQ8PP3",
@@ -30,7 +30,7 @@
       "buyer_pays_fee": true,
       "final_price": 27.24,
       "pay_mode": "rmb",
-      "stock_count": 347,
+      "stock_count": 346,
       "in_stock": true,
       "stock_label": "在售",
       "url": "https://wzyp.cn/item/zuemu9",
@@ -48,10 +48,28 @@
       "buyer_pays_fee": true,
       "final_price": 28.43,
       "pay_mode": "rmb",
-      "stock_count": 347,
+      "stock_count": 346,
       "in_stock": true,
       "stock_label": "在售",
       "url": "https://wzyp.cn/item/d25v7x",
+      "tags": []
+    },
+    {
+      "shop_id": "ldxp-pricememo",
+      "shop_name": "彩头AI",
+      "platform": "ldxp",
+      "goods_key": "uoxwdb",
+      "title": "🔥OpenAI成品号 GPlus成品号 Plus月卡成品号 Codex成品号-质保24H-火爆热销【众选系列】",
+      "category_raw": "ChatG Plus 专区",
+      "list_price": 28.6,
+      "fee_rate": 3,
+      "buyer_pays_fee": true,
+      "final_price": 29.46,
+      "pay_mode": "rmb",
+      "stock_count": 15,
+      "in_stock": true,
+      "stock_label": "在售",
+      "url": "https://wzyp.cn/item/uoxwdb",
       "tags": []
     },
     {
@@ -66,7 +84,7 @@
       "buyer_pays_fee": true,
       "final_price": 29.87,
       "pay_mode": "rmb",
-      "stock_count": 347,
+      "stock_count": 346,
       "in_stock": true,
       "stock_label": "在售",
       "url": "https://wzyp.cn/item/tk3092",
@@ -84,9 +102,9 @@
       "buyer_pays_fee": true,
       "final_price": 32.77,
       "pay_mode": "rmb",
-      "stock_count": 101,
+      "stock_count": 98,
       "in_stock": true,
-      "stock_label": "库存 101",
+      "stock_label": "库存 98",
       "url": "https://wzyp.cn/item/wgw6vs",
       "tags": [
         "独享成品号"
@@ -111,6 +129,24 @@
       "tags": []
     },
     {
+      "shop_id": "ldxp-pricememo",
+      "shop_name": "彩头AI",
+      "platform": "ldxp",
+      "goods_key": "x2t4bm",
+      "title": "CPT Plus月卡账号|icloud/Gmail | GG/IOS Payl | 10H保修|95%能坚持20天以上",
+      "category_raw": "ChatG Plus 专区",
+      "list_price": 32.2,
+      "fee_rate": 3,
+      "buyer_pays_fee": true,
+      "final_price": 33.17,
+      "pay_mode": "rmb",
+      "stock_count": 3,
+      "in_stock": true,
+      "stock_label": "在售",
+      "url": "https://wzyp.cn/item/x2t4bm",
+      "tags": []
+    },
+    {
       "shop_id": "ldxp-Lucoo",
       "shop_name": "Lucoo",
       "platform": "ldxp",
@@ -122,10 +158,28 @@
       "buyer_pays_fee": true,
       "final_price": 34.51,
       "pay_mode": "rmb",
-      "stock_count": 347,
+      "stock_count": 346,
       "in_stock": true,
       "stock_label": "在售",
       "url": "https://wzyp.cn/item/e58ge2",
+      "tags": []
+    },
+    {
+      "shop_id": "ldxp-A8KYS0FY",
+      "shop_name": "源头AI - Bot",
+      "platform": "ldxp",
+      "goods_key": "r0xwoh",
+      "title": "【质保24h】🔥OpenAI成品号 GPlus成品号 Plus月卡成品号 Codex成品号 火爆热销【众选系列】",
+      "category_raw": "OpenAI 成品号",
+      "list_price": 35,
+      "fee_rate": 3,
+      "buyer_pays_fee": true,
+      "final_price": 36.05,
+      "pay_mode": "rmb",
+      "stock_count": 15,
+      "in_stock": true,
+      "stock_label": "在售",
+      "url": "https://wzyp.cn/item/r0xwoh",
       "tags": []
     },
     {
@@ -160,9 +214,9 @@
       "buyer_pays_fee": true,
       "final_price": 37.8,
       "pay_mode": "rmb",
-      "stock_count": 101,
+      "stock_count": 98,
       "in_stock": true,
-      "stock_label": "库存 101",
+      "stock_label": "库存 98",
       "url": "https://wzyp.cn/item/5uf4z3",
       "tags": [
         "独享成品号"
@@ -224,6 +278,24 @@
       "in_stock": true,
       "stock_label": "在售",
       "url": "https://wzyp.cn/item/z8f3bn",
+      "tags": []
+    },
+    {
+      "shop_id": "ldxp-A8KYS0FY",
+      "shop_name": "源头AI - Bot",
+      "platform": "ldxp",
+      "goods_key": "hx7a9s",
+      "title": "剩余20-28天订阅 plus成品号 质保15天老号 可网页可codex 帐密2FA",
+      "category_raw": "OpenAI 成品号",
+      "list_price": 54.5,
+      "fee_rate": 3,
+      "buyer_pays_fee": true,
+      "final_price": 56.13,
+      "pay_mode": "rmb",
+      "stock_count": 98,
+      "in_stock": true,
+      "stock_label": "库存 98",
+      "url": "https://wzyp.cn/item/hx7a9s",
       "tags": []
     },
     {
@@ -372,7 +444,7 @@
       "buyer_pays_fee": true,
       "final_price": 73.64,
       "pay_mode": "rmb",
-      "stock_count": 7,
+      "stock_count": 6,
       "in_stock": true,
       "stock_label": "在售",
       "url": "https://wzyp.cn/item/xptvqx",
@@ -402,6 +474,44 @@
       ]
     },
     {
+      "shop_id": "ldxp-A8KYS0FY",
+      "shop_name": "源头AI - Bot",
+      "platform": "ldxp",
+      "goods_key": "txntg5",
+      "title": "【质保25天】独享PLUS成品 实ka新号双质保25天 桌面已绑|可网页|禁止反代 自动发货",
+      "category_raw": "OpenAI 成品号",
+      "list_price": 74,
+      "fee_rate": 3,
+      "buyer_pays_fee": true,
+      "final_price": 76.22,
+      "pay_mode": "rmb",
+      "stock_count": 16,
+      "in_stock": true,
+      "stock_label": "库存 16",
+      "url": "https://wzyp.cn/item/txntg5",
+      "tags": [
+        "独享成品号"
+      ]
+    },
+    {
+      "shop_id": "ldxp-pricememo",
+      "shop_name": "彩头AI",
+      "platform": "ldxp",
+      "goods_key": "uciaoc",
+      "title": "直登codex Plus月卡质保25天gmail越南实卡（超稳成品号）",
+      "category_raw": "ChatG Plus 专区",
+      "list_price": 74.75,
+      "fee_rate": 3,
+      "buyer_pays_fee": true,
+      "final_price": 76.99,
+      "pay_mode": "rmb",
+      "stock_count": 57,
+      "in_stock": true,
+      "stock_label": "在售",
+      "url": "https://wzyp.cn/item/uciaoc",
+      "tags": []
+    },
+    {
       "shop_id": "ldxp-IRPBFS50",
       "shop_name": "玩去了的AI提效工具店",
       "platform": "ldxp",
@@ -420,6 +530,44 @@
       "tags": [
         "质保30天",
         "独享成品号"
+      ]
+    },
+    {
+      "shop_id": "ldxp-8PYPONF6",
+      "shop_name": "ikun",
+      "platform": "ldxp",
+      "goods_key": "kyypny",
+      "title": "【成品plus】质保25天，适合个人使用，已接🐎",
+      "category_raw": "G-PLUS",
+      "list_price": 77,
+      "fee_rate": 3,
+      "buyer_pays_fee": true,
+      "final_price": 79.31,
+      "pay_mode": "rmb",
+      "stock_count": 14,
+      "in_stock": true,
+      "stock_label": "在售",
+      "url": "https://wzyp.cn/item/kyypny",
+      "tags": []
+    },
+    {
+      "shop_id": "ldxp-A8KYS0FY",
+      "shop_name": "源头AI - Bot",
+      "platform": "ldxp",
+      "goods_key": "6qd1us",
+      "title": "plus成品号-自动发货-质保30天订阅-自助充值无需等待！！ OpenAIplus月卡成品号",
+      "category_raw": "OpenAI 成品号",
+      "list_price": 77.5,
+      "fee_rate": 3,
+      "buyer_pays_fee": true,
+      "final_price": 79.83,
+      "pay_mode": "rmb",
+      "stock_count": 5,
+      "in_stock": true,
+      "stock_label": "库存 5",
+      "url": "https://wzyp.cn/item/6qd1us",
+      "tags": [
+        "质保30天"
       ]
     },
     {
@@ -502,6 +650,24 @@
       ]
     },
     {
+      "shop_id": "ldxp-pricememo",
+      "shop_name": "彩头AI",
+      "platform": "ldxp",
+      "goods_key": "h0vavn",
+      "title": "✅全责双保25天【极选系列实充渠道】-OpenAI成品号 plus成品号 plus月卡成品号",
+      "category_raw": "ChatG Plus 专区",
+      "list_price": 79.2,
+      "fee_rate": 3,
+      "buyer_pays_fee": true,
+      "final_price": 81.58,
+      "pay_mode": "rmb",
+      "stock_count": 6,
+      "in_stock": true,
+      "stock_label": "在售",
+      "url": "https://wzyp.cn/item/h0vavn",
+      "tags": []
+    },
+    {
       "shop_id": "ldxp-ODI7TT6O",
       "shop_name": "吾爱API",
       "platform": "ldxp",
@@ -542,6 +708,24 @@
       ]
     },
     {
+      "shop_id": "ldxp-A8KYS0FY",
+      "shop_name": "源头AI - Bot",
+      "platform": "ldxp",
+      "goods_key": "tdc7p7",
+      "title": "✅自动发货plus成品号-质保25天-自助充值无需等待！！OpenAIplus月卡成品号",
+      "category_raw": "OpenAI 成品号",
+      "list_price": 83.5,
+      "fee_rate": 3,
+      "buyer_pays_fee": true,
+      "final_price": 86,
+      "pay_mode": "rmb",
+      "stock_count": 6,
+      "in_stock": true,
+      "stock_label": "在售",
+      "url": "https://wzyp.cn/item/tdc7p7",
+      "tags": []
+    },
+    {
       "shop_id": "ldxp-ZPISRC7G",
       "shop_name": "琪琪科技",
       "platform": "ldxp",
@@ -580,6 +764,66 @@
       "tags": []
     },
     {
+      "shop_id": "ldxp-IY16OXB7",
+      "shop_name": "Ai小铺-源头供货-招代理-分销码：k6u37bm4",
+      "platform": "ldxp",
+      "goods_key": "hs5brz",
+      "title": "质保30天plus实卡独享稳定成品号（可开发票）售后稳定!-质保订阅-封号双保",
+      "category_raw": "OpenAi-成品号",
+      "list_price": 85,
+      "fee_rate": 3,
+      "buyer_pays_fee": true,
+      "final_price": 87.55,
+      "pay_mode": "rmb",
+      "stock_count": 6,
+      "in_stock": true,
+      "stock_label": "在售",
+      "url": "https://wzyp.cn/item/hs5brz",
+      "tags": [
+        "质保30天",
+        "独享成品号"
+      ]
+    },
+    {
+      "shop_id": "ldxp-A8KYS0FY",
+      "shop_name": "源头AI - Bot",
+      "platform": "ldxp",
+      "goods_key": "6xzn00",
+      "title": "质保30天plus实卡独享稳定成品号（可开发票）售后稳定!-质保订阅-封号双保",
+      "category_raw": "OpenAI 成品号",
+      "list_price": 85,
+      "fee_rate": 3,
+      "buyer_pays_fee": true,
+      "final_price": 87.55,
+      "pay_mode": "rmb",
+      "stock_count": 6,
+      "in_stock": true,
+      "stock_label": "在售",
+      "url": "https://wzyp.cn/item/6xzn00",
+      "tags": [
+        "质保30天",
+        "独享成品号"
+      ]
+    },
+    {
+      "shop_id": "ldxp-pricememo",
+      "shop_name": "彩头AI",
+      "platform": "ldxp",
+      "goods_key": "a6ym5c",
+      "title": "🔥热销中{自助激活plus}【质保25天】OpenAI成品号 Plus成品号 codex成品号🔥",
+      "category_raw": "ChatG Plus 专区",
+      "list_price": 86.9,
+      "fee_rate": 3,
+      "buyer_pays_fee": true,
+      "final_price": 89.51,
+      "pay_mode": "rmb",
+      "stock_count": 36,
+      "in_stock": true,
+      "stock_label": "在售",
+      "url": "https://wzyp.cn/item/a6ym5c",
+      "tags": []
+    },
+    {
       "shop_id": "ldxp-AEUQ8PP3",
       "shop_name": "ai教父",
       "platform": "ldxp",
@@ -596,6 +840,26 @@
       "stock_label": "在售",
       "url": "https://wzyp.cn/item/udwqfy",
       "tags": []
+    },
+    {
+      "shop_id": "ldxp-A8KYS0FY",
+      "shop_name": "源头AI - Bot",
+      "platform": "ldxp",
+      "goods_key": "oqkxty",
+      "title": "【质保30天订阅】plus成品号正价充值-稳的一批-手工现开-无时间损耗",
+      "category_raw": "OpenAI 成品号",
+      "list_price": 87,
+      "fee_rate": 3,
+      "buyer_pays_fee": true,
+      "final_price": 89.61,
+      "pay_mode": "rmb",
+      "stock_count": 52,
+      "in_stock": true,
+      "stock_label": "库存 52",
+      "url": "https://wzyp.cn/item/oqkxty",
+      "tags": [
+        "质保30天"
+      ]
     },
     {
       "shop_id": "ldxp-V4E0E6T7",
@@ -694,6 +958,26 @@
       ]
     },
     {
+      "shop_id": "ldxp-IY16OXB7",
+      "shop_name": "Ai小铺-源头供货-招代理-分销码：k6u37bm4",
+      "platform": "ldxp",
+      "goods_key": "eewbjy",
+      "title": "菲区正价带官方账单-PLUS成品号--官方质保订阅30天-可换绑自己号-全自动化充值-质保30天",
+      "category_raw": "OpenAi-成品号",
+      "list_price": 95,
+      "fee_rate": 3,
+      "buyer_pays_fee": true,
+      "final_price": 97.85,
+      "pay_mode": "rmb",
+      "stock_count": 2,
+      "in_stock": true,
+      "stock_label": "在售",
+      "url": "https://wzyp.cn/item/eewbjy",
+      "tags": [
+        "质保30天"
+      ]
+    },
+    {
       "shop_id": "ldxp-911",
       "shop_name": "金幺の小店",
       "platform": "ldxp",
@@ -712,6 +996,46 @@
       "tags": [
         "质保30天",
         "独享成品号"
+      ]
+    },
+    {
+      "shop_id": "ldxp-pricememo",
+      "shop_name": "彩头AI",
+      "platform": "ldxp",
+      "goods_key": "p6uni5",
+      "title": "菲区正价带官方账单-PLUS成品号--官方质保订阅30天-可换绑自己号-全自动化充值-质保30天",
+      "category_raw": "ChatG Plus 专区",
+      "list_price": 103.5,
+      "fee_rate": 3,
+      "buyer_pays_fee": true,
+      "final_price": 106.61,
+      "pay_mode": "rmb",
+      "stock_count": 2,
+      "in_stock": true,
+      "stock_label": "在售",
+      "url": "https://wzyp.cn/item/p6uni5",
+      "tags": [
+        "质保30天"
+      ]
+    },
+    {
+      "shop_id": "ldxp-IY16OXB7",
+      "shop_name": "Ai小铺-源头供货-招代理-分销码：k6u37bm4",
+      "platform": "ldxp",
+      "goods_key": "bz6e4q",
+      "title": "官方正规渠道 PLUS成品号~【质保30天订阅】-可换绑",
+      "category_raw": "OpenAi-成品号",
+      "list_price": 105,
+      "fee_rate": 3,
+      "buyer_pays_fee": true,
+      "final_price": 108.15,
+      "pay_mode": "rmb",
+      "stock_count": 1,
+      "in_stock": true,
+      "stock_label": "在售",
+      "url": "https://wzyp.cn/item/bz6e4q",
+      "tags": [
+        "质保30天"
       ]
     },
     {
@@ -746,7 +1070,7 @@
       "buyer_pays_fee": true,
       "final_price": 133.9,
       "pay_mode": "rmb",
-      "stock_count": 204,
+      "stock_count": 202,
       "in_stock": true,
       "stock_label": "在售",
       "url": "https://wzyp.cn/item/ylntjg",
@@ -766,13 +1090,49 @@
       "buyer_pays_fee": true,
       "final_price": 133.9,
       "pay_mode": "rmb",
-      "stock_count": 47,
+      "stock_count": 44,
       "in_stock": true,
       "stock_label": "在售",
       "url": "https://wzyp.cn/item/d3josm",
       "tags": [
         "质保30天"
       ]
+    },
+    {
+      "shop_id": "ldxp-pricememo",
+      "shop_name": "彩头AI",
+      "platform": "ldxp",
+      "goods_key": "tk9x17",
+      "title": "G Plus月卡 官方渠道 菲区充值",
+      "category_raw": "ChatG Plus 专区",
+      "list_price": 133.4,
+      "fee_rate": 3,
+      "buyer_pays_fee": true,
+      "final_price": 137.4,
+      "pay_mode": "rmb",
+      "stock_count": 1,
+      "in_stock": true,
+      "stock_label": "在售",
+      "url": "https://wzyp.cn/item/tk9x17",
+      "tags": []
+    },
+    {
+      "shop_id": "ldxp-pricememo",
+      "shop_name": "彩头AI",
+      "platform": "ldxp",
+      "goods_key": "8ynr5j",
+      "title": "🔥美元OpenAI plus订阅充自己账号(20美元plus月度订阅)可覆盖 【精品充】",
+      "category_raw": "ChatG Plus 专区",
+      "list_price": 150.7,
+      "fee_rate": 3,
+      "buyer_pays_fee": true,
+      "final_price": 155.22,
+      "pay_mode": "rmb",
+      "stock_count": 4,
+      "in_stock": true,
+      "stock_label": "在售",
+      "url": "https://wzyp.cn/item/8ynr5j",
+      "tags": []
     },
     {
       "shop_id": "ldxp-I4YI17O4",
@@ -832,6 +1192,24 @@
       "tags": [
         "拼车/共享"
       ]
+    },
+    {
+      "shop_id": "ldxp-NIFGEAC5",
+      "shop_name": "AI_Plan",
+      "platform": "ldxp",
+      "goods_key": "dddx89",
+      "title": "💌【顶级月卡】小蓝 API 4500刀额度（150*30）",
+      "category_raw": "codex plus订阅",
+      "list_price": 208.88,
+      "fee_rate": 3,
+      "buyer_pays_fee": true,
+      "final_price": 215.15,
+      "pay_mode": "rmb",
+      "stock_count": 130,
+      "in_stock": true,
+      "stock_label": "在售",
+      "url": "https://wzyp.cn/item/dddx89",
+      "tags": []
     },
     {
       "shop_id": "ldxp-Aileader",
@@ -906,6 +1284,26 @@
       "stock_label": "缺货",
       "url": "https://wzyp.cn/item/o5wndr",
       "tags": []
+    },
+    {
+      "shop_id": "ldxp-IY16OXB7",
+      "shop_name": "Ai小铺-源头供货-招代理-分销码：k6u37bm4",
+      "platform": "ldxp",
+      "goods_key": "7wpfg4",
+      "title": "Gr0k plus30天成品号【质保订阅7天】 g-rok ！",
+      "category_raw": "gro k",
+      "list_price": 32.88,
+      "fee_rate": 3,
+      "buyer_pays_fee": true,
+      "final_price": 33.87,
+      "pay_mode": "rmb",
+      "stock_count": 0,
+      "in_stock": false,
+      "stock_label": "缺货",
+      "url": "https://wzyp.cn/item/7wpfg4",
+      "tags": [
+        "质保30天"
+      ]
     },
     {
       "shop_id": "ldxp-C3C5NVNK",
@@ -1024,6 +1422,26 @@
       "tags": []
     },
     {
+      "shop_id": "ldxp-IY16OXB7",
+      "shop_name": "Ai小铺-源头供货-招代理-分销码：k6u37bm4",
+      "platform": "ldxp",
+      "goods_key": "fqli96",
+      "title": "质保24小时Plus-独享稳定成品号---质保订阅-封号双保",
+      "category_raw": "OpenAi-成品号",
+      "list_price": 45,
+      "fee_rate": 3,
+      "buyer_pays_fee": true,
+      "final_price": 46.35,
+      "pay_mode": "rmb",
+      "stock_count": 0,
+      "in_stock": false,
+      "stock_label": "缺货",
+      "url": "https://wzyp.cn/item/fqli96",
+      "tags": [
+        "独享成品号"
+      ]
+    },
+    {
       "shop_id": "ldxp-V4E0E6T7",
       "shop_name": "Chineseworkshops",
       "platform": "ldxp",
@@ -1095,6 +1513,42 @@
       "in_stock": false,
       "stock_label": "缺货",
       "url": "https://wzyp.cn/item/xbhgo7",
+      "tags": []
+    },
+    {
+      "shop_id": "ldxp-IY16OXB7",
+      "shop_name": "Ai小铺-源头供货-招代理-分销码：k6u37bm4",
+      "platform": "ldxp",
+      "goods_key": "7wptsg",
+      "title": "质保7天渠道--实卡-PLUS-成品-未接马-支持登录网页端-接马登录codex-质保7天",
+      "category_raw": "OpenAi-成品号",
+      "list_price": 55,
+      "fee_rate": 3,
+      "buyer_pays_fee": true,
+      "final_price": 56.65,
+      "pay_mode": "rmb",
+      "stock_count": 0,
+      "in_stock": false,
+      "stock_label": "缺货",
+      "url": "https://wzyp.cn/item/7wptsg",
+      "tags": []
+    },
+    {
+      "shop_id": "ldxp-A8KYS0FY",
+      "shop_name": "源头AI - Bot",
+      "platform": "ldxp",
+      "goods_key": "o2fvl9",
+      "title": "质保7天PLUS成品-未接马-实卡渠道-支持登录网页端-接马登录codex-质保7天",
+      "category_raw": "OpenAI 成品号",
+      "list_price": 55,
+      "fee_rate": 3,
+      "buyer_pays_fee": true,
+      "final_price": 56.65,
+      "pay_mode": "rmb",
+      "stock_count": 0,
+      "in_stock": false,
+      "stock_label": "缺货",
+      "url": "https://wzyp.cn/item/o2fvl9",
       "tags": []
     },
     {
@@ -1221,6 +1675,24 @@
       "in_stock": false,
       "stock_label": "缺货",
       "url": "https://wzyp.cn/item/4cj4vs",
+      "tags": []
+    },
+    {
+      "shop_id": "ldxp-A8KYS0FY",
+      "shop_name": "源头AI - Bot",
+      "platform": "ldxp",
+      "goods_key": "vmbrl8",
+      "title": "plus正价充值-附带高权重老邮箱-美区/智利成品号-【质保25-28天】-稳的一批",
+      "category_raw": "OpenAI 成品号",
+      "list_price": 79,
+      "fee_rate": 3,
+      "buyer_pays_fee": true,
+      "final_price": 81.37,
+      "pay_mode": "rmb",
+      "stock_count": 0,
+      "in_stock": false,
+      "stock_label": "缺货",
+      "url": "https://wzyp.cn/item/vmbrl8",
       "tags": []
     },
     {

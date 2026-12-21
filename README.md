@@ -8,8 +8,15 @@
 npm run build  # 仅使用本地配置和快照，生成 dist/
 npm test       # 包含本地模拟店铺和隔离构建，无需访问真实店铺
 npm run scrape # 联网采集
+npm run scrape -- --platform=ldxp --delay=700 # 只采链动小铺，两家店之间等待 700 毫秒
 npm run all    # 先采集，成功后构建
 ```
+
+`--platform` 可选 `ldxp`、`dujiaoka`、`16688` 或 `acgfaka`，省略时采集全部店铺。`--delay` 默认 600 毫秒，可设为 0。
+
+只要本轮至少一家成功，采集器就会用新报价替换成功店铺的全部旧报价，并按店铺 ID 和平台保留失败店铺（`fallback`）及未选中店铺（`skipped`）的上次快照。`last_success_at` 记录这些店铺上次成功采集的时间。历史报价参与最低价、均价和每日行情统计。没有历史记录的失败店铺只记入错误列表。目标店铺全部失败或没有匹配店铺时，命令会报错退出，保留原数据。
+
+`index.json` 中的 `stats.shops_ok` 和 `stats.shops_attempted` 分别统计本轮成功数和尝试数，`shops_fallback` 统计失败后恢复了历史数据的店铺，`shops_available` 是合并后可展示的店铺总数。
 
 采集后会在 `data/` 目录生成：
 - `data/api/v1/index.json`：全站比价汇总
@@ -31,6 +38,17 @@ npm run all    # 先采集，成功后构建
 ## 添加更多店铺
 
 编辑 `config/shops.json`，追加链动小铺店铺的 `token`（即店铺网址 `/shop/<token>` 末尾那段）即可。
+
+鲸软寄售和异次元发卡可以按以下示例追加。每家店使用唯一、稳定的 `id`。鲸软的 `shop_no` 填店铺链接中 `/shop/` 后的编号，保留前导零。异次元的 `url` 填独立站基址，可包含安装子目录。
+
+```json
+[
+  {"id":"whale-demo","platform":"16688","shop_no":"00123","note":"鲸软示例"},
+  {"id":"acg-demo","platform":"acgfaka","url":"https://shop.example/","note":"异次元示例","fee_rate":2}
+]
+```
+
+鲸软优先使用店铺接口返回的手续费百分比。异次元可在配置中填写已核实的买家费率，未填写时按标价估算。异次元商品缺少明确库存数量时标记为库存未知，不计入现货最低价。
 
 独角数卡示例（仅采集公开首页，支持 Hyper、Unicorn 静态卡片和 Luna 的 goodsMsg 数据）
 

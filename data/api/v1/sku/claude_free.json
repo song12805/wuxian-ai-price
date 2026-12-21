@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-21T16:50:33.252Z",
-  "generated_cst": "2026/12/22 00:50",
+  "generated_at": "2026-12-21T17:31:24.495Z",
+  "generated_cst": "2026/12/22 01:31",
   "sku": "claude_free",
   "category": "claude",
   "category_name": "Anthropic Claude",
@@ -11,12 +11,12 @@
   "lowest_price": 0.64,
   "lowest_shop": "琪琪科技",
   "lowest_url": "https://wzyp.cn/item/sia8ek",
-  "avg_price": 18.89,
+  "avg_price": 17.96,
   "save_percent": null,
-  "in_stock_shops": 3,
-  "total_shops": 3,
-  "in_stock_offers": 12,
-  "total_offers": 20,
+  "in_stock_shops": 4,
+  "total_shops": 4,
+  "in_stock_offers": 14,
+  "total_offers": 24,
   "offers": [
     {
       "shop_id": "ldxp-ZPISRC7G",
@@ -111,6 +111,24 @@
       "tags": []
     },
     {
+      "shop_id": "ldxp-A8KYS0FY",
+      "shop_name": "源头AI - Bot",
+      "platform": "ldxp",
+      "goods_key": "s8kyau",
+      "title": "Claude Free白号 免kyc 成品号 【微软邮箱登录】带sk",
+      "category_raw": "Claude",
+      "list_price": 9,
+      "fee_rate": 3,
+      "buyer_pays_fee": true,
+      "final_price": 9.27,
+      "pay_mode": "rmb",
+      "stock_count": 15,
+      "in_stock": true,
+      "stock_label": "库存 15",
+      "url": "https://wzyp.cn/item/s8kyau",
+      "tags": []
+    },
+    {
       "shop_id": "ldxp-ZPISRC7G",
       "shop_name": "琪琪科技",
       "platform": "ldxp",
@@ -165,6 +183,24 @@
       "tags": [
         "仅保首登/短效"
       ]
+    },
+    {
+      "shop_id": "ldxp-A8KYS0FY",
+      "shop_name": "源头AI - Bot",
+      "platform": "ldxp",
+      "goods_key": "7vvrzr",
+      "title": "Claude Free账号，高质量Claude成品号（稳定版），直接登录即可使用Claude",
+      "category_raw": "Claude",
+      "list_price": 15,
+      "fee_rate": 3,
+      "buyer_pays_fee": true,
+      "final_price": 15.45,
+      "pay_mode": "rmb",
+      "stock_count": 14,
+      "in_stock": true,
+      "stock_label": "在售",
+      "url": "https://wzyp.cn/item/7vvrzr",
+      "tags": []
     },
     {
       "shop_id": "ldxp-ZPISRC7G",
@@ -364,6 +400,42 @@
       "in_stock": false,
       "stock_label": "缺货",
       "url": "https://wzyp.cn/item/9loqjj",
+      "tags": []
+    },
+    {
+      "shop_id": "ldxp-A8KYS0FY",
+      "shop_name": "源头AI - Bot",
+      "platform": "ldxp",
+      "goods_key": "nzgd4i",
+      "title": "claude 微软普号（过完kyc）",
+      "category_raw": "Claude",
+      "list_price": 109.25,
+      "fee_rate": 3,
+      "buyer_pays_fee": true,
+      "final_price": 112.53,
+      "pay_mode": "rmb",
+      "stock_count": 0,
+      "in_stock": false,
+      "stock_label": "缺货",
+      "url": "https://wzyp.cn/item/nzgd4i",
+      "tags": []
+    },
+    {
+      "shop_id": "ldxp-A8KYS0FY",
+      "shop_name": "源头AI - Bot",
+      "platform": "ldxp",
+      "goods_key": "2fmkup",
+      "title": "claude 普号 mail邮箱（过完kyc 注册1个月以上号）",
+      "category_raw": "Claude",
+      "list_price": 115.5,
+      "fee_rate": 3,
+      "buyer_pays_fee": true,
+      "final_price": 118.97,
+      "pay_mode": "rmb",
+      "stock_count": 0,
+      "in_stock": false,
+      "stock_label": "缺货",
+      "url": "https://wzyp.cn/item/2fmkup",
       "tags": []
     },
     {
