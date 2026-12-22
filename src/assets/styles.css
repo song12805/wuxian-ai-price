@@ -77,6 +77,7 @@ button, a { transition: background-color .16s, color .16s, box-shadow .16s }
 h1, h2, p { margin: 0 }
 h1, h2, strong { font-weight: 750 }
 .shell, .footer-inner { width: min(1200px, 94%); margin: auto }
+main.shell:has(.sku-layout) { width: min(1680px, calc(100% - 36px)) }
 .navbar {
   position: sticky;
   top: 0;
@@ -177,69 +178,14 @@ kbd { font-family: inherit; font-size: 12px }
   border-color: var(--border);
 }
 
-/* Welcome and live totals */
-.welcome {
-  display: grid;
-  grid-template-columns: 43% 57%;
-  align-items: center;
-  padding: 30px 0 35px;
-}
-.eyebrow {
-  display: inline-block;
-  padding: 4px 12px;
-  border-radius: 30px;
-  background: var(--sage);
-  border: 1px solid var(--border);
-  font-size: 12px;
-  color: var(--deep);
-  font-weight: 650;
-}
-.welcome h1 {
-  margin-top: 13px;
-  font-size: clamp(29px, 3.55vw, 44px);
-  line-height: 1.18;
-  font-weight: 900;
-  letter-spacing: -.03em;
-  -webkit-text-stroke: .012em;
-}
-.welcome em {
-  position: relative;
-  font-style: normal;
-  background: var(--emphasis);
-  background-clip: text;
-  color: transparent;
-}
-.welcome em::after {
-  content: "";
-  position: absolute;
-  inset: auto 0 -.12em auto;
-  width: 4.7em;
-  height: .2em;
-  border-top: .08em solid var(--gold);
-  border-radius: 65%;
-  transform: rotate(-1deg);
-}
-.welcome h1 svg { width: .8em; margin-left: .15em; fill: var(--gold); stroke: var(--brown); stroke-width: 1.2 }
-.metrics, .spotlight-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px }
-.metric, .offer-panel, .spotlight-card, .bento-box, dialog {
+.spotlight-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px }
+.offer-panel, .spotlight-card, .bento-box, dialog {
   background: var(--surface);
   border: 1px solid var(--border);
   border-radius: 18px;
   box-shadow: var(--shadow);
   min-width: 0;
 }
-.metric {
-  padding: 19px clamp(12px, 1.45vw, 20px) 15px;
-  background: var(--paper);
-  white-space: nowrap;
-}
-.metric div { display: flex; align-items: center; gap: 8px; font-size: 13px; color: var(--text-muted); font-weight: 600 }
-.metric svg { width: 30px; height: 30px; padding: 6px; border-radius: 10px; color: var(--brand); background: var(--sage) }
-.metric .box { background: var(--peach); color: var(--orange) }
-.metric .layers { background: #eeedff; color: #7561c7 }
-.metric .pulse { background: #dff8ee; color: #088366 }
-.metric strong { display: inline-block; margin: 6px 4px 0 0; font-size: 32px; line-height: 1.3; color: var(--deep) }
-.metric small { font-size: 14px; color: var(--text-muted) }
 
 /* Workbench */
 .offer-panel { overflow: hidden }
@@ -280,7 +226,7 @@ th { background: var(--tint); font-size: 13px; font-weight: 600; color: var(--te
 th:first-child, td:first-child { padding-left: 24px }
 th:last-child, td:last-child { padding-right: 24px }
 td, th { border-top: 1px solid var(--rule) }
-#market-table, .offers { table-layout: fixed }
+#market-table { table-layout: fixed }
 #market-table > thead th:first-child { width: 28% }
 #market-table > thead th:nth-child(2) { width: 20% }
 #market-table > thead th:last-child { width: 242px; text-align: center }
@@ -356,20 +302,20 @@ td, th { border-top: 1px solid var(--rule) }
 /* Shared category and SKU navigation */
 .sku-layout {
   display: grid;
-  grid-template-columns: 236px minmax(0, 1fr);
-  gap: 20px;
+  grid-template-columns: 256px minmax(0, 1fr);
+  gap: 22px;
   align-items: start;
-  margin-top: 18px;
+  margin-top: 12px;
 }
 .sku-main { min-width: 0; container-type: inline-size }
 .sku-sidebar {
   position: sticky;
-  top: 144px;
+  top: 140px;
   display: flex;
   flex-direction: column;
   min-width: 0;
-  max-height: calc(100dvh - 160px);
-  padding: 10px;
+  max-height: calc(100dvh - 152px);
+  padding: 8px;
   background: var(--paper);
   border: 1px solid var(--border);
   border-radius: 16px;
@@ -382,44 +328,79 @@ td, th { border-top: 1px solid var(--rule) }
   color: var(--text-muted);
   font-size: 12px;
 }
-.sku-sidebar-head { padding: 4px 9px 10px }
-.sku-sidebar-head strong { font-size: 16px; color: var(--text) }
-.sku-sidebar-head a:hover { color: var(--brand); text-decoration: underline }
+.sku-sidebar-head { padding: 3px 5px 8px }
+.sku-sidebar-head strong { font-size: 14px; color: var(--text) }
+.sku-sidebar-head a { color: var(--brand) }
+.sku-sidebar-head a:is(:hover, [aria-current]) { text-decoration: underline; text-underline-offset: 3px }
+.category-switch, .category-tabs, .sib-category { display: flex; align-items: center }
+.category-switch {
+  flex: none;
+  padding-bottom: 7px;
+  border-bottom: 1px solid var(--rule);
+  color: var(--text-muted);
+}
+.category-switch > button { flex: none; width: 20px; height: 28px; color: var(--brand) }
+.category-switch > button:first-child { transform: rotate(90deg) }
+.category-switch > button:last-child { transform: rotate(-90deg) }
+.category-tabs {
+  flex: 1;
+  gap: 2px;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+.category-tabs button {
+  flex: none;
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+  padding: 4px 7px;
+  border-radius: 8px;
+}
+.category-switch button:hover, .sib-category:hover { background: var(--tint); color: var(--brand) }
+.category-tabs button[aria-pressed="true"] { background: var(--green); color: white }
 .sibling-bar {
   flex-direction: column;
   align-items: stretch;
   overflow-y: auto;
+  overscroll-behavior: contain;
+  overflow-anchor: none;
   scrollbar-width: thin;
   scrollbar-color: var(--border) transparent;
-  gap: 2px;
+  gap: 4px;
 }
-.sib-group {
-  padding: 12px 9px 4px;
-  font-weight: 650;
+.sibling-bar section { flex: none }
+.sib-category {
+  gap: 7px;
+  padding: 8px 6px;
+  border-radius: 9px;
+  font-weight: 700;
+  color: var(--text);
+  white-space: nowrap;
 }
+.sib-category .mark { width: 24px; height: 24px; border-radius: 7px }
+.sib-category .mark svg { width: 16px }
+.sib-category .icon { width: 15px; margin-left: auto; transform: rotate(-90deg); color: var(--brand) }
+.sib-group, .sib-empty { padding: 5px 9px 2px; font-size: 12px; color: var(--text-faint) }
 .sib-group::after { content: ""; flex: 1; height: 1px; background: var(--rule) }
 .sib-pill {
   flex: none;
   justify-content: space-between;
   font-size: 13px;
-  padding: 8px 9px;
+  padding: 6px 8px;
   border-radius: 9px;
   color: var(--text-muted);
   white-space: nowrap;
 }
-.sib-pill:focus-visible { outline-offset: -3px }
-.sibling-bar .sib-pill:first-child { position: sticky; top: 0; background-color: var(--surface) }
-.sibling-bar .sib-pill:first-child:hover { background-color: var(--tint) }
-.sibling-bar .sib-pill:first-child[aria-current] { background-color: var(--sage) }
-.sib-pill[aria-current] { font-weight: 750; background: var(--sage); color: var(--deep) }
+.sku-sidebar :is(button,a):focus-visible { outline-offset: -3px }
+.sibling-bar [aria-current] { font-weight: 750; background: var(--sage); color: var(--deep) }
 .sib-name, .merchant strong, .goods-title { display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap }
-.sib-p { font: 600 13px var(--mono); color: var(--brand) }
-.sku-heading { flex-wrap: wrap; margin: 2px 0 14px }
+.sib-p { flex: none; font: 600 13px var(--mono); color: var(--brand) }
+.sku-heading { flex-wrap: wrap; margin: 0 0 8px }
 .sku-heading h1 { color: var(--text); font-size: clamp(21px, 2vw, 26px); line-height: 1.35 }
 .kpi-row {
   display: grid;
   grid-template-columns: 1.15fr 1fr 1fr 1.1fr 1.15fr;
-  margin: 0 0 16px;
+  margin: 0 0 10px;
 }
 .kpi-row > div + div { padding-left: clamp(12px, 2vw, 28px); border-left: 1px solid var(--border) }
 .kpi-row dt { color: var(--text-muted); font-size: 12px }
@@ -427,44 +408,50 @@ td, th { border-top: 1px solid var(--rule) }
   display: flex;
   align-items: baseline;
   gap: 6px;
-  margin: 4px 0 0;
-  font: 700 20px/30px var(--mono);
+  margin: 0;
+  font: 700 20px/28px var(--mono);
   white-space: nowrap;
 }
 .kpi-row > div:first-child dd { color: var(--brand); font-size: 28px; letter-spacing: -.035em }
 .kpi-row small { font: 13px "Segoe UI", "Microsoft YaHei", sans-serif; color: var(--text-muted) }
 .kpi-row .save-pill { margin: 0; align-self: center; padding: 1px 5px; font: 600 11px/1.45 "Segoe UI", "Microsoft YaHei", sans-serif }
 .sku-main .offer-panel { border-radius: 15px }
-.sku-main .toolbar, .offer-toolbar { padding: 12px 16px; gap: 10px }
-.sku-main .field { height: 33px; border-radius: 9px }
+.sku-main .toolbar, .offer-toolbar { padding: 8px 12px; gap: 6px }
+.sku-main .field { height: 30px; border-radius: 9px }
 .sku-main .field input { width: 150px }
 .instock { cursor: pointer; white-space: nowrap; gap: 6px }
 .instock input { width: 15px; height: 15px; accent-color: var(--green); margin: 0 }
-.offer-toolbar .chip-list { flex-basis: 100%; gap: 6px }
-.offer-toolbar .chip-list button { padding: 4px 9px; font-size: 12px; font-weight: 500 }
+.offer-toolbar .chip-list { flex-basis: 100%; gap: 4px }
+.offer-toolbar .chip-list button { padding: 3px 7px; font-size: 12px; font-weight: 500 }
 .offer-toolbar .chip-list button span { font: 11px var(--mono); margin-left: 2px }
 .offer-toolbar [aria-pressed="true"] { box-shadow: none }
 #more-tags { border-style: dashed; color: var(--deep) }
 #more-tags:hover { background: var(--sage) }
 
 /* Quotes and the inline category previews */
-.offers { font-size: 13px; line-height: 1.45; overflow-wrap: anywhere }
-.offers :is(th,td) { padding: 10px 8px }
-.offers th { font-size: 12px; padding-block: 8px }
-.offers th:first-child, .offers .rank { width: 44px; text-align: center; font-family: var(--mono); color: var(--text-faint) }
-.offers th:nth-child(2) { width: 17% }
-.offers th:nth-child(4) { width: 102px }
-.offers th:nth-child(5) { width: 152px; text-align: right }
-.offers th:last-child, .offers .buy { width: 116px; padding-right: 16px; text-align: right }
-.offers .cost { text-align: right }
+.offers { font-size: 13px; line-height: 1.3; overflow-wrap: anywhere }
+.offers, .offers thead, .offers tbody { display: block }
+.offers tr {
+  display: grid;
+  grid-template-columns: 44px 17% minmax(0, 1fr) 102px 152px 116px;
+  align-items: center;
+  border-top: 1px solid var(--rule);
+}
+/* Keep all quotes searchable while skipping off-screen layout on long lists. */
+#offer-table-body tr { content-visibility: auto; contain-intrinsic-height: auto 47px }
+.offers :is(th,td) { min-width: 0; padding: 5px 8px; border: 0 }
+.offers th { font-size: 12px; padding-block: 6px }
+.offers th:first-child, .offers .rank { text-align: center; font-family: var(--mono); color: var(--text-faint) }
+.offers th:nth-child(5), .offers .cost { text-align: right }
+.offers th:last-child, .offers .buy { padding-right: 16px; text-align: right }
 .cost small span { white-space: nowrap }
 .offers tr:nth-child(-n+3)[data-instock="1"] .rank { font-weight: 700; color: var(--brand) }
 .merchant strong { font-size: 14px }
-.offers small { display: block; margin-top: 3px; font-size: 11px; font-weight: 400; color: var(--text-muted) }
+.offers small { display: block; margin-top: 1px; font-size: 11px; font-weight: 400; color: var(--text-muted) }
 .goods-title { font-size: 14px }
-.tag-list { gap: 4px; margin-top: 4px; flex-wrap: wrap }
+.tag-list { gap: 4px; margin-top: 2px; flex-wrap: wrap }
 .tag { font-size: 11px; background: var(--tint); color: var(--text-muted) }
-.tag-list .tag { padding: 1px 6px; border-radius: 20px; font-weight: 500 }
+.tag-list .tag { padding: 1px 5px; border-radius: 20px; font-weight: 500 }
 .good, .cat-tag { color: var(--deep); background: var(--sage) }
 .warn { color: var(--brown); background: var(--amber) }
 .cost strong { font: 700 18px/1.2 var(--mono) }
@@ -500,10 +487,16 @@ td, th { border-top: 1px solid var(--rule) }
   }
 }
 @container (max-width: 780px) {
-  .offers th:nth-child(4) { width: 84px }
-  .offers th:nth-child(5) { width: 136px }
-  .offers th:last-child, .offers .buy { width: 98px; padding-right: 10px }
+  .offers tr { grid-template-columns: 32px 17% minmax(0, 1fr) 84px 138px 96px }
+  .offers :is(th,td) { padding-inline: 5px }
+  .offers th:last-child, .offers .buy { padding-right: 10px }
+  .tag-list { gap: 2px }
+  .tag-list .tag { padding-inline: 3px }
   .buy .btn-soft { font-size: 12px; padding-inline: 7px }
+}
+@media (min-width: 981px) and (max-height: 780px) {
+  .offers td { padding-block: 4px }
+  .tag-list { margin-top: 1px }
 }
 @media (min-width: 721px) {
   @container (max-width: 730px) {
@@ -557,10 +550,6 @@ body:has(dialog[open]) { overflow: hidden }
 
 @media (max-width: 1160px) {
   .nav-pills a { padding-inline: 7px; font-size: 13px }
-  .metrics { gap: 8px }
-  .metric { padding: 14px 10px }
-  .metric div { gap: 5px; font-size: 12px }
-  .metric strong { font-size: 27px }
   .chip-list { gap: 5px }
   .chip-list button { padding-inline: 10px }
   .toolbar { padding: 16px }
@@ -575,12 +564,6 @@ body:has(dialog[open]) { overflow: hidden }
   .save-pill { margin-left: 5px; padding-inline: 5px }
 }
 @media (max-width: 990px) {
-  .welcome { grid-template-columns: 54% 46%; padding-block: 20px }
-  .welcome h1 { font-size: 4.3vw }
-  .metrics { grid-template-columns: repeat(2,1fr) }
-  .metric { padding: 10px 16px; border-radius: 16px }
-  .metric strong { margin-top: 2px; font-size: 23px }
-  .metric svg { width: 22px; height: 22px; padding: 3px; border-radius: 7px }
   .market .chip-list { width: 100% }
   .toolbar .controls, .controls .field:first-child, .field input { flex: 1 }
   .controls .field:first-child { min-width: 0 }
@@ -595,14 +578,14 @@ body:has(dialog[open]) { overflow: hidden }
 @media (max-width: 980px) {
   .sku-layout { grid-template-columns: minmax(0,1fr); gap: 12px; margin-top: 12px }
   .sku-sidebar { position: static; max-height: none; padding: 6px }
-  .sku-sidebar-head { padding: 2px 8px 4px }
-  .sku-sidebar-head strong { font-size: 14px }
-  .sibling-bar { flex-direction: row; overflow-x: auto; scrollbar-width: none }
-  .sib-group { display: none }
+  .sku-sidebar-head { padding: 0 6px 4px }
+  .category-switch { padding-bottom: 4px }
+  .category-tabs button { flex-grow: 1; padding: 5px 9px }
+  .sibling-bar { flex-direction: row; overflow-x: auto; scrollbar-width: none; padding-top: 4px }
+  .sibling-bar section { display: flex; align-items: center }
+  .sib-category { padding: 5px; font-size: 12px }
+  .sib-category .icon, .sib-group { display: none }
   .sib-pill { padding: 6px 9px; gap: 6px }
-}
-@media (prefers-reduced-motion: no-preference) {
-  .sibling-bar { scroll-behavior: smooth }
 }
 @media (max-width: 860px) {
   .navbar-inner > :not(.logo) { padding-inline: 10px }
@@ -612,25 +595,22 @@ body:has(dialog[open]) { overflow: hidden }
   #market-table > thead th:nth-child(2) { width: 24% }
 }
 @media (max-width: 720px) {
-  .offers, .offers tbody { display: block }
   .offers thead { display: none }
+  #offer-table-body tr { contain-intrinsic-height: auto 136px }
   .offers tr {
-    display: grid;
     grid-template-columns: auto minmax(0,1fr) auto;
     grid-template-areas: "num shop stock" "goods goods goods" "cost cost buy";
-    align-items: center;
     gap: 7px;
     padding: 12px 14px;
-    border-top: 1px solid var(--rule);
   }
-  .offers tr td { padding: 0; border: 0; min-width: 0 }
-  .offers .rank { grid-area: num; width: auto }
+  .offers tr td { padding: 0 }
+  .offers .rank { grid-area: num }
   .merchant { grid-area: shop }
   .offers .stock { grid-area: stock; text-align: right }
   .goods { grid-area: goods }
   .goods-title { white-space: normal; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical }
   .offers .cost { grid-area: cost; text-align: left }
-  .offers .buy { grid-area: buy; width: auto }
+  .offers .buy { grid-area: buy }
   .sku-heading { margin-bottom: 10px; gap: 4px }
   .kpi-row { grid-template-columns: repeat(3,auto); gap: 8px 12px; margin-bottom: 12px }
   .kpi-row > div + div { border: 0; padding: 0 }
@@ -657,15 +637,6 @@ body:has(dialog[open]) { overflow: hidden }
   .logo b { font-size: 13px; padding-inline: 5px }
   .nav-pills { scrollbar-width: none; padding: 4px; border-radius: 14px }
   .nav-pills a { padding: 6px 10px; border-radius: 10px }
-  .welcome { display: block; padding: 20px 0 14px }
-  .welcome h1 { font-size: clamp(25px, 7.9vw, 36px); margin: 10px 0 20px }
-  .eyebrow { font-size: 11px; padding: 3px 9px }
-  .metrics { grid-template-columns: repeat(4, 1fr); gap: 6px }
-  .metric { text-align: center; padding: 9px 0 6px; border-radius: 13px }
-  .metric div { justify-content: center; font-size: 11px; gap: 2px }
-  .metric svg { width: 14px; height: 14px; background: transparent !important; padding: 0 }
-  .metric strong { font-size: 20px; margin-right: 2px }
-  .metric small { font-size: 11px }
   .toolbar { padding: 13px; gap: 11px }
   .market .chip-list { gap: 4px; flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; padding: 3px }
   .market .chip-list button { padding-inline: 6px; flex: 1 0 auto }
@@ -727,7 +698,6 @@ body:has(dialog[open]) { overflow: hidden }
 }
 @media (max-width: 440px) {
   .navbar-inner .live-chip { padding-inline: 5px; font-size: 11px }
-  .metric svg { display: none }
   .market .chip-list button { padding-inline: 5px }
   .logo small { font-size: 9px }
 }

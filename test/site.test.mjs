@@ -272,7 +272,10 @@ function sandbox(t) {
   return dir;
 }
 
-test("isolated offline build, SEO, missing history, campaigns and sponsorship isolation", t => {
+const sidebarOf = html => html.match(/<aside class="sku-sidebar"[\s\S]*?<\/aside>/)[0];
+const skuLinks = html => [...sidebarOf(html).matchAll(/href="\/sku\/([^/]+)\/"/g)].map(m => m[1]);
+
+test("offline build, shared navigation, homepage quotes, SEO and sponsorship isolation", t => {
   const dir = sandbox(t);
   const file = name => path.join(dir,name);
   for (const folder of ["src","config","data/api"]) fs.cpSync(path.join(root,folder),file(folder),{recursive:true});
@@ -289,8 +292,46 @@ test("isolated offline build, SEO, missing history, campaigns and sponsorship is
   const home = page("/");
   assert.match(home,/首日建档/);
   assert.doesNotMatch(home,/class="sponsor"/);
+  assert.doesNotMatch(home, /hero-wrap|class="welcome"|id="market-table"/);
+  assert.match(home, /<main class="shell">\s*<div class="sku-layout">\s*<aside class="sku-sidebar"/);
+  assert.match(home, /<title>无限比价 · 实时 AI 订阅与卡网比价<\/title>/);
+  assert.match(home, /name="description" content="聚合 .+ 家发卡网公开报价/);
+  assert.match(home, /property="og:url" content="https:\/\/wuxian66\.com\/"/);
+  assert.match(home, /property="og:title" content="无限比价 · 实时 AI 订阅与卡网比价"/);
+  const ld = JSON.parse(home.match(/application\/ld\+json">([^<]+)<\/script>/)[1]);
+  assert.deepEqual(ld.map(item => item["@type"]), ["WebSite", "ItemList"]);
+  const available = JSON.parse(output("api/v1/index.json")).skus.filter(s => s.in_stock_shops > 0);
+  const ids = available.map(s => s.sku).sort();
+  assert.deepEqual(ld[1].itemListElement.map(item => item.url).sort(),
+    ids.map(id => "https://wuxian66.com/sku/" + id + "/").sort());
+  const sidebar = sidebarOf(home);
+  assert.match(sidebar, /href="\/c\/all\/">全部规格行情总览/);
+  assert.deepEqual([...sidebar.matchAll(/data-sku-filter="(\w+)"/g)].map(m => m[1]),
+    ["all", "gpt", "gemini", "claude", "grok", "muse", "mail", "otp", "other"]);
+  for (const label of ["ChatGPT / OpenAI", "Google Gemini", "Anthropic Claude", "xAI Grok",
+    "Muse AI", "海外邮箱", "海外接码", "其他 AI 周边"]) assert.ok(sidebar.includes(label), label);
+  const first = ids.includes("gpt_plus_topup") ? "gpt_plus_topup" : skuLinks(home)[0];
+  const detail = page("/sku/" + first + "/");
+  assert.equal(skuLinks(home)[0], first);
+  assert.equal(ld[1].itemListElement[0].url, "https://wuxian66.com/sku/" + first + "/");
+  assert.ok(sidebar.includes('aria-current="page" href="/sku/' + first + '/"'));
+  for (const html of [home, detail, page("/c/gpt/"), page("/c/all/")]) {
+    assert.deepEqual(skuLinks(html).sort(), ids);
+  }
+  assert.match(page("/c/all/"), /id="market-table"/);
+  assert.match(home, /近 14 天最低价/);
+  assert.deepEqual([...home.matchAll(/<dt>([^<]+)<\/dt>/g)].map(m => m[1]),
+    ["最低到手价", "中位价", "最高价", "有货店铺", "官方参考价"]);
+  assert.match(home, /id="filter-instock" type="checkbox" checked/);
+  assert.match(home, /id="filter-kw"/);
+  assert.match(home, /data-tag-filter="ALL"/);
+  assert.match(home, /<th>#<\/th><th>店铺<\/th><th>商品<\/th><th>库存<\/th><th>到手价<\/th><th>操作<\/th>/);
+  const quotes = html => html.match(/<tbody id="offer-table-body">([\s\S]*?)<\/tbody>/)[1];
+  assert.match(quotes(home), /data-instock="1"[\s\S]*?查看商品 ↗/);
+  assert.equal(quotes(home), quotes(detail));
   const paths = [...output("sitemap.xml").matchAll(/<loc>https:\/\/wuxian66\.com([^<]+)<\/loc>/g)].map(m=>m[1]);
-  assert.equal(new Set(paths).size,22 + rules.length);
+  assert.ok(paths.includes("/c/all/"));
+  assert.equal(new Set(paths).size,23 + rules.length);
   for (const {sku} of rules) assert.ok(paths.includes("/sku/"+sku+"/"));
   const search = JSON.parse(output("search-index.json"));
   const llms = output("llms.txt");
@@ -314,6 +355,23 @@ test("isolated offline build, SEO, missing history, campaigns and sponsorship is
   assert.match(page("/"), /ref=test[^"]*" target="_blank" rel="sponsored nofollow noopener noreferrer"/);
   for (const url of ["/","/relay/","/sku/gpt_plus_topup/"]) assert.match(page(url), /class="sponsor"/);
   assert.doesNotMatch(page("/sku/gpt_free/"), /class="sponsor"/);
+});
+
+test("homepage has no selected SKU or quotes when the entire catalog is pending", t => {
+  const dir = sandbox(t);
+  for (const folder of ["src", "config"]) fs.cpSync(path.join(root, folder), path.join(dir, folder), { recursive: true });
+  const api = path.join(dir, "data/api/v1");
+  fs.mkdirSync(api, { recursive: true });
+  const snapshot = JSON.parse(read("data/api/v1/index.json"));
+  fs.writeFileSync(path.join(api, "index.json"), JSON.stringify({ ...snapshot, skus: [] }));
+  fs.writeFileSync(path.join(api, "shops.json"), JSON.stringify({ shops: [] }));
+  fs.writeFileSync(path.join(dir, "data/llms.txt"), "");
+  execFileSync(process.execPath, ["src/build.mjs"], { cwd: dir });
+  const home = fs.readFileSync(path.join(dir, "dist/index.html"), "utf8");
+  assert.deepEqual(skuLinks(home), []);
+  assert.doesNotMatch(sidebarOf(home), /aria-current/);
+  assert.match(home, /<h1>暂无有货规格<\/h1>/);
+  assert.doesNotMatch(home, /id="offer-table-body"|id="market-table"/);
 });
 
 test("scrape through a local public shop twice, build and preserve data on total failure", async t => {
@@ -344,7 +402,10 @@ test("scrape through a local public shop twice, build and preserve data on total
   assert.equal(data("api/v1/index").skus.length,rules.length);
   assert.equal(Object.keys(data("history")).length,rules.length);
   const page = route => fs.readFileSync(file("dist/" + route + "index.html"), "utf8");
-  const sidebar = page("sku/duolingo_super/").match(/<aside class="sku-sidebar"[\s\S]*?<\/aside>/)[0];
+  const sidebar = sidebarOf(page("sku/duolingo_super/"));
+  assert.match(sidebarOf(page("")), /aria-current="page" href="\/sku\/gpt_plus_half\/"/);
+  assert.match(page(""), /id="offer-table-body"[\s\S]*?¥51\.00/);
+  assert.deepEqual(skuLinks(page("sku/cursor_pro/")).sort(), [...skuLinks(page("")), "cursor_pro"].sort());
   assert.match(sidebar, /aria-current="page" href="\/sku\/duolingo_super\/"/);
   assert.equal(data("api/v1/sku/cursor_pro").in_stock_shops, 0);
   assert.equal(data("api/v1/sku/cursor_pro").total_shops, 1);

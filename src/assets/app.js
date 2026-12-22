@@ -92,18 +92,45 @@
     }
   }
 
-  function initPage() {
-    for (const current of document.querySelectorAll('[aria-current="page"]')) {
-      const bar = current.parentElement;
-      if (bar && bar.scrollWidth > bar.clientWidth) {
-        bar.scrollLeft = current.getBoundingClientRect().left - bar.getBoundingClientRect().left
-          + (current.offsetWidth - bar.clientWidth) / 2;
-      }
-      if (bar?.classList.contains("sibling-bar") && bar.scrollHeight > bar.clientHeight) {
-        bar.scrollTop += current.getBoundingClientRect().top - bar.getBoundingClientRect().top
-          + (current.offsetHeight - bar.clientHeight) / 2;
-      }
+  // Scroll only the list that owns the item, and only by the clipped distance.
+  function reveal(bar, item) {
+    if (!item) return;
+    const outer = bar.getBoundingClientRect();
+    const inner = item.getBoundingClientRect();
+    if (bar.scrollWidth > bar.clientWidth) {
+      if (inner.left < outer.left) bar.scrollLeft += inner.left - outer.left;
+      else if (inner.right > outer.right) bar.scrollLeft += inner.right - outer.right;
     }
+    if (bar.scrollHeight > bar.clientHeight) {
+      if (inner.top < outer.top) bar.scrollTop += inner.top - outer.top;
+      else if (inner.bottom > outer.bottom) bar.scrollTop += inner.bottom - outer.bottom;
+    }
+  }
+
+  function filterSidebar(button) {
+    const id = button.dataset.skuFilter;
+    const tabs = button.parentElement;
+    for (const tab of tabs.children) tab.setAttribute("aria-pressed", tab === button);
+    for (const group of document.querySelectorAll("[data-sku-category]")) {
+      group.hidden = id !== "all" && group.dataset.skuCategory !== id;
+    }
+    reveal(tabs, button);
+    const bar = $(".sibling-bar");
+    bar.scrollTo(0, 0);
+    reveal(bar, bar.querySelector("section:not([hidden]) [aria-current]"));
+  }
+
+  document.addEventListener("click", e => {
+    const button = e.target.closest(".category-switch button");
+    if (!button) return;
+    const tabs = $(".category-tabs");
+    if (button.dataset.shift) tabs.scrollLeft += Number(button.dataset.shift) * tabs.clientWidth * 0.8;
+    else filterSidebar(button);
+  });
+
+  function initPage() {
+    reveal($(".nav-pills"), $(".nav-pills [aria-current]"));
+    reveal($(".sibling-bar"), $(".sibling-bar [aria-current]"));
 
     // Preserve the column labels when informational tables stack on narrow screens.
     for (const table of document.querySelectorAll(".table-wrap table")) {
@@ -310,22 +337,74 @@
     return promise;
   }
 
+  // Parse just the most recently targeted page ahead of the click. Each
+  // document can only be consumed once because navigation moves its nodes.
+  let prepared;
+  function prepare(path) {
+    if (prepared?.path === path) return prepared.doc;
+    const doc = prefetch(path).then(html => html && new DOMParser().parseFromString(html, "text/html"));
+    prepared = { path, doc };
+    return doc;
+  }
+
+  // Keep the live sidebar (including focus, filters and both scroll offsets).
+  function swapMain(main, next) {
+    const sidebar = main.querySelector(".sku-sidebar");
+    const incoming = next.querySelector(".sku-sidebar");
+    if (!sidebar || !incoming) {
+      main.replaceWith(next);
+      return;
+    }
+
+    const href = incoming.querySelector("[aria-current]")?.getAttribute("href");
+    sidebar.querySelector("[aria-current]")?.removeAttribute("aria-current");
+    // Only stockout detail pages have a different set of rows.
+    const changed = new Set([sidebar, incoming].map(el => el.querySelector("[data-stockout]")?.dataset.skuCategory));
+    for (const id of changed) {
+      if (!id) continue;
+      const selector = `[data-sku-category="${CSS.escape(id)}"]`;
+      const group = sidebar.querySelector(selector);
+      const replacement = incoming.querySelector(selector);
+      replacement.hidden = group.hidden;
+      group.replaceWith(replacement);
+    }
+    const active = href && sidebar.querySelector(`a[href="${CSS.escape(href)}"]`);
+    if (href && !active) {
+      main.replaceWith(next);
+      return;
+    }
+    active?.setAttribute("aria-current", "page");
+    if (active?.closest("[hidden]")) filterSidebar(sidebar.querySelector('[data-sku-filter="all"]'));
+    main.querySelector(".sku-main").replaceWith(next.querySelector(".sku-main"));
+  }
+
+  function syncHead(doc) {
+    document.title = doc.title;
+    const selector = 'meta[name="description"], meta[property^="og:"], link[rel="canonical"], script[type="application/ld+json"]';
+    for (const node of document.head.querySelectorAll(selector)) node.remove();
+    document.head.append(...doc.head.querySelectorAll(selector));
+  }
+
+  let navigation = 0;
   async function softNavigate(href, push = true) {
+    const request = ++navigation;
     const target = new URL(href, location.href);
-    if (target.pathname === location.pathname && target.hash) {
+    if (push && target.pathname === location.pathname && target.hash) {
       const el = document.getElementById(target.hash.slice(1));
       if (el) el.scrollIntoView({ behavior: "smooth" });
       return;
     }
-    const html = await prefetch(target.pathname);
-    if (!html) { location.href = href; return; }
-    const doc = new DOMParser().parseFromString(html, "text/html");
+    const pending = prepare(target.pathname);
+    const doc = await pending;
+    if (request !== navigation) return;
+    if (prepared?.doc === pending) prepared = null;
+    if (!doc) { location.href = href; return; }
     const nextMain = doc.querySelector("main.shell");
     const curMain = $("main.shell");
     if (!nextMain || !curMain) { location.href = href; return; }
 
-    document.title = doc.title;
-    curMain.replaceWith(nextMain);
+    syncHead(doc);
+    swapMain(curMain, nextMain);
 
     const nextNav = doc.querySelector("nav.nav-pills");
     const curNav = $("nav.nav-pills");
@@ -335,9 +414,7 @@
     if (modal.open) modal.close();
     if (target.hash) {
       document.getElementById(target.hash.slice(1))?.scrollIntoView();
-    } else {
-      window.scrollTo(0, 0);
-    }
+    } else window.scrollTo(0, 0);
     initPage();
   }
 
@@ -349,10 +426,15 @@
     softNavigate(link.href, true);
   });
 
-  document.addEventListener("pointerenter", e => {
+  function warmLink(e) {
     const link = e.target.closest?.("a");
-    if (isSoftLink(link)) prefetch(link.href);
-  }, true);
+    if (!isSoftLink(link)) return;
+    if (link.classList.contains("sib-pill")) prepare(link.pathname);
+    else prefetch(link.href);
+  }
+  document.addEventListener("pointerenter", warmLink, true);
+  document.addEventListener("focusin", warmLink);
+  document.addEventListener("pointerdown", warmLink);
 
   window.addEventListener("popstate", () => softNavigate(location.href, false));
 
