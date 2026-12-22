@@ -95,6 +95,15 @@ export function extractTags(title) {
     tags.push("带邮箱");
   }
 
+  if (/菲区|菲律宾/.test(t)) tags.push("菲区");
+  if (/美区|美国/.test(t)) tags.push("美区");
+  if (/日区|日本/.test(t)) tags.push("日区");
+  if (/卡密|cdk|兑换码/.test(t)) tags.push("卡密/CDK");
+  if (/ios|苹果内购|苹果原生/.test(t)) tags.push("iOS渠道");
+  if (/账单|invoice/.test(t)) tags.push("带官方账单");
+  if (/自动发|秒发|24小时自动/.test(t)) tags.push("自动发货");
+  if (/开票|发票/.test(t)) tags.push("可开票");
+
   return tags;
 }
 

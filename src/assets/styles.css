@@ -1,4 +1,5 @@
 :root {
+  --mono: Consolas, "SFMono-Regular", "Liberation Mono", monospace;
   --bg: #faf8f2;
   --glow: rgba(217, 236, 209, 0.45);
   --sunlight: rgba(254, 243, 199, 0.55);
@@ -131,7 +132,7 @@ h1, h2, strong { font-weight: 750 }
   justify-content: center;
   border: 1px solid transparent;
 }
-.navbar-inner .live-chip, .rank-badge.top, .best-label {
+.navbar-inner .live-chip, .rank-badge.top {
   color: var(--brown);
   background: var(--amber);
   border: 1px solid var(--gold);
@@ -140,16 +141,16 @@ h1, h2, strong { font-weight: 750 }
 #theme-toggle:hover, .nav-pills a:hover, .sib-pill:hover { background: var(--tint); color: var(--brand) }
 .sun, [data-theme="dark"] .moon { display: none }
 [data-theme="dark"] .sun { display: inline }
-#search-open, .chip-list [aria-pressed="true"], .actions [aria-expanded="true"], .buy .btn-soft {
+#search-open, .chip-list [aria-pressed="true"], .actions [aria-expanded="true"] {
   color: white;
   background: var(--green);
   box-shadow: var(--lift);
 }
-#search-open:hover, .buy .btn-soft:hover { background: var(--hover) }
+#search-open:hover { background: var(--hover) }
 kbd { font-family: inherit; font-size: 12px }
 .main-link, .btn-primary { background: var(--ink); color: white; box-shadow: var(--lift) }
 .main-link:hover, .btn-primary:hover { background: #393630 }
-.nav-pills, .sibling-bar {
+.nav-pills {
   background: var(--sage);
   border: 1px solid var(--sage-border);
   border-radius: 16px;
@@ -160,7 +161,7 @@ kbd { font-family: inherit; font-size: 12px }
   scrollbar-color: var(--border) transparent;
   gap: 4px;
 }
-.nav-pills a, .sib-pill {
+.nav-pills a {
   flex: 1 0 auto;
   text-align: center;
   white-space: nowrap;
@@ -169,7 +170,7 @@ kbd { font-family: inherit; font-size: 12px }
   border-radius: 12px;
   border: 1px solid transparent;
 }
-.nav-pills [aria-current], .sibling-bar [aria-current] {
+.nav-pills [aria-current] {
   background: var(--surface);
   color: var(--deep);
   box-shadow: var(--lift);
@@ -219,8 +220,8 @@ kbd { font-family: inherit; font-size: 12px }
   transform: rotate(-1deg);
 }
 .welcome h1 svg { width: .8em; margin-left: .15em; fill: var(--gold); stroke: var(--brown); stroke-width: 1.2 }
-.metrics, .spotlight-grid, .kpi-row { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px }
-.metric, .offer-panel, .spotlight-card, .bento-box, .detail-main-card, .best-deal-card, dialog {
+.metrics, .spotlight-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px }
+.metric, .offer-panel, .spotlight-card, .bento-box, dialog {
   background: var(--surface);
   border: 1px solid var(--border);
   border-radius: 18px;
@@ -318,11 +319,11 @@ td, th { border-top: 1px solid var(--rule) }
 .mail { background: #e0f2fe; color: #0369a1 }
 .otp { background: #fce7f3; color: #be185d }
 .low { white-space: nowrap }
-.low strong, .cost strong, .best-price { font-weight: 800; font-size: 24px; letter-spacing: -.025em; color: var(--brand) }
+.low strong, .cost strong { font-weight: 800; font-size: 24px; letter-spacing: -.025em; color: var(--brand) }
 .low .cur, .low .dec { font-size: .76em }
 .low .cur { margin-right: 2px }
 .low strong > span:only-child { font-size: 15px }
-.save-pill, .tag, .best-label, .cat-tag {
+.save-pill, .tag, .cat-tag {
   display: inline-block;
   white-space: nowrap;
   font-size: 12px;
@@ -352,109 +353,174 @@ td, th { border-top: 1px solid var(--rule) }
 .update-note { justify-content: flex-end; font-size: 12px; color: var(--text-faint); margin-top: 12px }
 .update-note svg { width: 14px }
 
-/* SKU details and quotes — sticky left sidebar on desktop, compact bar on mobile */
+/* Shared category and SKU navigation */
 .sku-layout {
   display: grid;
   grid-template-columns: 236px minmax(0, 1fr);
   gap: 20px;
   align-items: start;
-  margin-top: 22px;
+  margin-top: 18px;
 }
-.sku-main { min-width: 0 }
+.sku-main { min-width: 0; container-type: inline-size }
 .sku-sidebar {
   position: sticky;
-  top: 128px;
+  top: 144px;
   display: flex;
   flex-direction: column;
   min-width: 0;
-  max-height: calc(100dvh - 144px);
-  background: var(--sage);
-  border: 1px solid var(--sage-border);
-  border-radius: 18px;
+  max-height: calc(100dvh - 160px);
   padding: 10px;
+  background: var(--paper);
+  border: 1px solid var(--border);
+  border-radius: 16px;
 }
-.sku-sidebar-head {
-  flex: none;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 6px;
-  padding: 4px 8px 10px;
-  margin-bottom: 6px;
-  border-bottom: 1px solid var(--sage-border);
-  font-size: 12px;
-}
-.sku-back { color: var(--deep); font-weight: 650 }
-.sku-back:hover { text-decoration: underline }
-.sku-cat-label { color: var(--text-faint); font-weight: 600 }
-.sku-sidebar .sibling-bar {
-  display: flex;
-  flex-direction: column;
-  align-items: stretch;
-  gap: 3px;
-  margin: 0;
-  padding: 0;
-  background: transparent;
-  border: none;
-  border-radius: 0;
-  overflow-y: auto;
-  scrollbar-width: thin;
-}
-.sib-pill {
-  flex: none;
+.sku-sidebar-head, .sib-group, .sku-heading {
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 8px;
-  font-size: 13px;
-  padding: 8px 10px;
-  border-radius: 11px;
-  border: 1px solid transparent;
   color: var(--text-muted);
+  font-size: 12px;
 }
-.sib-pill:hover { background: var(--surface); color: var(--text) }
-.sib-name { overflow: hidden; text-overflow: ellipsis; white-space: nowrap }
-.sib-p { flex: none; font-family: var(--mono); font-size: 12px; color: var(--brand) }
-.bento-more, .spot-price { color: var(--brand) }
-.detail-hero, .bottom-bento { display: grid; grid-template-columns: 1.6fr 1fr; gap: 18px; margin-bottom: 20px }
-.detail-main-card, .best-deal-card, .bento-box, .spotlight-card { padding: 24px }
-.detail-main-card h1, .hero-banner h1 { font-size: clamp(23px, 2.5vw, 32px); line-height: 1.35 }
-.detail-main-card p, .hero-banner p { color: var(--text-muted); margin: 8px 0 }
-.kpi-row { padding-top: 16px; margin-top: 24px; border-top: 1px solid var(--rule) }
-.kpi-label, .spot-shop, .shop-mini-meta { color: var(--text-faint); font-size: 12px }
-.kpi-val { font-size: 19px; font-weight: 700; margin-top: 3px }
-.best-deal-card {
-  display: flex;
+.sku-sidebar-head { padding: 4px 9px 10px }
+.sku-sidebar-head strong { font-size: 16px; color: var(--text) }
+.sku-sidebar-head a:hover { color: var(--brand); text-decoration: underline }
+.sibling-bar {
   flex-direction: column;
-  justify-content: space-between;
-  gap: 12px;
-  background: linear-gradient(120deg, var(--amber), var(--sage));
+  align-items: stretch;
+  overflow-y: auto;
+  scrollbar-width: thin;
+  scrollbar-color: var(--border) transparent;
+  gap: 2px;
 }
-.best-deal-card > div:first-child { flex-wrap: wrap; gap: 5px }
-.best-price { font-size: 42px; line-height: 1.2 }
-.btn-primary { text-align: center; padding: 12px; font-weight: 700; border-radius: 12px }
-.instock { cursor: pointer; white-space: nowrap }
-.instock input { width: 17px; height: 17px; accent-color: var(--green); margin: 0 }
-.offers { font-size: 13px; overflow-wrap: anywhere }
-.offers th:first-child { width: 68px }
-.offers th:nth-child(2) { width: 19% }
-.offers th:nth-child(4) { width: 105px }
-.offers th:nth-child(5) { width: 155px; text-align: right }
-.offers th:last-child { width: 135px; text-align: right }
-.offers :is(.buy, .cost) { text-align: right }
-.rank-badge { font-weight: 700; font-size: 12px; display: inline-block; padding: 3px 7px; border-radius: 8px; color: var(--text-faint) }
+.sib-group {
+  padding: 12px 9px 4px;
+  font-weight: 650;
+}
+.sib-group::after { content: ""; flex: 1; height: 1px; background: var(--rule) }
+.sib-pill {
+  flex: none;
+  justify-content: space-between;
+  font-size: 13px;
+  padding: 8px 9px;
+  border-radius: 9px;
+  color: var(--text-muted);
+  white-space: nowrap;
+}
+.sib-pill:focus-visible { outline-offset: -3px }
+.sibling-bar .sib-pill:first-child { position: sticky; top: 0; background-color: var(--surface) }
+.sibling-bar .sib-pill:first-child:hover { background-color: var(--tint) }
+.sibling-bar .sib-pill:first-child[aria-current] { background-color: var(--sage) }
+.sib-pill[aria-current] { font-weight: 750; background: var(--sage); color: var(--deep) }
+.sib-name, .merchant strong, .goods-title { display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap }
+.sib-p { font: 600 13px var(--mono); color: var(--brand) }
+.sku-heading { flex-wrap: wrap; margin: 2px 0 14px }
+.sku-heading h1 { color: var(--text); font-size: clamp(21px, 2vw, 26px); line-height: 1.35 }
+.kpi-row {
+  display: grid;
+  grid-template-columns: 1.15fr 1fr 1fr 1.1fr 1.15fr;
+  margin: 0 0 16px;
+}
+.kpi-row > div + div { padding-left: clamp(12px, 2vw, 28px); border-left: 1px solid var(--border) }
+.kpi-row dt { color: var(--text-muted); font-size: 12px }
+.kpi-row dd {
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+  margin: 4px 0 0;
+  font: 700 20px/30px var(--mono);
+  white-space: nowrap;
+}
+.kpi-row > div:first-child dd { color: var(--brand); font-size: 28px; letter-spacing: -.035em }
+.kpi-row small { font: 13px "Segoe UI", "Microsoft YaHei", sans-serif; color: var(--text-muted) }
+.kpi-row .save-pill { margin: 0; align-self: center; padding: 1px 5px; font: 600 11px/1.45 "Segoe UI", "Microsoft YaHei", sans-serif }
+.sku-main .offer-panel { border-radius: 15px }
+.sku-main .toolbar, .offer-toolbar { padding: 12px 16px; gap: 10px }
+.sku-main .field { height: 33px; border-radius: 9px }
+.sku-main .field input { width: 150px }
+.instock { cursor: pointer; white-space: nowrap; gap: 6px }
+.instock input { width: 15px; height: 15px; accent-color: var(--green); margin: 0 }
+.offer-toolbar .chip-list { flex-basis: 100%; gap: 6px }
+.offer-toolbar .chip-list button { padding: 4px 9px; font-size: 12px; font-weight: 500 }
+.offer-toolbar .chip-list button span { font: 11px var(--mono); margin-left: 2px }
+.offer-toolbar [aria-pressed="true"] { box-shadow: none }
+#more-tags { border-style: dashed; color: var(--deep) }
+#more-tags:hover { background: var(--sage) }
+
+/* Quotes and the inline category previews */
+.offers { font-size: 13px; line-height: 1.45; overflow-wrap: anywhere }
+.offers :is(th,td) { padding: 10px 8px }
+.offers th { font-size: 12px; padding-block: 8px }
+.offers th:first-child, .offers .rank { width: 44px; text-align: center; font-family: var(--mono); color: var(--text-faint) }
+.offers th:nth-child(2) { width: 17% }
+.offers th:nth-child(4) { width: 102px }
+.offers th:nth-child(5) { width: 152px; text-align: right }
+.offers th:last-child, .offers .buy { width: 116px; padding-right: 16px; text-align: right }
+.offers .cost { text-align: right }
+.cost small span { white-space: nowrap }
+.offers tr:nth-child(-n+3)[data-instock="1"] .rank { font-weight: 700; color: var(--brand) }
 .merchant strong { font-size: 14px }
-.goods, .tag { color: var(--text-muted) }
-.tag-list { gap: 5px; margin-top: 6px; flex-wrap: wrap }
-.tag { font-size: 11px; background: var(--tint) }
+.offers small { display: block; margin-top: 3px; font-size: 11px; font-weight: 400; color: var(--text-muted) }
+.goods-title { font-size: 14px }
+.tag-list { gap: 4px; margin-top: 4px; flex-wrap: wrap }
+.tag { font-size: 11px; background: var(--tint); color: var(--text-muted) }
+.tag-list .tag { padding: 1px 6px; border-radius: 20px; font-weight: 500 }
 .good, .cat-tag { color: var(--deep); background: var(--sage) }
 .warn { color: var(--brown); background: var(--amber) }
-.cost strong { font-size: 18px }
+.cost strong { font: 700 18px/1.2 var(--mono) }
 [data-instock="0"] :is(.cost strong, .stock, .buy) { color: var(--text-faint) }
 [data-instock="0"] .stock::before { background: var(--text-faint) }
-.buy .btn-soft { display: inline-block; padding: 8px 12px }
-.offers tr:not(:first-child) .btn-soft { color: var(--deep); background: var(--surface); box-shadow: none }
-.offers tr:not(:first-child) .btn-soft:hover { background: var(--sage) }
+.buy .btn-soft { display: inline-block; background: transparent; padding: 6px 10px; border-radius: 9px; white-space: nowrap }
+.buy .btn-soft:hover { background: var(--green); color: white }
+.sku-main .deals { padding: 0 10px 10px }
+.sku-main .summary td { padding-block: 12px }
+.sku-main .product strong { font-size: 14px }
+.sku-main .product > div { gap: 8px }
+.sku-main .low strong { font-size: 21px }
+.sku-main .save-pill { margin-left: 4px; padding-inline: 5px }
+.sku-main #market-table > thead th:last-child { width: 208px }
+.sku-main #market-table > thead th:nth-child(5) { width: 108px }
+.sku-main .actions button { margin-right: 8px; padding-inline: 8px }
+.sku-main #market-table > thead th, .sku-main .summary td { padding-inline: 8px; font-size: 13px }
+.sku-main #market-table > thead th:first-child, .sku-main .summary .product { padding-left: 16px }
+.sku-main #market-table > thead th:last-child, .sku-main .actions { padding-right: 16px }
+@container (max-width: 915px) {
+  .sku-main .summary .average, .sku-main #market-table > thead th:nth-child(3) {
+    width: 0; padding: 0; white-space: nowrap; overflow: hidden;
+  }
+  .sku-main #market-table > thead th:first-child { width: 31% }
+  .sku-main #market-table > thead th:nth-child(2) { width: 24% }
+  .kpi-row > div + div { padding-left: 12px }
+  .kpi-row dd { font-size: 17px }
+  .kpi-row > div:first-child dd { font-size: 24px }
+}
+@container (max-width: 830px) {
+  .sku-main .summary .official, .sku-main #market-table > thead th:nth-child(4) {
+    width: 0; padding: 0; white-space: nowrap; overflow: hidden;
+  }
+}
+@container (max-width: 780px) {
+  .offers th:nth-child(4) { width: 84px }
+  .offers th:nth-child(5) { width: 136px }
+  .offers th:last-child, .offers .buy { width: 98px; padding-right: 10px }
+  .buy .btn-soft { font-size: 12px; padding-inline: 7px }
+}
+@media (min-width: 721px) {
+  @container (max-width: 730px) {
+    .sku-main #market-table > thead th:last-child { width: 128px }
+    .sku-main .actions button { display: flex; margin: 0 0 3px auto; padding-block: 4px }
+  }
+}
+
+/* Shared cards and information pages */
+.bento-more, .spot-price { color: var(--brand) }
+.bottom-bento { display: grid; gap: 18px; margin-bottom: 20px }
+.bento-box, .spotlight-card { padding: 24px }
+.hero-banner h1 { font-size: clamp(23px, 2.5vw, 32px); line-height: 1.35 }
+.hero-banner p { color: var(--text-muted); margin: 8px 0 }
+.spot-shop, .shop-mini-meta { color: var(--text-faint); font-size: 12px }
+.btn-primary { text-align: center; padding: 12px; font-weight: 700; border-radius: 12px }
+.rank-badge { font-weight: 700; font-size: 12px; display: inline-block; padding: 3px 7px; border-radius: 8px; color: var(--text-faint) }
 
 /* Site information */
 .hero-banner { padding: 32px 0 18px; justify-content: space-between; flex-wrap: wrap }
@@ -497,7 +563,7 @@ body:has(dialog[open]) { overflow: hidden }
   .metric strong { font-size: 27px }
   .chip-list { gap: 5px }
   .chip-list button { padding-inline: 10px }
-  .toolbar, .offer-toolbar { padding: 16px }
+  .toolbar { padding: 16px }
   th, td { padding-inline: 8px }
   th:first-child, td:first-child { padding-left: 16px }
   th:last-child, td:last-child { padding-right: 16px }
@@ -507,9 +573,6 @@ body:has(dialog[open]) { overflow: hidden }
   .actions button { margin-right: 8px; padding-inline: 8px }
   .low strong { font-size: 21px }
   .save-pill { margin-left: 5px; padding-inline: 5px }
-  .offers th:nth-child(4) { width: 88px }
-  .offers th:nth-child(5) { width: 135px }
-  .offers th:last-child { width: 120px }
 }
 @media (max-width: 990px) {
   .welcome { grid-template-columns: 54% 46%; padding-block: 20px }
@@ -524,20 +587,22 @@ body:has(dialog[open]) { overflow: hidden }
   .average, #market-table > thead th:nth-child(3) { width: 0; padding: 0; overflow: hidden; white-space: nowrap }
   #market-table > thead th:nth-child(2) { width: 22% }
   #market-table > thead th:first-child { width: 30% }
-  .detail-hero { grid-template-columns: 1.25fr 1fr; gap: 12px }
-  .detail-main-card, .best-deal-card, .bento-box, .spotlight-card { padding: 16px }
-  .kpi-row { grid-template-columns: repeat(2,1fr) }
-  .kpi-val { font-size: 17px }
+  .bento-box, .spotlight-card { padding: 16px }
   .bottom-bento { grid-template-columns: 1fr }
   .spotlight-grid { grid-template-columns: repeat(2, 1fr) }
   .deals { padding: 0 10px 10px }
 }
 @media (max-width: 980px) {
-  .sku-layout { grid-template-columns: 1fr; gap: 14px; margin-top: 16px }
-  .sku-sidebar { position: static; max-height: none; padding: 8px }
-  .sku-sidebar-head { padding: 2px 6px 8px }
-  .sku-sidebar .sibling-bar { flex-direction: row; overflow-x: auto; scrollbar-width: none; gap: 4px }
-  .sib-pill { white-space: nowrap; gap: 6px; padding: 6px 10px }
+  .sku-layout { grid-template-columns: minmax(0,1fr); gap: 12px; margin-top: 12px }
+  .sku-sidebar { position: static; max-height: none; padding: 6px }
+  .sku-sidebar-head { padding: 2px 8px 4px }
+  .sku-sidebar-head strong { font-size: 14px }
+  .sibling-bar { flex-direction: row; overflow-x: auto; scrollbar-width: none }
+  .sib-group { display: none }
+  .sib-pill { padding: 6px 9px; gap: 6px }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .sibling-bar { scroll-behavior: smooth }
 }
 @media (max-width: 860px) {
   .navbar-inner > :not(.logo) { padding-inline: 10px }
@@ -545,29 +610,41 @@ body:has(dialog[open]) { overflow: hidden }
   .official, #market-table > thead th:nth-child(4) { width: 0; padding: 0; overflow: hidden; white-space: nowrap }
   #market-table > thead th:first-child { width: 30% }
   #market-table > thead th:nth-child(2) { width: 24% }
+}
+@media (max-width: 720px) {
   .offers, .offers tbody { display: block }
   .offers thead { display: none }
   .offers tr {
     display: grid;
-    grid-template-columns: auto 1fr auto;
+    grid-template-columns: auto minmax(0,1fr) auto;
     grid-template-areas: "num shop stock" "goods goods goods" "cost cost buy";
     align-items: center;
-    gap: 10px;
-    padding: 16px;
+    gap: 7px;
+    padding: 12px 14px;
     border-top: 1px solid var(--rule);
   }
-  .offers tr td { padding: 0; border: 0 }
-  .rank { grid-area: num }
+  .offers tr td { padding: 0; border: 0; min-width: 0 }
+  .offers .rank { grid-area: num; width: auto }
   .merchant { grid-area: shop }
-  .offers .stock { grid-area: stock }
+  .offers .stock { grid-area: stock; text-align: right }
   .goods { grid-area: goods }
+  .goods-title { white-space: normal; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical }
   .offers .cost { grid-area: cost; text-align: left }
-  .buy { grid-area: buy }
-  .detail-hero { grid-template-columns: 1fr }
-  .kpi-row { grid-template-columns: repeat(4,1fr) }
-  .best-price { font-size: 34px }
-}
-@media (max-width: 720px) {
+  .offers .buy { grid-area: buy; width: auto }
+  .sku-heading { margin-bottom: 10px; gap: 4px }
+  .kpi-row { grid-template-columns: repeat(3,auto); gap: 8px 12px; margin-bottom: 12px }
+  .kpi-row > div + div { border: 0; padding: 0 }
+  .kpi-row dd { margin: 0; line-height: 25px; flex-wrap: wrap; gap: 0 4px }
+  .kpi-row > div:last-child { grid-column: span 2 }
+  .sku-main .summary td { padding: 0 }
+  .sku-main .summary .product { padding-left: 0 }
+  .sku-main .summary .actions { padding-right: 0 }
+  .sku-main .toolbar, .offer-toolbar { padding: 10px 12px }
+  .sku-main .field input { width: 100% }
+  .offer-toolbar .controls { flex: 1; min-width: 236px; justify-content: flex-end }
+  .offer-toolbar .field { flex: 1; min-width: 0; max-width: 260px }
+  .offer-toolbar .chip-list { flex-wrap: nowrap; overflow-x: auto; padding: 4px; margin: -4px; scrollbar-width: thin }
+  .offer-toolbar .chip-list button { padding: 5px 9px }
   .navbar { padding: 8px 0 }
   .navbar-inner { gap: 5px; margin-bottom: 7px }
   .navbar-inner > :not(.logo) { height: 35px; padding-inline: 8px; border-radius: 11px; font-size: 12px }
@@ -578,8 +655,8 @@ body:has(dialog[open]) { overflow: hidden }
   .logo small { font-size: 10px }
   .logo strong { font-size: 17px }
   .logo b { font-size: 13px; padding-inline: 5px }
-  .nav-pills, .sibling-bar { scrollbar-width: none; padding: 4px; border-radius: 14px }
-  .nav-pills a, .sib-pill { padding: 6px 10px; border-radius: 10px }
+  .nav-pills { scrollbar-width: none; padding: 4px; border-radius: 14px }
+  .nav-pills a { padding: 6px 10px; border-radius: 10px }
   .welcome { display: block; padding: 20px 0 14px }
   .welcome h1 { font-size: clamp(25px, 7.9vw, 36px); margin: 10px 0 20px }
   .eyebrow { font-size: 11px; padding: 3px 9px }
@@ -589,7 +666,7 @@ body:has(dialog[open]) { overflow: hidden }
   .metric svg { width: 14px; height: 14px; background: transparent !important; padding: 0 }
   .metric strong { font-size: 20px; margin-right: 2px }
   .metric small { font-size: 11px }
-  .toolbar, .offer-toolbar { padding: 13px; gap: 11px }
+  .toolbar { padding: 13px; gap: 11px }
   .market .chip-list { gap: 4px; flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; padding: 3px }
   .market .chip-list button { padding-inline: 6px; flex: 1 0 auto }
   .chip-list button { font-size: 12px; padding: 7px 11px }
@@ -625,11 +702,7 @@ body:has(dialog[open]) { overflow: hidden }
   .actions { grid-area: bottom; justify-self: end; font-size: 12px }
   .actions button, .actions a { font-size: 12px }
   .actions button { margin-right: 6px }
-  .offers tr { padding: 14px }
-  .offer-toolbar .controls { flex-wrap: wrap; width: 100%; font-size: 12px }
-  .offer-toolbar .field { flex: 1; min-width: 134px }
-  .shop-mini-grid, .kpi-row { grid-template-columns: repeat(2,minmax(0,1fr)) }
-  .best-deal-card .save-pill { font-size: 11px }
+  .shop-mini-grid { grid-template-columns: repeat(2,minmax(0,1fr)) }
   .prose { padding: 16px }
   .table-wrap table, .prose .table-wrap table { display: block; min-width: 0 }
   .table-wrap thead { display: none }
@@ -662,6 +735,9 @@ body:has(dialog[open]) { overflow: hidden }
   .market .chip-list { display: grid; grid-template-columns: repeat(3, 1fr) }
 }
 @media (max-width: 380px) {
+  .sku-main .summary .availability { font-size: 11px }
+  .sku-main .summary .availability::after { content: none }
+  .sku-main .actions button { margin-right: 4px; padding-inline: 5px }
   .logo small { display: none }
   .logo { gap: 4px }
   .avatar { width: 32px; height: 32px }
@@ -685,9 +761,9 @@ body:has(dialog[open]) { overflow: hidden }
 .trend svg { width: clamp(48px, 5vw, 70px); color: var(--brand); flex: none }
 .trend.rise, .rise svg { color: var(--rust) }
 .trend.fall, .fall svg { color: var(--teal) }
-.detail-trend { font-size: 13px; margin-top: 14px; gap: 14px }
-.detail-trend .trend { margin: 0; font-size: 13px }
-.detail-trend svg { width: clamp(82px, 12vw, 154px) }
+.detail-trend { font-size: 12px; gap: 10px }
+.detail-trend .trend { margin: 0; font-size: 12px }
+.detail-trend svg { width: clamp(78px, 8vw, 112px) }
 .ticker {
   margin: -3px 22px 14px;
   padding: 10px 14px;

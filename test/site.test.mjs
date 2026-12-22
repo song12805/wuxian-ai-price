@@ -10,7 +10,7 @@ import { fileURLToPath } from "node:url";
 import { beijingDay, recordDay } from "../src/history.mjs";
 import { outbound } from "../src/outbound.mjs";
 import { highlights, trend } from "../src/components.mjs";
-import { classifyItem } from "../src/classifier.mjs";
+import { classifyItem, extractTags } from "../src/classifier.mjs";
 import { parseDujiaoka } from "../src/adapters/dujiaoka.mjs";
 import { normalize16688Shop, scrape16688Shop } from "../src/adapters/s16688.mjs";
 import { normalizeAcgfakaItems } from "../src/adapters/acgfaka.mjs";
@@ -42,6 +42,14 @@ test("7 / 14 day windows, one point, gaps and daily versus window change", () =>
 });
 
 const rules = JSON.parse(read("config/skus.json"));
+test("offer attributes coexist with plan tags and collapse aliases", () => {
+  assert.deepEqual(extractTags("直充 质保30天 菲律宾 美区 日本 卡密 CDK iOS INVOICE 秒发 可开发票"),
+    ["质保30天", "自有号直充", "菲区", "美区", "日区", "卡密/CDK", "iOS渠道", "带官方账单", "自动发货", "可开票"]);
+  assert.deepEqual(extractTags("菲区 美国 日区 兑换码 苹果原生 账单 24小时自动 可开票"),
+    ["菲区", "美区", "日区", "卡密/CDK", "iOS渠道", "带官方账单", "自动发货", "可开票"]);
+  assert.deepEqual(extractTags("苹果内购 自动发货"), ["iOS渠道", "自动发货"]);
+});
+
 const classify = (title, final_price = 58, category_raw = "") =>
   classifyItem({title, final_price, category_raw}, rules)?.sku;
 
@@ -340,6 +348,10 @@ test("scrape through a local public shop twice, build and preserve data on total
   assert.match(sidebar, /aria-current="page" href="\/sku\/duolingo_super\/"/);
   assert.equal(data("api/v1/sku/cursor_pro").in_stock_shops, 0);
   assert.equal(data("api/v1/sku/cursor_pro").total_shops, 1);
+  assert.match(page("c/other/"), /aria-current="page" href="\/c\/other\/"/);
+  assert.doesNotMatch(sidebar, /AI 编程与工具/);
+  assert.match(page("sku/cursor_pro/"), /aria-current="page" href="\/sku\/cursor_pro\/"/);
+  assert.match(page("sku/cursor_pro/"), /AI 编程与工具/);
   for (const html of [page(""), page("c/other/"), sidebar]) {
     for (const sku of Object.keys(otherExamples)) assert.ok(html.includes('href="/sku/' + sku + '/"'), sku);
     assert.ok(!html.includes('href="/sku/cursor_pro/"'));

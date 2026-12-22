@@ -231,22 +231,51 @@
     if (offers) {
       const stock = $("#filter-instock");
       const query = $("#filter-kw");
-      let tag = "ALL";
-      function filter() {
-        let shown = 0;
-        for (const row of offers.rows) {
-          const { instock, tags, text } = row.dataset;
-          row.hidden = (stock.checked && instock !== "1") ||
-            (tag !== "ALL" && !tags.split("|").includes(tag)) || !matches(text, query.value);
-          if (!row.hidden) shown++;
+      const buttons = [...document.querySelectorAll("[data-tag-filter]")];
+      const more = $("#more-tags");
+      const selected = new Set();
+      function updateTags() {
+        const expanded = more?.getAttribute("aria-expanded") === "true";
+        let extra = 0;
+        for (const button of buttons) {
+          const tag = button.dataset.tagFilter;
+          const active = tag === "ALL" ? !selected.size : selected.has(tag);
+          button.setAttribute("aria-pressed", active);
+          const optional = button.hasAttribute("data-extra") && !active;
+          if (optional) extra++;
+          button.hidden = optional && !expanded;
         }
-        $("#offer-visible-count").textContent = shown;
-        $(".empty").hidden = shown > 0;
+        if (more) {
+          more.hidden = !extra;
+          more.textContent = expanded ? "收起" : `更多 ${extra} 个`;
+        }
       }
-      bindFilters("[data-tag-filter]", button => {
-        tag = button.dataset.tagFilter;
+      more?.addEventListener("click", () => {
+        more.setAttribute("aria-expanded", more.getAttribute("aria-expanded") !== "true");
+        updateTags();
+      });
+      function filter() {
+        const shops = new Set();
+        const required = [...selected];
+        for (const row of offers.rows) {
+          const { instock, tags, text, shop } = row.dataset;
+          const attributes = tags.split("|");
+          row.hidden = (stock.checked && instock !== "1") ||
+            !required.every(tag => attributes.includes(tag)) || !matches(text, query.value);
+          if (!row.hidden) shops.add(shop);
+        }
+        $("#offer-visible-count").textContent = shops.size;
+        $(".empty").hidden = shops.size > 0;
+      }
+      for (const button of buttons) button.addEventListener("click", () => {
+        const tag = button.dataset.tagFilter;
+        if (tag === "ALL") selected.clear();
+        else if (selected.has(tag)) selected.delete(tag);
+        else selected.add(tag);
+        updateTags();
         filter();
       });
+      updateTags();
       query.addEventListener("input", filter);
       stock.addEventListener("change", filter);
       $(".empty button").addEventListener("click", () => {
