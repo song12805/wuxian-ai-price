@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-22T09:22:10.389Z",
-  "generated_cst": "2026/12/22 17:22",
+  "generated_at": "2026-12-22T09:36:25.602Z",
+  "generated_cst": "2026/12/22 17:36",
   "sku": "claude_kyc",
   "category": "claude",
   "category_name": "Anthropic Claude",
@@ -11,12 +11,12 @@
   "lowest_price": 56.65,
   "lowest_shop": "大白AI货源（招代理）",
   "lowest_url": "https://wzyp.cn/item/y0i6sg",
-  "avg_price": 185.79,
+  "avg_price": 189.36,
   "save_percent": null,
-  "in_stock_shops": 12,
-  "total_shops": 13,
-  "in_stock_offers": 31,
-  "total_offers": 33,
+  "in_stock_shops": 13,
+  "total_shops": 14,
+  "in_stock_offers": 32,
+  "total_offers": 34,
   "offers": [
     {
       "shop_id": "ldxp-dabai",
@@ -565,6 +565,26 @@
       "tags": [
         "仅保首登/短效"
       ]
+    },
+    {
+      "shop_id": "s16688-s402946",
+      "shop_name": "凌创ai",
+      "platform": "16688",
+      "goods_key": "G82525852",
+      "title": "Claude美区过kyc pro",
+      "category_raw": "",
+      "list_price": 300,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 300,
+      "pay_mode": "rmb",
+      "stock_count": null,
+      "in_stock": true,
+      "stock_label": "在售",
+      "url": "https://www.16688.com.cn/shop/S402946?goods_no=G82525852",
+      "goods_category_no": "C591462",
+      "tags": []
     },
     {
       "shop_id": "ldxp-911",

@@ -128,7 +128,7 @@
     "include": ["plus"],
     "any_of": ["直充", "代充", "官方订阅", "正规充值", "自助充值", "续费", "代付", "代开"],
     "exclude": ["半价", "team", "pro", "成品", "日抛", "短效", "拼车", "接码", "优惠券", "优惠卷", "邀请", "年卡", "grok", "gemini", "claude", "点数", "额度", "codex点数"],
-    "title_exclude": ["go会员", "gpt go", "gptgo"]
+    "title_exclude": ["go会员", "gpt go", "gptgo", "gro-k", "g.rok", "马斯克"]
   },
   {
     "sku": "gpt_plus_month",
@@ -343,7 +343,7 @@
     "min_valid_price": 0.5,
     "max_valid_price": 800,
     "title_pattern": "虚拟\\s*(?:(?:Visa|Master\\s*Card)\\s*)?(?:信用|借记|支付|银行)?卡|试用卡|验证卡|绑卡(?!服务)|0\\s*月租卡|\\b(?:Visa|Master\\s*Card)\\s*(?:信用卡|卡|预付卡)",
-    "title_exclude": ["教程", "方法", "攻略", "接码", "接马", "短信验证", "仅咨询", "补差价", "1元拍", "实体卡", "礼品卡", "礼物卡", "gift card", "giftcard", "充值卡", "无需绑卡", "免绑卡", "需要绑卡", "plus", "pro", "独享成品", "实卡", "月卡"]
+    "title_exclude": ["教程", "方法", "攻略", "接码", "接马", "短信验证", "仅咨询", "补差价", "1元拍", "实体卡", "礼品卡", "礼物卡", "gift card", "giftcard", "充值卡", "无需绑卡", "免绑卡", "需要绑卡", "plus", "pro", "独享成品", "实卡", "月卡", "team", "席位", "代绑"]
   },
   {
     "sku": "apple_gift_card",

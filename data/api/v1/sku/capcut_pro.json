@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-22T09:22:10.389Z",
-  "generated_cst": "2026/12/22 17:22",
+  "generated_at": "2026-12-22T09:36:25.602Z",
+  "generated_cst": "2026/12/22 17:36",
   "sku": "capcut_pro",
   "category": "other",
   "category_name": "其他 AI 周边",
@@ -11,12 +11,12 @@
   "lowest_price": 14.99,
   "lowest_shop": "PepperAi",
   "lowest_url": "https://www.16688.com.cn/shop/PEPPERAI?goods_no=G82972825",
-  "avg_price": 20.8,
+  "avg_price": 21.66,
   "save_percent": null,
-  "in_stock_shops": 6,
-  "total_shops": 7,
-  "in_stock_offers": 11,
-  "total_offers": 13,
+  "in_stock_shops": 7,
+  "total_shops": 8,
+  "in_stock_offers": 13,
+  "total_offers": 15,
   "offers": [
     {
       "shop_id": "s16688-pepperai",
@@ -196,6 +196,28 @@
       ]
     },
     {
+      "shop_id": "s16688-susuai",
+      "shop_name": "速速上车ai源头专卖——缺货点击进店选购其他渠道——应有尽有",
+      "platform": "16688",
+      "goods_key": "G90348304",
+      "title": "【拍前联系确认库存】CapCut Pro Team 一个月  成品独享账号 带500积分",
+      "category_raw": "",
+      "list_price": 22,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 22,
+      "pay_mode": "rmb",
+      "stock_count": null,
+      "in_stock": true,
+      "stock_label": "在售",
+      "url": "https://www.16688.com.cn/shop/SUSUAI?goods_no=G90348304",
+      "goods_category_no": "C548823",
+      "tags": [
+        "独享成品号"
+      ]
+    },
+    {
       "shop_id": "s16688-s229772",
       "shop_name": "AI创星【代理码1122】",
       "platform": "16688",
@@ -235,6 +257,28 @@
       "stock_label": "在售",
       "url": "https://www.16688.com.cn/shop/AIZUIDIJIA?goods_no=G53493242",
       "goods_category_no": "C843066",
+      "tags": [
+        "独享成品号"
+      ]
+    },
+    {
+      "shop_id": "s16688-susuai",
+      "shop_name": "速速上车ai源头专卖——缺货点击进店选购其他渠道——应有尽有",
+      "platform": "16688",
+      "goods_key": "G57404310",
+      "title": "【拍前联系确认库存】CapCut Pro Team 一个月  成品独享账号 带1600积分",
+      "category_raw": "",
+      "list_price": 30.8,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 30.8,
+      "pay_mode": "rmb",
+      "stock_count": null,
+      "in_stock": true,
+      "stock_label": "在售",
+      "url": "https://www.16688.com.cn/shop/SUSUAI?goods_no=G57404310",
+      "goods_category_no": "C548823",
       "tags": [
         "独享成品号"
       ]
