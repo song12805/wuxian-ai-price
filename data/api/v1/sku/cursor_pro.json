@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-21T17:31:24.495Z",
-  "generated_cst": "2026/12/22 01:31",
+  "generated_at": "2026-12-22T08:39:41.736Z",
+  "generated_cst": "2026/12/22 16:39",
   "sku": "cursor_pro",
   "category": "other",
   "category_name": "其他 AI 周边",
@@ -14,9 +14,9 @@
   "avg_price": 110.48,
   "save_percent": 75,
   "in_stock_shops": 3,
-  "total_shops": 3,
+  "total_shops": 4,
   "in_stock_offers": 3,
-  "total_offers": 3,
+  "total_offers": 4,
   "offers": [
     {
       "shop_id": "ldxp-9NW8O5U5",
@@ -73,6 +73,28 @@
       "stock_label": "在售",
       "url": "https://wzyp.cn/item/xxzf5y",
       "tags": []
+    },
+    {
+      "shop_id": "16688-S237447",
+      "shop_name": "有求必应的打工人",
+      "platform": "16688",
+      "goods_key": "G86276387",
+      "title": "可生成视频 G.rok Premium+Cursor Premium+G.rok bot 独享成品号半月14天 $30/档 原SuperG.rok 质保12小时",
+      "category_raw": "",
+      "list_price": 43,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 43,
+      "pay_mode": "rmb",
+      "stock_count": 0,
+      "in_stock": false,
+      "stock_label": "缺货",
+      "url": "https://www.16688.com.cn/shop/S237447?goods_no=G86276387",
+      "goods_category_no": "C593869",
+      "tags": [
+        "独享成品号"
+      ]
     }
   ]
 }

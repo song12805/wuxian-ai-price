@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-21T17:31:24.495Z",
-  "generated_cst": "2026/12/22 01:31",
+  "generated_at": "2026-12-22T08:39:41.736Z",
+  "generated_cst": "2026/12/22 16:39",
   "shops": [
     {
       "id": "ldxp-antmall",
@@ -8,15 +8,16 @@
       "platform": "ldxp",
       "name": "蚂蚁AI",
       "province": "成都市",
-      "sell_count": 333939,
+      "sell_count": 333942,
       "deposit_money": 100,
       "fee_rate": 3,
       "buyer_pays_fee": true,
       "url": "https://wzyp.cn/shop/antmall",
       "item_count": 25,
       "in_stock_count": 14,
-      "latency_ms": 1294,
-      "status": "ok"
+      "latency_ms": 1143,
+      "status": "skipped",
+      "last_success_at": "2026-12-21T17:41:04.035Z"
     },
     {
       "id": "ldxp-911",
@@ -31,8 +32,9 @@
       "url": "https://wzyp.cn/shop/911",
       "item_count": 70,
       "in_stock_count": 63,
-      "latency_ms": 1670,
-      "status": "ok"
+      "latency_ms": 1704,
+      "status": "skipped",
+      "last_success_at": "2026-12-21T17:41:04.035Z"
     },
     {
       "id": "ldxp-7LFUCYI0",
@@ -40,15 +42,16 @@
       "platform": "ldxp",
       "name": "FranklyBuilds的AI小店",
       "province": "珠海市",
-      "sell_count": 181978,
+      "sell_count": 181990,
       "deposit_money": 100,
       "fee_rate": 3,
       "buyer_pays_fee": true,
       "url": "https://wzyp.cn/shop/7LFUCYI0",
       "item_count": 96,
-      "in_stock_count": 50,
-      "latency_ms": 1718,
-      "status": "ok"
+      "in_stock_count": 49,
+      "latency_ms": 1743,
+      "status": "skipped",
+      "last_success_at": "2026-12-21T17:41:04.035Z"
     },
     {
       "id": "ldxp-pixelshop",
@@ -63,8 +66,9 @@
       "url": "https://wzyp.cn/shop/pixelshop",
       "item_count": 14,
       "in_stock_count": 9,
-      "latency_ms": 1015,
-      "status": "ok"
+      "latency_ms": 1044,
+      "status": "skipped",
+      "last_success_at": "2026-12-21T17:41:04.035Z"
     },
     {
       "id": "ldxp-IY16OXB7",
@@ -72,15 +76,16 @@
       "platform": "ldxp",
       "name": "Ai小铺-源头供货-招代理-分销码：k6u37bm4",
       "province": "北京市",
-      "sell_count": 85029,
+      "sell_count": 85031,
       "deposit_money": 1000,
       "fee_rate": 3,
       "buyer_pays_fee": true,
       "url": "https://wzyp.cn/shop/IY16OXB7",
       "item_count": 73,
-      "in_stock_count": 51,
-      "latency_ms": 1587,
-      "status": "ok"
+      "in_stock_count": 52,
+      "latency_ms": 1649,
+      "status": "skipped",
+      "last_success_at": "2026-12-21T17:41:04.035Z"
     },
     {
       "id": "ldxp-mirage",
@@ -95,8 +100,9 @@
       "url": "https://wzyp.cn/shop/mirage",
       "item_count": 97,
       "in_stock_count": 61,
-      "latency_ms": 1676,
-      "status": "ok"
+      "latency_ms": 1771,
+      "status": "skipped",
+      "last_success_at": "2026-12-21T17:41:04.035Z"
     },
     {
       "id": "ldxp-xxdlzs",
@@ -104,15 +110,16 @@
       "platform": "ldxp",
       "name": "AI工具官方授权店铺",
       "province": "淮北市",
-      "sell_count": 63754,
+      "sell_count": 63756,
       "deposit_money": 5000,
       "fee_rate": 3,
       "buyer_pays_fee": true,
       "url": "https://wzyp.cn/shop/xxdlzs",
       "item_count": 3,
       "in_stock_count": 3,
-      "latency_ms": 1002,
-      "status": "ok"
+      "latency_ms": 1040,
+      "status": "skipped",
+      "last_success_at": "2026-12-21T17:41:04.035Z"
     },
     {
       "id": "ldxp-oiai",
@@ -127,8 +134,9 @@
       "url": "https://wzyp.cn/shop/oiai",
       "item_count": 37,
       "in_stock_count": 26,
-      "latency_ms": 1154,
-      "status": "ok"
+      "latency_ms": 1136,
+      "status": "skipped",
+      "last_success_at": "2026-12-21T17:41:04.035Z"
     },
     {
       "id": "ldxp-Z6I0VZ0Q",
@@ -143,8 +151,9 @@
       "url": "https://wzyp.cn/shop/Z6I0VZ0Q",
       "item_count": 64,
       "in_stock_count": 29,
-      "latency_ms": 1562,
-      "status": "ok"
+      "latency_ms": 1593,
+      "status": "skipped",
+      "last_success_at": "2026-12-21T17:41:04.035Z"
     },
     {
       "id": "ldxp-V4E0E6T7",
@@ -160,7 +169,8 @@
       "item_count": 41,
       "in_stock_count": 10,
       "latency_ms": 1092,
-      "status": "ok"
+      "status": "skipped",
+      "last_success_at": "2026-12-21T17:31:24.495Z"
     },
     {
       "id": "ldxp-xxx",
@@ -176,7 +186,8 @@
       "item_count": 8,
       "in_stock_count": 5,
       "latency_ms": 993,
-      "status": "ok"
+      "status": "skipped",
+      "last_success_at": "2026-12-21T17:31:24.495Z"
     },
     {
       "id": "ldxp-V2YZIFWM",
@@ -191,8 +202,9 @@
       "url": "https://wzyp.cn/shop/V2YZIFWM",
       "item_count": 23,
       "in_stock_count": 18,
-      "latency_ms": 1088,
-      "status": "ok"
+      "latency_ms": 1129,
+      "status": "skipped",
+      "last_success_at": "2026-12-21T17:41:04.035Z"
     },
     {
       "id": "ldxp-A8KYS0FY",
@@ -207,8 +219,9 @@
       "url": "https://wzyp.cn/shop/A8KYS0FY",
       "item_count": 175,
       "in_stock_count": 147,
-      "latency_ms": 2709,
-      "status": "ok"
+      "latency_ms": 2785,
+      "status": "skipped",
+      "last_success_at": "2026-12-21T17:41:04.035Z"
     },
     {
       "id": "ldxp-KFLA",
@@ -223,8 +236,9 @@
       "url": "https://wzyp.cn/shop/KFLA",
       "item_count": 21,
       "in_stock_count": 11,
-      "latency_ms": 1079,
-      "status": "ok"
+      "latency_ms": 1088,
+      "status": "skipped",
+      "last_success_at": "2026-12-21T17:41:04.035Z"
     },
     {
       "id": "ldxp-AEUQ8PP3",
@@ -239,8 +253,9 @@
       "url": "https://wzyp.cn/shop/AEUQ8PP3",
       "item_count": 100,
       "in_stock_count": 74,
-      "latency_ms": 1723,
-      "status": "ok"
+      "latency_ms": 1786,
+      "status": "skipped",
+      "last_success_at": "2026-12-21T17:41:04.035Z"
     },
     {
       "id": "ldxp-FTIWLFHQ",
@@ -256,7 +271,8 @@
       "item_count": 21,
       "in_stock_count": 20,
       "latency_ms": 1080,
-      "status": "ok"
+      "status": "skipped",
+      "last_success_at": "2026-12-21T17:31:24.495Z"
     },
     {
       "id": "ldxp-ZPISRC7G",
@@ -271,8 +287,9 @@
       "url": "https://wzyp.cn/shop/ZPISRC7G",
       "item_count": 73,
       "in_stock_count": 48,
-      "latency_ms": 1625,
-      "status": "ok"
+      "latency_ms": 1654,
+      "status": "skipped",
+      "last_success_at": "2026-12-21T17:41:04.035Z"
     },
     {
       "id": "ldxp-9NW8O5U5",
@@ -287,8 +304,9 @@
       "url": "https://wzyp.cn/shop/9NW8O5U5",
       "item_count": 5,
       "in_stock_count": 5,
-      "latency_ms": 1015,
-      "status": "ok"
+      "latency_ms": 1095,
+      "status": "skipped",
+      "last_success_at": "2026-12-21T17:41:04.035Z"
     },
     {
       "id": "ldxp-3F5YOW2H",
@@ -304,7 +322,8 @@
       "item_count": 34,
       "in_stock_count": 31,
       "latency_ms": 1101,
-      "status": "ok"
+      "status": "skipped",
+      "last_success_at": "2026-12-21T17:31:24.495Z"
     },
     {
       "id": "ldxp-W6IZFM8B",
@@ -320,7 +339,8 @@
       "item_count": 10,
       "in_stock_count": 10,
       "latency_ms": 1038,
-      "status": "ok"
+      "status": "skipped",
+      "last_success_at": "2026-12-21T17:31:24.495Z"
     },
     {
       "id": "ldxp-yuaotian",
@@ -336,7 +356,8 @@
       "item_count": 10,
       "in_stock_count": 9,
       "latency_ms": 1029,
-      "status": "ok"
+      "status": "skipped",
+      "last_success_at": "2026-12-21T17:31:24.495Z"
     },
     {
       "id": "ldxp-aimfshop",
@@ -351,8 +372,9 @@
       "url": "https://wzyp.cn/shop/aimfshop",
       "item_count": 32,
       "in_stock_count": 30,
-      "latency_ms": 1046,
-      "status": "ok"
+      "latency_ms": 1082,
+      "status": "skipped",
+      "last_success_at": "2026-12-21T17:41:04.035Z"
     },
     {
       "id": "ldxp-8PYPONF6",
@@ -368,7 +390,8 @@
       "item_count": 17,
       "in_stock_count": 11,
       "latency_ms": 1090,
-      "status": "ok"
+      "status": "skipped",
+      "last_success_at": "2026-12-21T17:31:24.495Z"
     },
     {
       "id": "ldxp-IRPBFS50",
@@ -383,8 +406,9 @@
       "url": "https://wzyp.cn/shop/IRPBFS50",
       "item_count": 73,
       "in_stock_count": 40,
-      "latency_ms": 1614,
-      "status": "ok"
+      "latency_ms": 1746,
+      "status": "skipped",
+      "last_success_at": "2026-12-21T17:41:04.035Z"
     },
     {
       "id": "ldxp-Aileader",
@@ -399,8 +423,9 @@
       "url": "https://wzyp.cn/shop/Aileader",
       "item_count": 35,
       "in_stock_count": 21,
-      "latency_ms": 1121,
-      "status": "ok"
+      "latency_ms": 1177,
+      "status": "skipped",
+      "last_success_at": "2026-12-21T17:41:04.035Z"
     },
     {
       "id": "ldxp-Lucoo",
@@ -415,8 +440,9 @@
       "url": "https://wzyp.cn/shop/Lucoo",
       "item_count": 48,
       "in_stock_count": 35,
-      "latency_ms": 1145,
-      "status": "ok"
+      "latency_ms": 1153,
+      "status": "skipped",
+      "last_success_at": "2026-12-21T17:41:04.035Z"
     },
     {
       "id": "ldxp-CA1AHXEC",
@@ -424,15 +450,16 @@
       "platform": "ldxp",
       "name": "知识平权ai小店铺",
       "province": "六安市",
-      "sell_count": 2108,
+      "sell_count": 2109,
       "deposit_money": 500,
       "fee_rate": 3,
       "buyer_pays_fee": true,
       "url": "https://wzyp.cn/shop/CA1AHXEC",
       "item_count": 60,
       "in_stock_count": 56,
-      "latency_ms": 1638,
-      "status": "ok"
+      "latency_ms": 1642,
+      "status": "skipped",
+      "last_success_at": "2026-12-21T17:41:04.035Z"
     },
     {
       "id": "ldxp-0error",
@@ -447,8 +474,9 @@
       "url": "https://wzyp.cn/shop/0error",
       "item_count": 8,
       "in_stock_count": 3,
-      "latency_ms": 1022,
-      "status": "ok"
+      "latency_ms": 1034,
+      "status": "skipped",
+      "last_success_at": "2026-12-21T17:41:04.035Z"
     },
     {
       "id": "ldxp-JZ9CUHL0",
@@ -464,7 +492,8 @@
       "item_count": 11,
       "in_stock_count": 11,
       "latency_ms": 1019,
-      "status": "ok"
+      "status": "skipped",
+      "last_success_at": "2026-12-21T17:31:24.495Z"
     },
     {
       "id": "ldxp-yukkcat",
@@ -479,8 +508,9 @@
       "url": "https://wzyp.cn/shop/yukkcat",
       "item_count": 9,
       "in_stock_count": 9,
-      "latency_ms": 1008,
-      "status": "ok"
+      "latency_ms": 1055,
+      "status": "skipped",
+      "last_success_at": "2026-12-21T17:41:04.035Z"
     },
     {
       "id": "ldxp-ULOOBF79",
@@ -496,7 +526,8 @@
       "item_count": 13,
       "in_stock_count": 10,
       "latency_ms": 1027,
-      "status": "ok"
+      "status": "skipped",
+      "last_success_at": "2026-12-21T17:31:24.495Z"
     },
     {
       "id": "ldxp-plus7",
@@ -512,7 +543,8 @@
       "item_count": 1,
       "in_stock_count": 1,
       "latency_ms": 1020,
-      "status": "ok"
+      "status": "skipped",
+      "last_success_at": "2026-12-21T17:31:24.495Z"
     },
     {
       "id": "ldxp-025250",
@@ -528,7 +560,8 @@
       "item_count": 6,
       "in_stock_count": 6,
       "latency_ms": 1048,
-      "status": "ok"
+      "status": "skipped",
+      "last_success_at": "2026-12-21T17:31:24.495Z"
     },
     {
       "id": "ldxp-vesper",
@@ -544,7 +577,8 @@
       "item_count": 4,
       "in_stock_count": 2,
       "latency_ms": 1028,
-      "status": "ok"
+      "status": "skipped",
+      "last_success_at": "2026-12-21T17:31:24.495Z"
     },
     {
       "id": "ldxp-NIFGEAC5",
@@ -559,8 +593,9 @@
       "url": "https://wzyp.cn/shop/NIFGEAC5",
       "item_count": 19,
       "in_stock_count": 19,
-      "latency_ms": 1042,
-      "status": "ok"
+      "latency_ms": 1087,
+      "status": "skipped",
+      "last_success_at": "2026-12-21T17:41:04.035Z"
     },
     {
       "id": "ldxp-EIPG9I9L",
@@ -576,7 +611,8 @@
       "item_count": 1,
       "in_stock_count": 0,
       "latency_ms": 1050,
-      "status": "ok"
+      "status": "skipped",
+      "last_success_at": "2026-12-21T17:31:24.495Z"
     },
     {
       "id": "ldxp-16UJ4RPB",
@@ -592,7 +628,8 @@
       "item_count": 24,
       "in_stock_count": 19,
       "latency_ms": 1057,
-      "status": "ok"
+      "status": "skipped",
+      "last_success_at": "2026-12-21T17:31:24.495Z"
     },
     {
       "id": "ldxp-ODI7TT6O",
@@ -608,7 +645,8 @@
       "item_count": 67,
       "in_stock_count": 18,
       "latency_ms": 1558,
-      "status": "ok"
+      "status": "skipped",
+      "last_success_at": "2026-12-21T17:31:24.495Z"
     },
     {
       "id": "ldxp-C3C5NVNK",
@@ -623,8 +661,9 @@
       "url": "https://wzyp.cn/shop/C3C5NVNK",
       "item_count": 42,
       "in_stock_count": 27,
-      "latency_ms": 1118,
-      "status": "ok"
+      "latency_ms": 1157,
+      "status": "skipped",
+      "last_success_at": "2026-12-21T17:41:04.035Z"
     },
     {
       "id": "ldxp-I4YI17O4",
@@ -640,7 +679,8 @@
       "item_count": 47,
       "in_stock_count": 46,
       "latency_ms": 1133,
-      "status": "ok"
+      "status": "skipped",
+      "last_success_at": "2026-12-21T17:31:24.495Z"
     },
     {
       "id": "ldxp-S1024F64",
@@ -656,7 +696,8 @@
       "item_count": 2,
       "in_stock_count": 2,
       "latency_ms": 1028,
-      "status": "ok"
+      "status": "skipped",
+      "last_success_at": "2026-12-21T17:31:24.495Z"
     },
     {
       "id": "ldxp-pricememo",
@@ -670,9 +711,10 @@
       "buyer_pays_fee": true,
       "url": "https://wzyp.cn/shop/pricememo",
       "item_count": 115,
-      "in_stock_count": 88,
-      "latency_ms": 2101,
-      "status": "ok"
+      "in_stock_count": 87,
+      "latency_ms": 2356,
+      "status": "skipped",
+      "last_success_at": "2026-12-21T17:41:04.035Z"
     },
     {
       "id": "ldxp-XBXEDJWO",
@@ -688,7 +730,8 @@
       "item_count": 16,
       "in_stock_count": 6,
       "latency_ms": 1072,
-      "status": "ok"
+      "status": "skipped",
+      "last_success_at": "2026-12-21T17:31:24.495Z"
     },
     {
       "id": "ldxp-mugua",
@@ -704,7 +747,702 @@
       "item_count": 10,
       "in_stock_count": 10,
       "latency_ms": 1007,
+      "status": "skipped",
+      "last_success_at": "2026-12-21T17:31:24.495Z"
+    },
+    {
+      "id": "acg-aisoupro",
+      "platform": "acgfaka",
+      "name": "aisou.pro",
+      "url": "https://aisou.pro",
+      "sell_count": null,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "latency_ms": 6183,
+      "item_count": 259,
+      "in_stock_count": 231,
       "status": "ok"
+    },
+    {
+      "id": "16688-S278597",
+      "platform": "16688",
+      "shop_no": "S278597",
+      "name": "薯条AI",
+      "url": "https://www.16688.com.cn/shop/S278597",
+      "sell_count": 0,
+      "deposit_money": 0,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "item_count": 13,
+      "in_stock_count": 9,
+      "status": "skipped",
+      "latency_ms": 438,
+      "last_success_at": "2026-12-22T08:39:35.157Z"
+    },
+    {
+      "id": "16688-S679986",
+      "platform": "16688",
+      "shop_no": "S679986",
+      "name": "ZeroAi.Si",
+      "url": "https://www.16688.com.cn/shop/S679986",
+      "sell_count": 0,
+      "deposit_money": 0,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "item_count": 34,
+      "in_stock_count": 34,
+      "status": "skipped",
+      "latency_ms": 264,
+      "last_success_at": "2026-12-22T08:39:35.157Z"
+    },
+    {
+      "id": "16688-S431810",
+      "platform": "16688",
+      "shop_no": "S431810",
+      "name": "黑猫404（AI自助充值小站）",
+      "url": "https://www.16688.com.cn/shop/S431810",
+      "sell_count": 0,
+      "deposit_money": 0,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "item_count": 7,
+      "in_stock_count": 7,
+      "status": "skipped",
+      "latency_ms": 240,
+      "last_success_at": "2026-12-22T08:39:35.157Z"
+    },
+    {
+      "id": "16688-S237447",
+      "platform": "16688",
+      "shop_no": "S237447",
+      "name": "有求必应的打工人",
+      "url": "https://www.16688.com.cn/shop/S237447",
+      "sell_count": 0,
+      "deposit_money": 0,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "item_count": 71,
+      "in_stock_count": 61,
+      "status": "skipped",
+      "latency_ms": 502,
+      "last_success_at": "2026-12-22T08:39:35.157Z"
+    },
+    {
+      "id": "16688-S205325",
+      "platform": "16688",
+      "shop_no": "S205325",
+      "name": "AI奥特曼【源头批发商】欢迎企业和代理对接 店铺保证金：8888元 对接ma：88888 放心对接 放心下单！！！QQ售后群1140224546",
+      "url": "https://www.16688.com.cn/shop/S205325",
+      "sell_count": 0,
+      "deposit_money": 0,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "item_count": 13,
+      "in_stock_count": 13,
+      "status": "skipped",
+      "latency_ms": 262,
+      "last_success_at": "2026-12-22T08:39:35.157Z"
+    },
+    {
+      "id": "16688-S123622",
+      "platform": "16688",
+      "shop_no": "S123622",
+      "name": "风早小店",
+      "url": "https://www.16688.com.cn/shop/S123622",
+      "sell_count": 0,
+      "deposit_money": 0,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "item_count": 6,
+      "in_stock_count": 1,
+      "status": "skipped",
+      "latency_ms": 240,
+      "last_success_at": "2026-12-22T08:39:35.157Z"
+    },
+    {
+      "id": "16688-S938131",
+      "platform": "16688",
+      "shop_no": "S938131",
+      "name": "未闻花名",
+      "url": "https://www.16688.com.cn/shop/S938131",
+      "sell_count": 0,
+      "deposit_money": 0,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "item_count": 2,
+      "in_stock_count": 1,
+      "status": "skipped",
+      "latency_ms": 393,
+      "last_success_at": "2026-12-22T08:39:35.157Z"
+    },
+    {
+      "id": "16688-S983583",
+      "platform": "16688",
+      "shop_no": "S983583",
+      "name": "阿彪的AI小店",
+      "url": "https://www.16688.com.cn/shop/S983583",
+      "sell_count": 0,
+      "deposit_money": 0,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "item_count": 3,
+      "in_stock_count": 3,
+      "status": "skipped",
+      "latency_ms": 222,
+      "last_success_at": "2026-12-22T08:39:35.157Z"
+    },
+    {
+      "id": "16688-S975721",
+      "platform": "16688",
+      "shop_no": "S975721",
+      "name": "edu邮箱",
+      "url": "https://www.16688.com.cn/shop/S975721",
+      "sell_count": 0,
+      "deposit_money": 0,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "item_count": 3,
+      "in_stock_count": 3,
+      "status": "skipped",
+      "latency_ms": 224,
+      "last_success_at": "2026-12-22T08:39:35.157Z"
+    },
+    {
+      "id": "16688-AIXIAOJIA",
+      "platform": "16688",
+      "shop_no": "AIXIAOJIA",
+      "name": "AI小家",
+      "url": "https://www.16688.com.cn/shop/AIXIAOJIA",
+      "sell_count": 0,
+      "deposit_money": 0,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "item_count": 57,
+      "in_stock_count": 57,
+      "status": "skipped",
+      "latency_ms": 297,
+      "last_success_at": "2026-12-22T08:39:35.157Z"
+    },
+    {
+      "id": "16688-XYGPT",
+      "platform": "16688",
+      "shop_no": "XYGPT",
+      "name": "星野订阅",
+      "url": "https://www.16688.com.cn/shop/XYGPT",
+      "sell_count": 0,
+      "deposit_money": 0,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "item_count": 13,
+      "in_stock_count": 10,
+      "status": "skipped",
+      "latency_ms": 236,
+      "last_success_at": "2026-12-22T08:39:35.157Z"
+    },
+    {
+      "id": "16688-S789036",
+      "platform": "16688",
+      "shop_no": "S789036",
+      "name": "大强AI",
+      "url": "https://www.16688.com.cn/shop/S789036",
+      "sell_count": 0,
+      "deposit_money": 0,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "item_count": 4,
+      "in_stock_count": 4,
+      "status": "skipped",
+      "latency_ms": 302,
+      "last_success_at": "2026-12-22T08:39:35.157Z"
+    },
+    {
+      "id": "16688-S394358",
+      "platform": "16688",
+      "shop_no": "S394358",
+      "name": "【胖东来】阿度AI超市",
+      "url": "https://www.16688.com.cn/shop/S394358",
+      "sell_count": 0,
+      "deposit_money": 0,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "item_count": 13,
+      "in_stock_count": 12,
+      "status": "skipped",
+      "latency_ms": 221,
+      "last_success_at": "2026-12-22T08:39:35.157Z"
+    },
+    {
+      "id": "16688-S516884",
+      "platform": "16688",
+      "shop_no": "S516884",
+      "name": "AI数字仓/低价/稳定",
+      "url": "https://www.16688.com.cn/shop/S516884",
+      "sell_count": 0,
+      "deposit_money": 0,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "item_count": 23,
+      "in_stock_count": 20,
+      "status": "skipped",
+      "latency_ms": 387,
+      "last_success_at": "2026-12-22T08:39:35.157Z"
+    },
+    {
+      "id": "16688-S617645",
+      "platform": "16688",
+      "shop_no": "S617645",
+      "name": "LoveX",
+      "url": "https://www.16688.com.cn/shop/S617645",
+      "sell_count": 0,
+      "deposit_money": 0,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "item_count": 13,
+      "in_stock_count": 13,
+      "status": "skipped",
+      "latency_ms": 254,
+      "last_success_at": "2026-12-22T08:39:35.157Z"
+    },
+    {
+      "id": "16688-GEMINI123",
+      "platform": "16688",
+      "shop_no": "GEMINI123",
+      "name": "随风AI",
+      "url": "https://www.16688.com.cn/shop/GEMINI123",
+      "sell_count": 0,
+      "deposit_money": 0,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "item_count": 1,
+      "in_stock_count": 0,
+      "status": "skipped",
+      "latency_ms": 250,
+      "last_success_at": "2026-12-22T08:39:35.157Z"
+    },
+    {
+      "id": "16688-S692020",
+      "platform": "16688",
+      "shop_no": "S692020",
+      "name": "AI哈哈小胖（诚招代理）",
+      "url": "https://www.16688.com.cn/shop/S692020",
+      "sell_count": 0,
+      "deposit_money": 0,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "item_count": 10,
+      "in_stock_count": 7,
+      "status": "skipped",
+      "latency_ms": 234,
+      "last_success_at": "2026-12-22T08:39:35.157Z"
+    },
+    {
+      "id": "16688-AOTEMAN",
+      "platform": "16688",
+      "shop_no": "AOTEMAN",
+      "name": "AI奥特曼【源头批发商】欢迎企业和代理对接 店铺保证金：8888元 对接ma：88888 放心对接 放心下单！！！QQ售后群1140224546",
+      "url": "https://www.16688.com.cn/shop/AOTEMAN",
+      "sell_count": 0,
+      "deposit_money": 0,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "item_count": 13,
+      "in_stock_count": 13,
+      "status": "skipped",
+      "latency_ms": 248,
+      "last_success_at": "2026-12-22T08:39:35.157Z"
+    },
+    {
+      "id": "16688-GPT16688",
+      "platform": "16688",
+      "shop_no": "GPT16688",
+      "name": "AI官方源头(全网销量第一破万,可开发票,有平台保障）",
+      "url": "https://www.16688.com.cn/shop/GPT16688",
+      "sell_count": 0,
+      "deposit_money": 0,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "item_count": 4,
+      "in_stock_count": 3,
+      "status": "skipped",
+      "latency_ms": 253,
+      "last_success_at": "2026-12-22T08:39:35.157Z"
+    },
+    {
+      "id": "16688-S315247",
+      "platform": "16688",
+      "shop_no": "S315247",
+      "name": "AI官方源头(全网销量第一破万,可开发票,有平台保障）",
+      "url": "https://www.16688.com.cn/shop/S315247",
+      "sell_count": 0,
+      "deposit_money": 0,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "item_count": 4,
+      "in_stock_count": 3,
+      "status": "skipped",
+      "latency_ms": 247,
+      "last_success_at": "2026-12-22T08:39:35.157Z"
+    },
+    {
+      "id": "16688-S981664",
+      "platform": "16688",
+      "shop_no": "S981664",
+      "name": "AI客栈",
+      "url": "https://www.16688.com.cn/shop/S981664",
+      "sell_count": 0,
+      "deposit_money": 0,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "item_count": 7,
+      "in_stock_count": 6,
+      "status": "skipped",
+      "latency_ms": 237,
+      "last_success_at": "2026-12-22T08:39:35.157Z"
+    },
+    {
+      "id": "16688-AITEAM",
+      "platform": "16688",
+      "shop_no": "AITEAM",
+      "name": "Ai家族（分）",
+      "url": "https://www.16688.com.cn/shop/AITEAM",
+      "sell_count": 0,
+      "deposit_money": 0,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "item_count": 3,
+      "in_stock_count": 3,
+      "status": "skipped",
+      "latency_ms": 231,
+      "last_success_at": "2026-12-22T08:39:35.157Z"
+    },
+    {
+      "id": "16688-S969433",
+      "platform": "16688",
+      "shop_no": "S969433",
+      "name": "Gemini 小当家 【代理对接 X-AI-HEIMAO】",
+      "url": "https://www.16688.com.cn/shop/S969433",
+      "sell_count": 0,
+      "deposit_money": 0,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "item_count": 9,
+      "in_stock_count": 7,
+      "status": "skipped",
+      "latency_ms": 255,
+      "last_success_at": "2026-12-22T08:39:35.157Z"
+    },
+    {
+      "id": "16688-KEKEYA",
+      "platform": "16688",
+      "shop_no": "KEKEYA",
+      "name": "可可鸭AI小铺",
+      "url": "https://www.16688.com.cn/shop/KEKEYA",
+      "sell_count": 0,
+      "deposit_money": 0,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "item_count": 21,
+      "in_stock_count": 20,
+      "status": "skipped",
+      "latency_ms": 239,
+      "last_success_at": "2026-12-22T08:39:35.157Z"
+    },
+    {
+      "id": "16688-S358780",
+      "platform": "16688",
+      "shop_no": "S358780",
+      "name": "小陈子ai（有事加群）",
+      "url": "https://www.16688.com.cn/shop/S358780",
+      "sell_count": 0,
+      "deposit_money": 0,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "item_count": 1,
+      "in_stock_count": 1,
+      "status": "skipped",
+      "latency_ms": 230,
+      "last_success_at": "2026-12-22T08:39:35.157Z"
+    },
+    {
+      "id": "16688-XIAOMO",
+      "platform": "16688",
+      "shop_no": "XIAOMO",
+      "name": "AI小墨（对接🐴：XIAOMO）",
+      "url": "https://www.16688.com.cn/shop/XIAOMO",
+      "sell_count": 0,
+      "deposit_money": 0,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "item_count": 63,
+      "in_stock_count": 49,
+      "status": "skipped",
+      "latency_ms": 300,
+      "last_success_at": "2026-12-22T08:39:35.157Z"
+    },
+    {
+      "id": "16688-S356374",
+      "platform": "16688",
+      "shop_no": "S356374",
+      "name": "AI卡网小铺",
+      "url": "https://www.16688.com.cn/shop/S356374",
+      "sell_count": 0,
+      "deposit_money": 0,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "item_count": 8,
+      "in_stock_count": 6,
+      "status": "skipped",
+      "latency_ms": 224,
+      "last_success_at": "2026-12-22T08:39:35.157Z"
+    },
+    {
+      "id": "16688-GUGUGAGA",
+      "platform": "16688",
+      "shop_no": "GUGUGAGA",
+      "name": "AI咕咕嘎嘎【直充源头】【对公 合同 开票 质保一条龙服务】 售后群：1136189788 【万人群售后群】",
+      "url": "https://www.16688.com.cn/shop/GUGUGAGA",
+      "sell_count": 0,
+      "deposit_money": 0,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "item_count": 14,
+      "in_stock_count": 13,
+      "status": "skipped",
+      "latency_ms": 234,
+      "last_success_at": "2026-12-22T08:39:35.157Z"
+    },
+    {
+      "id": "16688-S678924",
+      "platform": "16688",
+      "shop_no": "S678924",
+      "name": "小白AI订阅｜AI工具会员服务",
+      "url": "https://www.16688.com.cn/shop/S678924",
+      "sell_count": 0,
+      "deposit_money": 0,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "item_count": 10,
+      "in_stock_count": 6,
+      "status": "skipped",
+      "latency_ms": 236,
+      "last_success_at": "2026-12-22T08:39:35.157Z"
+    },
+    {
+      "id": "16688-S878919",
+      "platform": "16688",
+      "shop_no": "S878919",
+      "name": "低价稳定源头（可开票）",
+      "url": "https://www.16688.com.cn/shop/S878919",
+      "sell_count": 0,
+      "deposit_money": 0,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "item_count": 4,
+      "in_stock_count": 4,
+      "status": "skipped",
+      "latency_ms": 269,
+      "last_success_at": "2026-12-22T08:39:35.157Z"
+    },
+    {
+      "id": "16688-S454961",
+      "platform": "16688",
+      "shop_no": "S454961",
+      "name": "AI team的神",
+      "url": "https://www.16688.com.cn/shop/S454961",
+      "sell_count": 0,
+      "deposit_money": 0,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "item_count": 2,
+      "in_stock_count": 2,
+      "status": "skipped",
+      "latency_ms": 276,
+      "last_success_at": "2026-12-22T08:39:35.157Z"
+    },
+    {
+      "id": "16688-S545031",
+      "platform": "16688",
+      "shop_no": "S545031",
+      "name": "AI 小老板",
+      "url": "https://www.16688.com.cn/shop/S545031",
+      "sell_count": 0,
+      "deposit_money": 0,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "item_count": 4,
+      "in_stock_count": 4,
+      "status": "skipped",
+      "latency_ms": 252,
+      "last_success_at": "2026-12-22T08:39:35.157Z"
+    },
+    {
+      "id": "16688-S216476",
+      "platform": "16688",
+      "shop_no": "S216476",
+      "name": "CIM 对接马CIMCIM",
+      "url": "https://www.16688.com.cn/shop/S216476",
+      "sell_count": 0,
+      "deposit_money": 0,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "item_count": 3,
+      "in_stock_count": 0,
+      "status": "skipped",
+      "latency_ms": 252,
+      "last_success_at": "2026-12-22T08:39:35.157Z"
+    },
+    {
+      "id": "16688-S103032",
+      "platform": "16688",
+      "shop_no": "S103032",
+      "name": "Claude 大玩家｜Code 极客工坊",
+      "url": "https://www.16688.com.cn/shop/S103032",
+      "sell_count": 0,
+      "deposit_money": 0,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "item_count": 1,
+      "in_stock_count": 0,
+      "status": "skipped",
+      "latency_ms": 310,
+      "last_success_at": "2026-12-22T08:39:35.157Z"
+    },
+    {
+      "id": "16688-S412469",
+      "platform": "16688",
+      "shop_no": "S412469",
+      "name": "555AI",
+      "url": "https://www.16688.com.cn/shop/S412469",
+      "sell_count": 0,
+      "deposit_money": 0,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "item_count": 5,
+      "in_stock_count": 5,
+      "status": "skipped",
+      "latency_ms": 204,
+      "last_success_at": "2026-12-22T08:39:35.157Z"
+    },
+    {
+      "id": "16688-S134923",
+      "platform": "16688",
+      "shop_no": "S134923",
+      "name": "66AI小铺",
+      "url": "https://www.16688.com.cn/shop/S134923",
+      "sell_count": 0,
+      "deposit_money": 0,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "item_count": 2,
+      "in_stock_count": 2,
+      "status": "skipped",
+      "latency_ms": 252,
+      "last_success_at": "2026-12-22T08:39:35.157Z"
+    },
+    {
+      "id": "16688-S996304",
+      "platform": "16688",
+      "shop_no": "S996304",
+      "name": "Gemini Pro/Ultra 家庭组源头【全程质保掉车重邀】招代理分销 对接DC261012RD0X6K7I",
+      "url": "https://www.16688.com.cn/shop/S996304",
+      "sell_count": 0,
+      "deposit_money": 0,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "item_count": 2,
+      "in_stock_count": 2,
+      "status": "skipped",
+      "latency_ms": 237,
+      "last_success_at": "2026-12-22T08:39:35.157Z"
+    },
+    {
+      "id": "16688-S123",
+      "platform": "16688",
+      "shop_no": "S123",
+      "name": "随风AI",
+      "url": "https://www.16688.com.cn/shop/S123",
+      "sell_count": 0,
+      "deposit_money": 0,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "item_count": 6,
+      "in_stock_count": 3,
+      "status": "skipped",
+      "latency_ms": 250,
+      "last_success_at": "2026-12-22T08:39:35.157Z"
+    },
+    {
+      "id": "16688-AI86",
+      "platform": "16688",
+      "shop_no": "AI86",
+      "name": "86 AI工具站",
+      "url": "https://www.16688.com.cn/shop/AI86",
+      "sell_count": 0,
+      "deposit_money": 0,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "item_count": 3,
+      "in_stock_count": 3,
+      "status": "skipped",
+      "latency_ms": 240,
+      "last_success_at": "2026-12-22T08:39:35.157Z"
+    },
+    {
+      "id": "16688-S159512",
+      "platform": "16688",
+      "shop_no": "S159512",
+      "name": "PiKa Ai快充",
+      "url": "https://www.16688.com.cn/shop/S159512",
+      "sell_count": 0,
+      "deposit_money": 0,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "item_count": 2,
+      "in_stock_count": 2,
+      "status": "skipped",
+      "latency_ms": 323,
+      "last_success_at": "2026-12-22T08:39:35.157Z"
     }
   ],
   "errors": []

@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-21T17:31:24.495Z",
-  "generated_cst": "2026/12/22 01:31",
+  "generated_at": "2026-12-22T08:39:41.736Z",
+  "generated_cst": "2026/12/22 16:39",
   "sku": "gemini_pro_short",
   "category": "gemini",
   "category_name": "Google Gemini",
@@ -11,12 +11,12 @@
   "lowest_price": 25.75,
   "lowest_shop": "知识平权ai小店铺",
   "lowest_url": "https://wzyp.cn/item/cdwmhe",
-  "avg_price": 63.98,
+  "avg_price": 62.72,
   "save_percent": null,
-  "in_stock_shops": 7,
-  "total_shops": 15,
-  "in_stock_offers": 10,
-  "total_offers": 32,
+  "in_stock_shops": 8,
+  "total_shops": 19,
+  "in_stock_offers": 12,
+  "total_offers": 37,
   "offers": [
     {
       "shop_id": "ldxp-CA1AHXEC",
@@ -88,6 +88,48 @@
       "in_stock": true,
       "stock_label": "在售",
       "url": "https://wzyp.cn/item/64ldcd",
+      "tags": []
+    },
+    {
+      "shop_id": "16688-AIXIAOJIA",
+      "shop_name": "AI小家",
+      "platform": "16688",
+      "goods_key": "G21737451",
+      "title": "【gemini谷歌成品pro】支持网页版gemini   antigravity封禁或者未开通验证不是反重力成品  不质保订阅三个月会员|质保首登 （活动会员有可能掉订阅介意勿拍）",
+      "category_raw": "",
+      "list_price": 54,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 54,
+      "pay_mode": "rmb",
+      "stock_count": 11,
+      "in_stock": true,
+      "stock_label": "库存 11",
+      "url": "https://www.16688.com.cn/shop/AIXIAOJIA?goods_no=G21737451",
+      "goods_category_no": "C957451",
+      "tags": [
+        "仅保首登/短效"
+      ]
+    },
+    {
+      "shop_id": "16688-AIXIAOJIA",
+      "shop_name": "AI小家",
+      "platform": "16688",
+      "goods_key": "G80946101",
+      "title": "Gemini Pro 3 个月丨真机订阅丨稳定成品号",
+      "category_raw": "",
+      "list_price": 58.8,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 58.8,
+      "pay_mode": "rmb",
+      "stock_count": 26,
+      "in_stock": true,
+      "stock_label": "库存 26",
+      "url": "https://www.16688.com.cn/shop/AIXIAOJIA?goods_no=G80946101",
+      "goods_category_no": "C957451",
       "tags": []
     },
     {
@@ -218,6 +260,26 @@
       "in_stock": false,
       "stock_label": "缺货",
       "url": "https://wzyp.cn/item/rpbq1b",
+      "tags": []
+    },
+    {
+      "shop_id": "16688-S237447",
+      "shop_name": "有求必应的打工人",
+      "platform": "16688",
+      "goods_key": "G48751960",
+      "title": "Gemini12个月Plus激活链接|需要绑卡|可使用AntiGravity|质保24小时Plus订阅|",
+      "category_raw": "",
+      "list_price": 10,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 10,
+      "pay_mode": "rmb",
+      "stock_count": 0,
+      "in_stock": false,
+      "stock_label": "缺货",
+      "url": "https://www.16688.com.cn/shop/S237447?goods_no=G48751960",
+      "goods_category_no": "C239132",
       "tags": []
     },
     {
@@ -365,6 +427,28 @@
       "in_stock": false,
       "stock_label": "缺货",
       "url": "https://wzyp.cn/item/znzcgs",
+      "tags": [
+        "仅保首登/短效"
+      ]
+    },
+    {
+      "shop_id": "16688-S969433",
+      "shop_name": "Gemini 小当家 【代理对接 X-AI-HEIMAO】",
+      "platform": "16688",
+      "goods_key": "G25609261",
+      "title": "Gemini Pro 3个月成品号 | 不质保订阅｜不可用反重力【质保2H内首登】",
+      "category_raw": "",
+      "list_price": 31.9,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 31.9,
+      "pay_mode": "rmb",
+      "stock_count": 0,
+      "in_stock": false,
+      "stock_label": "缺货",
+      "url": "https://www.16688.com.cn/shop/S969433?goods_no=G25609261",
+      "goods_category_no": "C269824",
       "tags": [
         "仅保首登/短效"
       ]
@@ -594,6 +678,26 @@
       "tags": [
         "仅保首登/短效"
       ]
+    },
+    {
+      "shop_id": "16688-S278597",
+      "shop_name": "薯条AI",
+      "platform": "16688",
+      "goods_key": "G87916920",
+      "title": "Gemini Pro 3个月成品号丨支持反重力丨需自过验证+优质网络丨带2FA质保24小时",
+      "category_raw": "",
+      "list_price": 97.5,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 97.5,
+      "pay_mode": "rmb",
+      "stock_count": 0,
+      "in_stock": false,
+      "stock_label": "缺货",
+      "url": "https://www.16688.com.cn/shop/S278597?goods_no=G87916920",
+      "goods_category_no": "C526693",
+      "tags": []
     },
     {
       "shop_id": "ldxp-pixelshop",

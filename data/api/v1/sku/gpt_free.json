@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-21T17:31:24.495Z",
-  "generated_cst": "2026/12/22 01:31",
+  "generated_at": "2026-12-22T08:39:41.736Z",
+  "generated_cst": "2026/12/22 16:39",
   "sku": "gpt_free",
   "category": "gpt",
   "category_name": "ChatGPT / OpenAI",
@@ -138,9 +138,9 @@
       "buyer_pays_fee": true,
       "final_price": 0.97,
       "pay_mode": "rmb",
-      "stock_count": 596,
+      "stock_count": 602,
       "in_stock": true,
-      "stock_label": "库存 596",
+      "stock_label": "库存 602",
       "url": "https://wzyp.cn/item/5x9igs",
       "tags": []
     },
@@ -192,9 +192,9 @@
       "buyer_pays_fee": true,
       "final_price": 1.39,
       "pay_mode": "rmb",
-      "stock_count": 598,
+      "stock_count": 602,
       "in_stock": true,
-      "stock_label": "库存 598",
+      "stock_label": "库存 602",
       "url": "https://wzyp.cn/item/fm77li",
       "tags": []
     },
@@ -210,9 +210,9 @@
       "buyer_pays_fee": true,
       "final_price": 1.44,
       "pay_mode": "rmb",
-      "stock_count": 598,
+      "stock_count": 602,
       "in_stock": true,
-      "stock_label": "库存 598",
+      "stock_label": "库存 602",
       "url": "https://wzyp.cn/item/94ylfi",
       "tags": []
     }

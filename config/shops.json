@@ -262,5 +262,371 @@
     "platform": "ldxp",
     "token": "ULOOBF79",
     "note": "企业级AI交易平台"
+  },
+  {
+    "id": "ldxp-dabai",
+    "platform": "ldxp",
+    "token": "dabai",
+    "note": "大白AI货源（招代理）"
+  },
+  {
+    "id": "ldxp-IU6GNW6R",
+    "platform": "ldxp",
+    "token": "IU6GNW6R",
+    "note": "x1api.top"
+  },
+  {
+    "id": "ldxp-lwq",
+    "platform": "ldxp",
+    "token": "lwq",
+    "note": "新店铺：https://catfk.com/shop/lwq"
+  },
+  {
+    "id": "ldxp-M18V0XVF",
+    "platform": "ldxp",
+    "token": "M18V0XVF",
+    "note": "陆柒科技"
+  },
+  {
+    "id": "ldxp-SJ1BEJAC",
+    "platform": "ldxp",
+    "token": "SJ1BEJAC",
+    "note": "NexToken"
+  },
+  {
+    "id": "ldxp-xiaobeiapi",
+    "platform": "ldxp",
+    "token": "xiaobeiapi",
+    "note": "小北科研API"
+  },
+  {
+    "id": "ldxp-NG0GBH88",
+    "platform": "ldxp",
+    "token": "NG0GBH88",
+    "note": "聚蚁-API"
+  },
+  {
+    "id": "ldxp-1C57XPY2",
+    "platform": "ldxp",
+    "token": "1C57XPY2",
+    "note": "FantasticAiCccx"
+  },
+  {
+    "id": "ldxp-MYIAKTYT",
+    "platform": "ldxp",
+    "token": "MYIAKTYT",
+    "note": "自助开通PLUS"
+  },
+  {
+    "id": "ldxp-aishop86",
+    "platform": "ldxp",
+    "token": "aishop86",
+    "note": "AI小店"
+  },
+  {
+    "id": "ldxp-3GFK7874",
+    "platform": "ldxp",
+    "token": "3GFK7874",
+    "note": "🍟的AI小破店"
+  },
+  {
+    "id": "ldxp-3GM9S065",
+    "platform": "ldxp",
+    "token": "3GM9S065",
+    "note": "ai不源头（看公告）"
+  },
+  {
+    "id": "ldxp-3KUOP84R",
+    "platform": "ldxp",
+    "token": "3KUOP84R",
+    "note": "MingのAI店铺"
+  },
+  {
+    "id": "ldxp-gemi",
+    "platform": "ldxp",
+    "token": "gemi",
+    "note": "Gemini专家组"
+  },
+  {
+    "id": "ldxp-gemini123",
+    "platform": "ldxp",
+    "token": "gemini123",
+    "note": "移步新主页：https://wzyp.cn/shop/gemini123 低价反重力"
+  },
+  {
+    "id": "ldxp-echo_dream",
+    "platform": "ldxp",
+    "token": "echo_dream",
+    "note": "AI小铺 对接-z90603bu"
+  },
+  {
+    "id": "ldxp-gptxp",
+    "platform": "ldxp",
+    "token": "gptxp",
+    "note": "G小铺"
+  },
+  {
+    "id": "ldxp-grok",
+    "platform": "ldxp",
+    "token": "grok",
+    "note": "AI万能工具箱"
+  },
+  {
+    "id": "ldxp-3V6XRTOJ",
+    "platform": "ldxp",
+    "token": "3V6XRTOJ",
+    "note": "天才程序员，代理：j36cecfg"
+  },
+  {
+    "id": "ldxp-caitou",
+    "platform": "ldxp",
+    "token": "caitou",
+    "note": "菜头Ai"
+  },
+  {
+    "id": "acg-aisoupro",
+    "platform": "acgfaka",
+    "url": "https://aisou.pro",
+    "note": "aisou.pro"
+  },
+  {
+    "id": "16688-S278597",
+    "platform": "16688",
+    "shop_no": "S278597",
+    "note": "薯条AI"
+  },
+  {
+    "id": "16688-S679986",
+    "platform": "16688",
+    "shop_no": "S679986",
+    "note": "ZeroAi.Si"
+  },
+  {
+    "id": "16688-S431810",
+    "platform": "16688",
+    "shop_no": "S431810",
+    "note": "黑猫404（AI自助充值小站）"
+  },
+  {
+    "id": "16688-S237447",
+    "platform": "16688",
+    "shop_no": "S237447",
+    "note": "有求必应的打工人"
+  },
+  {
+    "id": "16688-S205325",
+    "platform": "16688",
+    "shop_no": "S205325",
+    "note": "AI奥特曼【源头批发商】欢迎企业和代理对接 店铺保证金：8888元 对接ma：88888 放心对接 放心下单！！！QQ售后群1140224546"
+  },
+  {
+    "id": "16688-S123622",
+    "platform": "16688",
+    "shop_no": "S123622",
+    "note": "风早小店"
+  },
+  {
+    "id": "16688-S938131",
+    "platform": "16688",
+    "shop_no": "S938131",
+    "note": "未闻花名"
+  },
+  {
+    "id": "16688-S983583",
+    "platform": "16688",
+    "shop_no": "S983583",
+    "note": "阿彪的AI小店"
+  },
+  {
+    "id": "16688-S975721",
+    "platform": "16688",
+    "shop_no": "S975721",
+    "note": "edu邮箱"
+  },
+  {
+    "id": "16688-AIXIAOJIA",
+    "platform": "16688",
+    "shop_no": "AIXIAOJIA",
+    "note": "AI小家"
+  },
+  {
+    "id": "16688-XYGPT",
+    "platform": "16688",
+    "shop_no": "XYGPT",
+    "note": "星野订阅"
+  },
+  {
+    "id": "16688-S789036",
+    "platform": "16688",
+    "shop_no": "S789036",
+    "note": "大强AI"
+  },
+  {
+    "id": "16688-S394358",
+    "platform": "16688",
+    "shop_no": "S394358",
+    "note": "【胖东来】阿度AI超市"
+  },
+  {
+    "id": "16688-S516884",
+    "platform": "16688",
+    "shop_no": "S516884",
+    "note": "AI数字仓/低价/稳定"
+  },
+  {
+    "id": "16688-S617645",
+    "platform": "16688",
+    "shop_no": "S617645",
+    "note": "LoveX"
+  },
+  {
+    "id": "16688-GEMINI123",
+    "platform": "16688",
+    "shop_no": "GEMINI123",
+    "note": "随风AI"
+  },
+  {
+    "id": "16688-S692020",
+    "platform": "16688",
+    "shop_no": "S692020",
+    "note": "AI哈哈小胖（诚招代理）"
+  },
+  {
+    "id": "16688-AOTEMAN",
+    "platform": "16688",
+    "shop_no": "AOTEMAN",
+    "note": "AI奥特曼【源头批发商】欢迎企业和代理对接 店铺保证金：8888元 对接ma：88888 放心对接 放心下单！！！QQ售后群1140224546"
+  },
+  {
+    "id": "16688-GPT16688",
+    "platform": "16688",
+    "shop_no": "GPT16688",
+    "note": "AI官方源头(全网销量第一破万,可开发票,有平台保障）"
+  },
+  {
+    "id": "16688-S315247",
+    "platform": "16688",
+    "shop_no": "S315247",
+    "note": "AI官方源头(全网销量第一破万,可开发票,有平台保障）"
+  },
+  {
+    "id": "16688-S981664",
+    "platform": "16688",
+    "shop_no": "S981664",
+    "note": "AI客栈"
+  },
+  {
+    "id": "16688-AITEAM",
+    "platform": "16688",
+    "shop_no": "AITEAM",
+    "note": "Ai家族（分）"
+  },
+  {
+    "id": "16688-S969433",
+    "platform": "16688",
+    "shop_no": "S969433",
+    "note": "Gemini 小当家 【代理对接 X-AI-HEIMAO】"
+  },
+  {
+    "id": "16688-KEKEYA",
+    "platform": "16688",
+    "shop_no": "KEKEYA",
+    "note": "可可鸭AI小铺"
+  },
+  {
+    "id": "16688-S358780",
+    "platform": "16688",
+    "shop_no": "S358780",
+    "note": "小陈子ai（有事加群）"
+  },
+  {
+    "id": "16688-XIAOMO",
+    "platform": "16688",
+    "shop_no": "XIAOMO",
+    "note": "AI小墨（对接🐴：XIAOMO）"
+  },
+  {
+    "id": "16688-S356374",
+    "platform": "16688",
+    "shop_no": "S356374",
+    "note": "AI卡网小铺"
+  },
+  {
+    "id": "16688-GUGUGAGA",
+    "platform": "16688",
+    "shop_no": "GUGUGAGA",
+    "note": "AI咕咕嘎嘎【直充源头】【对公 合同 开票 质保一条龙服务】 售后群：1136189788 【万人群售后群】"
+  },
+  {
+    "id": "16688-S678924",
+    "platform": "16688",
+    "shop_no": "S678924",
+    "note": "小白AI订阅｜AI工具会员服务"
+  },
+  {
+    "id": "16688-S878919",
+    "platform": "16688",
+    "shop_no": "S878919",
+    "note": "低价稳定源头（可开票）"
+  },
+  {
+    "id": "16688-S454961",
+    "platform": "16688",
+    "shop_no": "S454961",
+    "note": "AI team的神"
+  },
+  {
+    "id": "16688-S545031",
+    "platform": "16688",
+    "shop_no": "S545031",
+    "note": "AI 小老板"
+  },
+  {
+    "id": "16688-S216476",
+    "platform": "16688",
+    "shop_no": "S216476",
+    "note": "CIM 对接马CIMCIM"
+  },
+  {
+    "id": "16688-S103032",
+    "platform": "16688",
+    "shop_no": "S103032",
+    "note": "Claude 大玩家｜Code 极客工坊"
+  },
+  {
+    "id": "16688-S412469",
+    "platform": "16688",
+    "shop_no": "S412469",
+    "note": "555AI"
+  },
+  {
+    "id": "16688-S134923",
+    "platform": "16688",
+    "shop_no": "S134923",
+    "note": "66AI小铺"
+  },
+  {
+    "id": "16688-S996304",
+    "platform": "16688",
+    "shop_no": "S996304",
+    "note": "Gemini Pro/Ultra 家庭组源头【全程质保掉车重邀】招代理分销 对接DC261012RD0X6K7I"
+  },
+  {
+    "id": "16688-S123",
+    "platform": "16688",
+    "shop_no": "S123",
+    "note": "随风AI"
+  },
+  {
+    "id": "16688-AI86",
+    "platform": "16688",
+    "shop_no": "AI86",
+    "note": "86 AI工具站"
+  },
+  {
+    "id": "16688-S159512",
+    "platform": "16688",
+    "shop_no": "S159512",
+    "note": "PiKa Ai快充"
   }
 ]

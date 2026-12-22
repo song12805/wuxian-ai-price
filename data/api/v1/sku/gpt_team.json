@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-21T17:31:24.495Z",
-  "generated_cst": "2026/12/22 01:31",
+  "generated_at": "2026-12-22T08:39:41.736Z",
+  "generated_cst": "2026/12/22 16:39",
   "sku": "gpt_team",
   "category": "gpt",
   "category_name": "ChatGPT / OpenAI",
@@ -8,16 +8,36 @@
   "desc": "加入商家 Business / Team 工作区席位或轮换车位，下单前确认有效期与是否防踢。",
   "official_usd": 25,
   "official_cny": 181,
-  "lowest_price": 7.57,
-  "lowest_shop": "幻境MirageAI",
-  "lowest_url": "https://wzyp.cn/item/j19dd6",
-  "avg_price": 146.94,
-  "save_percent": 96,
-  "in_stock_shops": 14,
-  "total_shops": 20,
-  "in_stock_offers": 41,
-  "total_offers": 173,
+  "lowest_price": 6,
+  "lowest_shop": "AI客栈",
+  "lowest_url": "https://www.16688.com.cn/shop/S981664?goods_no=G80172845",
+  "avg_price": 219.06,
+  "save_percent": 97,
+  "in_stock_shops": 19,
+  "total_shops": 25,
+  "in_stock_offers": 60,
+  "total_offers": 193,
   "offers": [
+    {
+      "shop_id": "16688-S981664",
+      "shop_name": "AI客栈",
+      "platform": "16688",
+      "goods_key": "G80172845",
+      "title": "48个月team 八折优惠码，埃及单席位17刀，附免费提链网站",
+      "category_raw": "",
+      "list_price": 6,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 6,
+      "pay_mode": "rmb",
+      "stock_count": 3,
+      "in_stock": true,
+      "stock_label": "库存 3",
+      "url": "https://www.16688.com.cn/shop/S981664?goods_no=G80172845",
+      "goods_category_no": "",
+      "tags": []
+    },
     {
       "shop_id": "ldxp-mirage",
       "shop_name": "幻境MirageAI",
@@ -30,7 +50,7 @@
       "buyer_pays_fee": true,
       "final_price": 7.57,
       "pay_mode": "rmb",
-      "stock_count": 593,
+      "stock_count": 590,
       "in_stock": true,
       "stock_label": "在售",
       "url": "https://wzyp.cn/item/j19dd6",
@@ -84,7 +104,7 @@
       "buyer_pays_fee": true,
       "final_price": 7.93,
       "pay_mode": "rmb",
-      "stock_count": 593,
+      "stock_count": 590,
       "in_stock": true,
       "stock_label": "在售",
       "url": "https://wzyp.cn/item/3nhjy1",
@@ -256,13 +276,53 @@
       "buyer_pays_fee": true,
       "final_price": 29.77,
       "pay_mode": "rmb",
-      "stock_count": 35,
+      "stock_count": 34,
       "in_stock": true,
       "stock_label": "在售",
       "url": "https://wzyp.cn/item/vqqmve",
       "tags": [
         "独享成品号"
       ]
+    },
+    {
+      "shop_id": "16688-XIAOMO",
+      "shop_name": "AI小墨（对接🐴：XIAOMO）",
+      "platform": "16688",
+      "goods_key": "G84069262",
+      "title": "【质保7天】Team 长期标准席位激活码【仅限激活新空间】",
+      "category_raw": "",
+      "list_price": 35,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 35,
+      "pay_mode": "rmb",
+      "stock_count": 2,
+      "in_stock": true,
+      "stock_label": "库存 2",
+      "url": "https://www.16688.com.cn/shop/XIAOMO?goods_no=G84069262",
+      "goods_category_no": "C340565",
+      "tags": []
+    },
+    {
+      "shop_id": "16688-XIAOMO",
+      "shop_name": "AI小墨（对接🐴：XIAOMO）",
+      "platform": "16688",
+      "goods_key": "G87809071",
+      "title": "【质保7天】Team 长期标准席位续费码【仅限旧空间续费】",
+      "category_raw": "",
+      "list_price": 35,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 35,
+      "pay_mode": "rmb",
+      "stock_count": 4,
+      "in_stock": true,
+      "stock_label": "库存 4",
+      "url": "https://www.16688.com.cn/shop/XIAOMO?goods_no=G87809071",
+      "goods_category_no": "C340565",
+      "tags": []
     },
     {
       "shop_id": "ldxp-7LFUCYI0",
@@ -348,10 +408,50 @@
       "buyer_pays_fee": true,
       "final_price": 59.48,
       "pay_mode": "rmb",
-      "stock_count": 5,
+      "stock_count": 4,
       "in_stock": true,
       "stock_label": "在售",
       "url": "https://wzyp.cn/item/jz4rnt",
+      "tags": []
+    },
+    {
+      "shop_id": "16688-XIAOMO",
+      "shop_name": "AI小墨（对接🐴：XIAOMO）",
+      "platform": "16688",
+      "goods_key": "G38277879",
+      "title": "【质保15天】Team 长期标准席位激活码【仅限激活新空间】",
+      "category_raw": "",
+      "list_price": 60,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 60,
+      "pay_mode": "rmb",
+      "stock_count": 1,
+      "in_stock": true,
+      "stock_label": "库存 1",
+      "url": "https://www.16688.com.cn/shop/XIAOMO?goods_no=G38277879",
+      "goods_category_no": "C340565",
+      "tags": []
+    },
+    {
+      "shop_id": "16688-XIAOMO",
+      "shop_name": "AI小墨（对接🐴：XIAOMO）",
+      "platform": "16688",
+      "goods_key": "G63244975",
+      "title": "【质保15天】Team 长期标准席位续费码【仅限旧空间续费】",
+      "category_raw": "",
+      "list_price": 60,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 60,
+      "pay_mode": "rmb",
+      "stock_count": 4,
+      "in_stock": true,
+      "stock_label": "库存 4",
+      "url": "https://www.16688.com.cn/shop/XIAOMO?goods_no=G63244975",
+      "goods_category_no": "C340565",
       "tags": []
     },
     {
@@ -384,9 +484,9 @@
       "buyer_pays_fee": true,
       "final_price": 64.89,
       "pay_mode": "rmb",
-      "stock_count": 4,
+      "stock_count": 3,
       "in_stock": true,
-      "stock_label": "库存 4",
+      "stock_label": "库存 3",
       "url": "https://wzyp.cn/item/4mh21s",
       "tags": []
     },
@@ -420,9 +520,9 @@
       "buyer_pays_fee": true,
       "final_price": 66.95,
       "pay_mode": "rmb",
-      "stock_count": 4,
+      "stock_count": 3,
       "in_stock": true,
-      "stock_label": "库存 4",
+      "stock_label": "库存 3",
       "url": "https://wzyp.cn/item/ebynr2",
       "tags": []
     },
@@ -463,6 +563,26 @@
       "tags": []
     },
     {
+      "shop_id": "16688-S545031",
+      "shop_name": "AI 小老板",
+      "platform": "16688",
+      "goods_key": "G43154635",
+      "title": "【质保一个月且长期稳定】48个月优惠G Business/team标准席位【可续费且随时上车】",
+      "category_raw": "",
+      "list_price": 84.54,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 84.54,
+      "pay_mode": "rmb",
+      "stock_count": 13,
+      "in_stock": true,
+      "stock_label": "库存 13",
+      "url": "https://www.16688.com.cn/shop/S545031?goods_no=G43154635",
+      "goods_category_no": "",
+      "tags": []
+    },
+    {
       "shop_id": "ldxp-CA1AHXEC",
       "shop_name": "知识平权ai小店铺",
       "platform": "ldxp",
@@ -483,6 +603,26 @@
       ]
     },
     {
+      "shop_id": "16688-S981664",
+      "shop_name": "AI客栈",
+      "platform": "16688",
+      "goods_key": "G49948546",
+      "title": "长期稳定 Business/Team一个月，全程质保， 等于plus额度 免费用快速模式  可以绑定自己原有的账号使用",
+      "category_raw": "",
+      "list_price": 90,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 90,
+      "pay_mode": "rmb",
+      "stock_count": null,
+      "in_stock": true,
+      "stock_label": "在售",
+      "url": "https://www.16688.com.cn/shop/S981664?goods_no=G49948546",
+      "goods_category_no": "",
+      "tags": []
+    },
+    {
       "shop_id": "ldxp-IRPBFS50",
       "shop_name": "玩去了的AI提效工具店",
       "platform": "ldxp",
@@ -498,6 +638,26 @@
       "in_stock": true,
       "stock_label": "在售",
       "url": "https://wzyp.cn/item/mhyrtk",
+      "tags": []
+    },
+    {
+      "shop_id": "16688-KEKEYA",
+      "shop_name": "可可鸭AI小铺",
+      "platform": "16688",
+      "goods_key": "G97086150",
+      "title": "【质保一个月且长期稳定】48个月优惠G Business/team标准席位【可续费且随时上车】",
+      "category_raw": "",
+      "list_price": 93.51,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 93.51,
+      "pay_mode": "rmb",
+      "stock_count": 13,
+      "in_stock": true,
+      "stock_label": "库存 13",
+      "url": "https://www.16688.com.cn/shop/KEKEYA?goods_no=G97086150",
+      "goods_category_no": "C273595",
       "tags": []
     },
     {
@@ -535,6 +695,28 @@
       "stock_label": "在售",
       "url": "https://wzyp.cn/item/tiuqvk",
       "tags": []
+    },
+    {
+      "shop_id": "16688-XIAOMO",
+      "shop_name": "AI小墨（对接🐴：XIAOMO）",
+      "platform": "16688",
+      "goods_key": "G89519641",
+      "title": "【质保30天】Team 长期标准席位激活码【仅限激活新空间】",
+      "category_raw": "",
+      "list_price": 105,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 105,
+      "pay_mode": "rmb",
+      "stock_count": 3,
+      "in_stock": true,
+      "stock_label": "库存 3",
+      "url": "https://www.16688.com.cn/shop/XIAOMO?goods_no=G89519641",
+      "goods_category_no": "C340565",
+      "tags": [
+        "质保30天"
+      ]
     },
     {
       "shop_id": "ldxp-A8KYS0FY",
@@ -683,6 +865,116 @@
       "tags": []
     },
     {
+      "shop_id": "acg-aisoupro",
+      "shop_name": "aisou.pro",
+      "platform": "acgfaka",
+      "goods_key": "47",
+      "title": "GPT Team 母号代充(2个标准席位)",
+      "category_raw": "全部商品",
+      "list_price": 330,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 330,
+      "pay_mode": "rmb",
+      "stock_count": 11,
+      "in_stock": true,
+      "stock_label": "库存 11",
+      "url": "https://aisou.pro/?cid=recommend&mid=47",
+      "delivery_way": 0,
+      "tags": [
+        "自有号直充"
+      ]
+    },
+    {
+      "shop_id": "acg-aisoupro",
+      "shop_name": "aisou.pro",
+      "platform": "acgfaka",
+      "goods_key": "47",
+      "title": "GPT Team 母号代充(2个标准席位)",
+      "category_raw": "ChatGPT",
+      "list_price": 330,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 330,
+      "pay_mode": "rmb",
+      "stock_count": 11,
+      "in_stock": true,
+      "stock_label": "库存 11",
+      "url": "https://aisou.pro/?cid=7&mid=47",
+      "delivery_way": 0,
+      "tags": [
+        "自有号直充"
+      ]
+    },
+    {
+      "shop_id": "acg-aisoupro",
+      "shop_name": "aisou.pro",
+      "platform": "acgfaka",
+      "goods_key": "47",
+      "title": "GPT Team 母号代充(2个标准席位)",
+      "category_raw": "Grok·X·Cursor 三合一订阅",
+      "list_price": 330,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 330,
+      "pay_mode": "rmb",
+      "stock_count": 11,
+      "in_stock": true,
+      "stock_label": "库存 11",
+      "url": "https://aisou.pro/?cid=9&mid=47",
+      "delivery_way": 0,
+      "tags": [
+        "自有号直充"
+      ]
+    },
+    {
+      "shop_id": "acg-aisoupro",
+      "shop_name": "aisou.pro",
+      "platform": "acgfaka",
+      "goods_key": "47",
+      "title": "GPT Team 母号代充(2个标准席位)",
+      "category_raw": "币安使用教程",
+      "list_price": 330,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 330,
+      "pay_mode": "rmb",
+      "stock_count": 11,
+      "in_stock": true,
+      "stock_label": "库存 11",
+      "url": "https://aisou.pro/?cid=14&mid=47",
+      "delivery_way": 0,
+      "tags": [
+        "自有号直充"
+      ]
+    },
+    {
+      "shop_id": "acg-aisoupro",
+      "shop_name": "aisou.pro",
+      "platform": "acgfaka",
+      "goods_key": "47",
+      "title": "GPT Team 母号代充(2个标准席位)",
+      "category_raw": "欧意使用教程",
+      "list_price": 330,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 330,
+      "pay_mode": "rmb",
+      "stock_count": 11,
+      "in_stock": true,
+      "stock_label": "库存 11",
+      "url": "https://aisou.pro/?cid=15&mid=47",
+      "delivery_way": 0,
+      "tags": [
+        "自有号直充"
+      ]
+    },
+    {
       "shop_id": "ldxp-AEUQ8PP3",
       "shop_name": "ai教父",
       "platform": "ldxp",
@@ -734,6 +1026,116 @@
       "in_stock": true,
       "stock_label": "在售",
       "url": "https://wzyp.cn/item/lhumda",
+      "tags": [
+        "自有号直充"
+      ]
+    },
+    {
+      "shop_id": "acg-aisoupro",
+      "shop_name": "aisou.pro",
+      "platform": "acgfaka",
+      "goods_key": "73",
+      "title": "GPT Team 5X母号代充(1个高级+1个标准席位)",
+      "category_raw": "全部商品",
+      "list_price": 980,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 980,
+      "pay_mode": "rmb",
+      "stock_count": 12,
+      "in_stock": true,
+      "stock_label": "库存 12",
+      "url": "https://aisou.pro/?cid=recommend&mid=73",
+      "delivery_way": 0,
+      "tags": [
+        "自有号直充"
+      ]
+    },
+    {
+      "shop_id": "acg-aisoupro",
+      "shop_name": "aisou.pro",
+      "platform": "acgfaka",
+      "goods_key": "73",
+      "title": "GPT Team 5X母号代充(1个高级+1个标准席位)",
+      "category_raw": "ChatGPT",
+      "list_price": 980,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 980,
+      "pay_mode": "rmb",
+      "stock_count": 12,
+      "in_stock": true,
+      "stock_label": "库存 12",
+      "url": "https://aisou.pro/?cid=7&mid=73",
+      "delivery_way": 0,
+      "tags": [
+        "自有号直充"
+      ]
+    },
+    {
+      "shop_id": "acg-aisoupro",
+      "shop_name": "aisou.pro",
+      "platform": "acgfaka",
+      "goods_key": "73",
+      "title": "GPT Team 5X母号代充(1个高级+1个标准席位)",
+      "category_raw": "Grok·X·Cursor 三合一订阅",
+      "list_price": 980,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 980,
+      "pay_mode": "rmb",
+      "stock_count": 12,
+      "in_stock": true,
+      "stock_label": "库存 12",
+      "url": "https://aisou.pro/?cid=9&mid=73",
+      "delivery_way": 0,
+      "tags": [
+        "自有号直充"
+      ]
+    },
+    {
+      "shop_id": "acg-aisoupro",
+      "shop_name": "aisou.pro",
+      "platform": "acgfaka",
+      "goods_key": "73",
+      "title": "GPT Team 5X母号代充(1个高级+1个标准席位)",
+      "category_raw": "币安使用教程",
+      "list_price": 980,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 980,
+      "pay_mode": "rmb",
+      "stock_count": 12,
+      "in_stock": true,
+      "stock_label": "库存 12",
+      "url": "https://aisou.pro/?cid=14&mid=73",
+      "delivery_way": 0,
+      "tags": [
+        "自有号直充"
+      ]
+    },
+    {
+      "shop_id": "acg-aisoupro",
+      "shop_name": "aisou.pro",
+      "platform": "acgfaka",
+      "goods_key": "73",
+      "title": "GPT Team 5X母号代充(1个高级+1个标准席位)",
+      "category_raw": "欧意使用教程",
+      "list_price": 980,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 980,
+      "pay_mode": "rmb",
+      "stock_count": 12,
+      "in_stock": true,
+      "stock_label": "库存 12",
+      "url": "https://aisou.pro/?cid=15&mid=73",
+      "delivery_way": 0,
       "tags": [
         "自有号直充"
       ]
@@ -1313,24 +1715,6 @@
       "tags": []
     },
     {
-      "shop_id": "ldxp-7LFUCYI0",
-      "shop_name": "FranklyBuilds的AI小店",
-      "platform": "ldxp",
-      "goods_key": "gtxbkm",
-      "title": "5x team | 【第二车】 2026-12-21 16:00左右踢｜账号+密码+2FA",
-      "category_raw": "代理-G TEAM",
-      "list_price": 26.25,
-      "fee_rate": 3,
-      "buyer_pays_fee": true,
-      "final_price": 27.04,
-      "pay_mode": "rmb",
-      "stock_count": 0,
-      "in_stock": false,
-      "stock_label": "缺货",
-      "url": "https://wzyp.cn/item/gtxbkm",
-      "tags": []
-    },
-    {
       "shop_id": "ldxp-mirage",
       "shop_name": "幻境MirageAI",
       "platform": "ldxp",
@@ -1349,6 +1733,24 @@
       "tags": [
         "仅保首登/短效"
       ]
+    },
+    {
+      "shop_id": "ldxp-7LFUCYI0",
+      "shop_name": "FranklyBuilds的AI小店",
+      "platform": "ldxp",
+      "goods_key": "gtxbkm",
+      "title": "5x team | 【第二车】 2026-12-21 16:00左右踢｜账号+密码+2FA",
+      "category_raw": "代理-G TEAM",
+      "list_price": 26.25,
+      "fee_rate": 3,
+      "buyer_pays_fee": true,
+      "final_price": 27.04,
+      "pay_mode": "rmb",
+      "stock_count": 0,
+      "in_stock": false,
+      "stock_label": "缺货",
+      "url": "https://wzyp.cn/item/gtxbkm",
+      "tags": []
     },
     {
       "shop_id": "ldxp-ODI7TT6O",
@@ -1405,6 +1807,24 @@
       "tags": []
     },
     {
+      "shop_id": "ldxp-IY16OXB7",
+      "shop_name": "Ai小铺-源头供货-招代理-分销码：k6u37bm4",
+      "platform": "ldxp",
+      "goods_key": "2unsz5",
+      "title": "Team 5x 二车长效车｜质保空间爆炸两小时｜默认降智口水车不保降智限流｜额度500-1000刀",
+      "category_raw": "Codex-Team",
+      "list_price": 28,
+      "fee_rate": 3,
+      "buyer_pays_fee": true,
+      "final_price": 28.84,
+      "pay_mode": "rmb",
+      "stock_count": 0,
+      "in_stock": false,
+      "stock_label": "缺货",
+      "url": "https://wzyp.cn/item/2unsz5",
+      "tags": []
+    },
+    {
       "shop_id": "ldxp-ODI7TT6O",
       "shop_name": "吾爱API",
       "platform": "ldxp",
@@ -1423,24 +1843,6 @@
       "tags": [
         "仅保首登/短效"
       ]
-    },
-    {
-      "shop_id": "ldxp-IY16OXB7",
-      "shop_name": "Ai小铺-源头供货-招代理-分销码：k6u37bm4",
-      "platform": "ldxp",
-      "goods_key": "2unsz5",
-      "title": "Team 5x 二车长效车｜质保空间爆炸两小时｜默认降智口水车不保降智限流｜额度500-1000刀",
-      "category_raw": "Codex-Team",
-      "list_price": 28,
-      "fee_rate": 3,
-      "buyer_pays_fee": true,
-      "final_price": 28.84,
-      "pay_mode": "rmb",
-      "stock_count": 0,
-      "in_stock": false,
-      "stock_label": "缺货",
-      "url": "https://wzyp.cn/item/2unsz5",
-      "tags": []
     },
     {
       "shop_id": "ldxp-XBXEDJWO",
@@ -1647,24 +2049,6 @@
       "tags": []
     },
     {
-      "shop_id": "ldxp-ODI7TT6O",
-      "shop_name": "吾爱API",
-      "platform": "ldxp",
-      "goods_key": "bo04c6",
-      "title": "非轮转不踢人｜Team 10x ｜不包降智限流｜炸车质保下单后1h",
-      "category_raw": "5X Team",
-      "list_price": 35,
-      "fee_rate": 3,
-      "buyer_pays_fee": true,
-      "final_price": 36.05,
-      "pay_mode": "rmb",
-      "stock_count": 0,
-      "in_stock": false,
-      "stock_label": "缺货",
-      "url": "https://wzyp.cn/item/bo04c6",
-      "tags": []
-    },
-    {
       "shop_id": "ldxp-C3C5NVNK",
       "shop_name": "商家6725",
       "platform": "ldxp",
@@ -1680,6 +2064,24 @@
       "in_stock": false,
       "stock_label": "缺货",
       "url": "https://wzyp.cn/item/jqeg7v",
+      "tags": []
+    },
+    {
+      "shop_id": "ldxp-ODI7TT6O",
+      "shop_name": "吾爱API",
+      "platform": "ldxp",
+      "goods_key": "bo04c6",
+      "title": "非轮转不踢人｜Team 10x ｜不包降智限流｜炸车质保下单后1h",
+      "category_raw": "5X Team",
+      "list_price": 35,
+      "fee_rate": 3,
+      "buyer_pays_fee": true,
+      "final_price": 36.05,
+      "pay_mode": "rmb",
+      "stock_count": 0,
+      "in_stock": false,
+      "stock_label": "缺货",
+      "url": "https://wzyp.cn/item/bo04c6",
       "tags": []
     },
     {
@@ -1716,6 +2118,24 @@
       "in_stock": false,
       "stock_label": "缺货",
       "url": "https://wzyp.cn/item/29n5cy",
+      "tags": []
+    },
+    {
+      "shop_id": "ldxp-IY16OXB7",
+      "shop_name": "Ai小铺-源头供货-招代理-分销码：k6u37bm4",
+      "platform": "ldxp",
+      "goods_key": "qdlj2a",
+      "title": "【过夜头车，10XTeam】【CC老牌渠道】",
+      "category_raw": "Codex-Team",
+      "list_price": 40,
+      "fee_rate": 3,
+      "buyer_pays_fee": true,
+      "final_price": 41.2,
+      "pay_mode": "rmb",
+      "stock_count": 0,
+      "in_stock": false,
+      "stock_label": "缺货",
+      "url": "https://wzyp.cn/item/qdlj2a",
       "tags": []
     },
     {
@@ -1770,24 +2190,6 @@
       "in_stock": false,
       "stock_label": "缺货",
       "url": "https://wzyp.cn/item/vw5t6x",
-      "tags": []
-    },
-    {
-      "shop_id": "ldxp-IY16OXB7",
-      "shop_name": "Ai小铺-源头供货-招代理-分销码：k6u37bm4",
-      "platform": "ldxp",
-      "goods_key": "qdlj2a",
-      "title": "【过夜头车，10XTeam】【CC老牌渠道】",
-      "category_raw": "Codex-Team",
-      "list_price": 40,
-      "fee_rate": 3,
-      "buyer_pays_fee": true,
-      "final_price": 41.2,
-      "pay_mode": "rmb",
-      "stock_count": 0,
-      "in_stock": false,
-      "stock_label": "缺货",
-      "url": "https://wzyp.cn/item/qdlj2a",
       "tags": []
     },
     {
@@ -1919,6 +2321,24 @@
       "tags": []
     },
     {
+      "shop_id": "ldxp-A8KYS0FY",
+      "shop_name": "源头AI - Bot",
+      "platform": "ldxp",
+      "goods_key": "vt5d46",
+      "title": "team 5x 长效用到空间死不保额度智商",
+      "category_raw": "OpenAI team/business",
+      "list_price": 45,
+      "fee_rate": 3,
+      "buyer_pays_fee": true,
+      "final_price": 46.35,
+      "pay_mode": "rmb",
+      "stock_count": 0,
+      "in_stock": false,
+      "stock_label": "缺货",
+      "url": "https://wzyp.cn/item/vt5d46",
+      "tags": []
+    },
+    {
       "shop_id": "ldxp-ODI7TT6O",
       "shop_name": "吾爱API",
       "platform": "ldxp",
@@ -1958,24 +2378,6 @@
         "仅保首登/短效",
         "拼车/共享"
       ]
-    },
-    {
-      "shop_id": "ldxp-A8KYS0FY",
-      "shop_name": "源头AI - Bot",
-      "platform": "ldxp",
-      "goods_key": "vt5d46",
-      "title": "team 5x 长效用到空间死不保额度智商",
-      "category_raw": "OpenAI team/business",
-      "list_price": 45,
-      "fee_rate": 3,
-      "buyer_pays_fee": true,
-      "final_price": 46.35,
-      "pay_mode": "rmb",
-      "stock_count": 0,
-      "in_stock": false,
-      "stock_label": "缺货",
-      "url": "https://wzyp.cn/item/vt5d46",
-      "tags": []
     },
     {
       "shop_id": "ldxp-mirage",
@@ -2322,24 +2724,6 @@
       ]
     },
     {
-      "shop_id": "ldxp-ODI7TT6O",
-      "shop_name": "吾爱API",
-      "platform": "ldxp",
-      "goods_key": "67rjck",
-      "title": "10x team 头车12月12日16:00:踢头车 不质保降智限流",
-      "category_raw": "5X Team",
-      "list_price": 58,
-      "fee_rate": 3,
-      "buyer_pays_fee": true,
-      "final_price": 59.74,
-      "pay_mode": "rmb",
-      "stock_count": 0,
-      "in_stock": false,
-      "stock_label": "缺货",
-      "url": "https://wzyp.cn/item/67rjck",
-      "tags": []
-    },
-    {
       "shop_id": "ldxp-IY16OXB7",
       "shop_name": "Ai小铺-源头供货-招代理-分销码：k6u37bm4",
       "platform": "ldxp",
@@ -2355,6 +2739,24 @@
       "in_stock": false,
       "stock_label": "缺货",
       "url": "https://wzyp.cn/item/qvmgdy",
+      "tags": []
+    },
+    {
+      "shop_id": "ldxp-ODI7TT6O",
+      "shop_name": "吾爱API",
+      "platform": "ldxp",
+      "goods_key": "67rjck",
+      "title": "10x team 头车12月12日16:00:踢头车 不质保降智限流",
+      "category_raw": "5X Team",
+      "list_price": 58,
+      "fee_rate": 3,
+      "buyer_pays_fee": true,
+      "final_price": 59.74,
+      "pay_mode": "rmb",
+      "stock_count": 0,
+      "in_stock": false,
+      "stock_label": "缺货",
+      "url": "https://wzyp.cn/item/67rjck",
       "tags": []
     },
     {
@@ -2564,6 +2966,26 @@
       ]
     },
     {
+      "shop_id": "ldxp-A8KYS0FY",
+      "shop_name": "源头AI - Bot",
+      "platform": "ldxp",
+      "goods_key": "6kiktl",
+      "title": "8号一卡一绑五席位team母号｜成品号 | 质保首登",
+      "category_raw": "OpenAI team/business",
+      "list_price": 70,
+      "fee_rate": 3,
+      "buyer_pays_fee": true,
+      "final_price": 72.1,
+      "pay_mode": "rmb",
+      "stock_count": 0,
+      "in_stock": false,
+      "stock_label": "缺货",
+      "url": "https://wzyp.cn/item/6kiktl",
+      "tags": [
+        "仅保首登/短效"
+      ]
+    },
+    {
       "shop_id": "ldxp-ODI7TT6O",
       "shop_name": "吾爱API",
       "platform": "ldxp",
@@ -2598,26 +3020,6 @@
       "stock_label": "缺货",
       "url": "https://wzyp.cn/item/favta5",
       "tags": []
-    },
-    {
-      "shop_id": "ldxp-A8KYS0FY",
-      "shop_name": "源头AI - Bot",
-      "platform": "ldxp",
-      "goods_key": "6kiktl",
-      "title": "8号一卡一绑五席位team母号｜成品号 | 质保首登",
-      "category_raw": "OpenAI team/business",
-      "list_price": 70,
-      "fee_rate": 3,
-      "buyer_pays_fee": true,
-      "final_price": 72.1,
-      "pay_mode": "rmb",
-      "stock_count": 0,
-      "in_stock": false,
-      "stock_label": "缺货",
-      "url": "https://wzyp.cn/item/6kiktl",
-      "tags": [
-        "仅保首登/短效"
-      ]
     },
     {
       "shop_id": "ldxp-AEUQ8PP3",
@@ -2804,6 +3206,24 @@
       ]
     },
     {
+      "shop_id": "ldxp-ZPISRC7G",
+      "shop_name": "琪琪科技",
+      "platform": "ldxp",
+      "goods_key": "k3ugzk",
+      "title": "真头车质保一小时降智 22日早8点踢 10xteam【gm邮箱700-1000刀】",
+      "category_raw": "G!P!T 周边K12/team",
+      "list_price": 77,
+      "fee_rate": 3,
+      "buyer_pays_fee": true,
+      "final_price": 79.31,
+      "pay_mode": "rmb",
+      "stock_count": 0,
+      "in_stock": false,
+      "stock_label": "缺货",
+      "url": "https://wzyp.cn/item/k3ugzk",
+      "tags": []
+    },
+    {
       "shop_id": "ldxp-mirage",
       "shop_name": "幻境MirageAI",
       "platform": "ldxp",
@@ -2837,24 +3257,6 @@
       "in_stock": false,
       "stock_label": "缺货",
       "url": "https://wzyp.cn/item/2jkxkq",
-      "tags": []
-    },
-    {
-      "shop_id": "ldxp-ZPISRC7G",
-      "shop_name": "琪琪科技",
-      "platform": "ldxp",
-      "goods_key": "k3ugzk",
-      "title": "真头车质保一小时降智 22日早8点踢 10xteam【gm邮箱700-1000刀】",
-      "category_raw": "G!P!T 周边K12/team",
-      "list_price": 77,
-      "fee_rate": 3,
-      "buyer_pays_fee": true,
-      "final_price": 79.31,
-      "pay_mode": "rmb",
-      "stock_count": 0,
-      "in_stock": false,
-      "stock_label": "缺货",
-      "url": "https://wzyp.cn/item/k3ugzk",
       "tags": []
     },
     {
@@ -3082,6 +3484,28 @@
       "tags": []
     },
     {
+      "shop_id": "16688-XIAOMO",
+      "shop_name": "AI小墨（对接🐴：XIAOMO）",
+      "platform": "16688",
+      "goods_key": "G71731708",
+      "title": "【质保30天】Team 长期标准席位续费码【仅限旧空间续费】",
+      "category_raw": "",
+      "list_price": 105,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 105,
+      "pay_mode": "rmb",
+      "stock_count": 0,
+      "in_stock": false,
+      "stock_label": "缺货",
+      "url": "https://www.16688.com.cn/shop/XIAOMO?goods_no=G71731708",
+      "goods_category_no": "C340565",
+      "tags": [
+        "质保30天"
+      ]
+    },
+    {
       "shop_id": "ldxp-A8KYS0FY",
       "shop_name": "源头AI - Bot",
       "platform": "ldxp",
@@ -3156,6 +3580,26 @@
       ]
     },
     {
+      "shop_id": "ldxp-IY16OXB7",
+      "shop_name": "Ai小铺-源头供货-招代理-分销码：k6u37bm4",
+      "platform": "ldxp",
+      "goods_key": "tlzn2e",
+      "title": "10x team 质保首登和空间炸长效头车 11月30日发车不质保降智限流",
+      "category_raw": "Codex-Team",
+      "list_price": 256.7,
+      "fee_rate": 3,
+      "buyer_pays_fee": true,
+      "final_price": 264.4,
+      "pay_mode": "rmb",
+      "stock_count": 0,
+      "in_stock": false,
+      "stock_label": "缺货",
+      "url": "https://wzyp.cn/item/tlzn2e",
+      "tags": [
+        "仅保首登/短效"
+      ]
+    },
+    {
       "shop_id": "ldxp-ODI7TT6O",
       "shop_name": "吾爱API",
       "platform": "ldxp",
@@ -3179,21 +3623,19 @@
       "shop_id": "ldxp-IY16OXB7",
       "shop_name": "Ai小铺-源头供货-招代理-分销码：k6u37bm4",
       "platform": "ldxp",
-      "goods_key": "tlzn2e",
-      "title": "10x team 质保首登和空间炸长效头车 11月30日发车不质保降智限流",
+      "goods_key": "npo69r",
+      "title": "【长效，开了权限，，10XTeam】【CC老牌渠道】",
       "category_raw": "Codex-Team",
-      "list_price": 256.7,
+      "list_price": 293.42,
       "fee_rate": 3,
       "buyer_pays_fee": true,
-      "final_price": 264.4,
+      "final_price": 302.22,
       "pay_mode": "rmb",
       "stock_count": 0,
       "in_stock": false,
       "stock_label": "缺货",
-      "url": "https://wzyp.cn/item/tlzn2e",
-      "tags": [
-        "仅保首登/短效"
-      ]
+      "url": "https://wzyp.cn/item/npo69r",
+      "tags": []
     },
     {
       "shop_id": "ldxp-Aileader",
@@ -3211,24 +3653,6 @@
       "in_stock": false,
       "stock_label": "缺货",
       "url": "https://wzyp.cn/item/3n9bdm",
-      "tags": []
-    },
-    {
-      "shop_id": "ldxp-IY16OXB7",
-      "shop_name": "Ai小铺-源头供货-招代理-分销码：k6u37bm4",
-      "platform": "ldxp",
-      "goods_key": "npo69r",
-      "title": "【长效，开了权限，，10XTeam】【CC老牌渠道】",
-      "category_raw": "Codex-Team",
-      "list_price": 293.42,
-      "fee_rate": 3,
-      "buyer_pays_fee": true,
-      "final_price": 302.22,
-      "pay_mode": "rmb",
-      "stock_count": 0,
-      "in_stock": false,
-      "stock_label": "缺货",
-      "url": "https://wzyp.cn/item/npo69r",
       "tags": []
     }
   ]

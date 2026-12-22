@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-21T17:31:24.495Z",
-  "generated_cst": "2026/12/22 01:31",
+  "generated_at": "2026-12-22T08:39:41.736Z",
+  "generated_cst": "2026/12/22 16:39",
   "sku": "ai_otp",
   "category": "otp",
   "category_name": "海外接码",
@@ -104,7 +104,7 @@
       "buyer_pays_fee": true,
       "final_price": 2.42,
       "pay_mode": "rmb",
-      "stock_count": 568,
+      "stock_count": 567,
       "in_stock": true,
       "stock_label": "在售",
       "url": "https://wzyp.cn/item/2c2c0p",

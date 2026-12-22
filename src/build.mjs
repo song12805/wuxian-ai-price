@@ -363,11 +363,12 @@ async function main() {
     CATEGORIES.findIndex(c => c.id === a.category) - CATEGORIES.findIndex(c => c.id === b.category) ||
     Number(a.sku !== "gpt_plus_topup") - Number(b.sku !== "gpt_plus_topup"));
   indexData.skus = skus;
+  const activeSkus = skus.filter((s) => s.in_stock_shops > 0);
 
   const homeBody = `
-    ${hero(indexData, shopsData.shops)}
+    ${hero({ ...indexData, skus: activeSkus }, shopsData.shops)}
     ${placements(sponsors.homepage_slots)}
-    ${workbench(skus, shopMap, true)}
+    ${workbench(activeSkus, shopMap, true)}
     <div class="update-note">${icon("clock")} 更新于 ${esc(indexData.generated_cst)}（北京时间）</div>
 
     <section class="bottom-bento">
@@ -419,10 +420,10 @@ async function main() {
     })
   );
 
-  // 2. 分类专页 /c/<cat>/index.html（保留独立 SEO 入口）
+  // 2. 分类专页 /c/<cat>/index.html（保留独立 SEO 入口，仅展示有现货规格）
   for (const cat of CATEGORIES) {
     sitemapUrls.push(`/c/${cat.id}/`);
-    const catSkus = skus.filter((s) => s.category === cat.id);
+    const catSkus = activeSkus.filter((s) => s.category === cat.id);
     const catBody = `
       <div class="hero-banner">
         <div>
@@ -449,7 +450,7 @@ async function main() {
   // 3. 单品比价详情页 /sku/<sku>/index.html（顶部横向切换胶囊 + 左右分栏最佳底价聚焦卡 + 清爽报价表）
   for (const skuData of skus) {
     sitemapUrls.push(`/sku/${skuData.sku}/`);
-    const catSkus = indexData.skus.filter((s) => s.category === skuData.category);
+    const catSkus = activeSkus.filter((s) => s.category === skuData.category || s.sku === skuData.sku);
     const inStockOffers = skuData.offers.filter((o) => o.in_stock);
     const bestOffer = inStockOffers[0] || null;
     const medianPrice = calcMedian(inStockOffers.map((o) => o.final_price));
