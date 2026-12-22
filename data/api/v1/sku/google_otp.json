@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-22T13:00:17.557Z",
-  "generated_cst": "2026/12/22 21:00",
+  "generated_at": "2026-12-22T20:58:10.721Z",
+  "generated_cst": "2026/12/23 04:58",
   "sku": "google_otp",
   "category": "otp",
   "category_name": "海外接码",
@@ -8,14 +8,61 @@
   "desc": "Google / Gmail / Gemini 账号注册与安全验证短信接码。",
   "official_usd": null,
   "official_cny": null,
-  "lowest_price": null,
-  "lowest_shop": null,
-  "lowest_url": null,
-  "avg_price": null,
+  "lowest_price": 8.98,
+  "lowest_shop": "极客AI数字小铺",
+  "lowest_url": "https://www.16688.com.cn/goods/G82239422",
+  "avg_price": 8.98,
   "save_percent": null,
-  "in_stock_shops": 0,
-  "total_shops": 0,
-  "in_stock_offers": 0,
-  "total_offers": 0,
-  "offers": []
+  "in_stock_shops": 2,
+  "total_shops": 2,
+  "in_stock_offers": 2,
+  "total_offers": 2,
+  "offers": [
+    {
+      "shop_id": "s16688-s819399",
+      "shop_name": "极客AI数字小铺",
+      "platform": "16688",
+      "goods_key": "G82239422",
+      "title": "【纯正美区·2FA现货秒发】个人谷歌Gmail邮箱白号｜32位TOTP密钥直登｜US原生地区（无辅邮/无应用密码）",
+      "category_raw": "",
+      "list_price": 8.98,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 8.98,
+      "pay_mode": "rmb",
+      "stock_count": 100,
+      "in_stock": true,
+      "stock_label": "库存 100",
+      "url": "https://www.16688.com.cn/goods/G82239422",
+      "goods_category_no": "C171874",
+      "tags": [
+        "美区",
+        "自动发货"
+      ]
+    },
+    {
+      "shop_id": "s16688-geekai",
+      "shop_name": "极客AI数字小铺",
+      "platform": "16688",
+      "goods_key": "G82239422",
+      "title": "【纯正美区·2FA现货秒发】个人谷歌Gmail邮箱白号｜32位TOTP密钥直登｜US原生地区（无辅邮/无应用密码）",
+      "category_raw": "",
+      "list_price": 8.98,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 8.98,
+      "pay_mode": "rmb",
+      "stock_count": 100,
+      "in_stock": true,
+      "stock_label": "库存 100",
+      "url": "https://www.16688.com.cn/goods/G82239422",
+      "goods_category_no": "C171874",
+      "tags": [
+        "美区",
+        "自动发货"
+      ]
+    }
+  ]
 }

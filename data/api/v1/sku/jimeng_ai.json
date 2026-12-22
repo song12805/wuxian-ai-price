@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-22T13:00:17.557Z",
-  "generated_cst": "2026/12/22 21:00",
+  "generated_at": "2026-12-22T20:58:10.721Z",
+  "generated_cst": "2026/12/23 04:58",
   "sku": "jimeng_ai",
   "category": "other",
   "category_name": "其他 AI 周边",
@@ -459,26 +459,6 @@
       "tags": []
     },
     {
-      "shop_id": "s16688-aizuidijia",
-      "shop_name": "低价AI会员订阅，帮您省钱",
-      "platform": "16688",
-      "goods_key": "G61327677",
-      "title": "【正规实付】即梦高级会员3万9千积分成品号 质保订阅 27 天 国际版Dreamina AI",
-      "category_raw": "",
-      "list_price": 366,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 366,
-      "pay_mode": "rmb",
-      "stock_count": null,
-      "in_stock": true,
-      "stock_label": "在售",
-      "url": "https://www.16688.com.cn/goods/G61327677",
-      "goods_category_no": "C725802",
-      "tags": []
-    },
-    {
       "shop_id": "s16688-s552918",
       "shop_name": "华润",
       "platform": "16688",
@@ -496,6 +476,26 @@
       "stock_label": "在售",
       "url": "https://www.16688.com.cn/goods/G35837863",
       "goods_category_no": "C666965",
+      "tags": []
+    },
+    {
+      "shop_id": "s16688-aizuidijia",
+      "shop_name": "低价AI会员订阅，帮您省钱",
+      "platform": "16688",
+      "goods_key": "G61327677",
+      "title": "【正规实付】即梦高级会员3万9千积分成品号 质保订阅 27 天 国际版Dreamina AI",
+      "category_raw": "",
+      "list_price": 366,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 366,
+      "pay_mode": "rmb",
+      "stock_count": null,
+      "in_stock": true,
+      "stock_label": "在售",
+      "url": "https://www.16688.com.cn/goods/G61327677",
+      "goods_category_no": "C725802",
       "tags": []
     },
     {
