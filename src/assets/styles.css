@@ -332,32 +332,37 @@ td, th { border-top: 1px solid var(--rule) }
 .sku-sidebar-head strong { font-size: 14px; color: var(--text) }
 .sku-sidebar-head a { color: var(--brand) }
 .sku-sidebar-head a:is(:hover, [aria-current]) { text-decoration: underline; text-underline-offset: 3px }
-.category-switch, .category-tabs, .sib-category { display: flex; align-items: center }
+.category-switch, .sib-category { display: flex; align-items: center }
 .category-switch {
   flex: none;
-  padding-bottom: 7px;
+  padding: 2px 0 10px;
+  margin-bottom: 4px;
   border-bottom: 1px solid var(--rule);
   color: var(--text-muted);
 }
-.category-switch > button { flex: none; width: 20px; height: 28px; color: var(--brand) }
-.category-switch > button:first-child { transform: rotate(90deg) }
-.category-switch > button:last-child { transform: rotate(-90deg) }
+.category-switch > button { display: none }
 .category-tabs {
   flex: 1;
-  gap: 2px;
-  overflow-x: auto;
-  scrollbar-width: none;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 6px;
 }
 .category-tabs button {
-  flex: none;
-  font-size: 12px;
-  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 32px;
+  font-size: 13px;
+  font-weight: 650;
   white-space: nowrap;
-  padding: 4px 7px;
-  border-radius: 8px;
+  padding: 5px 6px;
+  border-radius: 9px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text-muted);
 }
-.category-switch button:hover, .sib-category:hover { background: var(--tint); color: var(--brand) }
-.category-tabs button[aria-pressed="true"] { background: var(--green); color: white }
+.category-tabs button:hover, .sib-category:hover { background: var(--tint); color: var(--brand); border-color: var(--brand) }
+.category-tabs button[aria-pressed="true"] { background: var(--green); border-color: var(--green); color: white; box-shadow: 0 2px 6px #30472024 }
 .sibling-bar {
   flex-direction: column;
   align-items: stretch;
