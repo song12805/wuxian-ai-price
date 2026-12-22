@@ -1,6 +1,32 @@
 /**
- * 商品标题 -> 标准 SKU 归类器 + 风险/质保标签提取
+ * 商品标题 -> 标准 SKU 归类器 + 跨品牌防串台校验 + 风险/质保标签提取
  */
+
+const BRAND_PATTERNS = {
+  gpt: /\b(?:chatgpt|gpt|openai|codex)\b|奥特曼/i,
+  claude: /\bclaude\b/i,
+  gemini: /\bgemini\b|反重力|antigravity/i,
+  grok: /\b(?:supergrok|grok)\b/i,
+  muse: /\bmuse\b/i,
+  cursor: /\bcursor\b/i,
+};
+
+const SKU_BRAND_GROUP = {
+  gpt: "gpt",
+  claude: "claude",
+  gemini: "gemini",
+  grok: "grok",
+  muse: "muse",
+  cursor_pro: "cursor",
+};
+
+function detectBrands(text) {
+  const hits = [];
+  for (const [brand, re] of Object.entries(BRAND_PATTERNS)) {
+    if (re.test(text)) hits.push(brand);
+  }
+  return hits;
+}
 
 export function extractTags(title) {
   const t = title.toLowerCase();
@@ -30,9 +56,22 @@ export function extractTags(title) {
 }
 
 export function classifyItem(item, skuRules) {
-  const haystack = `${item.title} ${item.category_raw}`.toLowerCase();
+  const title = String(item.title || "");
+  const catRaw = String(item.category_raw || "");
+  const titleBrands = detectBrands(title);
+  const catBrands = detectBrands(catRaw);
+
+  // 如果店铺分类名同时列了多个品牌（如“GPT/Claude/Gemini 充值专区”），分类名不可信，仅用商品标题匹配！
+  const safeCat = catBrands.length <= 1 ? catRaw : "";
+  const haystack = `${title} ${safeCat}`.toLowerCase();
 
   for (const rule of skuRules) {
+    // 0. 跨品牌强隔离：如果标题明确写明了品牌，绝不允许串台到其他品牌 SKU
+    const ruleBrand = SKU_BRAND_GROUP[rule.sku] || SKU_BRAND_GROUP[rule.category] || null;
+    if (ruleBrand && titleBrands.length > 0 && !titleBrands.includes(ruleBrand)) {
+      continue;
+    }
+
     // 1. 过滤明显虚假引流价或异常高价
     if (rule.min_valid_price != null && item.final_price < rule.min_valid_price) continue;
     if (rule.max_valid_price != null && item.final_price > rule.max_valid_price) continue;
@@ -56,14 +95,14 @@ export function classifyItem(item, skuRules) {
     }
 
     // Additional conditions apply to the title only (shop category names may list other tiers).
-    if (rule.title_pattern && !new RegExp(rule.title_pattern, "iu").test(item.title)) continue;
-    if (rule.title_exclude?.some(kw => item.title.toLowerCase().includes(kw.toLowerCase()))) continue;
+    if (rule.title_pattern && !new RegExp(rule.title_pattern, "iu").test(title)) continue;
+    if (rule.title_exclude?.some((kw) => title.toLowerCase().includes(kw.toLowerCase()))) continue;
 
     return {
       sku: rule.sku,
       category: rule.category,
       sku_name: rule.name,
-      tags: extractTags(item.title),
+      tags: extractTags(title),
     };
   }
 

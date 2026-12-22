@@ -11,7 +11,7 @@
     "shops_fallback": 0,
     "success_rate": 100,
     "raw_items": 2396,
-    "matched_items": 1616,
+    "matched_items": 1370,
     "active_skus": 23
   },
   "skus": [
@@ -30,8 +30,8 @@
       "save_percent": null,
       "in_stock_shops": 1,
       "total_shops": 1,
-      "in_stock_offers": 4,
-      "total_offers": 4
+      "in_stock_offers": 1,
+      "total_offers": 1
     },
     {
       "sku": "gpt_otp",
@@ -113,15 +113,15 @@
       "desc": "免费档账号，报价指账号交付费用，不含付费订阅。建议优先自行注册。",
       "official_usd": null,
       "official_cny": null,
-      "lowest_price": 0.64,
-      "lowest_shop": "琪琪科技",
-      "lowest_url": "https://wzyp.cn/item/sia8ek",
-      "avg_price": 14.57,
+      "lowest_price": 2.04,
+      "lowest_shop": "AI小家",
+      "lowest_url": "https://www.16688.com.cn/shop/AIXIAOJIA?goods_no=G79131051",
+      "avg_price": 16.27,
       "save_percent": null,
       "in_stock_shops": 8,
       "total_shops": 8,
-      "in_stock_offers": 18,
-      "total_offers": 29
+      "in_stock_offers": 16,
+      "total_offers": 25
     },
     {
       "sku": "gemini_pro_short",
@@ -149,15 +149,15 @@
       "desc": "购买前核实开发工具登录权限、可用额度与账号恢复方式。",
       "official_usd": null,
       "official_cny": null,
-      "lowest_price": 1.25,
+      "lowest_price": 20.63,
       "lowest_shop": "薯条AI",
-      "lowest_url": "https://www.16688.com.cn/shop/S278597?goods_no=G61656622",
-      "avg_price": 117.33,
+      "lowest_url": "https://www.16688.com.cn/shop/S278597?goods_no=G65934185",
+      "avg_price": 150.65,
       "save_percent": null,
       "in_stock_shops": 13,
-      "total_shops": 16,
-      "in_stock_offers": 34,
-      "total_offers": 49
+      "total_shops": 14,
+      "in_stock_offers": 24,
+      "total_offers": 35
     },
     {
       "sku": "gpt_plus_topup",
@@ -170,12 +170,12 @@
       "lowest_price": 108,
       "lowest_shop": "PiKa Ai快充",
       "lowest_url": "https://www.16688.com.cn/shop/S159512?goods_no=G56316116",
-      "avg_price": 131.7,
+      "avg_price": 132.67,
       "save_percent": 26,
       "in_stock_shops": 39,
       "total_shops": 42,
-      "in_stock_offers": 70,
-      "total_offers": 75
+      "in_stock_offers": 67,
+      "total_offers": 72
     },
     {
       "sku": "gpt_plus_month",
@@ -188,12 +188,12 @@
       "lowest_price": 27.24,
       "lowest_shop": "ai教父",
       "lowest_url": "https://wzyp.cn/item/zuemu9",
-      "avg_price": 81.46,
+      "avg_price": 81.57,
       "save_percent": 81,
-      "in_stock_shops": 36,
+      "in_stock_shops": 35,
       "total_shops": 38,
-      "in_stock_offers": 88,
-      "total_offers": 121
+      "in_stock_offers": 87,
+      "total_offers": 119
     },
     {
       "sku": "gpt_plus_short",
@@ -203,15 +203,15 @@
       "desc": "几小时至数天有效的临时 Plus 号，价格低但多为仅保首登，仅适合应急测试。",
       "official_usd": null,
       "official_cny": null,
-      "lowest_price": 2.47,
-      "lowest_shop": "ai教父",
-      "lowest_url": "https://wzyp.cn/item/3n4ct2",
-      "avg_price": 19.23,
+      "lowest_price": 3.13,
+      "lowest_shop": "AI小墨（对接🐴：XIAOMO）",
+      "lowest_url": "https://www.16688.com.cn/shop/XIAOMO?goods_no=G46518458",
+      "avg_price": 14.91,
       "save_percent": null,
-      "in_stock_shops": 19,
-      "total_shops": 23,
-      "in_stock_offers": 64,
-      "total_offers": 94
+      "in_stock_shops": 11,
+      "total_shops": 16,
+      "in_stock_offers": 22,
+      "total_offers": 45
     },
     {
       "sku": "gpt_pro_100",
@@ -221,15 +221,15 @@
       "desc": "官方 $100 档 Pro 会员（部分卡网标 5X / 10X），适合高频使用 Codex 与深度推理。",
       "official_usd": 100,
       "official_cny": 725,
-      "lowest_price": 282.12,
-      "lowest_shop": "彩头AI",
-      "lowest_url": "https://wzyp.cn/item/q33n06",
-      "avg_price": 676.63,
-      "save_percent": 61,
+      "lowest_price": 581,
+      "lowest_shop": "AI奥特曼【源头批发商】欢迎企业和代理对接 店铺保证金：8888元 对接ma：88888 放心对接 放心下单！！！QQ售后群1140224546",
+      "lowest_url": "https://www.16688.com.cn/shop/S205325?goods_no=G14758949",
+      "avg_price": 687.85,
+      "save_percent": 20,
       "in_stock_shops": 44,
       "total_shops": 49,
-      "in_stock_offers": 106,
-      "total_offers": 114
+      "in_stock_offers": 93,
+      "total_offers": 101
     },
     {
       "sku": "gpt_pro_200",
@@ -239,15 +239,15 @@
       "desc": "官方 $200 档高配 Pro 会员（部分卡网标 20X），重度开发者与高频任务主力档位。",
       "official_usd": 200,
       "official_cny": 1450,
-      "lowest_price": 678.77,
-      "lowest_shop": "源头AI - Bot",
-      "lowest_url": "https://wzyp.cn/item/pyz8em",
-      "avg_price": 1156.07,
-      "save_percent": 53,
+      "lowest_price": 850,
+      "lowest_shop": "edu邮箱",
+      "lowest_url": "https://www.16688.com.cn/shop/S975721?goods_no=G24422285",
+      "avg_price": 1168.75,
+      "save_percent": 41,
       "in_stock_shops": 47,
       "total_shops": 48,
-      "in_stock_offers": 104,
-      "total_offers": 108
+      "in_stock_offers": 94,
+      "total_offers": 98
     },
     {
       "sku": "gpt_team",
@@ -260,12 +260,12 @@
       "lowest_price": 6,
       "lowest_shop": "AI客栈",
       "lowest_url": "https://www.16688.com.cn/shop/S981664?goods_no=G80172845",
-      "avg_price": 219.06,
+      "avg_price": 151.99,
       "save_percent": 97,
       "in_stock_shops": 19,
       "total_shops": 25,
-      "in_stock_offers": 60,
-      "total_offers": 193
+      "in_stock_offers": 52,
+      "total_offers": 185
     },
     {
       "sku": "codex_credit",
@@ -278,12 +278,12 @@
       "lowest_price": 1.16,
       "lowest_shop": "彩头AI",
       "lowest_url": "https://wzyp.cn/item/kbtqmd",
-      "avg_price": 122.11,
+      "avg_price": 118.81,
       "save_percent": null,
-      "in_stock_shops": 33,
-      "total_shops": 35,
+      "in_stock_shops": 32,
+      "total_shops": 34,
       "in_stock_offers": 142,
-      "total_offers": 155
+      "total_offers": 157
     },
     {
       "sku": "gemini_pro",
@@ -296,12 +296,12 @@
       "lowest_price": 15,
       "lowest_shop": "Gemini Pro/Ultra 家庭组源头【全程质保掉车重邀】招代理分销 对接DC261012RD0X6K7I",
       "lowest_url": "https://www.16688.com.cn/shop/S996304?goods_no=G31657421",
-      "avg_price": 116.73,
+      "avg_price": 109.63,
       "save_percent": 90,
-      "in_stock_shops": 27,
+      "in_stock_shops": 28,
       "total_shops": 30,
-      "in_stock_offers": 50,
-      "total_offers": 68
+      "in_stock_offers": 36,
+      "total_offers": 43
     },
     {
       "sku": "gemini_ultra",
@@ -311,15 +311,15 @@
       "desc": "Google Gemini Ultra 高配会员账号或家庭席位，适合重度视频生成与高额度使用。",
       "official_usd": 99.99,
       "official_cny": 725,
-      "lowest_price": 62.49,
-      "lowest_shop": "琪琪科技",
-      "lowest_url": "https://wzyp.cn/item/62wl16",
-      "avg_price": 918.23,
-      "save_percent": 91,
-      "in_stock_shops": 19,
-      "total_shops": 22,
-      "in_stock_offers": 48,
-      "total_offers": 69
+      "lowest_price": 530,
+      "lowest_shop": "有求必应的打工人",
+      "lowest_url": "https://www.16688.com.cn/shop/S237447?goods_no=G85966143",
+      "avg_price": 966.84,
+      "save_percent": 27,
+      "in_stock_shops": 17,
+      "total_shops": 20,
+      "in_stock_offers": 35,
+      "total_offers": 43
     },
     {
       "sku": "claude_pro",
@@ -329,15 +329,15 @@
       "desc": "Claude Pro $20 档订阅直充或成品号；请核对官方支持地区并保护账号安全。",
       "official_usd": 20,
       "official_cny": 145,
-      "lowest_price": 32,
+      "lowest_price": 128,
       "lowest_shop": "aisou.pro",
-      "lowest_url": "https://aisou.pro/?cid=8&mid=29",
-      "avg_price": 178.73,
-      "save_percent": 78,
+      "lowest_url": "https://aisou.pro/?cid=10&mid=45",
+      "avg_price": 246.79,
+      "save_percent": 12,
       "in_stock_shops": 9,
       "total_shops": 16,
-      "in_stock_offers": 34,
-      "total_offers": 58
+      "in_stock_offers": 15,
+      "total_offers": 37
     },
     {
       "sku": "claude_max",
@@ -347,15 +347,15 @@
       "desc": "Claude Max 5X ($100) / 20X ($200) 高配订阅，Claude Code 重度用户主力。",
       "official_usd": 100,
       "official_cny": 725,
-      "lowest_price": 605,
+      "lowest_price": 720,
       "lowest_shop": "aisou.pro",
-      "lowest_url": "https://aisou.pro/?cid=8&mid=93",
-      "avg_price": 1295.16,
-      "save_percent": 17,
+      "lowest_url": "https://aisou.pro/?cid=recommend&mid=86",
+      "avg_price": 1426.09,
+      "save_percent": 1,
       "in_stock_shops": 19,
       "total_shops": 20,
-      "in_stock_offers": 72,
-      "total_offers": 74
+      "in_stock_offers": 51,
+      "total_offers": 53
     },
     {
       "sku": "claude_kyc",
@@ -368,12 +368,12 @@
       "lowest_price": 80,
       "lowest_shop": "aisou.pro",
       "lowest_url": "https://aisou.pro/?cid=recommend&mid=53",
-      "avg_price": 202.29,
+      "avg_price": 240.9,
       "save_percent": null,
       "in_stock_shops": 9,
       "total_shops": 9,
-      "in_stock_offers": 25,
-      "total_offers": 25
+      "in_stock_offers": 19,
+      "total_offers": 19
     },
     {
       "sku": "grok_super",
@@ -383,15 +383,15 @@
       "desc": "SuperGrok、Grok Plus 与 Heavy 高配订阅月卡/周卡成品号或代充。",
       "official_usd": 30,
       "official_cny": 218,
-      "lowest_price": 32,
+      "lowest_price": 50,
       "lowest_shop": "aisou.pro",
-      "lowest_url": "https://aisou.pro/?cid=9&mid=29",
-      "avg_price": 389.22,
-      "save_percent": 85,
+      "lowest_url": "https://aisou.pro/?cid=10&mid=14",
+      "avg_price": 334.1,
+      "save_percent": 77,
       "in_stock_shops": 7,
       "total_shops": 8,
-      "in_stock_offers": 57,
-      "total_offers": 63
+      "in_stock_offers": 23,
+      "total_offers": 29
     },
     {
       "sku": "muse_account",
@@ -422,12 +422,12 @@
       "lowest_price": 36.05,
       "lowest_shop": "商家8724",
       "lowest_url": "https://wzyp.cn/item/9sfdto",
-      "avg_price": 110.48,
+      "avg_price": 100.89,
       "save_percent": 75,
       "in_stock_shops": 3,
-      "total_shops": 4,
-      "in_stock_offers": 3,
-      "total_offers": 4
+      "total_shops": 5,
+      "in_stock_offers": 4,
+      "total_offers": 6
     },
     {
       "sku": "mail_account",
@@ -440,12 +440,12 @@
       "lowest_price": 0.06,
       "lowest_shop": "幻境MirageAI",
       "lowest_url": "https://wzyp.cn/item/b7v35t",
-      "avg_price": 9.45,
+      "avg_price": 9.3,
       "save_percent": null,
-      "in_stock_shops": 25,
+      "in_stock_shops": 26,
       "total_shops": 28,
-      "in_stock_offers": 93,
-      "total_offers": 142
+      "in_stock_offers": 95,
+      "total_offers": 145
     },
     {
       "sku": "ai_otp",
@@ -455,15 +455,15 @@
       "desc": "Cursor、Meta、PayPal 等海外 AI 与周边平台通用短信接码服务。",
       "official_usd": null,
       "official_cny": null,
-      "lowest_price": 1,
+      "lowest_price": 1.18,
       "lowest_shop": "彩头AI",
-      "lowest_url": "https://wzyp.cn/item/hfqdeh",
-      "avg_price": 14.16,
+      "lowest_url": "https://wzyp.cn/item/zrywvt",
+      "avg_price": 14.18,
       "save_percent": null,
-      "in_stock_shops": 4,
-      "total_shops": 4,
-      "in_stock_offers": 17,
-      "total_offers": 42
+      "in_stock_shops": 11,
+      "total_shops": 13,
+      "in_stock_offers": 18,
+      "total_offers": 28
     }
   ],
   "errors": []

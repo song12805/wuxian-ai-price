@@ -11,12 +11,12 @@
   "lowest_price": 108,
   "lowest_shop": "PiKa Ai快充",
   "lowest_url": "https://www.16688.com.cn/shop/S159512?goods_no=G56316116",
-  "avg_price": 131.7,
+  "avg_price": 132.67,
   "save_percent": 26,
   "in_stock_shops": 39,
   "total_shops": 42,
-  "in_stock_offers": 70,
-  "total_offers": 75,
+  "in_stock_offers": 67,
+  "total_offers": 72,
   "offers": [
     {
       "shop_id": "16688-S159512",
@@ -58,72 +58,6 @@
       "in_stock": true,
       "stock_label": "库存 297",
       "url": "https://aisou.pro/?cid=recommend&mid=49",
-      "delivery_way": 0,
-      "tags": [
-        "自有号直充"
-      ]
-    },
-    {
-      "shop_id": "acg-aisoupro",
-      "shop_name": "aisou.pro",
-      "platform": "acgfaka",
-      "goods_key": "49",
-      "title": "ChatGPT Plus 菲区代充卡密",
-      "category_raw": "ChatGPT",
-      "list_price": 110,
-      "fee_rate": 0,
-      "fee_unknown": true,
-      "buyer_pays_fee": false,
-      "final_price": 110,
-      "pay_mode": "rmb",
-      "stock_count": 297,
-      "in_stock": true,
-      "stock_label": "库存 297",
-      "url": "https://aisou.pro/?cid=7&mid=49",
-      "delivery_way": 0,
-      "tags": [
-        "自有号直充"
-      ]
-    },
-    {
-      "shop_id": "acg-aisoupro",
-      "shop_name": "aisou.pro",
-      "platform": "acgfaka",
-      "goods_key": "49",
-      "title": "ChatGPT Plus 菲区代充卡密",
-      "category_raw": "币安使用教程",
-      "list_price": 110,
-      "fee_rate": 0,
-      "fee_unknown": true,
-      "buyer_pays_fee": false,
-      "final_price": 110,
-      "pay_mode": "rmb",
-      "stock_count": 297,
-      "in_stock": true,
-      "stock_label": "库存 297",
-      "url": "https://aisou.pro/?cid=14&mid=49",
-      "delivery_way": 0,
-      "tags": [
-        "自有号直充"
-      ]
-    },
-    {
-      "shop_id": "acg-aisoupro",
-      "shop_name": "aisou.pro",
-      "platform": "acgfaka",
-      "goods_key": "49",
-      "title": "ChatGPT Plus 菲区代充卡密",
-      "category_raw": "欧意使用教程",
-      "list_price": 110,
-      "fee_rate": 0,
-      "fee_unknown": true,
-      "buyer_pays_fee": false,
-      "final_price": 110,
-      "pay_mode": "rmb",
-      "stock_count": 297,
-      "in_stock": true,
-      "stock_label": "库存 297",
-      "url": "https://aisou.pro/?cid=15&mid=49",
       "delivery_way": 0,
       "tags": [
         "自有号直充"

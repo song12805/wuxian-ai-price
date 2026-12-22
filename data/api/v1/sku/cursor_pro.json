@@ -11,12 +11,12 @@
   "lowest_price": 36.05,
   "lowest_shop": "商家8724",
   "lowest_url": "https://wzyp.cn/item/9sfdto",
-  "avg_price": 110.48,
+  "avg_price": 100.89,
   "save_percent": 75,
   "in_stock_shops": 3,
-  "total_shops": 4,
-  "in_stock_offers": 3,
-  "total_offers": 4,
+  "total_shops": 5,
+  "in_stock_offers": 4,
+  "total_offers": 6,
   "offers": [
     {
       "shop_id": "ldxp-9NW8O5U5",
@@ -60,6 +60,24 @@
       "shop_id": "ldxp-Aileader",
       "shop_name": "AI 源头渠道",
       "platform": "ldxp",
+      "goods_key": "ik2lfd",
+      "title": "Gro·X·Cursor 三合一订阅 Plus 月卡",
+      "category_raw": "gro + X会员",
+      "list_price": 70,
+      "fee_rate": 3,
+      "buyer_pays_fee": true,
+      "final_price": 72.1,
+      "pay_mode": "rmb",
+      "stock_count": 8,
+      "in_stock": true,
+      "stock_label": "在售",
+      "url": "https://wzyp.cn/item/ik2lfd",
+      "tags": []
+    },
+    {
+      "shop_id": "ldxp-Aileader",
+      "shop_name": "AI 源头渠道",
+      "platform": "ldxp",
       "goods_key": "xxzf5y",
       "title": "Gro·X·Cursor 三合一订阅 Premium 半价优惠月卡",
       "category_raw": "gro + X会员",
@@ -92,6 +110,26 @@
       "stock_label": "缺货",
       "url": "https://www.16688.com.cn/shop/S237447?goods_no=G86276387",
       "goods_category_no": "C593869",
+      "tags": [
+        "独享成品号"
+      ]
+    },
+    {
+      "shop_id": "ldxp-AEUQ8PP3",
+      "shop_name": "ai教父",
+      "platform": "ldxp",
+      "goods_key": "jldy8h",
+      "title": "gro Premium=plusX4 13-21天【支持bot,cursor,x】新版3合1，独享成品,接预订",
+      "category_raw": "gro-全部",
+      "list_price": 135,
+      "fee_rate": 3,
+      "buyer_pays_fee": true,
+      "final_price": 139.05,
+      "pay_mode": "rmb",
+      "stock_count": 0,
+      "in_stock": false,
+      "stock_label": "缺货",
+      "url": "https://wzyp.cn/item/jldy8h",
       "tags": [
         "独享成品号"
       ]

@@ -8,76 +8,16 @@
   "desc": "几小时至数天有效的临时 Plus 号，价格低但多为仅保首登，仅适合应急测试。",
   "official_usd": null,
   "official_cny": null,
-  "lowest_price": 2.47,
-  "lowest_shop": "ai教父",
-  "lowest_url": "https://wzyp.cn/item/3n4ct2",
-  "avg_price": 19.23,
+  "lowest_price": 3.13,
+  "lowest_shop": "AI小墨（对接🐴：XIAOMO）",
+  "lowest_url": "https://www.16688.com.cn/shop/XIAOMO?goods_no=G46518458",
+  "avg_price": 14.91,
   "save_percent": null,
-  "in_stock_shops": 19,
-  "total_shops": 23,
-  "in_stock_offers": 64,
-  "total_offers": 94,
+  "in_stock_shops": 11,
+  "total_shops": 16,
+  "in_stock_offers": 22,
+  "total_offers": 45,
   "offers": [
-    {
-      "shop_id": "ldxp-AEUQ8PP3",
-      "shop_name": "ai教父",
-      "platform": "ldxp",
-      "goods_key": "3n4ct2",
-      "title": "手动别购买 🔥 CDK 美+1codex 短效单次接马 自动化codex绑定 PLUS接马codex接马",
-      "category_raw": "codex接马",
-      "list_price": 2.4,
-      "fee_rate": 3,
-      "buyer_pays_fee": true,
-      "final_price": 2.47,
-      "pay_mode": "rmb",
-      "stock_count": 1000,
-      "in_stock": true,
-      "stock_label": "在售",
-      "url": "https://wzyp.cn/item/3n4ct2",
-      "tags": [
-        "仅保首登/短效"
-      ]
-    },
-    {
-      "shop_id": "ldxp-IY16OXB7",
-      "shop_name": "Ai小铺-源头供货-招代理-分销码：k6u37bm4",
-      "platform": "ldxp",
-      "goods_key": "jbb1ed",
-      "title": "手动别购买 🔥 CDK 美+1codex 短效单次接马 自动化codex绑定 PLUS接马codex接马",
-      "category_raw": "Codex-接马服务",
-      "list_price": 2.4,
-      "fee_rate": 3,
-      "buyer_pays_fee": true,
-      "final_price": 2.47,
-      "pay_mode": "rmb",
-      "stock_count": 1000,
-      "in_stock": true,
-      "stock_label": "在售",
-      "url": "https://wzyp.cn/item/jbb1ed",
-      "tags": [
-        "仅保首登/短效"
-      ]
-    },
-    {
-      "shop_id": "ldxp-911",
-      "shop_name": "金幺の小店",
-      "platform": "ldxp",
-      "goods_key": "vgtx67",
-      "title": "手动别购买 🔥 CDK 美+1codex 短效单次接马 自动化codex绑定 PLUS接马codex接马",
-      "category_raw": "接马",
-      "list_price": 2.8,
-      "fee_rate": 3,
-      "buyer_pays_fee": true,
-      "final_price": 2.88,
-      "pay_mode": "rmb",
-      "stock_count": 1000,
-      "in_stock": true,
-      "stock_label": "在售",
-      "url": "https://wzyp.cn/item/vgtx67",
-      "tags": [
-        "仅保首登/短效"
-      ]
-    },
     {
       "shop_id": "16688-XIAOMO",
       "shop_name": "AI小墨（对接🐴：XIAOMO）",
@@ -101,26 +41,6 @@
       ]
     },
     {
-      "shop_id": "ldxp-A8KYS0FY",
-      "shop_name": "源头AI - Bot",
-      "platform": "ldxp",
-      "goods_key": "h8ib58",
-      "title": "手动别购买 🔥 CDK 美+1codex 短效单次接马 自动化codex绑定 PLUS接马codex接马",
-      "category_raw": "接马",
-      "list_price": 3.4,
-      "fee_rate": 3,
-      "buyer_pays_fee": true,
-      "final_price": 3.5,
-      "pay_mode": "rmb",
-      "stock_count": 1000,
-      "in_stock": true,
-      "stock_label": "在售",
-      "url": "https://wzyp.cn/item/h8ib58",
-      "tags": [
-        "仅保首登/短效"
-      ]
-    },
-    {
       "shop_id": "ldxp-antmall",
       "shop_name": "蚂蚁AI",
       "platform": "ldxp",
@@ -139,26 +59,6 @@
       "tags": [
         "仅保首登/短效",
         "独享成品号"
-      ]
-    },
-    {
-      "shop_id": "ldxp-7LFUCYI0",
-      "shop_name": "FranklyBuilds的AI小店",
-      "platform": "ldxp",
-      "goods_key": "d6f5bi",
-      "title": "Plus成品号pix渠道 账密2fa 未接马 质保一小时内首登",
-      "category_raw": "代理-G PLUS试用",
-      "list_price": 10.03,
-      "fee_rate": 3,
-      "buyer_pays_fee": true,
-      "final_price": 10.33,
-      "pay_mode": "rmb",
-      "stock_count": 68,
-      "in_stock": true,
-      "stock_label": "在售",
-      "url": "https://wzyp.cn/item/d6f5bi",
-      "tags": [
-        "仅保首登/短效"
       ]
     },
     {
@@ -209,27 +109,6 @@
       "shop_id": "ldxp-7LFUCYI0",
       "shop_name": "FranklyBuilds的AI小店",
       "platform": "ldxp",
-      "goods_key": "m6i6ec",
-      "title": "iCloud邮箱Plus独享成品号|未接马|质保1小时内首登",
-      "category_raw": "代理-G PLUS试用",
-      "list_price": 10.5,
-      "fee_rate": 3,
-      "buyer_pays_fee": true,
-      "final_price": 10.81,
-      "pay_mode": "rmb",
-      "stock_count": 27,
-      "in_stock": true,
-      "stock_label": "在售",
-      "url": "https://wzyp.cn/item/m6i6ec",
-      "tags": [
-        "仅保首登/短效",
-        "独享成品号"
-      ]
-    },
-    {
-      "shop_id": "ldxp-7LFUCYI0",
-      "shop_name": "FranklyBuilds的AI小店",
-      "platform": "ldxp",
       "goods_key": "h1bzkn",
       "title": "G精品plus，未接ma，新开，耐活老号，成品号，upi（质保购物半小时内首登）",
       "category_raw": "代理-G PLUS试用",
@@ -262,27 +141,6 @@
       "in_stock": true,
       "stock_label": "库存 255",
       "url": "https://wzyp.cn/item/po3sj8",
-      "tags": [
-        "仅保首登/短效",
-        "独享成品号"
-      ]
-    },
-    {
-      "shop_id": "ldxp-16UJ4RPB",
-      "shop_name": "圣域",
-      "platform": "ldxp",
-      "goods_key": "gpwxa5",
-      "title": "iCloud邮箱Plus独享成品号|未接马|质保1小时内首登",
-      "category_raw": "G-成品号",
-      "list_price": 11,
-      "fee_rate": 3,
-      "buyer_pays_fee": true,
-      "final_price": 11.33,
-      "pay_mode": "rmb",
-      "stock_count": 46,
-      "in_stock": true,
-      "stock_label": "在售",
-      "url": "https://wzyp.cn/item/gpwxa5",
       "tags": [
         "仅保首登/短效",
         "独享成品号"
@@ -332,27 +190,6 @@
       ]
     },
     {
-      "shop_id": "ldxp-7LFUCYI0",
-      "shop_name": "FranklyBuilds的AI小店",
-      "platform": "ldxp",
-      "goods_key": "pual35",
-      "title": "iCloud邮箱|已接马|Plus独享成品号|质保1小时内首登| 已接马-Codex免验证",
-      "category_raw": "代理-G PLUS试用",
-      "list_price": 12.6,
-      "fee_rate": 3,
-      "buyer_pays_fee": true,
-      "final_price": 12.98,
-      "pay_mode": "rmb",
-      "stock_count": 41,
-      "in_stock": true,
-      "stock_label": "在售",
-      "url": "https://wzyp.cn/item/pual35",
-      "tags": [
-        "仅保首登/短效",
-        "独享成品号"
-      ]
-    },
-    {
       "shop_id": "16688-AIXIAOJIA",
       "shop_name": "AI小家",
       "platform": "16688",
@@ -376,26 +213,6 @@
       ]
     },
     {
-      "shop_id": "ldxp-Z6I0VZ0Q",
-      "shop_name": "AI 云智聪聪",
-      "platform": "ldxp",
-      "goods_key": "c43hhx",
-      "title": "【需要自己接马】Plus成品号【日抛】质保1小时内首登",
-      "category_raw": "G",
-      "list_price": 12.99,
-      "fee_rate": 3,
-      "buyer_pays_fee": true,
-      "final_price": 13.38,
-      "pay_mode": "rmb",
-      "stock_count": 5,
-      "in_stock": true,
-      "stock_label": "库存 5",
-      "url": "https://wzyp.cn/item/c43hhx",
-      "tags": [
-        "仅保首登/短效"
-      ]
-    },
-    {
       "shop_id": "ldxp-IRPBFS50",
       "shop_name": "玩去了的AI提效工具店",
       "platform": "ldxp",
@@ -413,27 +230,6 @@
       "url": "https://wzyp.cn/item/g7nvj7",
       "tags": [
         "仅保首登/短效"
-      ]
-    },
-    {
-      "shop_id": "ldxp-V2YZIFWM",
-      "shop_name": "哇咔咔的AI小店",
-      "platform": "ldxp",
-      "goods_key": "sjme6h",
-      "title": "iCloud邮箱Plus独享成品号|未接马|质保1小时内首登",
-      "category_raw": "G-plus成品号",
-      "list_price": 13,
-      "fee_rate": 3,
-      "buyer_pays_fee": true,
-      "final_price": 13.39,
-      "pay_mode": "rmb",
-      "stock_count": 27,
-      "in_stock": true,
-      "stock_label": "在售",
-      "url": "https://wzyp.cn/item/sjme6h",
-      "tags": [
-        "仅保首登/短效",
-        "独享成品号"
       ]
     },
     {
@@ -457,27 +253,6 @@
       ]
     },
     {
-      "shop_id": "ldxp-16UJ4RPB",
-      "shop_name": "圣域",
-      "platform": "ldxp",
-      "goods_key": "6svfcp",
-      "title": "iCloud邮箱|已接马|Plus独享成品号|质保1小时内首登| 已接马-Codex免验证",
-      "category_raw": "G-成品号",
-      "list_price": 13.2,
-      "fee_rate": 3,
-      "buyer_pays_fee": true,
-      "final_price": 13.6,
-      "pay_mode": "rmb",
-      "stock_count": 6,
-      "in_stock": true,
-      "stock_label": "在售",
-      "url": "https://wzyp.cn/item/6svfcp",
-      "tags": [
-        "仅保首登/短效",
-        "独享成品号"
-      ]
-    },
-    {
       "shop_id": "16688-AIXIAOJIA",
       "shop_name": "AI小家",
       "platform": "16688",
@@ -495,27 +270,6 @@
       "stock_label": "库存 49",
       "url": "https://www.16688.com.cn/shop/AIXIAOJIA?goods_no=G52005781",
       "goods_category_no": "C593214",
-      "tags": [
-        "仅保首登/短效",
-        "独享成品号"
-      ]
-    },
-    {
-      "shop_id": "ldxp-pricememo",
-      "shop_name": "彩头AI",
-      "platform": "ldxp",
-      "goods_key": "f0sdax",
-      "title": "iCloud邮箱Plus独享成品号|未接马|质保1小时内首登",
-      "category_raw": "ChatG Plus 专区",
-      "list_price": 13.8,
-      "fee_rate": 3,
-      "buyer_pays_fee": true,
-      "final_price": 14.21,
-      "pay_mode": "rmb",
-      "stock_count": 28,
-      "in_stock": true,
-      "stock_label": "在售",
-      "url": "https://wzyp.cn/item/f0sdax",
       "tags": [
         "仅保首登/短效",
         "独享成品号"
@@ -545,109 +299,6 @@
       ]
     },
     {
-      "shop_id": "ldxp-IY16OXB7",
-      "shop_name": "Ai小铺-源头供货-招代理-分销码：k6u37bm4",
-      "platform": "ldxp",
-      "goods_key": "p0ws3s",
-      "title": "iCloud邮箱|已接马|Plus独享成品号|质保1小时内首登| 已接马-Codex免验证",
-      "category_raw": "OpenAi-成品号",
-      "list_price": 14,
-      "fee_rate": 3,
-      "buyer_pays_fee": true,
-      "final_price": 14.42,
-      "pay_mode": "rmb",
-      "stock_count": 41,
-      "in_stock": true,
-      "stock_label": "在售",
-      "url": "https://wzyp.cn/item/p0ws3s",
-      "tags": [
-        "仅保首登/短效",
-        "独享成品号"
-      ]
-    },
-    {
-      "shop_id": "ldxp-7LFUCYI0",
-      "shop_name": "FranklyBuilds的AI小店",
-      "platform": "ldxp",
-      "goods_key": "207q5f",
-      "title": "【自营】 UPI Pix渠道随机 G plus成品号，已接马，账号密码2fa登录，质保首登",
-      "category_raw": "代理-G PLUS试用",
-      "list_price": 14.8,
-      "fee_rate": 3,
-      "buyer_pays_fee": true,
-      "final_price": 15.24,
-      "pay_mode": "rmb",
-      "stock_count": 43,
-      "in_stock": true,
-      "stock_label": "在售",
-      "url": "https://wzyp.cn/item/207q5f",
-      "tags": [
-        "仅保首登/短效"
-      ]
-    },
-    {
-      "shop_id": "ldxp-CA1AHXEC",
-      "shop_name": "知识平权ai小店铺",
-      "platform": "ldxp",
-      "goods_key": "fjsps6",
-      "title": "活动三天 PLUS成品号-随机邮箱-质保一小时内首登-带2FA认证-稳定性可靠-未接马",
-      "category_raw": "G日抛系列",
-      "list_price": 15,
-      "fee_rate": 3,
-      "buyer_pays_fee": true,
-      "final_price": 15.45,
-      "pay_mode": "rmb",
-      "stock_count": 69,
-      "in_stock": true,
-      "stock_label": "在售",
-      "url": "https://wzyp.cn/item/fjsps6",
-      "tags": [
-        "仅保首登/短效"
-      ]
-    },
-    {
-      "shop_id": "ldxp-A8KYS0FY",
-      "shop_name": "源头AI - Bot",
-      "platform": "ldxp",
-      "goods_key": "4k1m5y",
-      "title": "【质保首登】Plus独享成品号|未接马|质保1小时内首登",
-      "category_raw": "OpenAI 成品号",
-      "list_price": 15,
-      "fee_rate": 3,
-      "buyer_pays_fee": true,
-      "final_price": 15.45,
-      "pay_mode": "rmb",
-      "stock_count": 28,
-      "in_stock": true,
-      "stock_label": "在售",
-      "url": "https://wzyp.cn/item/4k1m5y",
-      "tags": [
-        "仅保首登/短效",
-        "独享成品号"
-      ]
-    },
-    {
-      "shop_id": "ldxp-IY16OXB7",
-      "shop_name": "Ai小铺-源头供货-招代理-分销码：k6u37bm4",
-      "platform": "ldxp",
-      "goods_key": "8b2pkt",
-      "title": "源头Plus独享成品账号| 已接马|· 账密+2FA· 质保一小时内首登· 诚招代理-可直接使用Codex",
-      "category_raw": "OpenAi-成品号",
-      "list_price": 15,
-      "fee_rate": 3,
-      "buyer_pays_fee": true,
-      "final_price": 15.45,
-      "pay_mode": "rmb",
-      "stock_count": 41,
-      "in_stock": true,
-      "stock_label": "库存 41",
-      "url": "https://wzyp.cn/item/8b2pkt",
-      "tags": [
-        "仅保首登/短效",
-        "独享成品号"
-      ]
-    },
-    {
       "shop_id": "ldxp-IRPBFS50",
       "shop_name": "玩去了的AI提效工具店",
       "platform": "ldxp",
@@ -663,26 +314,6 @@
       "in_stock": true,
       "stock_label": "在售",
       "url": "https://wzyp.cn/item/kcal10",
-      "tags": [
-        "仅保首登/短效"
-      ]
-    },
-    {
-      "shop_id": "ldxp-ODI7TT6O",
-      "shop_name": "吾爱API",
-      "platform": "ldxp",
-      "goods_key": "j4dw10",
-      "title": "plus(UPI渠道日抛成品号已接马-带账密2fa)",
-      "category_raw": "Plus账号",
-      "list_price": 15,
-      "fee_rate": 3,
-      "buyer_pays_fee": true,
-      "final_price": 15.45,
-      "pay_mode": "rmb",
-      "stock_count": 42,
-      "in_stock": true,
-      "stock_label": "库存 42",
-      "url": "https://wzyp.cn/item/j4dw10",
       "tags": [
         "仅保首登/短效"
       ]
@@ -769,108 +400,6 @@
       ]
     },
     {
-      "shop_id": "ldxp-IY16OXB7",
-      "shop_name": "Ai小铺-源头供货-招代理-分销码：k6u37bm4",
-      "platform": "ldxp",
-      "goods_key": "xumk87",
-      "title": "iCloud邮箱Plus独享成品号|未接马|质保1小时内首登",
-      "category_raw": "OpenAi-成品号",
-      "list_price": 17,
-      "fee_rate": 3,
-      "buyer_pays_fee": true,
-      "final_price": 17.51,
-      "pay_mode": "rmb",
-      "stock_count": 27,
-      "in_stock": true,
-      "stock_label": "在售",
-      "url": "https://wzyp.cn/item/xumk87",
-      "tags": [
-        "仅保首登/短效",
-        "独享成品号"
-      ]
-    },
-    {
-      "shop_id": "ldxp-IRPBFS50",
-      "shop_name": "玩去了的AI提效工具店",
-      "platform": "ldxp",
-      "goods_key": "3alaaw",
-      "title": "【自营】 UPI Pix渠道随机 G plus成品号，已接马，账号密码2fa登录，质保首登",
-      "category_raw": "【无质保】G-plus成品号",
-      "list_price": 17.8,
-      "fee_rate": 3,
-      "buyer_pays_fee": true,
-      "final_price": 18.33,
-      "pay_mode": "rmb",
-      "stock_count": 43,
-      "in_stock": true,
-      "stock_label": "在售",
-      "url": "https://wzyp.cn/item/3alaaw",
-      "tags": [
-        "仅保首登/短效"
-      ]
-    },
-    {
-      "shop_id": "ldxp-A8KYS0FY",
-      "shop_name": "源头AI - Bot",
-      "platform": "ldxp",
-      "goods_key": "qtsuyu",
-      "title": "【质保首登】PLUS-成品-已接马-域名邮箱-支持登录网页端，支持直接登录codex",
-      "category_raw": "OpenAI 成品号",
-      "list_price": 18.9,
-      "fee_rate": 3,
-      "buyer_pays_fee": true,
-      "final_price": 19.47,
-      "pay_mode": "rmb",
-      "stock_count": 4,
-      "in_stock": true,
-      "stock_label": "在售",
-      "url": "https://wzyp.cn/item/qtsuyu",
-      "tags": [
-        "仅保首登/短效"
-      ]
-    },
-    {
-      "shop_id": "ldxp-A8KYS0FY",
-      "shop_name": "源头AI - Bot",
-      "platform": "ldxp",
-      "goods_key": "867zvo",
-      "title": "【质保首登】已接马|Plus独享成品号|质保1小时内首登| 已接马-Codex免验证",
-      "category_raw": "OpenAI 成品号",
-      "list_price": 19,
-      "fee_rate": 3,
-      "buyer_pays_fee": true,
-      "final_price": 19.57,
-      "pay_mode": "rmb",
-      "stock_count": 41,
-      "in_stock": true,
-      "stock_label": "在售",
-      "url": "https://wzyp.cn/item/867zvo",
-      "tags": [
-        "仅保首登/短效",
-        "独享成品号"
-      ]
-    },
-    {
-      "shop_id": "ldxp-IRPBFS50",
-      "shop_name": "玩去了的AI提效工具店",
-      "platform": "ldxp",
-      "goods_key": "2du09z",
-      "title": "【源头质保已接马plus】plus质保首登各种邮箱手搓邮箱----密码——2fa",
-      "category_raw": "【无质保】G-plus成品号",
-      "list_price": 19,
-      "fee_rate": 3,
-      "buyer_pays_fee": true,
-      "final_price": 19.57,
-      "pay_mode": "rmb",
-      "stock_count": 26,
-      "in_stock": true,
-      "stock_label": "库存 26",
-      "url": "https://wzyp.cn/item/2du09z",
-      "tags": [
-        "仅保首登/短效"
-      ]
-    },
-    {
       "shop_id": "ldxp-pricememo",
       "shop_name": "彩头AI",
       "platform": "ldxp",
@@ -888,28 +417,6 @@
       "url": "https://wzyp.cn/item/wwr89f",
       "tags": [
         "仅保首登/短效"
-      ]
-    },
-    {
-      "shop_id": "ldxp-XBXEDJWO",
-      "shop_name": "Onefly Shop",
-      "platform": "ldxp",
-      "goods_key": "ueap8b",
-      "title": "新日期带邮箱链接-手搓upi pix渠道【质保首登】独享plus 成品号 未接马",
-      "category_raw": "G日抛plus",
-      "list_price": 19.8,
-      "fee_rate": 3,
-      "buyer_pays_fee": true,
-      "final_price": 20.39,
-      "pay_mode": "rmb",
-      "stock_count": 2,
-      "in_stock": true,
-      "stock_label": "在售",
-      "url": "https://wzyp.cn/item/ueap8b",
-      "tags": [
-        "仅保首登/短效",
-        "独享成品号",
-        "带邮箱"
       ]
     },
     {
@@ -953,166 +460,6 @@
       ]
     },
     {
-      "shop_id": "ldxp-7LFUCYI0",
-      "shop_name": "FranklyBuilds的AI小店",
-      "platform": "ldxp",
-      "goods_key": "naq9wr",
-      "title": "【自营3天以上老号-质保3天】 G plus 已接马，账号密码2fa，可cpa,sub2,质保首登",
-      "category_raw": "代理-G PLUS试用",
-      "list_price": 23.71,
-      "fee_rate": 3,
-      "buyer_pays_fee": true,
-      "final_price": 24.42,
-      "pay_mode": "rmb",
-      "stock_count": 6,
-      "in_stock": true,
-      "stock_label": "在售",
-      "url": "https://wzyp.cn/item/naq9wr",
-      "tags": [
-        "仅保首登/短效"
-      ]
-    },
-    {
-      "shop_id": "ldxp-IRPBFS50",
-      "shop_name": "玩去了的AI提效工具店",
-      "platform": "ldxp",
-      "goods_key": "9qaxd5",
-      "title": "IC/Gmail 邮件成品Plus（质保首登）- UPI（已接马）",
-      "category_raw": "【无质保】G-plus成品号",
-      "list_price": 25,
-      "fee_rate": 3,
-      "buyer_pays_fee": true,
-      "final_price": 25.75,
-      "pay_mode": "rmb",
-      "stock_count": 244,
-      "in_stock": true,
-      "stock_label": "在售",
-      "url": "https://wzyp.cn/item/9qaxd5",
-      "tags": [
-        "仅保首登/短效"
-      ]
-    },
-    {
-      "shop_id": "ldxp-V2YZIFWM",
-      "shop_name": "哇咔咔的AI小店",
-      "platform": "ldxp",
-      "goods_key": "qvi7kx",
-      "title": "IC/Gmail 邮件成品Plus（质保首登）- UPI（已接马）",
-      "category_raw": "G-plus成品号",
-      "list_price": 26,
-      "fee_rate": 3,
-      "buyer_pays_fee": true,
-      "final_price": 26.78,
-      "pay_mode": "rmb",
-      "stock_count": 244,
-      "in_stock": true,
-      "stock_label": "在售",
-      "url": "https://wzyp.cn/item/qvi7kx",
-      "tags": [
-        "仅保首登/短效"
-      ]
-    },
-    {
-      "shop_id": "ldxp-8PYPONF6",
-      "shop_name": "ikun",
-      "platform": "ldxp",
-      "goods_key": "jnerom",
-      "title": "IC/Gmail 邮件成品Plus（质保首登）- UPI（已接马）",
-      "category_raw": "G-PLUS",
-      "list_price": 26,
-      "fee_rate": 3,
-      "buyer_pays_fee": true,
-      "final_price": 26.78,
-      "pay_mode": "rmb",
-      "stock_count": 244,
-      "in_stock": true,
-      "stock_label": "在售",
-      "url": "https://wzyp.cn/item/jnerom",
-      "tags": [
-        "仅保首登/短效"
-      ]
-    },
-    {
-      "shop_id": "ldxp-IY16OXB7",
-      "shop_name": "Ai小铺-源头供货-招代理-分销码：k6u37bm4",
-      "platform": "ldxp",
-      "goods_key": "10msb9",
-      "title": "已接马-iCloud邮箱-PLUS成品号-质保一小时内首登-带2FA认证-已接马可网页可直接登录codex免验证",
-      "category_raw": "OpenAi-成品号",
-      "list_price": 28,
-      "fee_rate": 3,
-      "buyer_pays_fee": true,
-      "final_price": 28.84,
-      "pay_mode": "rmb",
-      "stock_count": 1,
-      "in_stock": true,
-      "stock_label": "在售",
-      "url": "https://wzyp.cn/item/10msb9",
-      "tags": [
-        "仅保首登/短效"
-      ]
-    },
-    {
-      "shop_id": "ldxp-911",
-      "shop_name": "金幺の小店",
-      "platform": "ldxp",
-      "goods_key": "83k02j",
-      "title": "IC/Gmail 邮件成品Plus（质保首登）- UPI（已接马）",
-      "category_raw": "Open / AI",
-      "list_price": 28,
-      "fee_rate": 3,
-      "buyer_pays_fee": true,
-      "final_price": 28.84,
-      "pay_mode": "rmb",
-      "stock_count": 244,
-      "in_stock": true,
-      "stock_label": "在售",
-      "url": "https://wzyp.cn/item/83k02j",
-      "tags": [
-        "仅保首登/短效"
-      ]
-    },
-    {
-      "shop_id": "ldxp-7LFUCYI0",
-      "shop_name": "FranklyBuilds的AI小店",
-      "platform": "ldxp",
-      "goods_key": "2wxnq8",
-      "title": "已接马-iCloud邮箱-PLUS成品号-质保一小时内首登-带2FA认证-已接马可网页可直接登录codex免验证",
-      "category_raw": "代理-G PLUS试用",
-      "list_price": 28,
-      "fee_rate": 3,
-      "buyer_pays_fee": true,
-      "final_price": 28.84,
-      "pay_mode": "rmb",
-      "stock_count": 1,
-      "in_stock": true,
-      "stock_label": "在售",
-      "url": "https://wzyp.cn/item/2wxnq8",
-      "tags": [
-        "仅保首登/短效"
-      ]
-    },
-    {
-      "shop_id": "ldxp-16UJ4RPB",
-      "shop_name": "圣域",
-      "platform": "ldxp",
-      "goods_key": "vop5sm",
-      "title": "已接马-iCloud邮箱-PLUS成品号-质保一小时内首登-带2FA认证-已接马可网页可直接登录codex免验证",
-      "category_raw": "G-成品号",
-      "list_price": 28.6,
-      "fee_rate": 3,
-      "buyer_pays_fee": true,
-      "final_price": 29.46,
-      "pay_mode": "rmb",
-      "stock_count": 1,
-      "in_stock": true,
-      "stock_label": "在售",
-      "url": "https://wzyp.cn/item/vop5sm",
-      "tags": [
-        "仅保首登/短效"
-      ]
-    },
-    {
       "shop_id": "ldxp-Lucoo",
       "shop_name": "Lucoo",
       "platform": "ldxp",
@@ -1133,206 +480,6 @@
       ]
     },
     {
-      "shop_id": "ldxp-IRPBFS50",
-      "shop_name": "玩去了的AI提效工具店",
-      "platform": "ldxp",
-      "goods_key": "ge5k21",
-      "title": "已接马-iCloud邮箱-PLUS成品号-质保一小时内首登-带2FA认证-已接马可网页可直接登录codex免验证",
-      "category_raw": "【无质保】G-plus成品号",
-      "list_price": 31,
-      "fee_rate": 3,
-      "buyer_pays_fee": true,
-      "final_price": 31.93,
-      "pay_mode": "rmb",
-      "stock_count": 1,
-      "in_stock": true,
-      "stock_label": "在售",
-      "url": "https://wzyp.cn/item/ge5k21",
-      "tags": [
-        "仅保首登/短效"
-      ]
-    },
-    {
-      "shop_id": "ldxp-IY16OXB7",
-      "shop_name": "Ai小铺-源头供货-招代理-分销码：k6u37bm4",
-      "platform": "ldxp",
-      "goods_key": "6xo951",
-      "title": "PLUS成品号-iCloud/Gmail邮箱-质保12小时内首登-带2FA认证-稳定性可靠-未接马",
-      "category_raw": "OpenAi-成品号",
-      "list_price": 32,
-      "fee_rate": 3,
-      "buyer_pays_fee": true,
-      "final_price": 32.96,
-      "pay_mode": "rmb",
-      "stock_count": 3,
-      "in_stock": true,
-      "stock_label": "在售",
-      "url": "https://wzyp.cn/item/6xo951",
-      "tags": [
-        "仅保首登/短效"
-      ]
-    },
-    {
-      "shop_id": "ldxp-IY16OXB7",
-      "shop_name": "Ai小铺-源头供货-招代理-分销码：k6u37bm4",
-      "platform": "ldxp",
-      "goods_key": "sq91jv",
-      "title": "已接马--PLUS成品号-质保12内首登-带2FA认证稳定版本-可网页-可直接登录codex免手机号验证",
-      "category_raw": "OpenAi-成品号",
-      "list_price": 33,
-      "fee_rate": 3,
-      "buyer_pays_fee": true,
-      "final_price": 33.99,
-      "pay_mode": "rmb",
-      "stock_count": 14,
-      "in_stock": true,
-      "stock_label": "在售",
-      "url": "https://wzyp.cn/item/sq91jv",
-      "tags": [
-        "仅保首登/短效"
-      ]
-    },
-    {
-      "shop_id": "ldxp-16UJ4RPB",
-      "shop_name": "圣域",
-      "platform": "ldxp",
-      "goods_key": "rl40da",
-      "title": "PLUS成品号-iCloud/Gmail邮箱-质保12小时内首登-带2FA认证-稳定性可靠-未接马",
-      "category_raw": "G-成品号",
-      "list_price": 33,
-      "fee_rate": 3,
-      "buyer_pays_fee": true,
-      "final_price": 33.99,
-      "pay_mode": "rmb",
-      "stock_count": 3,
-      "in_stock": true,
-      "stock_label": "在售",
-      "url": "https://wzyp.cn/item/rl40da",
-      "tags": [
-        "仅保首登/短效"
-      ]
-    },
-    {
-      "shop_id": "ldxp-IY16OXB7",
-      "shop_name": "Ai小铺-源头供货-招代理-分销码：k6u37bm4",
-      "platform": "ldxp",
-      "goods_key": "z9z9lr",
-      "title": "PLUS-稳定成品-实卡开通-非日抛-已接马-可网页可直接登录codex免验证",
-      "category_raw": "OpenAi-成品号",
-      "list_price": 35,
-      "fee_rate": 3,
-      "buyer_pays_fee": true,
-      "final_price": 36.05,
-      "pay_mode": "rmb",
-      "stock_count": 5,
-      "in_stock": true,
-      "stock_label": "在售",
-      "url": "https://wzyp.cn/item/z9z9lr",
-      "tags": [
-        "仅保首登/短效"
-      ]
-    },
-    {
-      "shop_id": "ldxp-16UJ4RPB",
-      "shop_name": "圣域",
-      "platform": "ldxp",
-      "goods_key": "3tnu1r",
-      "title": "已接马--PLUS成品号-质保12内首登-带2FA认证稳定版本-可网页-可直接登录codex免手机号验证",
-      "category_raw": "G-成品号",
-      "list_price": 35.2,
-      "fee_rate": 3,
-      "buyer_pays_fee": true,
-      "final_price": 36.26,
-      "pay_mode": "rmb",
-      "stock_count": 14,
-      "in_stock": true,
-      "stock_label": "在售",
-      "url": "https://wzyp.cn/item/3tnu1r",
-      "tags": [
-        "仅保首登/短效"
-      ]
-    },
-    {
-      "shop_id": "ldxp-16UJ4RPB",
-      "shop_name": "圣域",
-      "platform": "ldxp",
-      "goods_key": "ajtbvj",
-      "title": "PLUS-稳定成品-实卡开通-非日抛-已接马-可网页可直接登录codex免验证",
-      "category_raw": "G-成品号",
-      "list_price": 35.2,
-      "fee_rate": 3,
-      "buyer_pays_fee": true,
-      "final_price": 36.26,
-      "pay_mode": "rmb",
-      "stock_count": 5,
-      "in_stock": true,
-      "stock_label": "在售",
-      "url": "https://wzyp.cn/item/ajtbvj",
-      "tags": [
-        "仅保首登/短效"
-      ]
-    },
-    {
-      "shop_id": "ldxp-V2YZIFWM",
-      "shop_name": "哇咔咔的AI小店",
-      "platform": "ldxp",
-      "goods_key": "xhh90p",
-      "title": "PLUS成品号-iCloud/Gmail邮箱-质保12小时内首登-带2FA认证-稳定性可靠-未接马",
-      "category_raw": "G-plus成品号",
-      "list_price": 36,
-      "fee_rate": 3,
-      "buyer_pays_fee": true,
-      "final_price": 37.08,
-      "pay_mode": "rmb",
-      "stock_count": 3,
-      "in_stock": true,
-      "stock_label": "在售",
-      "url": "https://wzyp.cn/item/xhh90p",
-      "tags": [
-        "仅保首登/短效"
-      ]
-    },
-    {
-      "shop_id": "ldxp-A8KYS0FY",
-      "shop_name": "源头AI - Bot",
-      "platform": "ldxp",
-      "goods_key": "cmqbbu",
-      "title": "【质保首登】已接马--PLUS成品号-质保12内首登-带2FA认证稳定版本-可网页-可直接登录codex免手机号验证",
-      "category_raw": "OpenAI 成品号",
-      "list_price": 37,
-      "fee_rate": 3,
-      "buyer_pays_fee": true,
-      "final_price": 38.11,
-      "pay_mode": "rmb",
-      "stock_count": 14,
-      "in_stock": true,
-      "stock_label": "在售",
-      "url": "https://wzyp.cn/item/cmqbbu",
-      "tags": [
-        "仅保首登/短效"
-      ]
-    },
-    {
-      "shop_id": "ldxp-A8KYS0FY",
-      "shop_name": "源头AI - Bot",
-      "platform": "ldxp",
-      "goods_key": "9clbhx",
-      "title": "【质保12h】PLUS-稳定成品-实卡开通-非日抛-已接马-可网页可直接登录codex免验证",
-      "category_raw": "OpenAI 成品号",
-      "list_price": 47,
-      "fee_rate": 3,
-      "buyer_pays_fee": true,
-      "final_price": 48.41,
-      "pay_mode": "rmb",
-      "stock_count": 5,
-      "in_stock": true,
-      "stock_label": "在售",
-      "url": "https://wzyp.cn/item/9clbhx",
-      "tags": [
-        "仅保首登/短效"
-      ]
-    },
-    {
       "shop_id": "ldxp-EIPG9I9L",
       "shop_name": "牛爷爷的AI小站",
       "platform": "ldxp",
@@ -1348,26 +495,6 @@
       "in_stock": false,
       "stock_label": "缺货",
       "url": "https://wzyp.cn/item/rvprpz",
-      "tags": [
-        "仅保首登/短效"
-      ]
-    },
-    {
-      "shop_id": "ldxp-Z6I0VZ0Q",
-      "shop_name": "AI 云智聪聪",
-      "platform": "ldxp",
-      "goods_key": "fwn263",
-      "title": "【已接马 日抛 plus】反代专用 发RT 适合中专站 不会用不要买！！！不售后 ！！",
-      "category_raw": "G",
-      "list_price": 5.79,
-      "fee_rate": 3,
-      "buyer_pays_fee": true,
-      "final_price": 5.96,
-      "pay_mode": "rmb",
-      "stock_count": 0,
-      "in_stock": false,
-      "stock_label": "缺货",
-      "url": "https://wzyp.cn/item/fwn263",
       "tags": [
         "仅保首登/短效"
       ]
@@ -1607,46 +734,6 @@
       ]
     },
     {
-      "shop_id": "ldxp-IRPBFS50",
-      "shop_name": "玩去了的AI提效工具店",
-      "platform": "ldxp",
-      "goods_key": "jkzj14",
-      "title": "codex-upi渠道（带rt不带帐密已接马）质保首登-库存upi，只能反代使用！！！cockpit格式 有转换格式网站",
-      "category_raw": "【无质保】G-plus成品号",
-      "list_price": 15,
-      "fee_rate": 3,
-      "buyer_pays_fee": true,
-      "final_price": 15.45,
-      "pay_mode": "rmb",
-      "stock_count": 0,
-      "in_stock": false,
-      "stock_label": "缺货",
-      "url": "https://wzyp.cn/item/jkzj14",
-      "tags": [
-        "仅保首登/短效"
-      ]
-    },
-    {
-      "shop_id": "ldxp-C3C5NVNK",
-      "shop_name": "商家6725",
-      "platform": "ldxp",
-      "goods_key": "8s1nx1",
-      "title": "新日期-【upi渠道】Plus带取件地址！质保首登成品号-未接马",
-      "category_raw": "G成品号",
-      "list_price": 15.85,
-      "fee_rate": 3,
-      "buyer_pays_fee": true,
-      "final_price": 16.33,
-      "pay_mode": "rmb",
-      "stock_count": 0,
-      "in_stock": false,
-      "stock_label": "缺货",
-      "url": "https://wzyp.cn/item/8s1nx1",
-      "tags": [
-        "仅保首登/短效"
-      ]
-    },
-    {
       "shop_id": "ldxp-antmall",
       "shop_name": "蚂蚁AI",
       "platform": "ldxp",
@@ -1662,46 +749,6 @@
       "in_stock": false,
       "stock_label": "缺货",
       "url": "https://wzyp.cn/item/su8zbr",
-      "tags": [
-        "仅保首登/短效"
-      ]
-    },
-    {
-      "shop_id": "ldxp-ODI7TT6O",
-      "shop_name": "吾爱API",
-      "platform": "ldxp",
-      "goods_key": "r0fijw",
-      "title": "周限额 plus 12.14 ｜个人自用优选｜首登质保｜未接马｜账号+密码+2FA｜诚招代理",
-      "category_raw": "Plus账号",
-      "list_price": 19,
-      "fee_rate": 3,
-      "buyer_pays_fee": true,
-      "final_price": 19.57,
-      "pay_mode": "rmb",
-      "stock_count": 0,
-      "in_stock": false,
-      "stock_label": "缺货",
-      "url": "https://wzyp.cn/item/r0fijw",
-      "tags": [
-        "仅保首登/短效"
-      ]
-    },
-    {
-      "shop_id": "ldxp-XBXEDJWO",
-      "shop_name": "Onefly Shop",
-      "platform": "ldxp",
-      "goods_key": "sgp5ka",
-      "title": "G成品号plus质保首登一个小时（未接马！其他无售后）",
-      "category_raw": "G成品号（限时）",
-      "list_price": 20.7,
-      "fee_rate": 3,
-      "buyer_pays_fee": true,
-      "final_price": 21.32,
-      "pay_mode": "rmb",
-      "stock_count": 0,
-      "in_stock": false,
-      "stock_label": "缺货",
-      "url": "https://wzyp.cn/item/sgp5ka",
       "tags": [
         "仅保首登/短效"
       ]
@@ -1832,27 +879,6 @@
       ]
     },
     {
-      "shop_id": "ldxp-A8KYS0FY",
-      "shop_name": "源头AI - Bot",
-      "platform": "ldxp",
-      "goods_key": "30cl9o",
-      "title": "【质保首登】Plus独享成品账号纯手工|未接马|账密+2fa",
-      "category_raw": "OpenAI 成品号",
-      "list_price": 28,
-      "fee_rate": 3,
-      "buyer_pays_fee": true,
-      "final_price": 28.84,
-      "pay_mode": "rmb",
-      "stock_count": 0,
-      "in_stock": false,
-      "stock_label": "缺货",
-      "url": "https://wzyp.cn/item/30cl9o",
-      "tags": [
-        "仅保首登/短效",
-        "独享成品号"
-      ]
-    },
-    {
       "shop_id": "ldxp-ODI7TT6O",
       "shop_name": "吾爱API",
       "platform": "ldxp",
@@ -1912,26 +938,6 @@
       "tags": [
         "仅保首登/短效",
         "独享成品号"
-      ]
-    },
-    {
-      "shop_id": "ldxp-A8KYS0FY",
-      "shop_name": "源头AI - Bot",
-      "platform": "ldxp",
-      "goods_key": "2mglgo",
-      "title": "【质保首登】Plus已接马成品账号 纯手工",
-      "category_raw": "OpenAI 成品号",
-      "list_price": 30.5,
-      "fee_rate": 3,
-      "buyer_pays_fee": true,
-      "final_price": 31.41,
-      "pay_mode": "rmb",
-      "stock_count": 0,
-      "in_stock": false,
-      "stock_label": "缺货",
-      "url": "https://wzyp.cn/item/2mglgo",
-      "tags": [
-        "仅保首登/短效"
       ]
     },
     {

@@ -106,12 +106,13 @@
     "name": "Google Antigravity 反重力账号",
     "desc": "购买前核实开发工具登录权限、可用额度与账号恢复方式。",
     "official_usd": null,
-    "min_valid_price": 0.1,
+    "min_valid_price": 12,
     "max_valid_price": 1600,
     "include": [],
     "any_of": ["antigravity", "反重力"],
-    "exclude": ["接码", "代过", "不支持反重力", "不支持antigravity", "无法使用反重力", "不含反重力"],
-    "title_pattern": "反重力|antigravity"
+    "exclude": ["接码", "接马", "代过", "不支持反重力", "不支持antigravity", "无法使用反重力", "不含反重力", "扫码", "解决方法", "二次验证", "焚诀", "教程", "攻略", "过验证"],
+    "title_pattern": "反重力|antigravity",
+    "title_exclude": ["不支持反重力", "不含反重力", "扫码", "解决", "方法", "焚诀", "教程", "过验证"]
   },
   {
     "sku": "gpt_plus_topup",
@@ -150,7 +151,8 @@
     "max_valid_price": 75,
     "include": ["plus"],
     "any_of": ["短效", "日抛", "质保首登", "保首登", "首登", "天卡", "周卡", "特价"],
-    "exclude": ["team", "pro", "直充", "代充", "接码", "free", "免费", "grok", "gemini", "claude"]
+    "exclude": ["team", "pro", "直充", "代充", "接码", "接马", "验证码", "free", "免费", "grok", "gemini", "claude"],
+    "title_exclude": ["接码", "接马", "验证码"]
   },
   {
     "sku": "gpt_pro_100",
@@ -163,7 +165,8 @@
     "max_valid_price": 950,
     "include": ["pro"],
     "any_of": ["100", "5x", "10x"],
-    "exclude": ["200", "20x", "500", "gemini", "claude", "grok", "capcut", "cursor", "接码"]
+    "exclude": ["200", "20x", "500", "50x", "1000美金", "gemini", "claude", "grok", "capcut", "cursor", "接码", "接马"],
+    "title_exclude": ["50x", "500", "1000美金"]
   },
   {
     "sku": "gpt_pro_200",
@@ -176,7 +179,8 @@
     "max_valid_price": 2000,
     "include": ["pro"],
     "any_of": ["200", "20x"],
-    "exclude": ["100", "500", "gemini", "claude", "grok", "capcut", "cursor", "接码"]
+    "exclude": ["100", "500", "50x", "gemini", "claude", "grok", "capcut", "cursor", "接码", "接马"],
+    "title_exclude": ["5x", "不支持升级", "100美金"]
   },
   {
     "sku": "gpt_team",
@@ -224,11 +228,13 @@
     "name": "Gemini Ultra 会员/成品号",
     "desc": "Google Gemini Ultra 高配会员账号或家庭席位，适合重度视频生成与高额度使用。",
     "official_usd": 99.99,
-    "min_valid_price": 40,
+    "min_valid_price": 80,
     "max_valid_price": 2000,
     "include": ["gemini", "ultra"],
     "any_of": ["ultra"],
-    "exclude": ["接码"]
+    "exclude": ["接码", "接马", "跳码", "过验证", "人工协助", "解决"],
+    "title_pattern": "gemini.*ultra|ultra.*gemini",
+    "title_exclude": ["跳码", "过验证", "人工协助", "解决", "方法"]
   },
   {
     "sku": "claude_pro",
@@ -241,7 +247,8 @@
     "max_valid_price": 550,
     "include": ["claude"],
     "any_of": ["pro", "直充", "代充", "成品", "独享", "月付", "月卡"],
-    "exclude": ["max", "5x", "20x", "kyc", "接码", "免费", "白号", "普号"]
+    "exclude": ["max", "5x", "20x", "kyc", "接码", "免费", "白号", "普号"],
+    "title_pattern": "claude"
   },
   {
     "sku": "claude_max",
@@ -254,7 +261,8 @@
     "max_valid_price": 3200,
     "include": ["claude"],
     "any_of": ["max", "5x", "20x"],
-    "exclude": ["kyc", "接码"]
+    "exclude": ["kyc", "接码"],
+    "title_pattern": "claude"
   },
   {
     "sku": "claude_kyc",
@@ -267,7 +275,8 @@
     "max_valid_price": 500,
     "include": ["claude", "kyc"],
     "any_of": ["kyc"],
-    "exclude": []
+    "exclude": [],
+    "title_pattern": "claude"
   },
   {
     "sku": "grok_super",
@@ -330,8 +339,10 @@
     "official_usd": null,
     "min_valid_price": 0.2,
     "max_valid_price": 80,
-    "include": ["接码"],
-    "any_of": ["cursor", "meta", "muse", "paypal", "通用", "短信", "接码"],
-    "exclude": ["plus独享", "成品账号"]
+    "include": [],
+    "any_of": ["cursor", "meta", "muse", "paypal", "通用", "短信", "接码", "接马"],
+    "exclude": ["plus独享", "成品账号", "普通账号", "白号", "空邮箱", "账号转移"],
+    "title_pattern": "接码|接马|短信验证|otp",
+    "title_exclude": ["普通账号", "成品号", "白号", "空邮箱"]
   }
 ]

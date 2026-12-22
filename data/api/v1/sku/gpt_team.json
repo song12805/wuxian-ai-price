@@ -11,12 +11,12 @@
   "lowest_price": 6,
   "lowest_shop": "AI客栈",
   "lowest_url": "https://www.16688.com.cn/shop/S981664?goods_no=G80172845",
-  "avg_price": 219.06,
+  "avg_price": 151.99,
   "save_percent": 97,
   "in_stock_shops": 19,
   "total_shops": 25,
-  "in_stock_offers": 60,
-  "total_offers": 193,
+  "in_stock_offers": 52,
+  "total_offers": 185,
   "offers": [
     {
       "shop_id": "16688-S981664",
@@ -887,94 +887,6 @@
       ]
     },
     {
-      "shop_id": "acg-aisoupro",
-      "shop_name": "aisou.pro",
-      "platform": "acgfaka",
-      "goods_key": "47",
-      "title": "GPT Team 母号代充(2个标准席位)",
-      "category_raw": "ChatGPT",
-      "list_price": 330,
-      "fee_rate": 0,
-      "fee_unknown": true,
-      "buyer_pays_fee": false,
-      "final_price": 330,
-      "pay_mode": "rmb",
-      "stock_count": 11,
-      "in_stock": true,
-      "stock_label": "库存 11",
-      "url": "https://aisou.pro/?cid=7&mid=47",
-      "delivery_way": 0,
-      "tags": [
-        "自有号直充"
-      ]
-    },
-    {
-      "shop_id": "acg-aisoupro",
-      "shop_name": "aisou.pro",
-      "platform": "acgfaka",
-      "goods_key": "47",
-      "title": "GPT Team 母号代充(2个标准席位)",
-      "category_raw": "Grok·X·Cursor 三合一订阅",
-      "list_price": 330,
-      "fee_rate": 0,
-      "fee_unknown": true,
-      "buyer_pays_fee": false,
-      "final_price": 330,
-      "pay_mode": "rmb",
-      "stock_count": 11,
-      "in_stock": true,
-      "stock_label": "库存 11",
-      "url": "https://aisou.pro/?cid=9&mid=47",
-      "delivery_way": 0,
-      "tags": [
-        "自有号直充"
-      ]
-    },
-    {
-      "shop_id": "acg-aisoupro",
-      "shop_name": "aisou.pro",
-      "platform": "acgfaka",
-      "goods_key": "47",
-      "title": "GPT Team 母号代充(2个标准席位)",
-      "category_raw": "币安使用教程",
-      "list_price": 330,
-      "fee_rate": 0,
-      "fee_unknown": true,
-      "buyer_pays_fee": false,
-      "final_price": 330,
-      "pay_mode": "rmb",
-      "stock_count": 11,
-      "in_stock": true,
-      "stock_label": "库存 11",
-      "url": "https://aisou.pro/?cid=14&mid=47",
-      "delivery_way": 0,
-      "tags": [
-        "自有号直充"
-      ]
-    },
-    {
-      "shop_id": "acg-aisoupro",
-      "shop_name": "aisou.pro",
-      "platform": "acgfaka",
-      "goods_key": "47",
-      "title": "GPT Team 母号代充(2个标准席位)",
-      "category_raw": "欧意使用教程",
-      "list_price": 330,
-      "fee_rate": 0,
-      "fee_unknown": true,
-      "buyer_pays_fee": false,
-      "final_price": 330,
-      "pay_mode": "rmb",
-      "stock_count": 11,
-      "in_stock": true,
-      "stock_label": "库存 11",
-      "url": "https://aisou.pro/?cid=15&mid=47",
-      "delivery_way": 0,
-      "tags": [
-        "自有号直充"
-      ]
-    },
-    {
       "shop_id": "ldxp-AEUQ8PP3",
       "shop_name": "ai教父",
       "platform": "ldxp",
@@ -1047,94 +959,6 @@
       "in_stock": true,
       "stock_label": "库存 12",
       "url": "https://aisou.pro/?cid=recommend&mid=73",
-      "delivery_way": 0,
-      "tags": [
-        "自有号直充"
-      ]
-    },
-    {
-      "shop_id": "acg-aisoupro",
-      "shop_name": "aisou.pro",
-      "platform": "acgfaka",
-      "goods_key": "73",
-      "title": "GPT Team 5X母号代充(1个高级+1个标准席位)",
-      "category_raw": "ChatGPT",
-      "list_price": 980,
-      "fee_rate": 0,
-      "fee_unknown": true,
-      "buyer_pays_fee": false,
-      "final_price": 980,
-      "pay_mode": "rmb",
-      "stock_count": 12,
-      "in_stock": true,
-      "stock_label": "库存 12",
-      "url": "https://aisou.pro/?cid=7&mid=73",
-      "delivery_way": 0,
-      "tags": [
-        "自有号直充"
-      ]
-    },
-    {
-      "shop_id": "acg-aisoupro",
-      "shop_name": "aisou.pro",
-      "platform": "acgfaka",
-      "goods_key": "73",
-      "title": "GPT Team 5X母号代充(1个高级+1个标准席位)",
-      "category_raw": "Grok·X·Cursor 三合一订阅",
-      "list_price": 980,
-      "fee_rate": 0,
-      "fee_unknown": true,
-      "buyer_pays_fee": false,
-      "final_price": 980,
-      "pay_mode": "rmb",
-      "stock_count": 12,
-      "in_stock": true,
-      "stock_label": "库存 12",
-      "url": "https://aisou.pro/?cid=9&mid=73",
-      "delivery_way": 0,
-      "tags": [
-        "自有号直充"
-      ]
-    },
-    {
-      "shop_id": "acg-aisoupro",
-      "shop_name": "aisou.pro",
-      "platform": "acgfaka",
-      "goods_key": "73",
-      "title": "GPT Team 5X母号代充(1个高级+1个标准席位)",
-      "category_raw": "币安使用教程",
-      "list_price": 980,
-      "fee_rate": 0,
-      "fee_unknown": true,
-      "buyer_pays_fee": false,
-      "final_price": 980,
-      "pay_mode": "rmb",
-      "stock_count": 12,
-      "in_stock": true,
-      "stock_label": "库存 12",
-      "url": "https://aisou.pro/?cid=14&mid=73",
-      "delivery_way": 0,
-      "tags": [
-        "自有号直充"
-      ]
-    },
-    {
-      "shop_id": "acg-aisoupro",
-      "shop_name": "aisou.pro",
-      "platform": "acgfaka",
-      "goods_key": "73",
-      "title": "GPT Team 5X母号代充(1个高级+1个标准席位)",
-      "category_raw": "欧意使用教程",
-      "list_price": 980,
-      "fee_rate": 0,
-      "fee_unknown": true,
-      "buyer_pays_fee": false,
-      "final_price": 980,
-      "pay_mode": "rmb",
-      "stock_count": 12,
-      "in_stock": true,
-      "stock_label": "库存 12",
-      "url": "https://aisou.pro/?cid=15&mid=73",
       "delivery_way": 0,
       "tags": [
         "自有号直充"

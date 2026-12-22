@@ -15,8 +15,8 @@
   "save_percent": null,
   "in_stock_shops": 1,
   "total_shops": 1,
-  "in_stock_offers": 4,
-  "total_offers": 4,
+  "in_stock_offers": 1,
+  "total_offers": 1,
   "offers": [
     {
       "shop_id": "acg-aisoupro",
@@ -35,72 +35,6 @@
       "in_stock": true,
       "stock_label": "库存 37",
       "url": "https://aisou.pro/?cid=recommend&mid=88",
-      "delivery_way": 0,
-      "tags": [
-        "自有号直充"
-      ]
-    },
-    {
-      "shop_id": "acg-aisoupro",
-      "shop_name": "aisou.pro",
-      "platform": "acgfaka",
-      "goods_key": "88",
-      "title": "ChatGPT Plus 菲区半价优惠代充卡密",
-      "category_raw": "ChatGPT",
-      "list_price": 56,
-      "fee_rate": 0,
-      "fee_unknown": true,
-      "buyer_pays_fee": false,
-      "final_price": 56,
-      "pay_mode": "rmb",
-      "stock_count": 37,
-      "in_stock": true,
-      "stock_label": "库存 37",
-      "url": "https://aisou.pro/?cid=7&mid=88",
-      "delivery_way": 0,
-      "tags": [
-        "自有号直充"
-      ]
-    },
-    {
-      "shop_id": "acg-aisoupro",
-      "shop_name": "aisou.pro",
-      "platform": "acgfaka",
-      "goods_key": "88",
-      "title": "ChatGPT Plus 菲区半价优惠代充卡密",
-      "category_raw": "币安使用教程",
-      "list_price": 56,
-      "fee_rate": 0,
-      "fee_unknown": true,
-      "buyer_pays_fee": false,
-      "final_price": 56,
-      "pay_mode": "rmb",
-      "stock_count": 37,
-      "in_stock": true,
-      "stock_label": "库存 37",
-      "url": "https://aisou.pro/?cid=14&mid=88",
-      "delivery_way": 0,
-      "tags": [
-        "自有号直充"
-      ]
-    },
-    {
-      "shop_id": "acg-aisoupro",
-      "shop_name": "aisou.pro",
-      "platform": "acgfaka",
-      "goods_key": "88",
-      "title": "ChatGPT Plus 菲区半价优惠代充卡密",
-      "category_raw": "欧意使用教程",
-      "list_price": 56,
-      "fee_rate": 0,
-      "fee_unknown": true,
-      "buyer_pays_fee": false,
-      "final_price": 56,
-      "pay_mode": "rmb",
-      "stock_count": 37,
-      "in_stock": true,
-      "stock_label": "库存 37",
-      "url": "https://aisou.pro/?cid=15&mid=88",
       "delivery_way": 0,
       "tags": [
         "自有号直充"

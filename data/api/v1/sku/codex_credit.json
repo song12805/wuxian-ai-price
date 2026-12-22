@@ -11,12 +11,12 @@
   "lowest_price": 1.16,
   "lowest_shop": "彩头AI",
   "lowest_url": "https://wzyp.cn/item/kbtqmd",
-  "avg_price": 122.11,
+  "avg_price": 118.81,
   "save_percent": null,
-  "in_stock_shops": 33,
-  "total_shops": 35,
+  "in_stock_shops": 32,
+  "total_shops": 34,
   "in_stock_offers": 142,
-  "total_offers": 155,
+  "total_offers": 157,
   "offers": [
     {
       "shop_id": "ldxp-pricememo",
@@ -108,6 +108,24 @@
       "in_stock": true,
       "stock_label": "库存 787",
       "url": "https://wzyp.cn/item/ghgepv",
+      "tags": []
+    },
+    {
+      "shop_id": "ldxp-ZPISRC7G",
+      "shop_name": "琪琪科技",
+      "platform": "ldxp",
+      "goods_key": "eld4og",
+      "title": "G free账号【双接马】【独立邮箱-邮箱四段账密】【2fa】codex 10个起拍",
+      "category_raw": "Claude FREE白号/普号",
+      "list_price": 1.24,
+      "fee_rate": 3,
+      "buyer_pays_fee": true,
+      "final_price": 1.28,
+      "pay_mode": "rmb",
+      "stock_count": 710,
+      "in_stock": true,
+      "stock_label": "库存 710",
+      "url": "https://wzyp.cn/item/eld4og",
       "tags": []
     },
     {
@@ -511,24 +529,6 @@
       "tags": []
     },
     {
-      "shop_id": "ldxp-W6IZFM8B",
-      "shop_name": "哆啦A梦的AI小铺",
-      "platform": "ldxp",
-      "goods_key": "6jjnuw",
-      "title": "50刀余额充值(首次接触用户推荐下单这个套餐)",
-      "category_raw": "AI 新境平台充值 Claude、Codex均可用【余额分组】",
-      "list_price": 9.99,
-      "fee_rate": 3,
-      "buyer_pays_fee": true,
-      "final_price": 10.29,
-      "pay_mode": "rmb",
-      "stock_count": 167,
-      "in_stock": true,
-      "stock_label": "在售",
-      "url": "https://wzyp.cn/item/6jjnuw",
-      "tags": []
-    },
-    {
       "shop_id": "ldxp-IY16OXB7",
       "shop_name": "Ai小铺-源头供货-招代理-分销码：k6u37bm4",
       "platform": "ldxp",
@@ -544,24 +544,6 @@
       "in_stock": true,
       "stock_label": "在售",
       "url": "https://wzyp.cn/item/j9gfnc",
-      "tags": []
-    },
-    {
-      "shop_id": "ldxp-W6IZFM8B",
-      "shop_name": "哆啦A梦的AI小铺",
-      "platform": "ldxp",
-      "goods_key": "kpxrt1",
-      "title": "并发+5",
-      "category_raw": "AI 新境平台充值 Claude、Codex均可用【余额分组】",
-      "list_price": 10,
-      "fee_rate": 3,
-      "buyer_pays_fee": true,
-      "final_price": 10.3,
-      "pay_mode": "rmb",
-      "stock_count": 95,
-      "in_stock": true,
-      "stock_label": "在售",
-      "url": "https://wzyp.cn/item/kpxrt1",
       "tags": []
     },
     {
@@ -851,6 +833,26 @@
       "tags": []
     },
     {
+      "shop_id": "ldxp-A8KYS0FY",
+      "shop_name": "源头AI - Bot",
+      "platform": "ldxp",
+      "goods_key": "qtsuyu",
+      "title": "【质保首登】PLUS-成品-已接马-域名邮箱-支持登录网页端，支持直接登录codex",
+      "category_raw": "OpenAI 成品号",
+      "list_price": 18.9,
+      "fee_rate": 3,
+      "buyer_pays_fee": true,
+      "final_price": 19.47,
+      "pay_mode": "rmb",
+      "stock_count": 4,
+      "in_stock": true,
+      "stock_label": "在售",
+      "url": "https://wzyp.cn/item/qtsuyu",
+      "tags": [
+        "仅保首登/短效"
+      ]
+    },
+    {
       "shop_id": "ldxp-AEUQ8PP3",
       "shop_name": "ai教父",
       "platform": "ldxp",
@@ -884,24 +886,6 @@
       "in_stock": true,
       "stock_label": "在售",
       "url": "https://wzyp.cn/item/75114z",
-      "tags": []
-    },
-    {
-      "shop_id": "ldxp-W6IZFM8B",
-      "shop_name": "哆啦A梦的AI小铺",
-      "platform": "ldxp",
-      "goods_key": "eezfff",
-      "title": "100刀余额充值",
-      "category_raw": "AI 新境平台充值 Claude、Codex均可用【余额分组】",
-      "list_price": 19.99,
-      "fee_rate": 3,
-      "buyer_pays_fee": true,
-      "final_price": 20.59,
-      "pay_mode": "rmb",
-      "stock_count": 407,
-      "in_stock": true,
-      "stock_label": "在售",
-      "url": "https://wzyp.cn/item/eezfff",
       "tags": []
     },
     {
@@ -965,6 +949,46 @@
       ]
     },
     {
+      "shop_id": "ldxp-IY16OXB7",
+      "shop_name": "Ai小铺-源头供货-招代理-分销码：k6u37bm4",
+      "platform": "ldxp",
+      "goods_key": "10msb9",
+      "title": "已接马-iCloud邮箱-PLUS成品号-质保一小时内首登-带2FA认证-已接马可网页可直接登录codex免验证",
+      "category_raw": "OpenAi-成品号",
+      "list_price": 28,
+      "fee_rate": 3,
+      "buyer_pays_fee": true,
+      "final_price": 28.84,
+      "pay_mode": "rmb",
+      "stock_count": 1,
+      "in_stock": true,
+      "stock_label": "在售",
+      "url": "https://wzyp.cn/item/10msb9",
+      "tags": [
+        "仅保首登/短效"
+      ]
+    },
+    {
+      "shop_id": "ldxp-7LFUCYI0",
+      "shop_name": "FranklyBuilds的AI小店",
+      "platform": "ldxp",
+      "goods_key": "2wxnq8",
+      "title": "已接马-iCloud邮箱-PLUS成品号-质保一小时内首登-带2FA认证-已接马可网页可直接登录codex免验证",
+      "category_raw": "代理-G PLUS试用",
+      "list_price": 28,
+      "fee_rate": 3,
+      "buyer_pays_fee": true,
+      "final_price": 28.84,
+      "pay_mode": "rmb",
+      "stock_count": 1,
+      "in_stock": true,
+      "stock_label": "在售",
+      "url": "https://wzyp.cn/item/2wxnq8",
+      "tags": [
+        "仅保首登/短效"
+      ]
+    },
+    {
       "shop_id": "ldxp-aimfshop",
       "shop_name": "沐风AI codex源头 诚招代理",
       "platform": "ldxp",
@@ -982,6 +1006,26 @@
       "url": "https://wzyp.cn/item/pqmumh",
       "tags": [
         "质保30天"
+      ]
+    },
+    {
+      "shop_id": "ldxp-16UJ4RPB",
+      "shop_name": "圣域",
+      "platform": "ldxp",
+      "goods_key": "vop5sm",
+      "title": "已接马-iCloud邮箱-PLUS成品号-质保一小时内首登-带2FA认证-已接马可网页可直接登录codex免验证",
+      "category_raw": "G-成品号",
+      "list_price": 28.6,
+      "fee_rate": 3,
+      "buyer_pays_fee": true,
+      "final_price": 29.46,
+      "pay_mode": "rmb",
+      "stock_count": 1,
+      "in_stock": true,
+      "stock_label": "在售",
+      "url": "https://wzyp.cn/item/vop5sm",
+      "tags": [
+        "仅保首登/短效"
       ]
     },
     {
@@ -1025,6 +1069,26 @@
       "tags": []
     },
     {
+      "shop_id": "ldxp-IRPBFS50",
+      "shop_name": "玩去了的AI提效工具店",
+      "platform": "ldxp",
+      "goods_key": "ge5k21",
+      "title": "已接马-iCloud邮箱-PLUS成品号-质保一小时内首登-带2FA认证-已接马可网页可直接登录codex免验证",
+      "category_raw": "【无质保】G-plus成品号",
+      "list_price": 31,
+      "fee_rate": 3,
+      "buyer_pays_fee": true,
+      "final_price": 31.93,
+      "pay_mode": "rmb",
+      "stock_count": 1,
+      "in_stock": true,
+      "stock_label": "在售",
+      "url": "https://wzyp.cn/item/ge5k21",
+      "tags": [
+        "仅保首登/短效"
+      ]
+    },
+    {
       "shop_id": "ldxp-pricememo",
       "shop_name": "彩头AI",
       "platform": "ldxp",
@@ -1045,6 +1109,26 @@
       ]
     },
     {
+      "shop_id": "ldxp-IY16OXB7",
+      "shop_name": "Ai小铺-源头供货-招代理-分销码：k6u37bm4",
+      "platform": "ldxp",
+      "goods_key": "sq91jv",
+      "title": "已接马--PLUS成品号-质保12内首登-带2FA认证稳定版本-可网页-可直接登录codex免手机号验证",
+      "category_raw": "OpenAi-成品号",
+      "list_price": 33,
+      "fee_rate": 3,
+      "buyer_pays_fee": true,
+      "final_price": 33.99,
+      "pay_mode": "rmb",
+      "stock_count": 14,
+      "in_stock": true,
+      "stock_label": "在售",
+      "url": "https://wzyp.cn/item/sq91jv",
+      "tags": [
+        "仅保首登/短效"
+      ]
+    },
+    {
       "shop_id": "ldxp-aimfshop",
       "shop_name": "沐风AI codex源头 诚招代理",
       "platform": "ldxp",
@@ -1062,6 +1146,26 @@
       "url": "https://wzyp.cn/item/3o7euc",
       "tags": [
         "质保30天"
+      ]
+    },
+    {
+      "shop_id": "ldxp-IY16OXB7",
+      "shop_name": "Ai小铺-源头供货-招代理-分销码：k6u37bm4",
+      "platform": "ldxp",
+      "goods_key": "z9z9lr",
+      "title": "PLUS-稳定成品-实卡开通-非日抛-已接马-可网页可直接登录codex免验证",
+      "category_raw": "OpenAi-成品号",
+      "list_price": 35,
+      "fee_rate": 3,
+      "buyer_pays_fee": true,
+      "final_price": 36.05,
+      "pay_mode": "rmb",
+      "stock_count": 5,
+      "in_stock": true,
+      "stock_label": "在售",
+      "url": "https://wzyp.cn/item/z9z9lr",
+      "tags": [
+        "仅保首登/短效"
       ]
     },
     {
@@ -1105,6 +1209,46 @@
       ]
     },
     {
+      "shop_id": "ldxp-16UJ4RPB",
+      "shop_name": "圣域",
+      "platform": "ldxp",
+      "goods_key": "3tnu1r",
+      "title": "已接马--PLUS成品号-质保12内首登-带2FA认证稳定版本-可网页-可直接登录codex免手机号验证",
+      "category_raw": "G-成品号",
+      "list_price": 35.2,
+      "fee_rate": 3,
+      "buyer_pays_fee": true,
+      "final_price": 36.26,
+      "pay_mode": "rmb",
+      "stock_count": 14,
+      "in_stock": true,
+      "stock_label": "在售",
+      "url": "https://wzyp.cn/item/3tnu1r",
+      "tags": [
+        "仅保首登/短效"
+      ]
+    },
+    {
+      "shop_id": "ldxp-16UJ4RPB",
+      "shop_name": "圣域",
+      "platform": "ldxp",
+      "goods_key": "ajtbvj",
+      "title": "PLUS-稳定成品-实卡开通-非日抛-已接马-可网页可直接登录codex免验证",
+      "category_raw": "G-成品号",
+      "list_price": 35.2,
+      "fee_rate": 3,
+      "buyer_pays_fee": true,
+      "final_price": 36.26,
+      "pay_mode": "rmb",
+      "stock_count": 5,
+      "in_stock": true,
+      "stock_label": "在售",
+      "url": "https://wzyp.cn/item/ajtbvj",
+      "tags": [
+        "仅保首登/短效"
+      ]
+    },
+    {
       "shop_id": "ldxp-AEUQ8PP3",
       "shop_name": "ai教父",
       "platform": "ldxp",
@@ -1141,6 +1285,26 @@
       "tags": []
     },
     {
+      "shop_id": "ldxp-A8KYS0FY",
+      "shop_name": "源头AI - Bot",
+      "platform": "ldxp",
+      "goods_key": "cmqbbu",
+      "title": "【质保首登】已接马--PLUS成品号-质保12内首登-带2FA认证稳定版本-可网页-可直接登录codex免手机号验证",
+      "category_raw": "OpenAI 成品号",
+      "list_price": 37,
+      "fee_rate": 3,
+      "buyer_pays_fee": true,
+      "final_price": 38.11,
+      "pay_mode": "rmb",
+      "stock_count": 14,
+      "in_stock": true,
+      "stock_label": "在售",
+      "url": "https://wzyp.cn/item/cmqbbu",
+      "tags": [
+        "仅保首登/短效"
+      ]
+    },
+    {
       "shop_id": "ldxp-pricememo",
       "shop_name": "彩头AI",
       "platform": "ldxp",
@@ -1159,24 +1323,6 @@
       "tags": [
         "质保30天"
       ]
-    },
-    {
-      "shop_id": "ldxp-W6IZFM8B",
-      "shop_name": "哆啦A梦的AI小铺",
-      "platform": "ldxp",
-      "goods_key": "iyshl3",
-      "title": "200刀余额充值",
-      "category_raw": "AI 新境平台充值 Claude、Codex均可用【余额分组】",
-      "list_price": 39.99,
-      "fee_rate": 3,
-      "buyer_pays_fee": true,
-      "final_price": 41.19,
-      "pay_mode": "rmb",
-      "stock_count": 441,
-      "in_stock": true,
-      "stock_label": "在售",
-      "url": "https://wzyp.cn/item/iyshl3",
-      "tags": []
     },
     {
       "shop_id": "ldxp-mugua",
@@ -1242,6 +1388,26 @@
       ]
     },
     {
+      "shop_id": "ldxp-A8KYS0FY",
+      "shop_name": "源头AI - Bot",
+      "platform": "ldxp",
+      "goods_key": "9clbhx",
+      "title": "【质保12h】PLUS-稳定成品-实卡开通-非日抛-已接马-可网页可直接登录codex免验证",
+      "category_raw": "OpenAI 成品号",
+      "list_price": 47,
+      "fee_rate": 3,
+      "buyer_pays_fee": true,
+      "final_price": 48.41,
+      "pay_mode": "rmb",
+      "stock_count": 5,
+      "in_stock": true,
+      "stock_label": "在售",
+      "url": "https://wzyp.cn/item/9clbhx",
+      "tags": [
+        "仅保首登/短效"
+      ]
+    },
+    {
       "shop_id": "16688-AIXIAOJIA",
       "shop_name": "AI小家",
       "platform": "16688",
@@ -1300,126 +1466,6 @@
       "in_stock": true,
       "stock_label": "库存 342",
       "url": "https://aisou.pro/?cid=recommend&mid=69",
-      "delivery_way": 0,
-      "tags": []
-    },
-    {
-      "shop_id": "acg-aisoupro",
-      "shop_name": "aisou.pro",
-      "platform": "acgfaka",
-      "goods_key": "69",
-      "title": "Codex 点数额度充值  (Free账号勿下)",
-      "category_raw": "ChatGPT",
-      "list_price": 75,
-      "fee_rate": 0,
-      "fee_unknown": true,
-      "buyer_pays_fee": false,
-      "final_price": 75,
-      "pay_mode": "rmb",
-      "stock_count": 342,
-      "in_stock": true,
-      "stock_label": "库存 342",
-      "url": "https://aisou.pro/?cid=7&mid=69",
-      "delivery_way": 0,
-      "tags": []
-    },
-    {
-      "shop_id": "acg-aisoupro",
-      "shop_name": "aisou.pro",
-      "platform": "acgfaka",
-      "goods_key": "69",
-      "title": "Codex 点数额度充值  (Free账号勿下)",
-      "category_raw": "Claude",
-      "list_price": 75,
-      "fee_rate": 0,
-      "fee_unknown": true,
-      "buyer_pays_fee": false,
-      "final_price": 75,
-      "pay_mode": "rmb",
-      "stock_count": 342,
-      "in_stock": true,
-      "stock_label": "库存 342",
-      "url": "https://aisou.pro/?cid=8&mid=69",
-      "delivery_way": 0,
-      "tags": []
-    },
-    {
-      "shop_id": "acg-aisoupro",
-      "shop_name": "aisou.pro",
-      "platform": "acgfaka",
-      "goods_key": "69",
-      "title": "Codex 点数额度充值  (Free账号勿下)",
-      "category_raw": "Grok·X·Cursor 三合一订阅",
-      "list_price": 75,
-      "fee_rate": 0,
-      "fee_unknown": true,
-      "buyer_pays_fee": false,
-      "final_price": 75,
-      "pay_mode": "rmb",
-      "stock_count": 342,
-      "in_stock": true,
-      "stock_label": "库存 342",
-      "url": "https://aisou.pro/?cid=9&mid=69",
-      "delivery_way": 0,
-      "tags": []
-    },
-    {
-      "shop_id": "acg-aisoupro",
-      "shop_name": "aisou.pro",
-      "platform": "acgfaka",
-      "goods_key": "69",
-      "title": "Codex 点数额度充值  (Free账号勿下)",
-      "category_raw": "Gemini",
-      "list_price": 75,
-      "fee_rate": 0,
-      "fee_unknown": true,
-      "buyer_pays_fee": false,
-      "final_price": 75,
-      "pay_mode": "rmb",
-      "stock_count": 342,
-      "in_stock": true,
-      "stock_label": "库存 342",
-      "url": "https://aisou.pro/?cid=10&mid=69",
-      "delivery_way": 0,
-      "tags": []
-    },
-    {
-      "shop_id": "acg-aisoupro",
-      "shop_name": "aisou.pro",
-      "platform": "acgfaka",
-      "goods_key": "69",
-      "title": "Codex 点数额度充值  (Free账号勿下)",
-      "category_raw": "币安使用教程",
-      "list_price": 75,
-      "fee_rate": 0,
-      "fee_unknown": true,
-      "buyer_pays_fee": false,
-      "final_price": 75,
-      "pay_mode": "rmb",
-      "stock_count": 342,
-      "in_stock": true,
-      "stock_label": "库存 342",
-      "url": "https://aisou.pro/?cid=14&mid=69",
-      "delivery_way": 0,
-      "tags": []
-    },
-    {
-      "shop_id": "acg-aisoupro",
-      "shop_name": "aisou.pro",
-      "platform": "acgfaka",
-      "goods_key": "69",
-      "title": "Codex 点数额度充值  (Free账号勿下)",
-      "category_raw": "欧意使用教程",
-      "list_price": 75,
-      "fee_rate": 0,
-      "fee_unknown": true,
-      "buyer_pays_fee": false,
-      "final_price": 75,
-      "pay_mode": "rmb",
-      "stock_count": 342,
-      "in_stock": true,
-      "stock_label": "库存 342",
-      "url": "https://aisou.pro/?cid=15&mid=69",
       "delivery_way": 0,
       "tags": []
     },
@@ -1756,24 +1802,6 @@
       "in_stock": true,
       "stock_label": "在售",
       "url": "https://wzyp.cn/item/70y2fk",
-      "tags": []
-    },
-    {
-      "shop_id": "ldxp-W6IZFM8B",
-      "shop_name": "哆啦A梦的AI小铺",
-      "platform": "ldxp",
-      "goods_key": "l06za0",
-      "title": "500刀余额充值",
-      "category_raw": "AI 新境平台充值 Claude、Codex均可用【余额分组】",
-      "list_price": 98.88,
-      "fee_rate": 3,
-      "buyer_pays_fee": true,
-      "final_price": 101.85,
-      "pay_mode": "rmb",
-      "stock_count": 79,
-      "in_stock": true,
-      "stock_label": "在售",
-      "url": "https://wzyp.cn/item/l06za0",
       "tags": []
     },
     {
@@ -2367,24 +2395,6 @@
       "tags": []
     },
     {
-      "shop_id": "ldxp-W6IZFM8B",
-      "shop_name": "哆啦A梦的AI小铺",
-      "platform": "ldxp",
-      "goods_key": "5j36mv",
-      "title": "1000刀余额充值",
-      "category_raw": "AI 新境平台充值 Claude、Codex均可用【余额分组】",
-      "list_price": 196.66,
-      "fee_rate": 3,
-      "buyer_pays_fee": true,
-      "final_price": 202.56,
-      "pay_mode": "rmb",
-      "stock_count": 91,
-      "in_stock": true,
-      "stock_label": "在售",
-      "url": "https://wzyp.cn/item/5j36mv",
-      "tags": []
-    },
-    {
       "shop_id": "ldxp-aimfshop",
       "shop_name": "沐风AI codex源头 诚招代理",
       "platform": "ldxp",
@@ -2775,6 +2785,24 @@
       "tags": []
     },
     {
+      "shop_id": "ldxp-ZPISRC7G",
+      "shop_name": "琪琪科技",
+      "platform": "ldxp",
+      "goods_key": "pyll02",
+      "title": "G!P!T! 成品号  free账号【双接马】【独立邮箱-邮箱四段账密】【2fa】codex 10个起拍",
+      "category_raw": "Claude FREE白号/普号",
+      "list_price": 1.23,
+      "fee_rate": 3,
+      "buyer_pays_fee": true,
+      "final_price": 1.27,
+      "pay_mode": "rmb",
+      "stock_count": 0,
+      "in_stock": false,
+      "stock_label": "缺货",
+      "url": "https://wzyp.cn/item/pyll02",
+      "tags": []
+    },
+    {
       "shop_id": "16688-S216476",
       "shop_name": "CIM 对接马CIMCIM",
       "platform": "16688",
@@ -2923,6 +2951,26 @@
       "stock_label": "缺货",
       "url": "https://wzyp.cn/item/6sqda0",
       "tags": []
+    },
+    {
+      "shop_id": "ldxp-IRPBFS50",
+      "shop_name": "玩去了的AI提效工具店",
+      "platform": "ldxp",
+      "goods_key": "jkzj14",
+      "title": "codex-upi渠道（带rt不带帐密已接马）质保首登-库存upi，只能反代使用！！！cockpit格式 有转换格式网站",
+      "category_raw": "【无质保】G-plus成品号",
+      "list_price": 15,
+      "fee_rate": 3,
+      "buyer_pays_fee": true,
+      "final_price": 15.45,
+      "pay_mode": "rmb",
+      "stock_count": 0,
+      "in_stock": false,
+      "stock_label": "缺货",
+      "url": "https://wzyp.cn/item/jkzj14",
+      "tags": [
+        "仅保首登/短效"
+      ]
     },
     {
       "shop_id": "ldxp-ZPISRC7G",

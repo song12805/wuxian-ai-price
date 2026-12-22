@@ -11,12 +11,12 @@
   "lowest_price": 27.24,
   "lowest_shop": "ai教父",
   "lowest_url": "https://wzyp.cn/item/zuemu9",
-  "avg_price": 81.46,
+  "avg_price": 81.57,
   "save_percent": 81,
-  "in_stock_shops": 36,
+  "in_stock_shops": 35,
   "total_shops": 38,
-  "in_stock_offers": 88,
-  "total_offers": 121,
+  "in_stock_offers": 87,
+  "total_offers": 119,
   "offers": [
     {
       "shop_id": "ldxp-AEUQ8PP3",
@@ -727,24 +727,6 @@
       "tags": [
         "独享成品号"
       ]
-    },
-    {
-      "shop_id": "ldxp-Aileader",
-      "shop_name": "AI 源头渠道",
-      "platform": "ldxp",
-      "goods_key": "ik2lfd",
-      "title": "Gro·X·Cursor 三合一订阅 Plus 月卡",
-      "category_raw": "gro + X会员",
-      "list_price": 70,
-      "fee_rate": 3,
-      "buyer_pays_fee": true,
-      "final_price": 72.1,
-      "pay_mode": "rmb",
-      "stock_count": 8,
-      "in_stock": true,
-      "stock_label": "在售",
-      "url": "https://wzyp.cn/item/ik2lfd",
-      "tags": []
     },
     {
       "shop_id": "ldxp-Lucoo",
@@ -2396,26 +2378,6 @@
       "stock_label": "缺货",
       "url": "https://wzyp.cn/item/qfx91a",
       "tags": []
-    },
-    {
-      "shop_id": "ldxp-AEUQ8PP3",
-      "shop_name": "ai教父",
-      "platform": "ldxp",
-      "goods_key": "jldy8h",
-      "title": "gro Premium=plusX4 13-21天【支持bot,cursor,x】新版3合1，独享成品,接预订",
-      "category_raw": "gro-全部",
-      "list_price": 135,
-      "fee_rate": 3,
-      "buyer_pays_fee": true,
-      "final_price": 139.05,
-      "pay_mode": "rmb",
-      "stock_count": 0,
-      "in_stock": false,
-      "stock_label": "缺货",
-      "url": "https://wzyp.cn/item/jldy8h",
-      "tags": [
-        "独享成品号"
-      ]
     }
   ]
 }
