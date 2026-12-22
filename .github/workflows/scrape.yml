@@ -1,0 +1,58 @@
+name: Scrape & Build AI Price Site
+
+on:
+  schedule:
+    # 每 3 小时自动采集并更新数据（UTC 时间）
+    - cron: '15 */3 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: price-snapshots
+  cancel-in-progress: false
+
+jobs:
+  scrape-and-build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      # Run sequentially so each platform inherits the previous step's snapshots.
+      - name: Refresh 16688
+        run: node src/scrape.mjs --platform=16688
+
+      - name: Refresh ACG Faka
+        run: node src/scrape.mjs --platform=acgfaka
+
+      - name: Refresh priority LDXP shops (best effort)
+        run: node src/scrape.mjs --platform=ldxp --top-only --delay=900 || true
+
+      - name: Build and test offline
+        run: |
+          npm run build
+          node --test test/site.test.mjs
+
+      - name: Verify daily price history
+        run: test -s data/history.json
+
+      - name: Commit updated price snapshots
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/
+          if git diff --cached --quiet; then
+            echo "No price changes detected."
+          else
+            git commit -m "chore: update price data $(date -u +'%Y-%m-%d %H:%M UTC')"
+            git push origin HEAD:main
+          fi
