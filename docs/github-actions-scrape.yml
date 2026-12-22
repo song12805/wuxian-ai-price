@@ -56,3 +56,10 @@ jobs:
             git commit -m "chore: update price data $(date -u +'%Y-%m-%d %H:%M UTC')"
             git push origin HEAD:main
           fi
+
+      - name: Deploy to Cloudflare Pages (wuxian66.com)
+        uses: cloudflare/wrangler-action@v3
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          command: pages deploy dist --project-name=wuxian66 --branch=main --commit-dirty=true
