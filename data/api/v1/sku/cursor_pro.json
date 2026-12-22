@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-22T09:44:02.650Z",
-  "generated_cst": "2026/12/22 17:44",
+  "generated_at": "2026-12-22T13:00:17.557Z",
+  "generated_cst": "2026/12/22 21:00",
   "sku": "cursor_pro",
   "category": "other",
   "category_name": "其他 AI 周边",
@@ -233,26 +233,6 @@
       "tags": []
     },
     {
-      "shop_id": "s16688-lazyai",
-      "shop_name": "Lazy叔的AI订阅站",
-      "platform": "16688",
-      "goods_key": "G99216840",
-      "title": "Gro·X·Cursor 三合一订阅 Plus 月卡",
-      "category_raw": "",
-      "list_price": 78,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 78,
-      "pay_mode": "rmb",
-      "stock_count": 43,
-      "in_stock": true,
-      "stock_label": "库存 43",
-      "url": "https://www.16688.com.cn/goods/G99216840",
-      "goods_category_no": "C249214",
-      "tags": []
-    },
-    {
       "shop_id": "s16688-s229772",
       "shop_name": "AI创星【代理码1122】",
       "platform": "16688",
@@ -270,6 +250,26 @@
       "stock_label": "库存 43",
       "url": "https://www.16688.com.cn/goods/G71163984",
       "goods_category_no": "C170044",
+      "tags": []
+    },
+    {
+      "shop_id": "s16688-lazyai",
+      "shop_name": "Lazy叔的AI订阅站",
+      "platform": "16688",
+      "goods_key": "G99216840",
+      "title": "Gro·X·Cursor 三合一订阅 Plus 月卡",
+      "category_raw": "",
+      "list_price": 78,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 78,
+      "pay_mode": "rmb",
+      "stock_count": 43,
+      "in_stock": true,
+      "stock_label": "库存 43",
+      "url": "https://www.16688.com.cn/goods/G99216840",
+      "goods_category_no": "C249214",
       "tags": []
     },
     {
@@ -731,7 +731,8 @@
       "url": "https://www.16688.com.cn/goods/G71687577",
       "goods_category_no": "C253609",
       "tags": [
-        "质保30天"
+        "质保30天",
+        "美区"
       ]
     }
   ]

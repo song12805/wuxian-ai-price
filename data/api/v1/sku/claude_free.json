@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-22T09:44:02.650Z",
-  "generated_cst": "2026/12/22 17:44",
+  "generated_at": "2026-12-22T13:00:17.557Z",
+  "generated_cst": "2026/12/22 21:00",
   "sku": "claude_free",
   "category": "claude",
   "category_name": "Anthropic Claude",
@@ -31,11 +31,33 @@
       "buyer_pays_fee": false,
       "final_price": 1.7,
       "pay_mode": "rmb",
-      "stock_count": 160,
+      "stock_count": 82,
       "in_stock": true,
-      "stock_label": "库存 160",
+      "stock_label": "库存 82",
       "url": "https://www.16688.com.cn/goods/G66228581",
       "goods_category_no": "",
+      "tags": [
+        "美区"
+      ]
+    },
+    {
+      "shop_id": "s16688-s686358",
+      "shop_name": "AI 商家   对接马:ZZ11",
+      "platform": "16688",
+      "goods_key": "G82742930",
+      "title": "claude 微软邮箱普号 100起1.48",
+      "category_raw": "",
+      "list_price": 1.7,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 1.7,
+      "pay_mode": "rmb",
+      "stock_count": 132,
+      "in_stock": true,
+      "stock_label": "库存 132",
+      "url": "https://www.16688.com.cn/goods/G82742930",
+      "goods_category_no": "C309071",
       "tags": []
     },
     {
@@ -51,32 +73,14 @@
       "buyer_pays_fee": false,
       "final_price": 1.7,
       "pay_mode": "rmb",
-      "stock_count": 160,
+      "stock_count": 81,
       "in_stock": true,
-      "stock_label": "库存 160",
+      "stock_label": "库存 81",
       "url": "https://www.16688.com.cn/goods/G66228581",
       "goods_category_no": "",
-      "tags": []
-    },
-    {
-      "shop_id": "s16688-s686358",
-      "shop_name": "AI 商家   对接马:ZZ11",
-      "platform": "16688",
-      "goods_key": "G82742930",
-      "title": "claude 微软邮箱普号 100起1.48",
-      "category_raw": "",
-      "list_price": 1.7,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 1.7,
-      "pay_mode": "rmb",
-      "stock_count": 189,
-      "in_stock": true,
-      "stock_label": "库存 189",
-      "url": "https://www.16688.com.cn/goods/G82742930",
-      "goods_category_no": "C309071",
-      "tags": []
+      "tags": [
+        "美区"
+      ]
     },
     {
       "shop_id": "s16688-s402946",
@@ -91,12 +95,14 @@
       "buyer_pays_fee": false,
       "final_price": 1.72,
       "pay_mode": "rmb",
-      "stock_count": 160,
+      "stock_count": 81,
       "in_stock": true,
-      "stock_label": "库存 160",
+      "stock_label": "库存 81",
       "url": "https://www.16688.com.cn/goods/G66840881",
       "goods_category_no": "C591462",
-      "tags": []
+      "tags": [
+        "美区"
+      ]
     },
     {
       "shop_id": "s16688-s545395",
@@ -111,12 +117,14 @@
       "buyer_pays_fee": false,
       "final_price": 1.76,
       "pay_mode": "rmb",
-      "stock_count": 160,
+      "stock_count": 82,
       "in_stock": true,
-      "stock_label": "库存 160",
+      "stock_label": "库存 82",
       "url": "https://www.16688.com.cn/goods/G29814196",
       "goods_category_no": "C834037",
-      "tags": []
+      "tags": [
+        "美区"
+      ]
     },
     {
       "shop_id": "s16688-sss108",
@@ -131,12 +139,14 @@
       "buyer_pays_fee": false,
       "final_price": 1.8,
       "pay_mode": "rmb",
-      "stock_count": 257,
+      "stock_count": 251,
       "in_stock": true,
-      "stock_label": "库存 257",
+      "stock_label": "库存 251",
       "url": "https://www.16688.com.cn/goods/G86190928",
       "goods_category_no": "C500939",
-      "tags": []
+      "tags": [
+        "美区"
+      ]
     },
     {
       "shop_id": "s16688-susuai",
@@ -151,12 +161,14 @@
       "buyer_pays_fee": false,
       "final_price": 1.83,
       "pay_mode": "rmb",
-      "stock_count": 160,
+      "stock_count": 82,
       "in_stock": true,
-      "stock_label": "库存 160",
+      "stock_label": "库存 82",
       "url": "https://www.16688.com.cn/goods/G96029657",
       "goods_category_no": "C339435",
-      "tags": []
+      "tags": [
+        "美区"
+      ]
     },
     {
       "shop_id": "s16688-s266400",
@@ -171,12 +183,36 @@
       "buyer_pays_fee": false,
       "final_price": 1.87,
       "pay_mode": "rmb",
-      "stock_count": 160,
+      "stock_count": 82,
       "in_stock": true,
-      "stock_label": "库存 160",
+      "stock_label": "库存 82",
       "url": "https://www.16688.com.cn/goods/G99435976",
       "goods_category_no": "C978276",
-      "tags": []
+      "tags": [
+        "美区"
+      ]
+    },
+    {
+      "shop_id": "s16688-susuai",
+      "shop_name": "速速上车ai源头专卖——缺货点击进店选购其他渠道——应有尽有",
+      "platform": "16688",
+      "goods_key": "G19510086",
+      "title": "Claude成品号Free版微软邮箱美国家宽注册",
+      "category_raw": "",
+      "list_price": 1.87,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 1.87,
+      "pay_mode": "rmb",
+      "stock_count": 251,
+      "in_stock": true,
+      "stock_label": "库存 251",
+      "url": "https://www.16688.com.cn/goods/G19510086",
+      "goods_category_no": "C339435",
+      "tags": [
+        "美区"
+      ]
     },
     {
       "shop_id": "s16688-maxai666",
@@ -191,12 +227,14 @@
       "buyer_pays_fee": false,
       "final_price": 1.87,
       "pay_mode": "rmb",
-      "stock_count": 160,
+      "stock_count": 82,
       "in_stock": true,
-      "stock_label": "库存 160",
+      "stock_label": "库存 82",
       "url": "https://www.16688.com.cn/goods/G67334102",
       "goods_category_no": "",
-      "tags": []
+      "tags": [
+        "美区"
+      ]
     },
     {
       "shop_id": "s16688-maxai666",
@@ -211,9 +249,9 @@
       "buyer_pays_fee": false,
       "final_price": 1.87,
       "pay_mode": "rmb",
-      "stock_count": 189,
+      "stock_count": 132,
       "in_stock": true,
-      "stock_label": "库存 189",
+      "stock_label": "库存 132",
       "url": "https://www.16688.com.cn/goods/G87326747",
       "goods_category_no": "",
       "tags": []
@@ -231,12 +269,14 @@
       "buyer_pays_fee": false,
       "final_price": 1.87,
       "pay_mode": "rmb",
-      "stock_count": 258,
+      "stock_count": 251,
       "in_stock": true,
-      "stock_label": "库存 258",
+      "stock_label": "库存 251",
       "url": "https://www.16688.com.cn/goods/G90999437",
       "goods_category_no": "",
-      "tags": []
+      "tags": [
+        "美区"
+      ]
     },
     {
       "shop_id": "s16688-youzhi",
@@ -251,53 +291,13 @@
       "buyer_pays_fee": false,
       "final_price": 1.87,
       "pay_mode": "rmb",
-      "stock_count": 160,
+      "stock_count": 81,
       "in_stock": true,
-      "stock_label": "库存 160",
+      "stock_label": "库存 81",
       "url": "https://www.16688.com.cn/goods/G39485703",
       "goods_category_no": "C756039",
-      "tags": []
-    },
-    {
-      "shop_id": "s16688-susuai",
-      "shop_name": "速速上车ai源头专卖——缺货点击进店选购其他渠道——应有尽有",
-      "platform": "16688",
-      "goods_key": "G19510086",
-      "title": "Claude成品号Free版微软邮箱美国家宽注册",
-      "category_raw": "",
-      "list_price": 1.87,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 1.87,
-      "pay_mode": "rmb",
-      "stock_count": 258,
-      "in_stock": true,
-      "stock_label": "库存 258",
-      "url": "https://www.16688.com.cn/goods/G19510086",
-      "goods_category_no": "C339435",
-      "tags": []
-    },
-    {
-      "shop_id": "s16688-s774661",
-      "shop_name": "ialtone的小铺",
-      "platform": "16688",
-      "goods_key": "G90593384",
-      "title": "Claude 普号 微软邮箱 一号一家宽注册 稳定可长期用 质保首登",
-      "category_raw": "",
-      "list_price": 2,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 2,
-      "pay_mode": "rmb",
-      "stock_count": 31,
-      "in_stock": true,
-      "stock_label": "库存 31",
-      "url": "https://www.16688.com.cn/goods/G90593384",
-      "goods_category_no": "C466889",
       "tags": [
-        "仅保首登/短效"
+        "美区"
       ]
     },
     {
@@ -313,12 +313,14 @@
       "buyer_pays_fee": false,
       "final_price": 2,
       "pay_mode": "rmb",
-      "stock_count": 166,
+      "stock_count": 82,
       "in_stock": true,
-      "stock_label": "库存 166",
+      "stock_label": "库存 82",
       "url": "https://www.16688.com.cn/goods/G29658476",
       "goods_category_no": "C928116",
-      "tags": []
+      "tags": [
+        "美区"
+      ]
     },
     {
       "shop_id": "s16688-aizuidijia",
@@ -333,12 +335,14 @@
       "buyer_pays_fee": false,
       "final_price": 2,
       "pay_mode": "rmb",
-      "stock_count": 258,
+      "stock_count": 251,
       "in_stock": true,
-      "stock_label": "库存 258",
+      "stock_label": "库存 251",
       "url": "https://www.16688.com.cn/goods/G76967823",
       "goods_category_no": "C928116",
-      "tags": []
+      "tags": [
+        "美区"
+      ]
     },
     {
       "shop_id": "s16688-aizuidijia",
@@ -353,12 +357,34 @@
       "buyer_pays_fee": false,
       "final_price": 2,
       "pay_mode": "rmb",
-      "stock_count": 190,
+      "stock_count": 132,
       "in_stock": true,
-      "stock_label": "库存 190",
+      "stock_label": "库存 132",
       "url": "https://www.16688.com.cn/goods/G91806977",
       "goods_category_no": "C928116",
       "tags": []
+    },
+    {
+      "shop_id": "s16688-s774661",
+      "shop_name": "ialtone的小铺",
+      "platform": "16688",
+      "goods_key": "G90593384",
+      "title": "Claude 普号 微软邮箱 一号一家宽注册 稳定可长期用 质保首登",
+      "category_raw": "",
+      "list_price": 2,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 2,
+      "pay_mode": "rmb",
+      "stock_count": 22,
+      "in_stock": true,
+      "stock_label": "库存 22",
+      "url": "https://www.16688.com.cn/goods/G90593384",
+      "goods_category_no": "C466889",
+      "tags": [
+        "仅保首登/短效"
+      ]
     },
     {
       "shop_id": "s16688-s229772",
@@ -373,12 +399,14 @@
       "buyer_pays_fee": false,
       "final_price": 2.04,
       "pay_mode": "rmb",
-      "stock_count": 258,
+      "stock_count": 251,
       "in_stock": true,
-      "stock_label": "库存 258",
+      "stock_label": "库存 251",
       "url": "https://www.16688.com.cn/goods/G42772299",
       "goods_category_no": "C223528",
-      "tags": []
+      "tags": [
+        "美区"
+      ]
     },
     {
       "shop_id": "s16688-s229772",
@@ -393,12 +421,14 @@
       "buyer_pays_fee": false,
       "final_price": 2.04,
       "pay_mode": "rmb",
-      "stock_count": 166,
+      "stock_count": 82,
       "in_stock": true,
-      "stock_label": "库存 166",
+      "stock_label": "库存 82",
       "url": "https://www.16688.com.cn/goods/G65881231",
       "goods_category_no": "C223528",
-      "tags": []
+      "tags": [
+        "美区"
+      ]
     },
     {
       "shop_id": "s16688-s229772",
@@ -413,9 +443,9 @@
       "buyer_pays_fee": false,
       "final_price": 2.04,
       "pay_mode": "rmb",
-      "stock_count": 190,
+      "stock_count": 132,
       "in_stock": true,
-      "stock_label": "库存 190",
+      "stock_label": "库存 132",
       "url": "https://www.16688.com.cn/goods/G62251996",
       "goods_category_no": "C590723",
       "tags": []
@@ -433,12 +463,14 @@
       "buyer_pays_fee": false,
       "final_price": 2.04,
       "pay_mode": "rmb",
-      "stock_count": 166,
+      "stock_count": 81,
       "in_stock": true,
-      "stock_label": "库存 166",
+      "stock_label": "库存 81",
       "url": "https://www.16688.com.cn/goods/G79131051",
       "goods_category_no": "C402770",
-      "tags": []
+      "tags": [
+        "美区"
+      ]
     },
     {
       "shop_id": "s16688-susuai",
@@ -453,14 +485,54 @@
       "buyer_pays_fee": false,
       "final_price": 2.09,
       "pay_mode": "rmb",
-      "stock_count": 31,
+      "stock_count": 22,
       "in_stock": true,
-      "stock_label": "库存 31",
+      "stock_label": "库存 22",
       "url": "https://www.16688.com.cn/goods/G42415572",
       "goods_category_no": "C339435",
       "tags": [
         "仅保首登/短效"
       ]
+    },
+    {
+      "shop_id": "16688-GUGUGAGA",
+      "shop_name": "AI咕咕嘎嘎【直充源头】【对公 合同 开票 质保一条龙服务】 售后群：1136189788 【万人群售后群】",
+      "platform": "16688",
+      "goods_key": "G33040806",
+      "title": "claude 微软邮箱普号 100起1.48",
+      "category_raw": "",
+      "list_price": 2.12,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 2.12,
+      "pay_mode": "rmb",
+      "stock_count": 132,
+      "in_stock": true,
+      "stock_label": "库存 132",
+      "url": "https://www.16688.com.cn/goods/G33040806",
+      "goods_category_no": "",
+      "tags": []
+    },
+    {
+      "shop_id": "s16688-s885795",
+      "shop_name": "【柚子AI】源头批发真源头 有实力 质保订阅 正规渠道充值 麻烦移步总店 总店对接马：88888 店铺地址：https://www.16688.com.cn/shop/AOTEMAN",
+      "platform": "16688",
+      "goods_key": "G24481137",
+      "title": "claude 微软邮箱普号 100起1.48",
+      "category_raw": "",
+      "list_price": 2.12,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 2.12,
+      "pay_mode": "rmb",
+      "stock_count": 132,
+      "in_stock": true,
+      "stock_label": "库存 132",
+      "url": "https://www.16688.com.cn/goods/G24481137",
+      "goods_category_no": "",
+      "tags": []
     },
     {
       "shop_id": "s16688-s282987",
@@ -475,9 +547,9 @@
       "buyer_pays_fee": false,
       "final_price": 2.12,
       "pay_mode": "rmb",
-      "stock_count": 189,
+      "stock_count": 132,
       "in_stock": true,
-      "stock_label": "库存 189",
+      "stock_label": "库存 132",
       "url": "https://www.16688.com.cn/goods/G59901688",
       "goods_category_no": "C233126",
       "tags": []
@@ -495,152 +567,14 @@
       "buyer_pays_fee": false,
       "final_price": 2.12,
       "pay_mode": "rmb",
-      "stock_count": 160,
+      "stock_count": 80,
       "in_stock": true,
-      "stock_label": "库存 160",
+      "stock_label": "库存 80",
       "url": "https://www.16688.com.cn/goods/G75034236",
       "goods_category_no": "C647456",
-      "tags": []
-    },
-    {
-      "shop_id": "s16688-s885795",
-      "shop_name": "【柚子AI】源头批发真源头 有实力 质保订阅 正规渠道充值 麻烦移步总店 总店对接马：88888 店铺地址：https://www.16688.com.cn/shop/AOTEMAN",
-      "platform": "16688",
-      "goods_key": "G24481137",
-      "title": "claude 微软邮箱普号 100起1.48",
-      "category_raw": "",
-      "list_price": 2.12,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 2.12,
-      "pay_mode": "rmb",
-      "stock_count": 189,
-      "in_stock": true,
-      "stock_label": "库存 189",
-      "url": "https://www.16688.com.cn/goods/G24481137",
-      "goods_category_no": "",
-      "tags": []
-    },
-    {
-      "shop_id": "16688-GUGUGAGA",
-      "shop_name": "AI咕咕嘎嘎【直充源头】【对公 合同 开票 质保一条龙服务】 售后群：1136189788 【万人群售后群】",
-      "platform": "16688",
-      "goods_key": "G33040806",
-      "title": "claude 微软邮箱普号 100起1.48",
-      "category_raw": "",
-      "list_price": 2.12,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 2.12,
-      "pay_mode": "rmb",
-      "stock_count": 190,
-      "in_stock": true,
-      "stock_label": "库存 190",
-      "url": "https://www.16688.com.cn/goods/G33040806",
-      "goods_category_no": "",
-      "tags": []
-    },
-    {
-      "shop_id": "s16688-s282987",
-      "shop_name": "一帆商店",
-      "platform": "16688",
-      "goods_key": "G93001707",
-      "title": "Claude成品号Free版微软邮箱美国家宽注册",
-      "category_raw": "",
-      "list_price": 2.13,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 2.13,
-      "pay_mode": "rmb",
-      "stock_count": 257,
-      "in_stock": true,
-      "stock_label": "库存 257",
-      "url": "https://www.16688.com.cn/goods/G93001707",
-      "goods_category_no": "C233126",
-      "tags": []
-    },
-    {
-      "shop_id": "s16688-s482487",
-      "shop_name": "AI 卡券主理人",
-      "platform": "16688",
-      "goods_key": "G72598168",
-      "title": "Claude成品号Free版微软邮箱美国家宽注册",
-      "category_raw": "",
-      "list_price": 2.13,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 2.13,
-      "pay_mode": "rmb",
-      "stock_count": 257,
-      "in_stock": true,
-      "stock_label": "库存 257",
-      "url": "https://www.16688.com.cn/goods/G72598168",
-      "goods_category_no": "C801448",
-      "tags": []
-    },
-    {
-      "shop_id": "s16688-s482487",
-      "shop_name": "AI 卡券主理人",
-      "platform": "16688",
-      "goods_key": "G47429937",
-      "title": "Claude成品号Free版微软邮箱美国家宽注册｜24小时质保",
-      "category_raw": "",
-      "list_price": 2.13,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 2.13,
-      "pay_mode": "rmb",
-      "stock_count": 160,
-      "in_stock": true,
-      "stock_label": "库存 160",
-      "url": "https://www.16688.com.cn/goods/G47429937",
-      "goods_category_no": "C801448",
-      "tags": []
-    },
-    {
-      "shop_id": "s16688-s412526",
-      "shop_name": "Free- life的AI小店",
-      "platform": "16688",
-      "goods_key": "G63341398",
-      "title": "Claude成品号Free版微软邮箱美国家宽注册｜24小时质保",
-      "category_raw": "",
-      "list_price": 2.13,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 2.13,
-      "pay_mode": "rmb",
-      "stock_count": 160,
-      "in_stock": true,
-      "stock_label": "库存 160",
-      "url": "https://www.16688.com.cn/goods/G63341398",
-      "goods_category_no": "C979162",
-      "tags": []
-    },
-    {
-      "shop_id": "s16688-s899766",
-      "shop_name": "阿秋AI",
-      "platform": "16688",
-      "goods_key": "G46230065",
-      "title": "Claude成品号Free版微软邮箱美国家宽注册｜24小时质保",
-      "category_raw": "",
-      "list_price": 2.13,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 2.13,
-      "pay_mode": "rmb",
-      "stock_count": 160,
-      "in_stock": true,
-      "stock_label": "库存 160",
-      "url": "https://www.16688.com.cn/goods/G46230065",
-      "goods_category_no": "C910939",
-      "tags": []
+      "tags": [
+        "美区"
+      ]
     },
     {
       "shop_id": "16688-XIAOMO",
@@ -655,12 +589,102 @@
       "buyer_pays_fee": false,
       "final_price": 2.13,
       "pay_mode": "rmb",
-      "stock_count": 166,
+      "stock_count": 82,
       "in_stock": true,
-      "stock_label": "库存 166",
+      "stock_label": "库存 82",
       "url": "https://www.16688.com.cn/goods/G99497816",
       "goods_category_no": "C804455",
-      "tags": []
+      "tags": [
+        "美区"
+      ]
+    },
+    {
+      "shop_id": "s16688-s412526",
+      "shop_name": "Free- life的AI小店",
+      "platform": "16688",
+      "goods_key": "G63341398",
+      "title": "Claude成品号Free版微软邮箱美国家宽注册｜24小时质保",
+      "category_raw": "",
+      "list_price": 2.13,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 2.13,
+      "pay_mode": "rmb",
+      "stock_count": 82,
+      "in_stock": true,
+      "stock_label": "库存 82",
+      "url": "https://www.16688.com.cn/goods/G63341398",
+      "goods_category_no": "C979162",
+      "tags": [
+        "美区"
+      ]
+    },
+    {
+      "shop_id": "s16688-s396961",
+      "shop_name": "AI小墨（对接🐴：XIAOMO）",
+      "platform": "16688",
+      "goods_key": "G99497816",
+      "title": "Claude成品号Free版微软邮箱美国家宽注册｜24小时质保",
+      "category_raw": "",
+      "list_price": 2.13,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 2.13,
+      "pay_mode": "rmb",
+      "stock_count": 81,
+      "in_stock": true,
+      "stock_label": "库存 81",
+      "url": "https://www.16688.com.cn/goods/G99497816",
+      "goods_category_no": "C804455",
+      "tags": [
+        "美区"
+      ]
+    },
+    {
+      "shop_id": "s16688-s482487",
+      "shop_name": "AI 卡券主理人",
+      "platform": "16688",
+      "goods_key": "G72598168",
+      "title": "Claude成品号Free版微软邮箱美国家宽注册",
+      "category_raw": "",
+      "list_price": 2.13,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 2.13,
+      "pay_mode": "rmb",
+      "stock_count": 251,
+      "in_stock": true,
+      "stock_label": "库存 251",
+      "url": "https://www.16688.com.cn/goods/G72598168",
+      "goods_category_no": "C801448",
+      "tags": [
+        "美区"
+      ]
+    },
+    {
+      "shop_id": "s16688-s482487",
+      "shop_name": "AI 卡券主理人",
+      "platform": "16688",
+      "goods_key": "G47429937",
+      "title": "Claude成品号Free版微软邮箱美国家宽注册｜24小时质保",
+      "category_raw": "",
+      "list_price": 2.13,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 2.13,
+      "pay_mode": "rmb",
+      "stock_count": 81,
+      "in_stock": true,
+      "stock_label": "库存 81",
+      "url": "https://www.16688.com.cn/goods/G47429937",
+      "goods_category_no": "C801448",
+      "tags": [
+        "美区"
+      ]
     },
     {
       "shop_id": "s16688-luoerl",
@@ -675,9 +699,9 @@
       "buyer_pays_fee": false,
       "final_price": 2.13,
       "pay_mode": "rmb",
-      "stock_count": 190,
+      "stock_count": 132,
       "in_stock": true,
-      "stock_label": "库存 190",
+      "stock_label": "库存 132",
       "url": "https://www.16688.com.cn/goods/G95762409",
       "goods_category_no": "C407252",
       "tags": []
@@ -695,12 +719,14 @@
       "buyer_pays_fee": false,
       "final_price": 2.13,
       "pay_mode": "rmb",
-      "stock_count": 258,
+      "stock_count": 251,
       "in_stock": true,
-      "stock_label": "库存 258",
+      "stock_label": "库存 251",
       "url": "https://www.16688.com.cn/goods/G72598168",
       "goods_category_no": "C801448",
-      "tags": []
+      "tags": [
+        "美区"
+      ]
     },
     {
       "shop_id": "s16688-aitopup",
@@ -715,18 +741,20 @@
       "buyer_pays_fee": false,
       "final_price": 2.13,
       "pay_mode": "rmb",
-      "stock_count": 166,
+      "stock_count": 81,
       "in_stock": true,
-      "stock_label": "库存 166",
+      "stock_label": "库存 81",
       "url": "https://www.16688.com.cn/goods/G47429937",
       "goods_category_no": "C801448",
-      "tags": []
+      "tags": [
+        "美区"
+      ]
     },
     {
-      "shop_id": "s16688-s396961",
-      "shop_name": "AI小墨（对接🐴：XIAOMO）",
+      "shop_id": "s16688-s899766",
+      "shop_name": "阿秋AI",
       "platform": "16688",
-      "goods_key": "G99497816",
+      "goods_key": "G46230065",
       "title": "Claude成品号Free版微软邮箱美国家宽注册｜24小时质保",
       "category_raw": "",
       "list_price": 2.13,
@@ -735,12 +763,36 @@
       "buyer_pays_fee": false,
       "final_price": 2.13,
       "pay_mode": "rmb",
-      "stock_count": 166,
+      "stock_count": 81,
       "in_stock": true,
-      "stock_label": "库存 166",
-      "url": "https://www.16688.com.cn/goods/G99497816",
-      "goods_category_no": "C804455",
-      "tags": []
+      "stock_label": "库存 81",
+      "url": "https://www.16688.com.cn/goods/G46230065",
+      "goods_category_no": "C910939",
+      "tags": [
+        "美区"
+      ]
+    },
+    {
+      "shop_id": "s16688-s282987",
+      "shop_name": "一帆商店",
+      "platform": "16688",
+      "goods_key": "G93001707",
+      "title": "Claude成品号Free版微软邮箱美国家宽注册",
+      "category_raw": "",
+      "list_price": 2.13,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 2.13,
+      "pay_mode": "rmb",
+      "stock_count": 251,
+      "in_stock": true,
+      "stock_label": "库存 251",
+      "url": "https://www.16688.com.cn/goods/G93001707",
+      "goods_category_no": "C233126",
+      "tags": [
+        "美区"
+      ]
     },
     {
       "shop_id": "s16688-aizuidijia",
@@ -755,9 +807,9 @@
       "buyer_pays_fee": false,
       "final_price": 2.2,
       "pay_mode": "rmb",
-      "stock_count": 31,
+      "stock_count": 22,
       "in_stock": true,
-      "stock_label": "库存 31",
+      "stock_label": "库存 22",
       "url": "https://www.16688.com.cn/goods/G76513191",
       "goods_category_no": "C928116",
       "tags": [
@@ -777,9 +829,9 @@
       "buyer_pays_fee": false,
       "final_price": 2.28,
       "pay_mode": "rmb",
-      "stock_count": 31,
+      "stock_count": 22,
       "in_stock": true,
-      "stock_label": "库存 31",
+      "stock_label": "库存 22",
       "url": "https://www.16688.com.cn/goods/G93357151",
       "goods_category_no": "C223528",
       "tags": [
@@ -799,9 +851,9 @@
       "buyer_pays_fee": false,
       "final_price": 2.37,
       "pay_mode": "rmb",
-      "stock_count": 31,
+      "stock_count": 22,
       "in_stock": true,
-      "stock_label": "库存 31",
+      "stock_label": "库存 22",
       "url": "https://www.16688.com.cn/goods/G16007109",
       "goods_category_no": "C250108",
       "tags": [
@@ -821,31 +873,11 @@
       "buyer_pays_fee": false,
       "final_price": 2.5,
       "pay_mode": "rmb",
-      "stock_count": 65,
+      "stock_count": 64,
       "in_stock": true,
-      "stock_label": "库存 65",
+      "stock_label": "库存 64",
       "url": "https://www.16688.com.cn/goods/G31928678",
       "goods_category_no": "",
-      "tags": []
-    },
-    {
-      "shop_id": "s16688-s545395",
-      "shop_name": "土豆AI小铺",
-      "platform": "16688",
-      "goods_key": "G89861552",
-      "title": "Claude free版-微软成品-邮箱带sk-美区家宽ip注册🔥",
-      "category_raw": "",
-      "list_price": 3.16,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 3.16,
-      "pay_mode": "rmb",
-      "stock_count": 6,
-      "in_stock": true,
-      "stock_label": "库存 6",
-      "url": "https://www.16688.com.cn/goods/G89861552",
-      "goods_category_no": "C834037",
       "tags": []
     },
     {
@@ -861,12 +893,36 @@
       "buyer_pays_fee": false,
       "final_price": 3.16,
       "pay_mode": "rmb",
-      "stock_count": 6,
+      "stock_count": 12,
       "in_stock": true,
-      "stock_label": "库存 6",
+      "stock_label": "库存 12",
       "url": "https://www.16688.com.cn/goods/G35438931",
       "goods_category_no": "C339435",
-      "tags": []
+      "tags": [
+        "美区"
+      ]
+    },
+    {
+      "shop_id": "s16688-s545395",
+      "shop_name": "土豆AI小铺",
+      "platform": "16688",
+      "goods_key": "G89861552",
+      "title": "Claude free版-微软成品-邮箱带sk-美区家宽ip注册🔥",
+      "category_raw": "",
+      "list_price": 3.16,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 3.16,
+      "pay_mode": "rmb",
+      "stock_count": 12,
+      "in_stock": true,
+      "stock_label": "库存 12",
+      "url": "https://www.16688.com.cn/goods/G89861552",
+      "goods_category_no": "C834037",
+      "tags": [
+        "美区"
+      ]
     },
     {
       "shop_id": "s16688-aizuidijia",
@@ -881,32 +937,14 @@
       "buyer_pays_fee": false,
       "final_price": 3.17,
       "pay_mode": "rmb",
-      "stock_count": 6,
+      "stock_count": 12,
       "in_stock": true,
-      "stock_label": "库存 6",
+      "stock_label": "库存 12",
       "url": "https://www.16688.com.cn/goods/G55357958",
       "goods_category_no": "C928116",
-      "tags": []
-    },
-    {
-      "shop_id": "s16688-s155762",
-      "shop_name": "ai小铺",
-      "platform": "16688",
-      "goods_key": "G28714647",
-      "title": "Claude 成品账号 Free白号【微软邮箱登录】带sk",
-      "category_raw": "",
-      "list_price": 3.3,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 3.3,
-      "pay_mode": "rmb",
-      "stock_count": 48,
-      "in_stock": true,
-      "stock_label": "库存 48",
-      "url": "https://www.16688.com.cn/goods/G28714647",
-      "goods_category_no": "C152927",
-      "tags": []
+      "tags": [
+        "美区"
+      ]
     },
     {
       "shop_id": "s16688-aizuidijia",
@@ -921,9 +959,9 @@
       "buyer_pays_fee": false,
       "final_price": 3.3,
       "pay_mode": "rmb",
-      "stock_count": 109,
+      "stock_count": 74,
       "in_stock": true,
-      "stock_label": "库存 109",
+      "stock_label": "库存 74",
       "url": "https://www.16688.com.cn/goods/G40840458",
       "goods_category_no": "C928116",
       "tags": []
@@ -941,11 +979,31 @@
       "buyer_pays_fee": false,
       "final_price": 3.3,
       "pay_mode": "rmb",
-      "stock_count": 51,
+      "stock_count": 29,
       "in_stock": true,
-      "stock_label": "库存 51",
+      "stock_label": "库存 29",
       "url": "https://www.16688.com.cn/goods/G77309515",
       "goods_category_no": "C928116",
+      "tags": []
+    },
+    {
+      "shop_id": "s16688-s155762",
+      "shop_name": "ai小铺",
+      "platform": "16688",
+      "goods_key": "G28714647",
+      "title": "Claude 成品账号 Free白号【微软邮箱登录】带sk",
+      "category_raw": "",
+      "list_price": 3.3,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 3.3,
+      "pay_mode": "rmb",
+      "stock_count": 61,
+      "in_stock": true,
+      "stock_label": "库存 61",
+      "url": "https://www.16688.com.cn/goods/G28714647",
+      "goods_category_no": "C152927",
       "tags": []
     },
     {
@@ -961,12 +1019,14 @@
       "buyer_pays_fee": false,
       "final_price": 3.44,
       "pay_mode": "rmb",
-      "stock_count": 6,
+      "stock_count": 12,
       "in_stock": true,
-      "stock_label": "库存 6",
+      "stock_label": "库存 12",
       "url": "https://www.16688.com.cn/goods/G16566329",
       "goods_category_no": "C223528",
-      "tags": []
+      "tags": [
+        "美区"
+      ]
     },
     {
       "shop_id": "s16688-s488801",
@@ -981,9 +1041,9 @@
       "buyer_pays_fee": false,
       "final_price": 3.45,
       "pay_mode": "rmb",
-      "stock_count": 48,
+      "stock_count": 61,
       "in_stock": true,
-      "stock_label": "库存 48",
+      "stock_label": "库存 61",
       "url": "https://www.16688.com.cn/goods/G22951339",
       "goods_category_no": "C330044",
       "tags": []
@@ -1001,12 +1061,14 @@
       "buyer_pays_fee": false,
       "final_price": 3.59,
       "pay_mode": "rmb",
-      "stock_count": 6,
+      "stock_count": 12,
       "in_stock": true,
-      "stock_label": "库存 6",
+      "stock_label": "库存 12",
       "url": "https://www.16688.com.cn/goods/G47470130",
       "goods_category_no": "C693945",
-      "tags": []
+      "tags": [
+        "美区"
+      ]
     },
     {
       "shop_id": "s16688-s229772",
@@ -1021,9 +1083,9 @@
       "buyer_pays_fee": false,
       "final_price": 3.6,
       "pay_mode": "rmb",
-      "stock_count": 49,
+      "stock_count": 61,
       "in_stock": true,
-      "stock_label": "库存 49",
+      "stock_label": "库存 61",
       "url": "https://www.16688.com.cn/goods/G19885069",
       "goods_category_no": "C223528",
       "tags": []
@@ -1041,9 +1103,9 @@
       "buyer_pays_fee": false,
       "final_price": 3.6,
       "pay_mode": "rmb",
-      "stock_count": 51,
+      "stock_count": 29,
       "in_stock": true,
-      "stock_label": "库存 51",
+      "stock_label": "库存 29",
       "url": "https://www.16688.com.cn/goods/G27082016",
       "goods_category_no": "C590723",
       "tags": []
@@ -1061,111 +1123,11 @@
       "buyer_pays_fee": false,
       "final_price": 3.6,
       "pay_mode": "rmb",
-      "stock_count": 109,
+      "stock_count": 74,
       "in_stock": true,
-      "stock_label": "库存 109",
+      "stock_label": "库存 74",
       "url": "https://www.16688.com.cn/goods/G11711032",
       "goods_category_no": "C590723",
-      "tags": []
-    },
-    {
-      "shop_id": "s16688-s282987",
-      "shop_name": "一帆商店",
-      "platform": "16688",
-      "goods_key": "G75662434",
-      "title": "claude mail邮箱普号",
-      "category_raw": "",
-      "list_price": 3.75,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 3.75,
-      "pay_mode": "rmb",
-      "stock_count": 51,
-      "in_stock": true,
-      "stock_label": "库存 51",
-      "url": "https://www.16688.com.cn/goods/G75662434",
-      "goods_category_no": "C233126",
-      "tags": []
-    },
-    {
-      "shop_id": "s16688-sole",
-      "shop_name": "方糖AI",
-      "platform": "16688",
-      "goods_key": "G43421116",
-      "title": "Claude 成品账号 Free白号【微软邮箱登录】带sk",
-      "category_raw": "",
-      "list_price": 3.75,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 3.75,
-      "pay_mode": "rmb",
-      "stock_count": 48,
-      "in_stock": true,
-      "stock_label": "库存 48",
-      "url": "https://www.16688.com.cn/goods/G43421116",
-      "goods_category_no": "C543722",
-      "tags": []
-    },
-    {
-      "shop_id": "s16688-s676849",
-      "shop_name": "Plus直充｜全系AI成品",
-      "platform": "16688",
-      "goods_key": "G79412814",
-      "title": "Claude 成品账号 Free白号【微软邮箱登录】带sk",
-      "category_raw": "",
-      "list_price": 3.75,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 3.75,
-      "pay_mode": "rmb",
-      "stock_count": 48,
-      "in_stock": true,
-      "stock_label": "库存 48",
-      "url": "https://www.16688.com.cn/goods/G79412814",
-      "goods_category_no": "C250108",
-      "tags": []
-    },
-    {
-      "shop_id": "s16688-s482487",
-      "shop_name": "AI 卡券主理人",
-      "platform": "16688",
-      "goods_key": "G21583736",
-      "title": "Claude 成品账号 Free白号【微软邮箱登录】带sk",
-      "category_raw": "",
-      "list_price": 3.75,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 3.75,
-      "pay_mode": "rmb",
-      "stock_count": 48,
-      "in_stock": true,
-      "stock_label": "库存 48",
-      "url": "https://www.16688.com.cn/goods/G21583736",
-      "goods_category_no": "C801448",
-      "tags": []
-    },
-    {
-      "shop_id": "s16688-s981397",
-      "shop_name": "长虹AI",
-      "platform": "16688",
-      "goods_key": "G67012531",
-      "title": "Claude 成品账号 Free白号【微软邮箱登录】带sk",
-      "category_raw": "",
-      "list_price": 3.75,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 3.75,
-      "pay_mode": "rmb",
-      "stock_count": 48,
-      "in_stock": true,
-      "stock_label": "库存 48",
-      "url": "https://www.16688.com.cn/goods/G67012531",
-      "goods_category_no": "",
       "tags": []
     },
     {
@@ -1181,18 +1143,18 @@
       "buyer_pays_fee": false,
       "final_price": 3.75,
       "pay_mode": "rmb",
-      "stock_count": 51,
+      "stock_count": 29,
       "in_stock": true,
-      "stock_label": "库存 51",
+      "stock_label": "库存 29",
       "url": "https://www.16688.com.cn/goods/G76260747",
       "goods_category_no": "C693945",
       "tags": []
     },
     {
-      "shop_id": "s16688-gptai",
-      "shop_name": "源头AI - Bot | 对接：team",
+      "shop_id": "s16688-s676849",
+      "shop_name": "Plus直充｜全系AI成品",
       "platform": "16688",
-      "goods_key": "G20097130",
+      "goods_key": "G79412814",
       "title": "Claude 成品账号 Free白号【微软邮箱登录】带sk",
       "category_raw": "",
       "list_price": 3.75,
@@ -1201,11 +1163,51 @@
       "buyer_pays_fee": false,
       "final_price": 3.75,
       "pay_mode": "rmb",
-      "stock_count": 48,
+      "stock_count": 61,
       "in_stock": true,
-      "stock_label": "库存 48",
-      "url": "https://www.16688.com.cn/goods/G20097130",
-      "goods_category_no": "C697590",
+      "stock_label": "库存 61",
+      "url": "https://www.16688.com.cn/goods/G79412814",
+      "goods_category_no": "C250108",
+      "tags": []
+    },
+    {
+      "shop_id": "s16688-s981397",
+      "shop_name": "长虹AI",
+      "platform": "16688",
+      "goods_key": "G67012531",
+      "title": "Claude 成品账号 Free白号【微软邮箱登录】带sk",
+      "category_raw": "",
+      "list_price": 3.75,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 3.75,
+      "pay_mode": "rmb",
+      "stock_count": 61,
+      "in_stock": true,
+      "stock_label": "库存 61",
+      "url": "https://www.16688.com.cn/goods/G67012531",
+      "goods_category_no": "",
+      "tags": []
+    },
+    {
+      "shop_id": "s16688-s482487",
+      "shop_name": "AI 卡券主理人",
+      "platform": "16688",
+      "goods_key": "G21583736",
+      "title": "Claude 成品账号 Free白号【微软邮箱登录】带sk",
+      "category_raw": "",
+      "list_price": 3.75,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 3.75,
+      "pay_mode": "rmb",
+      "stock_count": 61,
+      "in_stock": true,
+      "stock_label": "库存 61",
+      "url": "https://www.16688.com.cn/goods/G21583736",
+      "goods_category_no": "C801448",
       "tags": []
     },
     {
@@ -1221,9 +1223,9 @@
       "buyer_pays_fee": false,
       "final_price": 3.75,
       "pay_mode": "rmb",
-      "stock_count": 109,
+      "stock_count": 74,
       "in_stock": true,
-      "stock_label": "库存 109",
+      "stock_label": "库存 74",
       "url": "https://www.16688.com.cn/goods/G39573382",
       "goods_category_no": "C407252",
       "tags": []
@@ -1241,9 +1243,9 @@
       "buyer_pays_fee": false,
       "final_price": 3.75,
       "pay_mode": "rmb",
-      "stock_count": 51,
+      "stock_count": 29,
       "in_stock": true,
-      "stock_label": "库存 51",
+      "stock_label": "库存 29",
       "url": "https://www.16688.com.cn/goods/G61058420",
       "goods_category_no": "C407252",
       "tags": []
@@ -1261,11 +1263,71 @@
       "buyer_pays_fee": false,
       "final_price": 3.75,
       "pay_mode": "rmb",
-      "stock_count": 49,
+      "stock_count": 61,
       "in_stock": true,
-      "stock_label": "库存 49",
+      "stock_label": "库存 61",
       "url": "https://www.16688.com.cn/goods/G21583736",
       "goods_category_no": "C801448",
+      "tags": []
+    },
+    {
+      "shop_id": "s16688-gptai",
+      "shop_name": "源头AI - Bot | 对接：team",
+      "platform": "16688",
+      "goods_key": "G20097130",
+      "title": "Claude 成品账号 Free白号【微软邮箱登录】带sk",
+      "category_raw": "",
+      "list_price": 3.75,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 3.75,
+      "pay_mode": "rmb",
+      "stock_count": 61,
+      "in_stock": true,
+      "stock_label": "库存 61",
+      "url": "https://www.16688.com.cn/goods/G20097130",
+      "goods_category_no": "C697590",
+      "tags": []
+    },
+    {
+      "shop_id": "s16688-s282987",
+      "shop_name": "一帆商店",
+      "platform": "16688",
+      "goods_key": "G75662434",
+      "title": "claude mail邮箱普号",
+      "category_raw": "",
+      "list_price": 3.75,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 3.75,
+      "pay_mode": "rmb",
+      "stock_count": 29,
+      "in_stock": true,
+      "stock_label": "库存 29",
+      "url": "https://www.16688.com.cn/goods/G75662434",
+      "goods_category_no": "C233126",
+      "tags": []
+    },
+    {
+      "shop_id": "s16688-sole",
+      "shop_name": "方糖AI",
+      "platform": "16688",
+      "goods_key": "G43421116",
+      "title": "Claude 成品账号 Free白号【微软邮箱登录】带sk",
+      "category_raw": "",
+      "list_price": 3.75,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 3.75,
+      "pay_mode": "rmb",
+      "stock_count": 61,
+      "in_stock": true,
+      "stock_label": "库存 61",
+      "url": "https://www.16688.com.cn/goods/G43421116",
+      "goods_category_no": "C543722",
       "tags": []
     },
     {
@@ -1281,9 +1343,9 @@
       "buyer_pays_fee": false,
       "final_price": 3.99,
       "pay_mode": "rmb",
-      "stock_count": 51,
+      "stock_count": 29,
       "in_stock": true,
-      "stock_label": "库存 51",
+      "stock_label": "库存 29",
       "url": "https://www.16688.com.cn/goods/G92783662",
       "goods_category_no": "C309071",
       "tags": []
@@ -1301,9 +1363,9 @@
       "buyer_pays_fee": false,
       "final_price": 3.99,
       "pay_mode": "rmb",
-      "stock_count": 109,
+      "stock_count": 74,
       "in_stock": true,
-      "stock_label": "库存 109",
+      "stock_label": "库存 74",
       "url": "https://www.16688.com.cn/goods/G64806336",
       "goods_category_no": "C309071",
       "tags": []
@@ -1379,12 +1441,14 @@
       "buyer_pays_fee": false,
       "final_price": 4.5,
       "pay_mode": "rmb",
-      "stock_count": 6,
+      "stock_count": 12,
       "in_stock": true,
-      "stock_label": "库存 6",
+      "stock_label": "库存 12",
       "url": "https://www.16688.com.cn/goods/G30096295",
       "goods_category_no": "C525288",
-      "tags": []
+      "tags": [
+        "美区"
+      ]
     },
     {
       "shop_id": "s16688-s229772",
@@ -1561,26 +1625,6 @@
       "tags": []
     },
     {
-      "shop_id": "s16688-susuai",
-      "shop_name": "速速上车ai源头专卖——缺货点击进店选购其他渠道——应有尽有",
-      "platform": "16688",
-      "goods_key": "G88763521",
-      "title": "claude普号｜波兰邮箱注册 | 手工制作 | 稳定长期使用",
-      "category_raw": "",
-      "list_price": 9.35,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 9.35,
-      "pay_mode": "rmb",
-      "stock_count": 36,
-      "in_stock": true,
-      "stock_label": "库存 36",
-      "url": "https://www.16688.com.cn/goods/G88763521",
-      "goods_category_no": "C339435",
-      "tags": []
-    },
-    {
       "shop_id": "s16688-s229772",
       "shop_name": "AI创星【代理码1122】",
       "platform": "16688",
@@ -1601,6 +1645,26 @@
       "tags": []
     },
     {
+      "shop_id": "s16688-susuai",
+      "shop_name": "速速上车ai源头专卖——缺货点击进店选购其他渠道——应有尽有",
+      "platform": "16688",
+      "goods_key": "G88763521",
+      "title": "claude普号｜波兰邮箱注册 | 手工制作 | 稳定长期使用",
+      "category_raw": "",
+      "list_price": 9.35,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 9.35,
+      "pay_mode": "rmb",
+      "stock_count": 36,
+      "in_stock": true,
+      "stock_label": "库存 36",
+      "url": "https://www.16688.com.cn/goods/G88763521",
+      "goods_category_no": "C339435",
+      "tags": []
+    },
+    {
       "shop_id": "s16688-aizuidijia",
       "shop_name": "低价AI会员订阅，帮您省钱",
       "platform": "16688",
@@ -1618,7 +1682,9 @@
       "stock_label": "在售",
       "url": "https://www.16688.com.cn/goods/G21772487",
       "goods_category_no": "C928116",
-      "tags": []
+      "tags": [
+        "美区"
+      ]
     },
     {
       "shop_id": "s16688-s229772",
@@ -1698,7 +1764,9 @@
       "stock_label": "在售",
       "url": "https://www.16688.com.cn/goods/G82367203",
       "goods_category_no": "C223528",
-      "tags": []
+      "tags": [
+        "美区"
+      ]
     },
     {
       "shop_id": "ldxp-M18V0XVF",
@@ -2565,28 +2633,6 @@
       ]
     },
     {
-      "shop_id": "s16688-susuai",
-      "shop_name": "速速上车ai源头专卖——缺货点击进店选购其他渠道——应有尽有",
-      "platform": "16688",
-      "goods_key": "G52137368",
-      "title": "🔥【稳定】Claude Mail邮箱普号（质保首登）",
-      "category_raw": "",
-      "list_price": 5,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 5,
-      "pay_mode": "rmb",
-      "stock_count": 0,
-      "in_stock": false,
-      "stock_label": "缺货",
-      "url": "https://www.16688.com.cn/goods/G52137368",
-      "goods_category_no": "C339435",
-      "tags": [
-        "仅保首登/短效"
-      ]
-    },
-    {
       "shop_id": "s16688-s229772",
       "shop_name": "AI创星【代理码1122】",
       "platform": "16688",
@@ -2604,6 +2650,28 @@
       "stock_label": "缺货",
       "url": "https://www.16688.com.cn/goods/G32879567",
       "goods_category_no": "C223528",
+      "tags": [
+        "仅保首登/短效"
+      ]
+    },
+    {
+      "shop_id": "s16688-susuai",
+      "shop_name": "速速上车ai源头专卖——缺货点击进店选购其他渠道——应有尽有",
+      "platform": "16688",
+      "goods_key": "G52137368",
+      "title": "🔥【稳定】Claude Mail邮箱普号（质保首登）",
+      "category_raw": "",
+      "list_price": 5,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 5,
+      "pay_mode": "rmb",
+      "stock_count": 0,
+      "in_stock": false,
+      "stock_label": "缺货",
+      "url": "https://www.16688.com.cn/goods/G52137368",
+      "goods_category_no": "C339435",
       "tags": [
         "仅保首登/短效"
       ]
@@ -2780,7 +2848,9 @@
       "stock_label": "缺货",
       "url": "https://www.16688.com.cn/goods/G15060480",
       "goods_category_no": "C928116",
-      "tags": []
+      "tags": [
+        "美区"
+      ]
     },
     {
       "shop_id": "s16688-susuai",
@@ -2800,7 +2870,9 @@
       "stock_label": "缺货",
       "url": "https://www.16688.com.cn/goods/G97511202",
       "goods_category_no": "C339435",
-      "tags": []
+      "tags": [
+        "美区"
+      ]
     },
     {
       "shop_id": "s16688-s229772",
@@ -2820,7 +2892,9 @@
       "stock_label": "缺货",
       "url": "https://www.16688.com.cn/goods/G76954085",
       "goods_category_no": "C223528",
-      "tags": []
+      "tags": [
+        "美区"
+      ]
     },
     {
       "shop_id": "s16688-dake",
@@ -2840,7 +2914,9 @@
       "stock_label": "缺货",
       "url": "https://www.16688.com.cn/goods/G43896615",
       "goods_category_no": "C328957",
-      "tags": []
+      "tags": [
+        "美区"
+      ]
     },
     {
       "shop_id": "ldxp-ZPISRC7G",

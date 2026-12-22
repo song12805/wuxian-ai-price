@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-22T09:44:02.650Z",
-  "generated_cst": "2026/12/22 17:44",
+  "generated_at": "2026-12-22T13:00:17.557Z",
+  "generated_cst": "2026/12/22 21:00",
   "sku": "seedance",
   "category": "other",
   "category_name": "其他 AI 周边",
@@ -36,7 +36,9 @@
       "stock_label": "在售",
       "url": "https://www.16688.com.cn/goods/G73359893",
       "goods_category_no": "C725802",
-      "tags": []
+      "tags": [
+        "日区"
+      ]
     }
   ]
 }

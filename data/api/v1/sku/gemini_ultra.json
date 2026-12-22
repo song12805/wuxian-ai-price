@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-22T09:44:02.650Z",
-  "generated_cst": "2026/12/22 17:44",
+  "generated_at": "2026-12-22T13:00:17.557Z",
+  "generated_cst": "2026/12/22 21:00",
   "sku": "gemini_ultra",
   "category": "gemini",
   "category_name": "Google Gemini",
@@ -11,12 +11,12 @@
   "lowest_price": 480,
   "lowest_shop": "柠檬AI",
   "lowest_url": "https://www.16688.com.cn/goods/G67751132",
-  "avg_price": 975.26,
+  "avg_price": 943.61,
   "save_percent": 34,
-  "in_stock_shops": 61,
+  "in_stock_shops": 63,
   "total_shops": 68,
-  "in_stock_offers": 201,
-  "total_offers": 262,
+  "in_stock_offers": 219,
+  "total_offers": 264,
   "offers": [
     {
       "shop_id": "s16688-s737575",
@@ -38,7 +38,399 @@
       "goods_category_no": "C518540",
       "tags": [
         "仅保首登/短效",
-        "自有号直充"
+        "自有号直充",
+        "卡密/CDK"
+      ]
+    },
+    {
+      "shop_id": "s16688-aizuidijia",
+      "shop_name": "低价AI会员订阅，帮您省钱",
+      "platform": "16688",
+      "goods_key": "G36152701",
+      "title": "【质保到账】【IOS渠道】Gemini Google AI Ultra 5x 100刀 月卡 代充",
+      "category_raw": "",
+      "list_price": 495,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 495,
+      "pay_mode": "rmb",
+      "stock_count": 9,
+      "in_stock": true,
+      "stock_label": "库存 9",
+      "url": "https://www.16688.com.cn/goods/G36152701",
+      "goods_category_no": "C300713",
+      "tags": [
+        "自有号直充",
+        "iOS渠道"
+      ]
+    },
+    {
+      "shop_id": "s16688-s545395",
+      "shop_name": "土豆AI小铺",
+      "platform": "16688",
+      "goods_key": "G91176357",
+      "title": "【质保到账】【IOS渠道】Gemini Google AI Ultra 5x 100刀 月卡 代充",
+      "category_raw": "",
+      "list_price": 498,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 498,
+      "pay_mode": "rmb",
+      "stock_count": 9,
+      "in_stock": true,
+      "stock_label": "库存 9",
+      "url": "https://www.16688.com.cn/goods/G91176357",
+      "goods_category_no": "C539486",
+      "tags": [
+        "自有号直充",
+        "iOS渠道"
+      ]
+    },
+    {
+      "shop_id": "s16688-s412526",
+      "shop_name": "Free- life的AI小店",
+      "platform": "16688",
+      "goods_key": "G24161365",
+      "title": "【质保到账】【IOS渠道】Gemini Google AI Ultra 5x 100刀 月卡 代充",
+      "category_raw": "",
+      "list_price": 500,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 500,
+      "pay_mode": "rmb",
+      "stock_count": 9,
+      "in_stock": true,
+      "stock_label": "库存 9",
+      "url": "https://www.16688.com.cn/goods/G24161365",
+      "goods_category_no": "C342315",
+      "tags": [
+        "自有号直充",
+        "iOS渠道"
+      ]
+    },
+    {
+      "shop_id": "s16688-s472238",
+      "shop_name": "拥抱AI",
+      "platform": "16688",
+      "goods_key": "G95505028",
+      "title": "【质保到账】【IOS渠道】Gemini Google AI Ultra 5x 100刀 月卡 代充",
+      "category_raw": "",
+      "list_price": 520,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 520,
+      "pay_mode": "rmb",
+      "stock_count": 9,
+      "in_stock": true,
+      "stock_label": "库存 9",
+      "url": "https://www.16688.com.cn/goods/G95505028",
+      "goods_category_no": "",
+      "tags": [
+        "自有号直充",
+        "iOS渠道"
+      ]
+    },
+    {
+      "shop_id": "s16688-maxai666",
+      "shop_name": "小北AI",
+      "platform": "16688",
+      "goods_key": "G34427892",
+      "title": "【质保到账】【IOS渠道】Gemini Google AI Ultra 5x 100刀 月卡 代充",
+      "category_raw": "",
+      "list_price": 528,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 528,
+      "pay_mode": "rmb",
+      "stock_count": 9,
+      "in_stock": true,
+      "stock_label": "库存 9",
+      "url": "https://www.16688.com.cn/goods/G34427892",
+      "goods_category_no": "",
+      "tags": [
+        "自有号直充",
+        "iOS渠道"
+      ]
+    },
+    {
+      "shop_id": "s16688-s627299",
+      "shop_name": "AI杂货铺",
+      "platform": "16688",
+      "goods_key": "G96909480",
+      "title": "【质保到账】【IOS渠道】Gemini Google AI Ultra 5x 100刀 月卡 代充",
+      "category_raw": "",
+      "list_price": 528,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 528,
+      "pay_mode": "rmb",
+      "stock_count": 9,
+      "in_stock": true,
+      "stock_label": "库存 9",
+      "url": "https://www.16688.com.cn/goods/G96909480",
+      "goods_category_no": "C891674",
+      "tags": [
+        "自有号直充",
+        "iOS渠道"
+      ]
+    },
+    {
+      "shop_id": "s16688-qyai",
+      "shop_name": "七月AI服务商",
+      "platform": "16688",
+      "goods_key": "G18287911",
+      "title": "【质保到账】【IOS渠道】Gemini Google AI Ultra 5x 100刀 月卡 代充",
+      "category_raw": "",
+      "list_price": 528,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 528,
+      "pay_mode": "rmb",
+      "stock_count": 9,
+      "in_stock": true,
+      "stock_label": "库存 9",
+      "url": "https://www.16688.com.cn/goods/G18287911",
+      "goods_category_no": "C960087",
+      "tags": [
+        "自有号直充",
+        "iOS渠道"
+      ]
+    },
+    {
+      "shop_id": "s16688-s526627",
+      "shop_name": "AI批发",
+      "platform": "16688",
+      "goods_key": "G16340553",
+      "title": "【质保到账】【IOS渠道】Gemini Google AI Ultra 5x 100刀 月卡 代充",
+      "category_raw": "",
+      "list_price": 528,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 528,
+      "pay_mode": "rmb",
+      "stock_count": 9,
+      "in_stock": true,
+      "stock_label": "库存 9",
+      "url": "https://www.16688.com.cn/goods/G16340553",
+      "goods_category_no": "",
+      "tags": [
+        "自有号直充",
+        "iOS渠道"
+      ]
+    },
+    {
+      "shop_id": "s16688-s552918",
+      "shop_name": "华润",
+      "platform": "16688",
+      "goods_key": "G59815256",
+      "title": "【质保到账】【IOS渠道】Gemini Google AI Ultra 5x 100刀 月卡 代充",
+      "category_raw": "",
+      "list_price": 530,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 530,
+      "pay_mode": "rmb",
+      "stock_count": 9,
+      "in_stock": true,
+      "stock_label": "库存 9",
+      "url": "https://www.16688.com.cn/goods/G59815256",
+      "goods_category_no": "C359042",
+      "tags": [
+        "自有号直充",
+        "iOS渠道"
+      ]
+    },
+    {
+      "shop_id": "16688-S237447",
+      "shop_name": "有求必应的打工人",
+      "platform": "16688",
+      "goods_key": "G85966143",
+      "title": "【质保到账】【IOS渠道】Gemini Google AI Ultra 5x 100刀 月卡 代充",
+      "category_raw": "",
+      "list_price": 530,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 530,
+      "pay_mode": "rmb",
+      "stock_count": 9,
+      "in_stock": true,
+      "stock_label": "库存 9",
+      "url": "https://www.16688.com.cn/goods/G85966143",
+      "goods_category_no": "C239132",
+      "tags": [
+        "自有号直充",
+        "iOS渠道"
+      ]
+    },
+    {
+      "shop_id": "s16688-s713539",
+      "shop_name": "AI源头特惠（可开票）",
+      "platform": "16688",
+      "goods_key": "G10101469",
+      "title": "【质保到账】【IOS渠道】Gemini Google AI Ultra 5x 100刀 月卡 代充",
+      "category_raw": "",
+      "list_price": 550,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 550,
+      "pay_mode": "rmb",
+      "stock_count": 9,
+      "in_stock": true,
+      "stock_label": "库存 9",
+      "url": "https://www.16688.com.cn/goods/G10101469",
+      "goods_category_no": "C931873",
+      "tags": [
+        "自有号直充",
+        "iOS渠道"
+      ]
+    },
+    {
+      "shop_id": "s16688-s291091",
+      "shop_name": "Fly的AI小店",
+      "platform": "16688",
+      "goods_key": "G75391804",
+      "title": "【质保到账】【IOS渠道】Gemini Google AI Ultra 5x 100刀 月卡 代充",
+      "category_raw": "",
+      "list_price": 552,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 552,
+      "pay_mode": "rmb",
+      "stock_count": 9,
+      "in_stock": true,
+      "stock_label": "库存 9",
+      "url": "https://www.16688.com.cn/goods/G75391804",
+      "goods_category_no": "C312151",
+      "tags": [
+        "自有号直充",
+        "iOS渠道"
+      ]
+    },
+    {
+      "shop_id": "s16688-s482487",
+      "shop_name": "AI 卡券主理人",
+      "platform": "16688",
+      "goods_key": "G62095335",
+      "title": "【质保到账】【IOS渠道】Gemini Google AI Ultra 5x 100刀 月卡 代充",
+      "category_raw": "",
+      "list_price": 556.8,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 556.8,
+      "pay_mode": "rmb",
+      "stock_count": 9,
+      "in_stock": true,
+      "stock_label": "库存 9",
+      "url": "https://www.16688.com.cn/goods/G62095335",
+      "goods_category_no": "C342481",
+      "tags": [
+        "自有号直充",
+        "iOS渠道"
+      ]
+    },
+    {
+      "shop_id": "s16688-aitopup",
+      "shop_name": "AI 卡券主理人",
+      "platform": "16688",
+      "goods_key": "G62095335",
+      "title": "【质保到账】【IOS渠道】Gemini Google AI Ultra 5x 100刀 月卡 代充",
+      "category_raw": "",
+      "list_price": 556.8,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 556.8,
+      "pay_mode": "rmb",
+      "stock_count": 9,
+      "in_stock": true,
+      "stock_label": "库存 9",
+      "url": "https://www.16688.com.cn/goods/G62095335",
+      "goods_category_no": "C342481",
+      "tags": [
+        "自有号直充",
+        "iOS渠道"
+      ]
+    },
+    {
+      "shop_id": "s16688-s229772",
+      "shop_name": "AI创星【代理码1122】",
+      "platform": "16688",
+      "goods_key": "G60120608",
+      "title": "【质保到账】【IOS渠道】Gemini Google AI Ultra 5x 100刀 月卡 代充",
+      "category_raw": "",
+      "list_price": 576,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 576,
+      "pay_mode": "rmb",
+      "stock_count": 9,
+      "in_stock": true,
+      "stock_label": "库存 9",
+      "url": "https://www.16688.com.cn/goods/G60120608",
+      "goods_category_no": "C306229",
+      "tags": [
+        "自有号直充",
+        "iOS渠道"
+      ]
+    },
+    {
+      "shop_id": "s16688-s986242",
+      "shop_name": "AI小店",
+      "platform": "16688",
+      "goods_key": "G16449620",
+      "title": "【质保到账】【IOS渠道】Gemini Google AI Ultra 5x 100刀 月卡 代充",
+      "category_raw": "",
+      "list_price": 576,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 576,
+      "pay_mode": "rmb",
+      "stock_count": 9,
+      "in_stock": true,
+      "stock_label": "库存 9",
+      "url": "https://www.16688.com.cn/goods/G16449620",
+      "goods_category_no": "C925523",
+      "tags": [
+        "自有号直充",
+        "iOS渠道"
+      ]
+    },
+    {
+      "shop_id": "s16688-sole",
+      "shop_name": "方糖AI",
+      "platform": "16688",
+      "goods_key": "G51837966",
+      "title": "【质保到账】【IOS渠道】Gemini Google AI Ultra 5x 100刀 月卡 代充",
+      "category_raw": "",
+      "list_price": 580,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 580,
+      "pay_mode": "rmb",
+      "stock_count": 9,
+      "in_stock": true,
+      "stock_label": "库存 9",
+      "url": "https://www.16688.com.cn/goods/G51837966",
+      "goods_category_no": "C922444",
+      "tags": [
+        "自有号直充",
+        "iOS渠道"
       ]
     },
     {
@@ -54,17 +446,43 @@
       "buyer_pays_fee": false,
       "final_price": 603,
       "pay_mode": "rmb",
-      "stock_count": 8,
+      "stock_count": 6,
       "in_stock": true,
-      "stock_label": "库存 8",
+      "stock_label": "库存 6",
       "url": "https://www.16688.com.cn/goods/G89406262",
       "goods_category_no": "C444259",
       "tags": [
-        "质保30天"
+        "质保30天",
+        "卡密/CDK",
+        "iOS渠道",
+        "可开票"
       ]
     },
     {
       "shop_id": "16688-S205325",
+      "shop_name": "AI奥特曼【源头批发商】欢迎企业和代理对接 店铺保证金：8888元 对接ma：88888 放心对接 放心下单！！！QQ售后群1140224546",
+      "platform": "16688",
+      "goods_key": "G33749089",
+      "title": "【质保订阅30天】Gemini Google AI Ultra 5x 100刀 月卡正价 代充#029.",
+      "category_raw": "",
+      "list_price": 605,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 605,
+      "pay_mode": "rmb",
+      "stock_count": null,
+      "in_stock": true,
+      "stock_label": "在售",
+      "url": "https://www.16688.com.cn/goods/G33749089",
+      "goods_category_no": "C905518",
+      "tags": [
+        "质保30天",
+        "自有号直充"
+      ]
+    },
+    {
+      "shop_id": "16688-AOTEMAN",
       "shop_name": "AI奥特曼【源头批发商】欢迎企业和代理对接 店铺保证金：8888元 对接ma：88888 放心对接 放心下单！！！QQ售后群1140224546",
       "platform": "16688",
       "goods_key": "G33749089",
@@ -106,30 +524,9 @@
       "goods_category_no": "C586364",
       "tags": [
         "质保30天",
-        "自有号直充"
-      ]
-    },
-    {
-      "shop_id": "16688-AOTEMAN",
-      "shop_name": "AI奥特曼【源头批发商】欢迎企业和代理对接 店铺保证金：8888元 对接ma：88888 放心对接 放心下单！！！QQ售后群1140224546",
-      "platform": "16688",
-      "goods_key": "G33749089",
-      "title": "【质保订阅30天】Gemini Google AI Ultra 5x 100刀 月卡正价 代充#029.",
-      "category_raw": "",
-      "list_price": 605,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 605,
-      "pay_mode": "rmb",
-      "stock_count": null,
-      "in_stock": true,
-      "stock_label": "在售",
-      "url": "https://www.16688.com.cn/goods/G33749089",
-      "goods_category_no": "C905518",
-      "tags": [
-        "质保30天",
-        "自有号直充"
+        "自有号直充",
+        "卡密/CDK",
+        "iOS渠道"
       ]
     },
     {
@@ -152,7 +549,9 @@
       "goods_category_no": "",
       "tags": [
         "质保30天",
-        "自有号直充"
+        "自有号直充",
+        "卡密/CDK",
+        "iOS渠道"
       ]
     },
     {
@@ -168,21 +567,24 @@
       "buyer_pays_fee": false,
       "final_price": 610,
       "pay_mode": "rmb",
-      "stock_count": 8,
+      "stock_count": 6,
       "in_stock": true,
-      "stock_label": "库存 8",
+      "stock_label": "库存 6",
       "url": "https://www.16688.com.cn/goods/G65612804",
       "goods_category_no": "C300713",
       "tags": [
-        "质保30天"
+        "质保30天",
+        "卡密/CDK",
+        "iOS渠道",
+        "可开票"
       ]
     },
     {
-      "shop_id": "s16688-quanqiu",
-      "shop_name": "全球AI订阅",
+      "shop_id": "s16688-aizuidijia",
+      "shop_name": "低价AI会员订阅，帮您省钱",
       "platform": "16688",
-      "goods_key": "G40728813",
-      "title": "Gemini Ultra 5x（100刀iOS渠道） 月卡cdk直充【质保订阅30天】独享，非成品号#咕咕批发",
+      "goods_key": "G28158143",
+      "title": "【已售45000+，开发票快】【质保订阅30天】Gemini Google AI Ultra 5x 100刀 月卡正价 代充",
       "category_raw": "",
       "list_price": 615,
       "fee_rate": 0,
@@ -193,11 +595,12 @@
       "stock_count": null,
       "in_stock": true,
       "stock_label": "在售",
-      "url": "https://www.16688.com.cn/goods/G40728813",
-      "goods_category_no": "C588622",
+      "url": "https://www.16688.com.cn/goods/G28158143",
+      "goods_category_no": "C300713",
       "tags": [
         "质保30天",
-        "自有号直充"
+        "自有号直充",
+        "可开票"
       ]
     },
     {
@@ -224,6 +627,31 @@
       ]
     },
     {
+      "shop_id": "s16688-quanqiu",
+      "shop_name": "全球AI订阅",
+      "platform": "16688",
+      "goods_key": "G40728813",
+      "title": "Gemini Ultra 5x（100刀iOS渠道） 月卡cdk直充【质保订阅30天】独享，非成品号#咕咕批发",
+      "category_raw": "",
+      "list_price": 615,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 615,
+      "pay_mode": "rmb",
+      "stock_count": null,
+      "in_stock": true,
+      "stock_label": "在售",
+      "url": "https://www.16688.com.cn/goods/G40728813",
+      "goods_category_no": "C588622",
+      "tags": [
+        "质保30天",
+        "自有号直充",
+        "卡密/CDK",
+        "iOS渠道"
+      ]
+    },
+    {
       "shop_id": "s16688-s545395",
       "shop_name": "土豆AI小铺",
       "platform": "16688",
@@ -242,6 +670,192 @@
       "url": "https://www.16688.com.cn/goods/G88729107",
       "goods_category_no": "C539486",
       "tags": []
+    },
+    {
+      "shop_id": "acg-aisoupro",
+      "shop_name": "aisou.pro",
+      "platform": "acgfaka",
+      "goods_key": "105",
+      "title": "Gemini 5X Ultra 充值卡密(iOS土区质保)",
+      "category_raw": "全部商品",
+      "list_price": 620,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 620,
+      "pay_mode": "rmb",
+      "stock_count": 1,
+      "in_stock": true,
+      "stock_label": "库存 1",
+      "url": "https://aisou.pro/?cid=recommend&mid=105",
+      "delivery_way": 0,
+      "tags": [
+        "卡密/CDK",
+        "iOS渠道"
+      ]
+    },
+    {
+      "shop_id": "acg-aisoupro",
+      "shop_name": "aisou.pro",
+      "platform": "acgfaka",
+      "goods_key": "105",
+      "title": "Gemini 5X Ultra 充值卡密(iOS土区质保)",
+      "category_raw": "ChatGPT",
+      "list_price": 620,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 620,
+      "pay_mode": "rmb",
+      "stock_count": 1,
+      "in_stock": true,
+      "stock_label": "库存 1",
+      "url": "https://aisou.pro/?cid=7&mid=105",
+      "delivery_way": 0,
+      "tags": [
+        "卡密/CDK",
+        "iOS渠道"
+      ]
+    },
+    {
+      "shop_id": "acg-aisoupro",
+      "shop_name": "aisou.pro",
+      "platform": "acgfaka",
+      "goods_key": "105",
+      "title": "Gemini 5X Ultra 充值卡密(iOS土区质保)",
+      "category_raw": "Claude",
+      "list_price": 620,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 620,
+      "pay_mode": "rmb",
+      "stock_count": 1,
+      "in_stock": true,
+      "stock_label": "库存 1",
+      "url": "https://aisou.pro/?cid=8&mid=105",
+      "delivery_way": 0,
+      "tags": [
+        "卡密/CDK",
+        "iOS渠道"
+      ]
+    },
+    {
+      "shop_id": "acg-aisoupro",
+      "shop_name": "aisou.pro",
+      "platform": "acgfaka",
+      "goods_key": "105",
+      "title": "Gemini 5X Ultra 充值卡密(iOS土区质保)",
+      "category_raw": "Grok·X·Cursor 三合一订阅",
+      "list_price": 620,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 620,
+      "pay_mode": "rmb",
+      "stock_count": 1,
+      "in_stock": true,
+      "stock_label": "库存 1",
+      "url": "https://aisou.pro/?cid=9&mid=105",
+      "delivery_way": 0,
+      "tags": [
+        "卡密/CDK",
+        "iOS渠道"
+      ]
+    },
+    {
+      "shop_id": "acg-aisoupro",
+      "shop_name": "aisou.pro",
+      "platform": "acgfaka",
+      "goods_key": "105",
+      "title": "Gemini 5X Ultra 充值卡密(iOS土区质保)",
+      "category_raw": "Gemini",
+      "list_price": 620,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 620,
+      "pay_mode": "rmb",
+      "stock_count": 1,
+      "in_stock": true,
+      "stock_label": "库存 1",
+      "url": "https://aisou.pro/?cid=10&mid=105",
+      "delivery_way": 0,
+      "tags": [
+        "卡密/CDK",
+        "iOS渠道"
+      ]
+    },
+    {
+      "shop_id": "acg-aisoupro",
+      "shop_name": "aisou.pro",
+      "platform": "acgfaka",
+      "goods_key": "105",
+      "title": "Gemini 5X Ultra 充值卡密(iOS土区质保)",
+      "category_raw": "币安使用教程",
+      "list_price": 620,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 620,
+      "pay_mode": "rmb",
+      "stock_count": 1,
+      "in_stock": true,
+      "stock_label": "库存 1",
+      "url": "https://aisou.pro/?cid=14&mid=105",
+      "delivery_way": 0,
+      "tags": [
+        "卡密/CDK",
+        "iOS渠道"
+      ]
+    },
+    {
+      "shop_id": "acg-aisoupro",
+      "shop_name": "aisou.pro",
+      "platform": "acgfaka",
+      "goods_key": "105",
+      "title": "Gemini 5X Ultra 充值卡密(iOS土区质保)",
+      "category_raw": "欧意使用教程",
+      "list_price": 620,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 620,
+      "pay_mode": "rmb",
+      "stock_count": 1,
+      "in_stock": true,
+      "stock_label": "库存 1",
+      "url": "https://aisou.pro/?cid=15&mid=105",
+      "delivery_way": 0,
+      "tags": [
+        "卡密/CDK",
+        "iOS渠道"
+      ]
+    },
+    {
+      "shop_id": "s16688-aizuidijia",
+      "shop_name": "低价AI会员订阅，帮您省钱",
+      "platform": "16688",
+      "goods_key": "G13297086",
+      "title": "Gemini Ultra 5x（100刀iOS渠道） 月卡cdk直充【质保订阅30天】独享，非成品号#咕咕批发",
+      "category_raw": "",
+      "list_price": 620,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 620,
+      "pay_mode": "rmb",
+      "stock_count": null,
+      "in_stock": true,
+      "stock_label": "在售",
+      "url": "https://www.16688.com.cn/goods/G13297086",
+      "goods_category_no": "C300713",
+      "tags": [
+        "质保30天",
+        "自有号直充",
+        "卡密/CDK",
+        "iOS渠道"
+      ]
     },
     {
       "shop_id": "s16688-s560129",
@@ -264,169 +878,6 @@
       "tags": []
     },
     {
-      "shop_id": "s16688-aizuidijia",
-      "shop_name": "低价AI会员订阅，帮您省钱",
-      "platform": "16688",
-      "goods_key": "G13297086",
-      "title": "Gemini Ultra 5x（100刀iOS渠道） 月卡cdk直充【质保订阅30天】独享，非成品号#咕咕批发",
-      "category_raw": "",
-      "list_price": 620,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 620,
-      "pay_mode": "rmb",
-      "stock_count": null,
-      "in_stock": true,
-      "stock_label": "在售",
-      "url": "https://www.16688.com.cn/goods/G13297086",
-      "goods_category_no": "C300713",
-      "tags": [
-        "质保30天",
-        "自有号直充"
-      ]
-    },
-    {
-      "shop_id": "acg-aisoupro",
-      "shop_name": "aisou.pro",
-      "platform": "acgfaka",
-      "goods_key": "105",
-      "title": "Gemini 5X Ultra 充值卡密(iOS土区质保)",
-      "category_raw": "全部商品",
-      "list_price": 620,
-      "fee_rate": 0,
-      "fee_unknown": true,
-      "buyer_pays_fee": false,
-      "final_price": 620,
-      "pay_mode": "rmb",
-      "stock_count": 1,
-      "in_stock": true,
-      "stock_label": "库存 1",
-      "url": "https://aisou.pro/?cid=recommend&mid=105",
-      "delivery_way": 0,
-      "tags": []
-    },
-    {
-      "shop_id": "acg-aisoupro",
-      "shop_name": "aisou.pro",
-      "platform": "acgfaka",
-      "goods_key": "105",
-      "title": "Gemini 5X Ultra 充值卡密(iOS土区质保)",
-      "category_raw": "ChatGPT",
-      "list_price": 620,
-      "fee_rate": 0,
-      "fee_unknown": true,
-      "buyer_pays_fee": false,
-      "final_price": 620,
-      "pay_mode": "rmb",
-      "stock_count": 1,
-      "in_stock": true,
-      "stock_label": "库存 1",
-      "url": "https://aisou.pro/?cid=7&mid=105",
-      "delivery_way": 0,
-      "tags": []
-    },
-    {
-      "shop_id": "acg-aisoupro",
-      "shop_name": "aisou.pro",
-      "platform": "acgfaka",
-      "goods_key": "105",
-      "title": "Gemini 5X Ultra 充值卡密(iOS土区质保)",
-      "category_raw": "Claude",
-      "list_price": 620,
-      "fee_rate": 0,
-      "fee_unknown": true,
-      "buyer_pays_fee": false,
-      "final_price": 620,
-      "pay_mode": "rmb",
-      "stock_count": 1,
-      "in_stock": true,
-      "stock_label": "库存 1",
-      "url": "https://aisou.pro/?cid=8&mid=105",
-      "delivery_way": 0,
-      "tags": []
-    },
-    {
-      "shop_id": "acg-aisoupro",
-      "shop_name": "aisou.pro",
-      "platform": "acgfaka",
-      "goods_key": "105",
-      "title": "Gemini 5X Ultra 充值卡密(iOS土区质保)",
-      "category_raw": "Grok·X·Cursor 三合一订阅",
-      "list_price": 620,
-      "fee_rate": 0,
-      "fee_unknown": true,
-      "buyer_pays_fee": false,
-      "final_price": 620,
-      "pay_mode": "rmb",
-      "stock_count": 1,
-      "in_stock": true,
-      "stock_label": "库存 1",
-      "url": "https://aisou.pro/?cid=9&mid=105",
-      "delivery_way": 0,
-      "tags": []
-    },
-    {
-      "shop_id": "acg-aisoupro",
-      "shop_name": "aisou.pro",
-      "platform": "acgfaka",
-      "goods_key": "105",
-      "title": "Gemini 5X Ultra 充值卡密(iOS土区质保)",
-      "category_raw": "Gemini",
-      "list_price": 620,
-      "fee_rate": 0,
-      "fee_unknown": true,
-      "buyer_pays_fee": false,
-      "final_price": 620,
-      "pay_mode": "rmb",
-      "stock_count": 1,
-      "in_stock": true,
-      "stock_label": "库存 1",
-      "url": "https://aisou.pro/?cid=10&mid=105",
-      "delivery_way": 0,
-      "tags": []
-    },
-    {
-      "shop_id": "acg-aisoupro",
-      "shop_name": "aisou.pro",
-      "platform": "acgfaka",
-      "goods_key": "105",
-      "title": "Gemini 5X Ultra 充值卡密(iOS土区质保)",
-      "category_raw": "币安使用教程",
-      "list_price": 620,
-      "fee_rate": 0,
-      "fee_unknown": true,
-      "buyer_pays_fee": false,
-      "final_price": 620,
-      "pay_mode": "rmb",
-      "stock_count": 1,
-      "in_stock": true,
-      "stock_label": "库存 1",
-      "url": "https://aisou.pro/?cid=14&mid=105",
-      "delivery_way": 0,
-      "tags": []
-    },
-    {
-      "shop_id": "acg-aisoupro",
-      "shop_name": "aisou.pro",
-      "platform": "acgfaka",
-      "goods_key": "105",
-      "title": "Gemini 5X Ultra 充值卡密(iOS土区质保)",
-      "category_raw": "欧意使用教程",
-      "list_price": 620,
-      "fee_rate": 0,
-      "fee_unknown": true,
-      "buyer_pays_fee": false,
-      "final_price": 620,
-      "pay_mode": "rmb",
-      "stock_count": 1,
-      "in_stock": true,
-      "stock_label": "库存 1",
-      "url": "https://aisou.pro/?cid=15&mid=105",
-      "delivery_way": 0,
-      "tags": []
-    },
-    {
       "shop_id": "s16688-s545395",
       "shop_name": "土豆AI小铺",
       "platform": "16688",
@@ -439,13 +890,16 @@
       "buyer_pays_fee": false,
       "final_price": 623,
       "pay_mode": "rmb",
-      "stock_count": 7,
+      "stock_count": 6,
       "in_stock": true,
-      "stock_label": "库存 7",
+      "stock_label": "库存 6",
       "url": "https://www.16688.com.cn/goods/G43537178",
       "goods_category_no": "C539486",
       "tags": [
-        "质保30天"
+        "质保30天",
+        "卡密/CDK",
+        "iOS渠道",
+        "可开票"
       ]
     },
     {
@@ -472,29 +926,6 @@
       ]
     },
     {
-      "shop_id": "s16688-aizuidijia",
-      "shop_name": "低价AI会员订阅，帮您省钱",
-      "platform": "16688",
-      "goods_key": "G28158143",
-      "title": "【质保订阅30天】Gemini Google AI Ultra 5x 100刀 月卡正价 代充",
-      "category_raw": "",
-      "list_price": 624,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 624,
-      "pay_mode": "rmb",
-      "stock_count": null,
-      "in_stock": true,
-      "stock_label": "在售",
-      "url": "https://www.16688.com.cn/goods/G28158143",
-      "goods_category_no": "C300713",
-      "tags": [
-        "质保30天",
-        "自有号直充"
-      ]
-    },
-    {
       "shop_id": "s16688-s545395",
       "shop_name": "土豆AI小铺",
       "platform": "16688",
@@ -514,7 +945,9 @@
       "goods_category_no": "C539486",
       "tags": [
         "质保30天",
-        "自有号直充"
+        "自有号直充",
+        "卡密/CDK",
+        "iOS渠道"
       ]
     },
     {
@@ -530,13 +963,16 @@
       "buyer_pays_fee": false,
       "final_price": 625,
       "pay_mode": "rmb",
-      "stock_count": 7,
+      "stock_count": 6,
       "in_stock": true,
-      "stock_label": "库存 7",
+      "stock_label": "库存 6",
       "url": "https://www.16688.com.cn/goods/G59317084",
       "goods_category_no": "C342315",
       "tags": [
-        "质保30天"
+        "质保30天",
+        "卡密/CDK",
+        "iOS渠道",
+        "可开票"
       ]
     },
     {
@@ -546,11 +982,11 @@
       "goods_key": "G50384066",
       "title": "【已售45000+，开发票快】【质保订阅30天】Gemini Google AI Ultra 5x 100刀 月卡正价 代充",
       "category_raw": "",
-      "list_price": 631,
+      "list_price": 626,
       "fee_rate": 0,
       "fee_unknown": false,
       "buyer_pays_fee": false,
-      "final_price": 631,
+      "final_price": 626,
       "pay_mode": "rmb",
       "stock_count": null,
       "in_stock": true,
@@ -559,7 +995,57 @@
       "goods_category_no": "",
       "tags": [
         "质保30天",
-        "自有号直充"
+        "自有号直充",
+        "可开票"
+      ]
+    },
+    {
+      "shop_id": "s16688-aizuidijia",
+      "shop_name": "低价AI会员订阅，帮您省钱",
+      "platform": "16688",
+      "goods_key": "G48327290",
+      "title": "【质保订阅30天】【IOS渠道】Gemini Google AI Ultra 5x 100刀 月卡 代充",
+      "category_raw": "",
+      "list_price": 635,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 635,
+      "pay_mode": "rmb",
+      "stock_count": 19,
+      "in_stock": true,
+      "stock_label": "库存 19",
+      "url": "https://www.16688.com.cn/goods/G48327290",
+      "goods_category_no": "C300713",
+      "tags": [
+        "质保30天",
+        "自有号直充",
+        "iOS渠道"
+      ]
+    },
+    {
+      "shop_id": "s16688-s737575",
+      "shop_name": "柠檬AI",
+      "platform": "16688",
+      "goods_key": "G33544500",
+      "title": "【iOS渠道】Gemini Ultra 5x CDK 自助充值 独享 质保订阅 可开发票",
+      "category_raw": "",
+      "list_price": 635,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 635,
+      "pay_mode": "rmb",
+      "stock_count": null,
+      "in_stock": true,
+      "stock_label": "在售",
+      "url": "https://www.16688.com.cn/goods/G33544500",
+      "goods_category_no": "C518540",
+      "tags": [
+        "独享成品号",
+        "卡密/CDK",
+        "iOS渠道",
+        "可开票"
       ]
     },
     {
@@ -583,51 +1069,6 @@
       "tags": []
     },
     {
-      "shop_id": "s16688-s737575",
-      "shop_name": "柠檬AI",
-      "platform": "16688",
-      "goods_key": "G33544500",
-      "title": "【iOS渠道】Gemini Ultra 5x CDK 自助充值 独享 质保订阅 可开发票",
-      "category_raw": "",
-      "list_price": 635,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 635,
-      "pay_mode": "rmb",
-      "stock_count": null,
-      "in_stock": true,
-      "stock_label": "在售",
-      "url": "https://www.16688.com.cn/goods/G33544500",
-      "goods_category_no": "C518540",
-      "tags": [
-        "独享成品号"
-      ]
-    },
-    {
-      "shop_id": "s16688-aizuidijia",
-      "shop_name": "低价AI会员订阅，帮您省钱",
-      "platform": "16688",
-      "goods_key": "G48327290",
-      "title": "【质保订阅30天】【IOS渠道】Gemini Google AI Ultra 5x 100刀 月卡 代充",
-      "category_raw": "",
-      "list_price": 635,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 635,
-      "pay_mode": "rmb",
-      "stock_count": 12,
-      "in_stock": true,
-      "stock_label": "库存 12",
-      "url": "https://www.16688.com.cn/goods/G48327290",
-      "goods_category_no": "C300713",
-      "tags": [
-        "质保30天",
-        "自有号直充"
-      ]
-    },
-    {
       "shop_id": "s16688-aizuidijia",
       "shop_name": "低价AI会员订阅，帮您省钱",
       "platform": "16688",
@@ -647,29 +1088,9 @@
       "goods_category_no": "C300713",
       "tags": [
         "质保30天",
-        "自有号直充"
-      ]
-    },
-    {
-      "shop_id": "s16688-s472238",
-      "shop_name": "拥抱AI",
-      "platform": "16688",
-      "goods_key": "G77632940",
-      "title": "【可开票】Gemini Ultra 5x / 欧盟iOS官方充值 / 直冲自己账号 / 质保订阅30天 /卡密自助",
-      "category_raw": "",
-      "list_price": 645,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 645,
-      "pay_mode": "rmb",
-      "stock_count": 7,
-      "in_stock": true,
-      "stock_label": "库存 7",
-      "url": "https://www.16688.com.cn/goods/G77632940",
-      "goods_category_no": "",
-      "tags": [
-        "质保30天"
+        "自有号直充",
+        "卡密/CDK",
+        "iOS渠道"
       ]
     },
     {
@@ -685,14 +1106,15 @@
       "buyer_pays_fee": false,
       "final_price": 645,
       "pay_mode": "rmb",
-      "stock_count": 12,
+      "stock_count": 19,
       "in_stock": true,
-      "stock_label": "库存 12",
+      "stock_label": "库存 19",
       "url": "https://www.16688.com.cn/goods/G30304326",
       "goods_category_no": "C957986",
       "tags": [
         "质保30天",
-        "自有号直充"
+        "自有号直充",
+        "iOS渠道"
       ]
     },
     {
@@ -708,13 +1130,41 @@
       "buyer_pays_fee": false,
       "final_price": 645,
       "pay_mode": "rmb",
-      "stock_count": 8,
+      "stock_count": 6,
       "in_stock": true,
-      "stock_label": "库存 8",
+      "stock_label": "库存 6",
       "url": "https://www.16688.com.cn/goods/G91896787",
       "goods_category_no": "C239132",
       "tags": [
-        "质保30天"
+        "质保30天",
+        "卡密/CDK",
+        "iOS渠道",
+        "可开票"
+      ]
+    },
+    {
+      "shop_id": "s16688-s472238",
+      "shop_name": "拥抱AI",
+      "platform": "16688",
+      "goods_key": "G77632940",
+      "title": "【可开票】Gemini Ultra 5x / 欧盟iOS官方充值 / 直冲自己账号 / 质保订阅30天 /卡密自助",
+      "category_raw": "",
+      "list_price": 645,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 645,
+      "pay_mode": "rmb",
+      "stock_count": 4,
+      "in_stock": true,
+      "stock_label": "库存 4",
+      "url": "https://www.16688.com.cn/goods/G77632940",
+      "goods_category_no": "",
+      "tags": [
+        "质保30天",
+        "卡密/CDK",
+        "iOS渠道",
+        "可开票"
       ]
     },
     {
@@ -770,13 +1220,16 @@
       "buyer_pays_fee": false,
       "final_price": 651.53,
       "pay_mode": "rmb",
-      "stock_count": 7,
+      "stock_count": 6,
       "in_stock": true,
-      "stock_label": "库存 7",
+      "stock_label": "库存 6",
       "url": "https://www.16688.com.cn/goods/G14168815",
       "goods_category_no": "C342481",
       "tags": [
-        "质保30天"
+        "质保30天",
+        "卡密/CDK",
+        "iOS渠道",
+        "可开票"
       ]
     },
     {
@@ -792,57 +1245,16 @@
       "buyer_pays_fee": false,
       "final_price": 651.53,
       "pay_mode": "rmb",
-      "stock_count": 8,
+      "stock_count": 5,
       "in_stock": true,
-      "stock_label": "库存 8",
+      "stock_label": "库存 5",
       "url": "https://www.16688.com.cn/goods/G14168815",
       "goods_category_no": "C342481",
       "tags": [
-        "质保30天"
-      ]
-    },
-    {
-      "shop_id": "s16688-maxai666",
-      "shop_name": "小北AI",
-      "platform": "16688",
-      "goods_key": "G15115644",
-      "title": "【可开票】Gemini Ultra 5x / 欧盟iOS官方充值 / 直冲自己账号 / 质保订阅30天 /卡密自助",
-      "category_raw": "",
-      "list_price": 654.5,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 654.5,
-      "pay_mode": "rmb",
-      "stock_count": 7,
-      "in_stock": true,
-      "stock_label": "库存 7",
-      "url": "https://www.16688.com.cn/goods/G15115644",
-      "goods_category_no": "",
-      "tags": [
-        "质保30天"
-      ]
-    },
-    {
-      "shop_id": "s16688-s155762",
-      "shop_name": "ai小铺",
-      "platform": "16688",
-      "goods_key": "G87635886",
-      "title": "【可开票】Gemini Ultra 5x / 欧盟iOS官方充值 / 直冲自己账号 / 质保订阅30天 /卡密自助",
-      "category_raw": "",
-      "list_price": 654.5,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 654.5,
-      "pay_mode": "rmb",
-      "stock_count": 7,
-      "in_stock": true,
-      "stock_label": "库存 7",
-      "url": "https://www.16688.com.cn/goods/G87635886",
-      "goods_category_no": "C775380",
-      "tags": [
-        "质保30天"
+        "质保30天",
+        "卡密/CDK",
+        "iOS渠道",
+        "可开票"
       ]
     },
     {
@@ -858,13 +1270,66 @@
       "buyer_pays_fee": false,
       "final_price": 654.5,
       "pay_mode": "rmb",
-      "stock_count": 8,
+      "stock_count": 6,
       "in_stock": true,
-      "stock_label": "库存 8",
+      "stock_label": "库存 6",
       "url": "https://www.16688.com.cn/goods/G54417693",
       "goods_category_no": "C306229",
       "tags": [
-        "质保30天"
+        "质保30天",
+        "卡密/CDK",
+        "iOS渠道",
+        "可开票"
+      ]
+    },
+    {
+      "shop_id": "s16688-maxai666",
+      "shop_name": "小北AI",
+      "platform": "16688",
+      "goods_key": "G15115644",
+      "title": "【可开票】Gemini Ultra 5x / 欧盟iOS官方充值 / 直冲自己账号 / 质保订阅30天 /卡密自助",
+      "category_raw": "",
+      "list_price": 654.5,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 654.5,
+      "pay_mode": "rmb",
+      "stock_count": 6,
+      "in_stock": true,
+      "stock_label": "库存 6",
+      "url": "https://www.16688.com.cn/goods/G15115644",
+      "goods_category_no": "",
+      "tags": [
+        "质保30天",
+        "卡密/CDK",
+        "iOS渠道",
+        "可开票"
+      ]
+    },
+    {
+      "shop_id": "s16688-s155762",
+      "shop_name": "ai小铺",
+      "platform": "16688",
+      "goods_key": "G87635886",
+      "title": "【可开票】Gemini Ultra 5x / 欧盟iOS官方充值 / 直冲自己账号 / 质保订阅30天 /卡密自助",
+      "category_raw": "",
+      "list_price": 654.5,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 654.5,
+      "pay_mode": "rmb",
+      "stock_count": 5,
+      "in_stock": true,
+      "stock_label": "库存 5",
+      "url": "https://www.16688.com.cn/goods/G87635886",
+      "goods_category_no": "C775380",
+      "tags": [
+        "质保30天",
+        "卡密/CDK",
+        "iOS渠道",
+        "可开票"
       ]
     },
     {
@@ -887,7 +1352,9 @@
       "goods_category_no": "",
       "tags": [
         "质保30天",
-        "自有号直充"
+        "自有号直充",
+        "卡密/CDK",
+        "iOS渠道"
       ]
     },
     {
@@ -907,6 +1374,54 @@
       "stock_label": "在售",
       "url": "https://wzyp.cn/item/4p9a3v",
       "tags": []
+    },
+    {
+      "shop_id": "s16688-dake",
+      "shop_name": "AI渠道供货商",
+      "platform": "16688",
+      "goods_key": "G79002149",
+      "title": "【已售45000+，开发票快】【质保订阅30天】Gemini Google AI Ultra 5x 100刀 月卡正价 代充",
+      "category_raw": "",
+      "list_price": 660,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 660,
+      "pay_mode": "rmb",
+      "stock_count": null,
+      "in_stock": true,
+      "stock_label": "在售",
+      "url": "https://www.16688.com.cn/goods/G79002149",
+      "goods_category_no": "C677963",
+      "tags": [
+        "质保30天",
+        "自有号直充",
+        "可开票"
+      ]
+    },
+    {
+      "shop_id": "s16688-maxai666",
+      "shop_name": "小北AI",
+      "platform": "16688",
+      "goods_key": "G55879647",
+      "title": "【已售45000+，开发票快】【质保订阅30天】Gemini Google AI Ultra 5x 100刀 月卡正价 代充",
+      "category_raw": "",
+      "list_price": 660,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 660,
+      "pay_mode": "rmb",
+      "stock_count": null,
+      "in_stock": true,
+      "stock_label": "在售",
+      "url": "https://www.16688.com.cn/goods/G55879647",
+      "goods_category_no": "",
+      "tags": [
+        "质保30天",
+        "自有号直充",
+        "可开票"
+      ]
     },
     {
       "shop_id": "s16688-maxai666",
@@ -929,6 +1444,78 @@
       "tags": [
         "质保30天",
         "自有号直充"
+      ]
+    },
+    {
+      "shop_id": "s16688-s155762",
+      "shop_name": "ai小铺",
+      "platform": "16688",
+      "goods_key": "G30961065",
+      "title": "【已售45000+，开发票快】【质保订阅30天】Gemini Google AI Ultra 5x 100刀 月卡正价 代充",
+      "category_raw": "",
+      "list_price": 660,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 660,
+      "pay_mode": "rmb",
+      "stock_count": null,
+      "in_stock": true,
+      "stock_label": "在售",
+      "url": "https://www.16688.com.cn/goods/G30961065",
+      "goods_category_no": "C775380",
+      "tags": [
+        "质保30天",
+        "自有号直充",
+        "可开票"
+      ]
+    },
+    {
+      "shop_id": "s16688-gptai",
+      "shop_name": "源头AI - Bot | 对接：team",
+      "platform": "16688",
+      "goods_key": "G49296735",
+      "title": "【已售45000+，开发票快】【质保订阅30天】Gemini Google AI Ultra 5x 100刀 月卡正价 代充",
+      "category_raw": "",
+      "list_price": 660,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 660,
+      "pay_mode": "rmb",
+      "stock_count": null,
+      "in_stock": true,
+      "stock_label": "在售",
+      "url": "https://www.16688.com.cn/goods/G49296735",
+      "goods_category_no": "C451571",
+      "tags": [
+        "质保30天",
+        "自有号直充",
+        "可开票"
+      ]
+    },
+    {
+      "shop_id": "s16688-s264602",
+      "shop_name": "x会员ai订阅（可用u）",
+      "platform": "16688",
+      "goods_key": "G15086048",
+      "title": "【已售45000+，开发票快】【质保订阅30天】Gemini Google AI Ultra 5x 100刀 月卡正价 代充",
+      "category_raw": "",
+      "list_price": 660,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 660,
+      "pay_mode": "rmb",
+      "stock_count": null,
+      "in_stock": true,
+      "stock_label": "在售",
+      "url": "https://www.16688.com.cn/goods/G15086048",
+      "goods_category_no": "C767994",
+      "tags": [
+        "质保30天",
+        "自有号直充",
+        "可开票"
       ]
     },
     {
@@ -1004,37 +1591,15 @@
       "buyer_pays_fee": false,
       "final_price": 665,
       "pay_mode": "rmb",
-      "stock_count": 12,
+      "stock_count": 19,
       "in_stock": true,
-      "stock_label": "库存 12",
+      "stock_label": "库存 19",
       "url": "https://www.16688.com.cn/goods/G59730323",
       "goods_category_no": "C239132",
       "tags": [
         "质保30天",
-        "自有号直充"
-      ]
-    },
-    {
-      "shop_id": "s16688-dake",
-      "shop_name": "AI渠道供货商",
-      "platform": "16688",
-      "goods_key": "G79002149",
-      "title": "【已售45000+，开发票快】【质保订阅30天】Gemini Google AI Ultra 5x 100刀 月卡正价 代充",
-      "category_raw": "",
-      "list_price": 665.5,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 665.5,
-      "pay_mode": "rmb",
-      "stock_count": null,
-      "in_stock": true,
-      "stock_label": "在售",
-      "url": "https://www.16688.com.cn/goods/G79002149",
-      "goods_category_no": "C677963",
-      "tags": [
-        "质保30天",
-        "自有号直充"
+        "自有号直充",
+        "iOS渠道"
       ]
     },
     {
@@ -1057,53 +1622,9 @@
       "goods_category_no": "",
       "tags": [
         "质保30天",
-        "自有号直充"
-      ]
-    },
-    {
-      "shop_id": "s16688-s282987",
-      "shop_name": "一帆商店",
-      "platform": "16688",
-      "goods_key": "G78808198",
-      "title": "Gemini Ultra 5x（100刀iOS渠道） 月卡cdk直充【质保订阅30天】独享，非成品号#咕咕批发",
-      "category_raw": "",
-      "list_price": 665.5,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 665.5,
-      "pay_mode": "rmb",
-      "stock_count": null,
-      "in_stock": true,
-      "stock_label": "在售",
-      "url": "https://www.16688.com.cn/goods/G78808198",
-      "goods_category_no": "",
-      "tags": [
-        "质保30天",
-        "自有号直充"
-      ]
-    },
-    {
-      "shop_id": "s16688-maxai666",
-      "shop_name": "小北AI",
-      "platform": "16688",
-      "goods_key": "G55879647",
-      "title": "【已售45000+，开发票快】【质保订阅30天】Gemini Google AI Ultra 5x 100刀 月卡正价 代充",
-      "category_raw": "",
-      "list_price": 665.5,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 665.5,
-      "pay_mode": "rmb",
-      "stock_count": null,
-      "in_stock": true,
-      "stock_label": "在售",
-      "url": "https://www.16688.com.cn/goods/G55879647",
-      "goods_category_no": "",
-      "tags": [
-        "质保30天",
-        "自有号直充"
+        "自有号直充",
+        "卡密/CDK",
+        "iOS渠道"
       ]
     },
     {
@@ -1133,29 +1654,6 @@
       "shop_id": "s16688-s155762",
       "shop_name": "ai小铺",
       "platform": "16688",
-      "goods_key": "G30961065",
-      "title": "【已售45000+，开发票快】【质保订阅30天】Gemini Google AI Ultra 5x 100刀 月卡正价 代充",
-      "category_raw": "",
-      "list_price": 665.5,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 665.5,
-      "pay_mode": "rmb",
-      "stock_count": null,
-      "in_stock": true,
-      "stock_label": "在售",
-      "url": "https://www.16688.com.cn/goods/G30961065",
-      "goods_category_no": "C775380",
-      "tags": [
-        "质保30天",
-        "自有号直充"
-      ]
-    },
-    {
-      "shop_id": "s16688-s155762",
-      "shop_name": "ai小铺",
-      "platform": "16688",
       "goods_key": "G25185562",
       "title": "Gemini Ultra 5x（100刀iOS渠道） 月卡cdk直充【质保订阅30天】独享，非成品号#咕咕批发",
       "category_raw": "",
@@ -1172,15 +1670,17 @@
       "goods_category_no": "C775380",
       "tags": [
         "质保30天",
-        "自有号直充"
+        "自有号直充",
+        "卡密/CDK",
+        "iOS渠道"
       ]
     },
     {
-      "shop_id": "s16688-gptai",
-      "shop_name": "源头AI - Bot | 对接：team",
+      "shop_id": "s16688-s282987",
+      "shop_name": "一帆商店",
       "platform": "16688",
-      "goods_key": "G49296735",
-      "title": "【已售45000+，开发票快】【质保订阅30天】Gemini Google AI Ultra 5x 100刀 月卡正价 代充",
+      "goods_key": "G78808198",
+      "title": "Gemini Ultra 5x（100刀iOS渠道） 月卡cdk直充【质保订阅30天】独享，非成品号#咕咕批发",
       "category_raw": "",
       "list_price": 665.5,
       "fee_rate": 0,
@@ -1191,34 +1691,13 @@
       "stock_count": null,
       "in_stock": true,
       "stock_label": "在售",
-      "url": "https://www.16688.com.cn/goods/G49296735",
-      "goods_category_no": "C451571",
+      "url": "https://www.16688.com.cn/goods/G78808198",
+      "goods_category_no": "",
       "tags": [
         "质保30天",
-        "自有号直充"
-      ]
-    },
-    {
-      "shop_id": "s16688-s264602",
-      "shop_name": "x会员ai订阅（可用u）",
-      "platform": "16688",
-      "goods_key": "G15086048",
-      "title": "【已售45000+，开发票快】【质保订阅30天】Gemini Google AI Ultra 5x 100刀 月卡正价 代充",
-      "category_raw": "",
-      "list_price": 665.5,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 665.5,
-      "pay_mode": "rmb",
-      "stock_count": null,
-      "in_stock": true,
-      "stock_label": "在售",
-      "url": "https://www.16688.com.cn/goods/G15086048",
-      "goods_category_no": "C767994",
-      "tags": [
-        "质保30天",
-        "自有号直充"
+        "自有号直充",
+        "卡密/CDK",
+        "iOS渠道"
       ]
     },
     {
@@ -1234,14 +1713,15 @@
       "buyer_pays_fee": false,
       "final_price": 669.6,
       "pay_mode": "rmb",
-      "stock_count": 12,
+      "stock_count": 19,
       "in_stock": true,
-      "stock_label": "库存 12",
+      "stock_label": "库存 19",
       "url": "https://www.16688.com.cn/goods/G45865511",
       "goods_category_no": "C342481",
       "tags": [
         "质保30天",
-        "自有号直充"
+        "自有号直充",
+        "iOS渠道"
       ]
     },
     {
@@ -1257,14 +1737,15 @@
       "buyer_pays_fee": false,
       "final_price": 669.6,
       "pay_mode": "rmb",
-      "stock_count": 12,
+      "stock_count": 19,
       "in_stock": true,
-      "stock_label": "库存 12",
+      "stock_label": "库存 19",
       "url": "https://www.16688.com.cn/goods/G45865511",
       "goods_category_no": "C342481",
       "tags": [
         "质保30天",
-        "自有号直充"
+        "自有号直充",
+        "iOS渠道"
       ]
     },
     {
@@ -1280,14 +1761,15 @@
       "buyer_pays_fee": false,
       "final_price": 670,
       "pay_mode": "rmb",
-      "stock_count": 12,
+      "stock_count": 19,
       "in_stock": true,
-      "stock_label": "库存 12",
+      "stock_label": "库存 19",
       "url": "https://www.16688.com.cn/goods/G24889596",
       "goods_category_no": "",
       "tags": [
         "质保30天",
-        "自有号直充"
+        "自有号直充",
+        "iOS渠道"
       ]
     },
     {
@@ -1311,6 +1793,30 @@
       ]
     },
     {
+      "shop_id": "s16688-s552918",
+      "shop_name": "华润",
+      "platform": "16688",
+      "goods_key": "G77245791",
+      "title": "【质保订阅30天】【IOS渠道】Gemini Google AI Ultra 5x 100刀 月卡 代充",
+      "category_raw": "",
+      "list_price": 680,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 680,
+      "pay_mode": "rmb",
+      "stock_count": 19,
+      "in_stock": true,
+      "stock_label": "库存 19",
+      "url": "https://www.16688.com.cn/goods/G77245791",
+      "goods_category_no": "C359042",
+      "tags": [
+        "质保30天",
+        "自有号直充",
+        "iOS渠道"
+      ]
+    },
+    {
       "shop_id": "s16688-s482826",
       "shop_name": "橘子源头AI",
       "platform": "16688",
@@ -1329,30 +1835,8 @@
       "url": "https://www.16688.com.cn/goods/G48576838",
       "goods_category_no": "",
       "tags": [
-        "自有号直充"
-      ]
-    },
-    {
-      "shop_id": "s16688-s552918",
-      "shop_name": "华润",
-      "platform": "16688",
-      "goods_key": "G77245791",
-      "title": "【质保订阅30天】【IOS渠道】Gemini Google AI Ultra 5x 100刀 月卡 代充",
-      "category_raw": "",
-      "list_price": 680,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 680,
-      "pay_mode": "rmb",
-      "stock_count": 12,
-      "in_stock": true,
-      "stock_label": "库存 12",
-      "url": "https://www.16688.com.cn/goods/G77245791",
-      "goods_category_no": "C359042",
-      "tags": [
-        "质保30天",
-        "自有号直充"
+        "自有号直充",
+        "iOS渠道"
       ]
     },
     {
@@ -1368,37 +1852,15 @@
       "buyer_pays_fee": false,
       "final_price": 682,
       "pay_mode": "rmb",
-      "stock_count": 12,
+      "stock_count": 19,
       "in_stock": true,
-      "stock_label": "库存 12",
+      "stock_label": "库存 19",
       "url": "https://www.16688.com.cn/goods/G35048453",
       "goods_category_no": "C677963",
       "tags": [
         "质保30天",
-        "自有号直充"
-      ]
-    },
-    {
-      "shop_id": "s16688-s526627",
-      "shop_name": "AI批发",
-      "platform": "16688",
-      "goods_key": "G11960813",
-      "title": "【质保订阅30天】【IOS渠道】Gemini Google AI Ultra 5x 100刀 月卡 代充",
-      "category_raw": "",
-      "list_price": 682,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 682,
-      "pay_mode": "rmb",
-      "stock_count": 12,
-      "in_stock": true,
-      "stock_label": "库存 12",
-      "url": "https://www.16688.com.cn/goods/G11960813",
-      "goods_category_no": "",
-      "tags": [
-        "质保30天",
-        "自有号直充"
+        "自有号直充",
+        "iOS渠道"
       ]
     },
     {
@@ -1414,14 +1876,15 @@
       "buyer_pays_fee": false,
       "final_price": 682,
       "pay_mode": "rmb",
-      "stock_count": 12,
+      "stock_count": 19,
       "in_stock": true,
-      "stock_label": "库存 12",
+      "stock_label": "库存 19",
       "url": "https://www.16688.com.cn/goods/G28816772",
       "goods_category_no": "",
       "tags": [
         "质保30天",
-        "自有号直充"
+        "自有号直充",
+        "iOS渠道"
       ]
     },
     {
@@ -1437,14 +1900,15 @@
       "buyer_pays_fee": false,
       "final_price": 682,
       "pay_mode": "rmb",
-      "stock_count": 12,
+      "stock_count": 19,
       "in_stock": true,
-      "stock_label": "库存 12",
+      "stock_label": "库存 19",
       "url": "https://www.16688.com.cn/goods/G25262826",
       "goods_category_no": "C775380",
       "tags": [
         "质保30天",
-        "自有号直充"
+        "自有号直充",
+        "iOS渠道"
       ]
     },
     {
@@ -1460,14 +1924,15 @@
       "buyer_pays_fee": false,
       "final_price": 682,
       "pay_mode": "rmb",
-      "stock_count": 12,
+      "stock_count": 19,
       "in_stock": true,
-      "stock_label": "库存 12",
+      "stock_label": "库存 19",
       "url": "https://www.16688.com.cn/goods/G61944012",
       "goods_category_no": "C451571",
       "tags": [
         "质保30天",
-        "自有号直充"
+        "自有号直充",
+        "iOS渠道"
       ]
     },
     {
@@ -1483,14 +1948,39 @@
       "buyer_pays_fee": false,
       "final_price": 682,
       "pay_mode": "rmb",
-      "stock_count": 12,
+      "stock_count": 19,
       "in_stock": true,
-      "stock_label": "库存 12",
+      "stock_label": "库存 19",
       "url": "https://www.16688.com.cn/goods/G82970176",
       "goods_category_no": "C891674",
       "tags": [
         "质保30天",
-        "自有号直充"
+        "自有号直充",
+        "iOS渠道"
+      ]
+    },
+    {
+      "shop_id": "s16688-s526627",
+      "shop_name": "AI批发",
+      "platform": "16688",
+      "goods_key": "G11960813",
+      "title": "【质保订阅30天】【IOS渠道】Gemini Google AI Ultra 5x 100刀 月卡 代充",
+      "category_raw": "",
+      "list_price": 682,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 682,
+      "pay_mode": "rmb",
+      "stock_count": 19,
+      "in_stock": true,
+      "stock_label": "库存 19",
+      "url": "https://www.16688.com.cn/goods/G11960813",
+      "goods_category_no": "",
+      "tags": [
+        "质保30天",
+        "自有号直充",
+        "iOS渠道"
       ]
     },
     {
@@ -1506,13 +1996,16 @@
       "buyer_pays_fee": false,
       "final_price": 684.25,
       "pay_mode": "rmb",
-      "stock_count": 8,
+      "stock_count": 6,
       "in_stock": true,
-      "stock_label": "库存 8",
+      "stock_label": "库存 6",
       "url": "https://www.16688.com.cn/goods/G85561931",
       "goods_category_no": "C579848",
       "tags": [
-        "质保30天"
+        "质保30天",
+        "卡密/CDK",
+        "iOS渠道",
+        "可开票"
       ]
     },
     {
@@ -1597,7 +2090,8 @@
       "url": "https://www.16688.com.cn/goods/G96401090",
       "goods_category_no": "C518540",
       "tags": [
-        "自有号直充"
+        "自有号直充",
+        "可开票"
       ]
     },
     {
@@ -1639,7 +2133,8 @@
       "url": "https://www.16688.com.cn/goods/G84132194",
       "goods_category_no": "",
       "tags": [
-        "质保30天"
+        "质保30天",
+        "美区"
       ]
     },
     {
@@ -1675,14 +2170,15 @@
       "buyer_pays_fee": false,
       "final_price": 700.6,
       "pay_mode": "rmb",
-      "stock_count": 12,
+      "stock_count": 19,
       "in_stock": true,
-      "stock_label": "库存 12",
+      "stock_label": "库存 19",
       "url": "https://www.16688.com.cn/goods/G11224768",
       "goods_category_no": "C579848",
       "tags": [
         "质保30天",
-        "自有号直充"
+        "自有号直充",
+        "iOS渠道"
       ]
     },
     {
@@ -1726,7 +2222,9 @@
       "goods_category_no": "C306229",
       "tags": [
         "质保30天",
-        "自有号直充"
+        "自有号直充",
+        "日区",
+        "可开票"
       ]
     },
     {
@@ -1748,7 +2246,8 @@
       "url": "https://www.16688.com.cn/goods/G51884808",
       "goods_category_no": "C300713",
       "tags": [
-        "自有号直充"
+        "自有号直充",
+        "美区"
       ]
     },
     {
@@ -1764,14 +2263,15 @@
       "buyer_pays_fee": false,
       "final_price": 713,
       "pay_mode": "rmb",
-      "stock_count": 12,
+      "stock_count": 19,
       "in_stock": true,
-      "stock_label": "库存 12",
+      "stock_label": "库存 19",
       "url": "https://www.16688.com.cn/goods/G38254822",
       "goods_category_no": "C312151",
       "tags": [
         "质保30天",
-        "自有号直充"
+        "自有号直充",
+        "iOS渠道"
       ]
     },
     {
@@ -1793,7 +2293,8 @@
       "url": "https://www.16688.com.cn/goods/G80809082",
       "goods_category_no": "C300713",
       "tags": [
-        "自有号直充"
+        "自有号直充",
+        "日区"
       ]
     },
     {
@@ -1815,7 +2316,10 @@
       "url": "https://www.16688.com.cn/goods/G87082875",
       "goods_category_no": "C300713",
       "tags": [
-        "质保30天"
+        "质保30天",
+        "美区",
+        "日区",
+        "可开票"
       ]
     },
     {
@@ -1837,6 +2341,30 @@
       "tags": []
     },
     {
+      "shop_id": "s16688-s229772",
+      "shop_name": "AI创星【代理码1122】",
+      "platform": "16688",
+      "goods_key": "G27188270",
+      "title": "【已售45000+，开发票快】【质保订阅30天】Gemini Google AI Ultra 5x 100刀 月卡正价 代充",
+      "category_raw": "",
+      "list_price": 720,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 720,
+      "pay_mode": "rmb",
+      "stock_count": null,
+      "in_stock": true,
+      "stock_label": "在售",
+      "url": "https://www.16688.com.cn/goods/G27188270",
+      "goods_category_no": "C306229",
+      "tags": [
+        "质保30天",
+        "自有号直充",
+        "可开票"
+      ]
+    },
+    {
       "shop_id": "s16688-dake",
       "shop_name": "AI渠道供货商",
       "platform": "16688",
@@ -1855,6 +2383,30 @@
       "url": "https://www.16688.com.cn/goods/G73553123",
       "goods_category_no": "C677963",
       "tags": []
+    },
+    {
+      "shop_id": "16688-S431810",
+      "shop_name": "黑猫404（AI自助充值小站）",
+      "platform": "16688",
+      "goods_key": "G54696041",
+      "title": "【已售45000+，开发票快】【质保订阅30天】Gemini Google AI Ultra 5x 100刀 月卡正价 代充",
+      "category_raw": "",
+      "list_price": 720,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 720,
+      "pay_mode": "rmb",
+      "stock_count": null,
+      "in_stock": true,
+      "stock_label": "在售",
+      "url": "https://www.16688.com.cn/goods/G54696041",
+      "goods_category_no": "C988282",
+      "tags": [
+        "质保30天",
+        "自有号直充",
+        "可开票"
+      ]
     },
     {
       "shop_id": "ldxp-SJ1BEJAC",
@@ -1963,52 +2515,6 @@
       ]
     },
     {
-      "shop_id": "s16688-s229772",
-      "shop_name": "AI创星【代理码1122】",
-      "platform": "16688",
-      "goods_key": "G27188270",
-      "title": "【质保订阅30天】Gemini Google AI Ultra 5x 100刀 月卡正价 代充",
-      "category_raw": "",
-      "list_price": 730.8,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 730.8,
-      "pay_mode": "rmb",
-      "stock_count": null,
-      "in_stock": true,
-      "stock_label": "在售",
-      "url": "https://www.16688.com.cn/goods/G27188270",
-      "goods_category_no": "C306229",
-      "tags": [
-        "质保30天",
-        "自有号直充"
-      ]
-    },
-    {
-      "shop_id": "16688-S431810",
-      "shop_name": "黑猫404（AI自助充值小站）",
-      "platform": "16688",
-      "goods_key": "G54696041",
-      "title": "【质保订阅30天】Gemini Google AI Ultra 5x 100刀 月卡正价 代充",
-      "category_raw": "",
-      "list_price": 730.8,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 730.8,
-      "pay_mode": "rmb",
-      "stock_count": null,
-      "in_stock": true,
-      "stock_label": "在售",
-      "url": "https://www.16688.com.cn/goods/G54696041",
-      "goods_category_no": "C988282",
-      "tags": [
-        "质保30天",
-        "自有号直充"
-      ]
-    },
-    {
       "shop_id": "ldxp-SJ1BEJAC",
       "shop_name": "NexToken",
       "platform": "ldxp",
@@ -2050,29 +2556,6 @@
       ]
     },
     {
-      "shop_id": "s16688-s986242",
-      "shop_name": "AI小店",
-      "platform": "16688",
-      "goods_key": "G43232649",
-      "title": "【质保订阅30天】【IOS渠道】Gemini Google AI Ultra 5x 100刀 月卡 代充",
-      "category_raw": "",
-      "list_price": 744,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 744,
-      "pay_mode": "rmb",
-      "stock_count": 12,
-      "in_stock": true,
-      "stock_label": "库存 12",
-      "url": "https://www.16688.com.cn/goods/G43232649",
-      "goods_category_no": "C925523",
-      "tags": [
-        "质保30天",
-        "自有号直充"
-      ]
-    },
-    {
       "shop_id": "s16688-s229772",
       "shop_name": "AI创星【代理码1122】",
       "platform": "16688",
@@ -2085,14 +2568,39 @@
       "buyer_pays_fee": false,
       "final_price": 744,
       "pay_mode": "rmb",
-      "stock_count": 12,
+      "stock_count": 19,
       "in_stock": true,
-      "stock_label": "库存 12",
+      "stock_label": "库存 19",
       "url": "https://www.16688.com.cn/goods/G45436982",
       "goods_category_no": "C306229",
       "tags": [
         "质保30天",
-        "自有号直充"
+        "自有号直充",
+        "iOS渠道"
+      ]
+    },
+    {
+      "shop_id": "s16688-s986242",
+      "shop_name": "AI小店",
+      "platform": "16688",
+      "goods_key": "G43232649",
+      "title": "【质保订阅30天】【IOS渠道】Gemini Google AI Ultra 5x 100刀 月卡 代充",
+      "category_raw": "",
+      "list_price": 744,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 744,
+      "pay_mode": "rmb",
+      "stock_count": 19,
+      "in_stock": true,
+      "stock_label": "库存 19",
+      "url": "https://www.16688.com.cn/goods/G43232649",
+      "goods_category_no": "C925523",
+      "tags": [
+        "质保30天",
+        "自有号直充",
+        "iOS渠道"
       ]
     },
     {
@@ -2114,7 +2622,8 @@
       "url": "https://www.16688.com.cn/goods/G69613454",
       "goods_category_no": "C306229",
       "tags": [
-        "自有号直充"
+        "自有号直充",
+        "可开票"
       ]
     },
     {
@@ -2137,7 +2646,9 @@
       "goods_category_no": "C306229",
       "tags": [
         "质保30天",
-        "自有号直充"
+        "自有号直充",
+        "卡密/CDK",
+        "iOS渠道"
       ]
     },
     {
@@ -2147,11 +2658,11 @@
       "goods_key": "G89640309",
       "title": "【已售45000+，开发票快】【质保订阅30天】Gemini Google AI Ultra 5x 100刀 月卡正价 代充",
       "category_raw": "",
-      "list_price": 756.25,
+      "list_price": 750,
       "fee_rate": 0,
       "fee_unknown": false,
       "buyer_pays_fee": false,
-      "final_price": 756.25,
+      "final_price": 750,
       "pay_mode": "rmb",
       "stock_count": null,
       "in_stock": true,
@@ -2160,7 +2671,8 @@
       "goods_category_no": "",
       "tags": [
         "质保30天",
-        "自有号直充"
+        "自有号直充",
+        "可开票"
       ]
     },
     {
@@ -2182,7 +2694,8 @@
       "url": "https://www.16688.com.cn/goods/G68624942",
       "goods_category_no": "C306229",
       "tags": [
-        "自有号直充"
+        "自有号直充",
+        "美区"
       ]
     },
     {
@@ -2289,7 +2802,10 @@
       "url": "https://www.16688.com.cn/goods/G99862762",
       "goods_category_no": "C775380",
       "tags": [
-        "质保30天"
+        "质保30天",
+        "美区",
+        "日区",
+        "可开票"
       ]
     },
     {
@@ -2381,28 +2897,6 @@
       ]
     },
     {
-      "shop_id": "s16688-aiexpress",
-      "shop_name": "AI极速补给站",
-      "platform": "16688",
-      "goods_key": "G65750775",
-      "title": "【卡充】Gemini Google AI Ultra 5x 100刀 月卡【质保订阅30天】",
-      "category_raw": "",
-      "list_price": 825,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 825,
-      "pay_mode": "rmb",
-      "stock_count": null,
-      "in_stock": true,
-      "stock_label": "在售",
-      "url": "https://www.16688.com.cn/goods/G65750775",
-      "goods_category_no": "C174065",
-      "tags": [
-        "质保30天"
-      ]
-    },
-    {
       "shop_id": "s16688-maxai666",
       "shop_name": "小北AI",
       "platform": "16688",
@@ -2425,6 +2919,28 @@
       ]
     },
     {
+      "shop_id": "s16688-aiexpress",
+      "shop_name": "AI极速补给站",
+      "platform": "16688",
+      "goods_key": "G65750775",
+      "title": "【卡充】Gemini Google AI Ultra 5x 100刀 月卡【质保订阅30天】",
+      "category_raw": "",
+      "list_price": 825,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 825,
+      "pay_mode": "rmb",
+      "stock_count": null,
+      "in_stock": true,
+      "stock_label": "在售",
+      "url": "https://www.16688.com.cn/goods/G65750775",
+      "goods_category_no": "C174065",
+      "tags": [
+        "质保30天"
+      ]
+    },
+    {
       "shop_id": "s16688-s291091",
       "shop_name": "Fly的AI小店",
       "platform": "16688",
@@ -2442,6 +2958,28 @@
       "stock_label": "在售",
       "url": "https://www.16688.com.cn/goods/G70074342",
       "goods_category_no": "C312151",
+      "tags": [
+        "质保30天"
+      ]
+    },
+    {
+      "shop_id": "16688-KEKEYA",
+      "shop_name": "可可鸭AI小铺",
+      "platform": "16688",
+      "goods_key": "G97227752",
+      "title": "【卡充】Gemini Google AI Ultra 5x 100刀 月卡【质保订阅30天】",
+      "category_raw": "",
+      "list_price": 825,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 825,
+      "pay_mode": "rmb",
+      "stock_count": null,
+      "in_stock": true,
+      "stock_label": "在售",
+      "url": "https://www.16688.com.cn/goods/G97227752",
+      "goods_category_no": "C694193",
       "tags": [
         "质保30天"
       ]
@@ -2486,28 +3024,6 @@
       "stock_label": "在售",
       "url": "https://www.16688.com.cn/goods/G64464432",
       "goods_category_no": "C371858",
-      "tags": [
-        "质保30天"
-      ]
-    },
-    {
-      "shop_id": "16688-KEKEYA",
-      "shop_name": "可可鸭AI小铺",
-      "platform": "16688",
-      "goods_key": "G97227752",
-      "title": "【卡充】Gemini Google AI Ultra 5x 100刀 月卡【质保订阅30天】",
-      "category_raw": "",
-      "list_price": 825,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 825,
-      "pay_mode": "rmb",
-      "stock_count": null,
-      "in_stock": true,
-      "stock_label": "在售",
-      "url": "https://www.16688.com.cn/goods/G97227752",
-      "goods_category_no": "C694193",
       "tags": [
         "质保30天"
       ]
@@ -2655,9 +3171,9 @@
       "buyer_pays_fee": false,
       "final_price": 1130,
       "pay_mode": "rmb",
-      "stock_count": 6,
+      "stock_count": 5,
       "in_stock": true,
-      "stock_label": "库存 6",
+      "stock_label": "库存 5",
       "url": "https://www.16688.com.cn/goods/G57777312",
       "goods_category_no": "C342315",
       "tags": [
@@ -2684,30 +3200,8 @@
       "goods_category_no": "C905518",
       "tags": [
         "质保30天",
-        "独享成品号"
-      ]
-    },
-    {
-      "shop_id": "16688-GUGUGAGA",
-      "shop_name": "AI咕咕嘎嘎【直充源头】【对公 合同 开票 质保一条龙服务】 售后群：1136189788 【万人群售后群】",
-      "platform": "16688",
-      "goods_key": "G85067342",
-      "title": "Gemini Ultra 20x 200刀 【IOS渠道】独享月卡 非成品 代充你的号 【质保订阅30天】.....",
-      "category_raw": "",
-      "list_price": 1245,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 1245,
-      "pay_mode": "rmb",
-      "stock_count": null,
-      "in_stock": true,
-      "stock_label": "在售",
-      "url": "https://www.16688.com.cn/goods/G85067342",
-      "goods_category_no": "C586364",
-      "tags": [
-        "质保30天",
-        "自有号直充"
+        "独享成品号",
+        "iOS渠道"
       ]
     },
     {
@@ -2730,7 +3224,32 @@
       "goods_category_no": "C905518",
       "tags": [
         "质保30天",
-        "独享成品号"
+        "独享成品号",
+        "iOS渠道"
+      ]
+    },
+    {
+      "shop_id": "16688-GUGUGAGA",
+      "shop_name": "AI咕咕嘎嘎【直充源头】【对公 合同 开票 质保一条龙服务】 售后群：1136189788 【万人群售后群】",
+      "platform": "16688",
+      "goods_key": "G85067342",
+      "title": "Gemini Ultra 20x 200刀 【IOS渠道】独享月卡 非成品 代充你的号 【质保订阅30天】.....",
+      "category_raw": "",
+      "list_price": 1245,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 1245,
+      "pay_mode": "rmb",
+      "stock_count": null,
+      "in_stock": true,
+      "stock_label": "在售",
+      "url": "https://www.16688.com.cn/goods/G85067342",
+      "goods_category_no": "C586364",
+      "tags": [
+        "质保30天",
+        "自有号直充",
+        "iOS渠道"
       ]
     },
     {
@@ -2746,14 +3265,16 @@
       "buyer_pays_fee": false,
       "final_price": 1245,
       "pay_mode": "rmb",
-      "stock_count": 9,
+      "stock_count": 4,
       "in_stock": true,
-      "stock_label": "库存 9",
+      "stock_label": "库存 4",
       "url": "https://www.16688.com.cn/goods/G63209378",
       "goods_category_no": "",
       "tags": [
         "质保30天",
-        "自有号直充"
+        "自有号直充",
+        "卡密/CDK",
+        "iOS渠道"
       ]
     },
     {
@@ -2769,9 +3290,9 @@
       "buyer_pays_fee": false,
       "final_price": 1250,
       "pay_mode": "rmb",
-      "stock_count": 34,
+      "stock_count": 32,
       "in_stock": true,
-      "stock_label": "库存 34",
+      "stock_label": "库存 32",
       "url": "https://www.16688.com.cn/goods/G91706708",
       "goods_category_no": "C328234",
       "tags": []
@@ -2796,7 +3317,8 @@
       "goods_category_no": "C194678",
       "tags": [
         "质保30天",
-        "独享成品号"
+        "独享成品号",
+        "iOS渠道"
       ]
     },
     {
@@ -2819,7 +3341,8 @@
       "goods_category_no": "C194678",
       "tags": [
         "质保30天",
-        "自有号直充"
+        "自有号直充",
+        "iOS渠道"
       ]
     },
     {
@@ -2841,7 +3364,8 @@
       "url": "https://www.16688.com.cn/goods/G58542383",
       "goods_category_no": "C194678",
       "tags": [
-        "自有号直充"
+        "自有号直充",
+        "iOS渠道"
       ]
     },
     {
@@ -2857,9 +3381,9 @@
       "buyer_pays_fee": false,
       "final_price": 1270,
       "pay_mode": "rmb",
-      "stock_count": 34,
+      "stock_count": 32,
       "in_stock": true,
-      "stock_label": "库存 34",
+      "stock_label": "库存 32",
       "url": "https://www.16688.com.cn/goods/G89561596",
       "goods_category_no": "C194678",
       "tags": []
@@ -2884,7 +3408,8 @@
       "goods_category_no": "C677963",
       "tags": [
         "质保30天",
-        "自有号直充"
+        "自有号直充",
+        "iOS渠道"
       ]
     },
     {
@@ -2907,7 +3432,8 @@
       "goods_category_no": "C539486",
       "tags": [
         "质保30天",
-        "独享成品号"
+        "独享成品号",
+        "iOS渠道"
       ]
     },
     {
@@ -2930,7 +3456,8 @@
       "goods_category_no": "C342315",
       "tags": [
         "质保30天",
-        "独享成品号"
+        "独享成品号",
+        "iOS渠道"
       ]
     },
     {
@@ -2946,9 +3473,9 @@
       "buyer_pays_fee": false,
       "final_price": 1278,
       "pay_mode": "rmb",
-      "stock_count": 34,
+      "stock_count": 32,
       "in_stock": true,
-      "stock_label": "库存 34",
+      "stock_label": "库存 32",
       "url": "https://www.16688.com.cn/goods/G36422420",
       "goods_category_no": "C539486",
       "tags": []
@@ -2966,9 +3493,9 @@
       "buyer_pays_fee": false,
       "final_price": 1280,
       "pay_mode": "rmb",
-      "stock_count": 33,
+      "stock_count": 32,
       "in_stock": true,
-      "stock_label": "库存 33",
+      "stock_label": "库存 32",
       "url": "https://www.16688.com.cn/goods/G91915129",
       "goods_category_no": "",
       "tags": []
@@ -2986,9 +3513,9 @@
       "buyer_pays_fee": false,
       "final_price": 1280,
       "pay_mode": "rmb",
-      "stock_count": 34,
+      "stock_count": 32,
       "in_stock": true,
-      "stock_label": "库存 34",
+      "stock_label": "库存 32",
       "url": "https://www.16688.com.cn/goods/G37818298",
       "goods_category_no": "C342315",
       "tags": []
@@ -3013,30 +3540,8 @@
       "goods_category_no": "C539486",
       "tags": [
         "质保30天",
-        "自有号直充"
-      ]
-    },
-    {
-      "shop_id": "s16688-quanqiu",
-      "shop_name": "全球AI订阅",
-      "platform": "16688",
-      "goods_key": "G29523427",
-      "title": "Gemini Ultra 20x 200刀 【IOS渠道】独享月卡 非成品 代充你的号 【质保订阅30天】.....",
-      "category_raw": "",
-      "list_price": 1295,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 1295,
-      "pay_mode": "rmb",
-      "stock_count": null,
-      "in_stock": true,
-      "stock_label": "在售",
-      "url": "https://www.16688.com.cn/goods/G29523427",
-      "goods_category_no": "C588622",
-      "tags": [
-        "质保30天",
-        "自有号直充"
+        "自有号直充",
+        "iOS渠道"
       ]
     },
     {
@@ -3059,7 +3564,32 @@
       "goods_category_no": "",
       "tags": [
         "质保30天",
-        "独享成品号"
+        "独享成品号",
+        "iOS渠道"
+      ]
+    },
+    {
+      "shop_id": "s16688-quanqiu",
+      "shop_name": "全球AI订阅",
+      "platform": "16688",
+      "goods_key": "G29523427",
+      "title": "Gemini Ultra 20x 200刀 【IOS渠道】独享月卡 非成品 代充你的号 【质保订阅30天】.....",
+      "category_raw": "",
+      "list_price": 1295,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 1295,
+      "pay_mode": "rmb",
+      "stock_count": null,
+      "in_stock": true,
+      "stock_label": "在售",
+      "url": "https://www.16688.com.cn/goods/G29523427",
+      "goods_category_no": "C588622",
+      "tags": [
+        "质保30天",
+        "自有号直充",
+        "iOS渠道"
       ]
     },
     {
@@ -3082,7 +3612,8 @@
       "goods_category_no": "C677963",
       "tags": [
         "质保30天",
-        "独享成品号"
+        "独享成品号",
+        "iOS渠道"
       ]
     },
     {
@@ -3105,7 +3636,8 @@
       "goods_category_no": "C750108",
       "tags": [
         "质保30天",
-        "独享成品号"
+        "独享成品号",
+        "iOS渠道"
       ]
     },
     {
@@ -3128,6 +3660,29 @@
       "goods_category_no": "C750108",
       "tags": [
         "质保30天",
+        "自有号直充",
+        "iOS渠道"
+      ]
+    },
+    {
+      "shop_id": "s16688-s229772",
+      "shop_name": "AI创星【代理码1122】",
+      "platform": "16688",
+      "goods_key": "G31405688",
+      "title": "【质保到账】Gemini Google AI Ultra 200刀 月卡 代充",
+      "category_raw": "",
+      "list_price": 1320,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 1320,
+      "pay_mode": "rmb",
+      "stock_count": 5,
+      "in_stock": true,
+      "stock_label": "库存 5",
+      "url": "https://www.16688.com.cn/goods/G31405688",
+      "goods_category_no": "C306229",
+      "tags": [
         "自有号直充"
       ]
     },
@@ -3155,26 +3710,6 @@
       ]
     },
     {
-      "shop_id": "s16688-aizuidijia",
-      "shop_name": "低价AI会员订阅，帮您省钱",
-      "platform": "16688",
-      "goods_key": "G46342824",
-      "title": "【ios订阅卡密】Gemini Google AI Ultra 20x 200刀 月卡 | 质保订阅 不保封号",
-      "category_raw": "",
-      "list_price": 1320,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 1320,
-      "pay_mode": "rmb",
-      "stock_count": null,
-      "in_stock": true,
-      "stock_label": "在售",
-      "url": "https://www.16688.com.cn/goods/G46342824",
-      "goods_category_no": "C194678",
-      "tags": []
-    },
-    {
       "shop_id": "s16688-s345346",
       "shop_name": "星陨AI",
       "platform": "16688",
@@ -3194,7 +3729,8 @@
       "goods_category_no": "",
       "tags": [
         "质保30天",
-        "自有号直充"
+        "自有号直充",
+        "iOS渠道"
       ]
     },
     {
@@ -3254,7 +3790,9 @@
       "url": "https://www.16688.com.cn/goods/G38093409",
       "goods_category_no": "C539486",
       "tags": [
-        "质保30天"
+        "质保30天",
+        "iOS渠道",
+        "可开票"
       ]
     },
     {
@@ -3270,9 +3808,9 @@
       "buyer_pays_fee": false,
       "final_price": 1350,
       "pay_mode": "rmb",
-      "stock_count": 33,
+      "stock_count": 32,
       "in_stock": true,
-      "stock_label": "库存 33",
+      "stock_label": "库存 32",
       "url": "https://www.16688.com.cn/goods/G65402462",
       "goods_category_no": "C677963",
       "tags": []
@@ -3296,7 +3834,9 @@
       "url": "https://www.16688.com.cn/goods/G16047226",
       "goods_category_no": "C173786",
       "tags": [
-        "质保30天"
+        "质保30天",
+        "iOS渠道",
+        "可开票"
       ]
     },
     {
@@ -3317,7 +3857,9 @@
       "stock_label": "在售",
       "url": "https://www.16688.com.cn/goods/G26731864",
       "goods_category_no": "C239132",
-      "tags": []
+      "tags": [
+        "iOS渠道"
+      ]
     },
     {
       "shop_id": "ldxp-oiai",
@@ -3361,26 +3903,6 @@
       ]
     },
     {
-      "shop_id": "s16688-xiaojiu",
-      "shop_name": "小久",
-      "platform": "16688",
-      "goods_key": "G61904583",
-      "title": "【卡冲官方充值】Gemini Ultra 20x 30TB 一个月（质保订阅/新老号可充）",
-      "category_raw": "",
-      "list_price": 1360,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 1360,
-      "pay_mode": "rmb",
-      "stock_count": 95,
-      "in_stock": true,
-      "stock_label": "库存 95",
-      "url": "https://www.16688.com.cn/goods/G61904583",
-      "goods_category_no": "C328234",
-      "tags": []
-    },
-    {
       "shop_id": "s16688-aizuidijia",
       "shop_name": "低价AI会员订阅，帮您省钱",
       "platform": "16688",
@@ -3400,54 +3922,30 @@
       "goods_category_no": "C194678",
       "tags": [
         "质保30天",
-        "自有号直充"
+        "自有号直充",
+        "卡密/CDK",
+        "iOS渠道"
       ]
     },
     {
-      "shop_id": "s16688-newbee",
-      "shop_name": "AI普渡大师的店铺（安富佳文化出海扶持的AI店3）",
+      "shop_id": "s16688-xiaojiu",
+      "shop_name": "小久",
       "platform": "16688",
-      "goods_key": "G79649048",
-      "title": "Gemini Ultra 20x 200刀 【IOS渠道】独享月卡 非成品 代充你的号 【质保订阅30天】.....",
+      "goods_key": "G61904583",
+      "title": "【卡冲官方充值】Gemini Ultra 20x 30TB 一个月（质保订阅/新老号可充）",
       "category_raw": "",
-      "list_price": 1369.5,
+      "list_price": 1360,
       "fee_rate": 0,
       "fee_unknown": false,
       "buyer_pays_fee": false,
-      "final_price": 1369.5,
+      "final_price": 1360,
       "pay_mode": "rmb",
-      "stock_count": null,
+      "stock_count": 94,
       "in_stock": true,
-      "stock_label": "在售",
-      "url": "https://www.16688.com.cn/goods/G79649048",
-      "goods_category_no": "C768981",
-      "tags": [
-        "质保30天",
-        "自有号直充"
-      ]
-    },
-    {
-      "shop_id": "s16688-s282987",
-      "shop_name": "一帆商店",
-      "platform": "16688",
-      "goods_key": "G85789814",
-      "title": "Gemini Ultra 20x 200刀 【IOS渠道】独享月卡 非成品 代充你的号 【质保订阅30天】.....",
-      "category_raw": "",
-      "list_price": 1369.5,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 1369.5,
-      "pay_mode": "rmb",
-      "stock_count": null,
-      "in_stock": true,
-      "stock_label": "在售",
-      "url": "https://www.16688.com.cn/goods/G85789814",
-      "goods_category_no": "",
-      "tags": [
-        "质保30天",
-        "自有号直充"
-      ]
+      "stock_label": "库存 94",
+      "url": "https://www.16688.com.cn/goods/G61904583",
+      "goods_category_no": "C328234",
+      "tags": []
     },
     {
       "shop_id": "s16688-maxai666",
@@ -3469,7 +3967,8 @@
       "goods_category_no": "",
       "tags": [
         "质保30天",
-        "自有号直充"
+        "自有号直充",
+        "iOS渠道"
       ]
     },
     {
@@ -3492,7 +3991,8 @@
       "goods_category_no": "",
       "tags": [
         "质保30天",
-        "独享成品号"
+        "独享成品号",
+        "iOS渠道"
       ]
     },
     {
@@ -3515,7 +4015,8 @@
       "goods_category_no": "C775380",
       "tags": [
         "质保30天",
-        "自有号直充"
+        "自有号直充",
+        "iOS渠道"
       ]
     },
     {
@@ -3538,7 +4039,8 @@
       "goods_category_no": "C775380",
       "tags": [
         "质保30天",
-        "独享成品号"
+        "独享成品号",
+        "iOS渠道"
       ]
     },
     {
@@ -3561,7 +4063,56 @@
       "goods_category_no": "C705834",
       "tags": [
         "质保30天",
-        "独享成品号"
+        "独享成品号",
+        "iOS渠道"
+      ]
+    },
+    {
+      "shop_id": "s16688-s282987",
+      "shop_name": "一帆商店",
+      "platform": "16688",
+      "goods_key": "G85789814",
+      "title": "Gemini Ultra 20x 200刀 【IOS渠道】独享月卡 非成品 代充你的号 【质保订阅30天】.....",
+      "category_raw": "",
+      "list_price": 1369.5,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 1369.5,
+      "pay_mode": "rmb",
+      "stock_count": null,
+      "in_stock": true,
+      "stock_label": "在售",
+      "url": "https://www.16688.com.cn/goods/G85789814",
+      "goods_category_no": "",
+      "tags": [
+        "质保30天",
+        "自有号直充",
+        "iOS渠道"
+      ]
+    },
+    {
+      "shop_id": "s16688-newbee",
+      "shop_name": "AI普渡大师的店铺（安富佳文化出海扶持的AI店3）",
+      "platform": "16688",
+      "goods_key": "G79649048",
+      "title": "Gemini Ultra 20x 200刀 【IOS渠道】独享月卡 非成品 代充你的号 【质保订阅30天】.....",
+      "category_raw": "",
+      "list_price": 1369.5,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 1369.5,
+      "pay_mode": "rmb",
+      "stock_count": null,
+      "in_stock": true,
+      "stock_label": "在售",
+      "url": "https://www.16688.com.cn/goods/G79649048",
+      "goods_category_no": "C768981",
+      "tags": [
+        "质保30天",
+        "自有号直充",
+        "iOS渠道"
       ]
     },
     {
@@ -3583,7 +4134,8 @@
       "url": "https://www.16688.com.cn/goods/G82488034",
       "goods_category_no": "",
       "tags": [
-        "自有号直充"
+        "自有号直充",
+        "iOS渠道"
       ]
     },
     {
@@ -3604,7 +4156,9 @@
       "stock_label": "库存 2",
       "url": "https://www.16688.com.cn/goods/G89161471",
       "goods_category_no": "C194678",
-      "tags": []
+      "tags": [
+        "iOS渠道"
+      ]
     },
     {
       "shop_id": "ldxp-aishop86",
@@ -3644,28 +4198,6 @@
       "url": "https://wzyp.cn/item/jzghiv",
       "tags": [
         "自有号直充"
-      ]
-    },
-    {
-      "shop_id": "s16688-s677320",
-      "shop_name": "阳羊 AI（源头直冲）对接YANGYANG",
-      "platform": "16688",
-      "goods_key": "G91249143",
-      "title": "Gemini 20X ultra 美区卡冲（质保30天订阅",
-      "category_raw": "",
-      "list_price": 1400,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 1400,
-      "pay_mode": "rmb",
-      "stock_count": null,
-      "in_stock": true,
-      "stock_label": "在售",
-      "url": "https://www.16688.com.cn/goods/G91249143",
-      "goods_category_no": "",
-      "tags": [
-        "质保30天"
       ]
     },
     {
@@ -3710,30 +4242,33 @@
       "url": "https://www.16688.com.cn/goods/G49355434",
       "goods_category_no": "C518540",
       "tags": [
-        "自有号直充"
+        "自有号直充",
+        "卡密/CDK",
+        "iOS渠道",
+        "可开票"
       ]
     },
     {
-      "shop_id": "s16688-s552918",
-      "shop_name": "华润",
+      "shop_id": "s16688-s677320",
+      "shop_name": "阳羊 AI（源头直冲）对接YANGYANG",
       "platform": "16688",
-      "goods_key": "G87851921",
-      "title": "【质保订阅30天】Gemini Google AI Ultra  200刀 月卡 代充",
+      "goods_key": "G91249143",
+      "title": "Gemini 20X ultra 美区卡冲（质保30天订阅",
       "category_raw": "",
-      "list_price": 1410,
+      "list_price": 1400,
       "fee_rate": 0,
       "fee_unknown": false,
       "buyer_pays_fee": false,
-      "final_price": 1410,
+      "final_price": 1400,
       "pay_mode": "rmb",
-      "stock_count": 5,
+      "stock_count": null,
       "in_stock": true,
-      "stock_label": "库存 5",
-      "url": "https://www.16688.com.cn/goods/G87851921",
-      "goods_category_no": "C359042",
+      "stock_label": "在售",
+      "url": "https://www.16688.com.cn/goods/G91249143",
+      "goods_category_no": "",
       "tags": [
         "质保30天",
-        "自有号直充"
+        "美区"
       ]
     },
     {
@@ -3755,6 +4290,30 @@
       "url": "https://www.16688.com.cn/goods/G40251069",
       "goods_category_no": "C194678",
       "tags": [
+        "自有号直充",
+        "美区"
+      ]
+    },
+    {
+      "shop_id": "s16688-s552918",
+      "shop_name": "华润",
+      "platform": "16688",
+      "goods_key": "G87851921",
+      "title": "【质保订阅30天】Gemini Google AI Ultra  200刀 月卡 代充",
+      "category_raw": "",
+      "list_price": 1410,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 1410,
+      "pay_mode": "rmb",
+      "stock_count": 4,
+      "in_stock": true,
+      "stock_label": "库存 4",
+      "url": "https://www.16688.com.cn/goods/G87851921",
+      "goods_category_no": "C359042",
+      "tags": [
+        "质保30天",
         "自有号直充"
       ]
     },
@@ -3778,7 +4337,8 @@
       "goods_category_no": "C925523",
       "tags": [
         "质保30天",
-        "独享成品号"
+        "独享成品号",
+        "iOS渠道"
       ]
     },
     {
@@ -3800,7 +4360,8 @@
       "url": "https://www.16688.com.cn/goods/G87639733",
       "goods_category_no": "C194678",
       "tags": [
-        "自有号直充"
+        "自有号直充",
+        "iOS渠道"
       ]
     },
     {
@@ -3842,7 +4403,9 @@
       "url": "https://www.16688.com.cn/goods/G15219310",
       "goods_category_no": "",
       "tags": [
-        "质保30天"
+        "质保30天",
+        "iOS渠道",
+        "可开票"
       ]
     },
     {
@@ -3864,7 +4427,10 @@
       "url": "https://www.16688.com.cn/goods/G79562864",
       "goods_category_no": "C194678",
       "tags": [
-        "质保30天"
+        "质保30天",
+        "美区",
+        "日区",
+        "可开票"
       ]
     },
     {
@@ -3885,7 +4451,9 @@
       "stock_label": "库存 8",
       "url": "https://www.16688.com.cn/goods/G16083804",
       "goods_category_no": "C194678",
-      "tags": []
+      "tags": [
+        "卡密/CDK"
+      ]
     },
     {
       "shop_id": "ldxp-SJ1BEJAC",
@@ -3985,7 +4553,8 @@
       "goods_category_no": "C922444",
       "tags": [
         "质保30天",
-        "独享成品号"
+        "独享成品号",
+        "iOS渠道"
       ]
     },
     {
@@ -4009,28 +4578,6 @@
       "tags": []
     },
     {
-      "shop_id": "s16688-s482826",
-      "shop_name": "橘子源头AI",
-      "platform": "16688",
-      "goods_key": "G31159711",
-      "title": "Gemini Ultra 20X 质保订阅（iOS渠道直充）",
-      "category_raw": "",
-      "list_price": 1450,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 1450,
-      "pay_mode": "rmb",
-      "stock_count": null,
-      "in_stock": true,
-      "stock_label": "在售",
-      "url": "https://www.16688.com.cn/goods/G31159711",
-      "goods_category_no": "",
-      "tags": [
-        "自有号直充"
-      ]
-    },
-    {
       "shop_id": "s16688-s307788",
       "shop_name": "良心小铺",
       "platform": "16688",
@@ -4049,7 +4596,31 @@
       "url": "https://www.16688.com.cn/goods/G11809607",
       "goods_category_no": "C618931",
       "tags": [
-        "自有号直充"
+        "自有号直充",
+        "美区"
+      ]
+    },
+    {
+      "shop_id": "s16688-s482826",
+      "shop_name": "橘子源头AI",
+      "platform": "16688",
+      "goods_key": "G31159711",
+      "title": "Gemini Ultra 20X 质保订阅（iOS渠道直充）",
+      "category_raw": "",
+      "list_price": 1450,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 1450,
+      "pay_mode": "rmb",
+      "stock_count": null,
+      "in_stock": true,
+      "stock_label": "在售",
+      "url": "https://www.16688.com.cn/goods/G31159711",
+      "goods_category_no": "",
+      "tags": [
+        "自有号直充",
+        "iOS渠道"
       ]
     },
     {
@@ -4072,7 +4643,9 @@
       "goods_category_no": "C306229",
       "tags": [
         "质保30天",
-        "自有号直充"
+        "自有号直充",
+        "卡密/CDK",
+        "iOS渠道"
       ]
     },
     {
@@ -4136,7 +4709,8 @@
       "goods_category_no": "C306229",
       "tags": [
         "质保30天",
-        "独享成品号"
+        "独享成品号",
+        "iOS渠道"
       ]
     },
     {
@@ -4159,7 +4733,8 @@
       "goods_category_no": "C336266",
       "tags": [
         "质保30天",
-        "独享成品号"
+        "独享成品号",
+        "iOS渠道"
       ]
     },
     {
@@ -4181,29 +4756,8 @@
       "url": "https://www.16688.com.cn/goods/G80109374",
       "goods_category_no": "C306229",
       "tags": [
-        "自有号直充"
-      ]
-    },
-    {
-      "shop_id": "s16688-maxai666",
-      "shop_name": "小北AI",
-      "platform": "16688",
-      "goods_key": "G85210063",
-      "title": "【ios】Gemini Google AI Ultra 20x 200刀 月卡 非成品 代充",
-      "category_raw": "",
-      "list_price": 1518,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 1518,
-      "pay_mode": "rmb",
-      "stock_count": null,
-      "in_stock": true,
-      "stock_label": "在售",
-      "url": "https://www.16688.com.cn/goods/G85210063",
-      "goods_category_no": "",
-      "tags": [
-        "自有号直充"
+        "自有号直充",
+        "美区"
       ]
     },
     {
@@ -4226,7 +4780,32 @@
       "goods_category_no": "C306229",
       "tags": [
         "质保30天",
-        "自有号直充"
+        "自有号直充",
+        "日区",
+        "可开票"
+      ]
+    },
+    {
+      "shop_id": "s16688-maxai666",
+      "shop_name": "小北AI",
+      "platform": "16688",
+      "goods_key": "G85210063",
+      "title": "【ios】Gemini Google AI Ultra 20x 200刀 月卡 非成品 代充",
+      "category_raw": "",
+      "list_price": 1518,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 1518,
+      "pay_mode": "rmb",
+      "stock_count": null,
+      "in_stock": true,
+      "stock_label": "在售",
+      "url": "https://www.16688.com.cn/goods/G85210063",
+      "goods_category_no": "",
+      "tags": [
+        "自有号直充",
+        "iOS渠道"
       ]
     },
     {
@@ -4248,28 +4827,6 @@
       "tags": [
         "质保30天",
         "自有号直充"
-      ]
-    },
-    {
-      "shop_id": "s16688-s155762",
-      "shop_name": "ai小铺",
-      "platform": "16688",
-      "goods_key": "G11917104",
-      "title": "【可开票】Gemini Ultra 20x / 卡付官方充值 / 美区 / 日区 /欧区 / 质保订阅30天 / 可升级低订阅",
-      "category_raw": "",
-      "list_price": 1540,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 1540,
-      "pay_mode": "rmb",
-      "stock_count": null,
-      "in_stock": true,
-      "stock_label": "在售",
-      "url": "https://www.16688.com.cn/goods/G11917104",
-      "goods_category_no": "C775380",
-      "tags": [
-        "质保30天"
       ]
     },
     {
@@ -4295,6 +4852,31 @@
       ]
     },
     {
+      "shop_id": "s16688-s155762",
+      "shop_name": "ai小铺",
+      "platform": "16688",
+      "goods_key": "G11917104",
+      "title": "【可开票】Gemini Ultra 20x / 卡付官方充值 / 美区 / 日区 /欧区 / 质保订阅30天 / 可升级低订阅",
+      "category_raw": "",
+      "list_price": 1540,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 1540,
+      "pay_mode": "rmb",
+      "stock_count": null,
+      "in_stock": true,
+      "stock_label": "在售",
+      "url": "https://www.16688.com.cn/goods/G11917104",
+      "goods_category_no": "C775380",
+      "tags": [
+        "质保30天",
+        "美区",
+        "日区",
+        "可开票"
+      ]
+    },
+    {
       "shop_id": "s16688-s833876",
       "shop_name": "数卡星球",
       "platform": "16688",
@@ -4314,7 +4896,31 @@
       "goods_category_no": "C149873",
       "tags": [
         "质保30天",
-        "独享成品号"
+        "独享成品号",
+        "iOS渠道"
+      ]
+    },
+    {
+      "shop_id": "s16688-s229772",
+      "shop_name": "AI创星【代理码1122】",
+      "platform": "16688",
+      "goods_key": "G98209784",
+      "title": "【质保订阅30天】Gemini Google AI Ultra  200刀 月卡 代充",
+      "category_raw": "",
+      "list_price": 1560,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 1560,
+      "pay_mode": "rmb",
+      "stock_count": 4,
+      "in_stock": true,
+      "stock_label": "库存 4",
+      "url": "https://www.16688.com.cn/goods/G98209784",
+      "goods_category_no": "C306229",
+      "tags": [
+        "质保30天",
+        "自有号直充"
       ]
     },
     {
@@ -4336,7 +4942,9 @@
       "url": "https://www.16688.com.cn/goods/G22635372",
       "goods_category_no": "C306229",
       "tags": [
-        "质保30天"
+        "质保30天",
+        "iOS渠道",
+        "可开票"
       ]
     },
     {
@@ -4423,7 +5031,8 @@
       "url": "https://www.16688.com.cn/goods/G28329033",
       "goods_category_no": "C300713",
       "tags": [
-        "质保30天"
+        "质保30天",
+        "iOS渠道"
       ]
     },
     {
@@ -4445,7 +5054,8 @@
       "url": "https://www.16688.com.cn/goods/G48857716",
       "goods_category_no": "C306229",
       "tags": [
-        "质保30天"
+        "质保30天",
+        "iOS渠道"
       ]
     },
     {
@@ -4466,7 +5076,9 @@
       "stock_label": "缺货",
       "url": "https://www.16688.com.cn/goods/G50629322",
       "goods_category_no": "C300713",
-      "tags": []
+      "tags": [
+        "卡密/CDK"
+      ]
     },
     {
       "shop_id": "s16688-susuai",
@@ -4486,7 +5098,9 @@
       "stock_label": "缺货",
       "url": "https://www.16688.com.cn/goods/G64059856",
       "goods_category_no": "C315750",
-      "tags": []
+      "tags": [
+        "卡密/CDK"
+      ]
     },
     {
       "shop_id": "s16688-s165977",
@@ -4507,359 +5121,8 @@
       "url": "https://www.16688.com.cn/goods/G74839176",
       "goods_category_no": "C634006",
       "tags": [
-        "质保30天"
-      ]
-    },
-    {
-      "shop_id": "s16688-aizuidijia",
-      "shop_name": "低价AI会员订阅，帮您省钱",
-      "platform": "16688",
-      "goods_key": "G36152701",
-      "title": "【质保到账】【IOS渠道】Gemini Google AI Ultra 5x 100刀 月卡 代充",
-      "category_raw": "",
-      "list_price": 495,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 495,
-      "pay_mode": "rmb",
-      "stock_count": 0,
-      "in_stock": false,
-      "stock_label": "缺货",
-      "url": "https://www.16688.com.cn/goods/G36152701",
-      "goods_category_no": "C300713",
-      "tags": [
-        "自有号直充"
-      ]
-    },
-    {
-      "shop_id": "s16688-s545395",
-      "shop_name": "土豆AI小铺",
-      "platform": "16688",
-      "goods_key": "G91176357",
-      "title": "【质保到账】【IOS渠道】Gemini Google AI Ultra 5x 100刀 月卡 代充",
-      "category_raw": "",
-      "list_price": 498,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 498,
-      "pay_mode": "rmb",
-      "stock_count": 0,
-      "in_stock": false,
-      "stock_label": "缺货",
-      "url": "https://www.16688.com.cn/goods/G91176357",
-      "goods_category_no": "C539486",
-      "tags": [
-        "自有号直充"
-      ]
-    },
-    {
-      "shop_id": "s16688-s412526",
-      "shop_name": "Free- life的AI小店",
-      "platform": "16688",
-      "goods_key": "G24161365",
-      "title": "【质保到账】【IOS渠道】Gemini Google AI Ultra 5x 100刀 月卡 代充",
-      "category_raw": "",
-      "list_price": 500,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 500,
-      "pay_mode": "rmb",
-      "stock_count": 0,
-      "in_stock": false,
-      "stock_label": "缺货",
-      "url": "https://www.16688.com.cn/goods/G24161365",
-      "goods_category_no": "C342315",
-      "tags": [
-        "自有号直充"
-      ]
-    },
-    {
-      "shop_id": "s16688-s526627",
-      "shop_name": "AI批发",
-      "platform": "16688",
-      "goods_key": "G16340553",
-      "title": "【质保到账】【IOS渠道】Gemini Google AI Ultra 5x 100刀 月卡 代充",
-      "category_raw": "",
-      "list_price": 528,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 528,
-      "pay_mode": "rmb",
-      "stock_count": 0,
-      "in_stock": false,
-      "stock_label": "缺货",
-      "url": "https://www.16688.com.cn/goods/G16340553",
-      "goods_category_no": "",
-      "tags": [
-        "自有号直充"
-      ]
-    },
-    {
-      "shop_id": "s16688-maxai666",
-      "shop_name": "小北AI",
-      "platform": "16688",
-      "goods_key": "G34427892",
-      "title": "【质保到账】【IOS渠道】Gemini Google AI Ultra 5x 100刀 月卡 代充",
-      "category_raw": "",
-      "list_price": 528,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 528,
-      "pay_mode": "rmb",
-      "stock_count": 0,
-      "in_stock": false,
-      "stock_label": "缺货",
-      "url": "https://www.16688.com.cn/goods/G34427892",
-      "goods_category_no": "",
-      "tags": [
-        "自有号直充"
-      ]
-    },
-    {
-      "shop_id": "s16688-s627299",
-      "shop_name": "AI杂货铺",
-      "platform": "16688",
-      "goods_key": "G96909480",
-      "title": "【质保到账】【IOS渠道】Gemini Google AI Ultra 5x 100刀 月卡 代充",
-      "category_raw": "",
-      "list_price": 528,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 528,
-      "pay_mode": "rmb",
-      "stock_count": 0,
-      "in_stock": false,
-      "stock_label": "缺货",
-      "url": "https://www.16688.com.cn/goods/G96909480",
-      "goods_category_no": "C891674",
-      "tags": [
-        "自有号直充"
-      ]
-    },
-    {
-      "shop_id": "s16688-qyai",
-      "shop_name": "七月AI服务商",
-      "platform": "16688",
-      "goods_key": "G18287911",
-      "title": "【质保到账】【IOS渠道】Gemini Google AI Ultra 5x 100刀 月卡 代充",
-      "category_raw": "",
-      "list_price": 528,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 528,
-      "pay_mode": "rmb",
-      "stock_count": 0,
-      "in_stock": false,
-      "stock_label": "缺货",
-      "url": "https://www.16688.com.cn/goods/G18287911",
-      "goods_category_no": "C960087",
-      "tags": [
-        "自有号直充"
-      ]
-    },
-    {
-      "shop_id": "s16688-s552918",
-      "shop_name": "华润",
-      "platform": "16688",
-      "goods_key": "G59815256",
-      "title": "【质保到账】【IOS渠道】Gemini Google AI Ultra 5x 100刀 月卡 代充",
-      "category_raw": "",
-      "list_price": 530,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 530,
-      "pay_mode": "rmb",
-      "stock_count": 0,
-      "in_stock": false,
-      "stock_label": "缺货",
-      "url": "https://www.16688.com.cn/goods/G59815256",
-      "goods_category_no": "C359042",
-      "tags": [
-        "自有号直充"
-      ]
-    },
-    {
-      "shop_id": "16688-S237447",
-      "shop_name": "有求必应的打工人",
-      "platform": "16688",
-      "goods_key": "G85966143",
-      "title": "【质保到账】【IOS渠道】Gemini Google AI Ultra 5x 100刀 月卡 代充",
-      "category_raw": "",
-      "list_price": 530,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 530,
-      "pay_mode": "rmb",
-      "stock_count": 0,
-      "in_stock": false,
-      "stock_label": "缺货",
-      "url": "https://www.16688.com.cn/goods/G85966143",
-      "goods_category_no": "C239132",
-      "tags": [
-        "自有号直充"
-      ]
-    },
-    {
-      "shop_id": "s16688-s713539",
-      "shop_name": "AI源头特惠（可开票）",
-      "platform": "16688",
-      "goods_key": "G10101469",
-      "title": "【质保到账】【IOS渠道】Gemini Google AI Ultra 5x 100刀 月卡 代充",
-      "category_raw": "",
-      "list_price": 550,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 550,
-      "pay_mode": "rmb",
-      "stock_count": 0,
-      "in_stock": false,
-      "stock_label": "缺货",
-      "url": "https://www.16688.com.cn/goods/G10101469",
-      "goods_category_no": "C931873",
-      "tags": [
-        "自有号直充"
-      ]
-    },
-    {
-      "shop_id": "s16688-s291091",
-      "shop_name": "Fly的AI小店",
-      "platform": "16688",
-      "goods_key": "G75391804",
-      "title": "【质保到账】【IOS渠道】Gemini Google AI Ultra 5x 100刀 月卡 代充",
-      "category_raw": "",
-      "list_price": 552,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 552,
-      "pay_mode": "rmb",
-      "stock_count": 0,
-      "in_stock": false,
-      "stock_label": "缺货",
-      "url": "https://www.16688.com.cn/goods/G75391804",
-      "goods_category_no": "C312151",
-      "tags": [
-        "自有号直充"
-      ]
-    },
-    {
-      "shop_id": "s16688-s482487",
-      "shop_name": "AI 卡券主理人",
-      "platform": "16688",
-      "goods_key": "G62095335",
-      "title": "【质保到账】【IOS渠道】Gemini Google AI Ultra 5x 100刀 月卡 代充",
-      "category_raw": "",
-      "list_price": 556.8,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 556.8,
-      "pay_mode": "rmb",
-      "stock_count": 0,
-      "in_stock": false,
-      "stock_label": "缺货",
-      "url": "https://www.16688.com.cn/goods/G62095335",
-      "goods_category_no": "C342481",
-      "tags": [
-        "自有号直充"
-      ]
-    },
-    {
-      "shop_id": "s16688-aitopup",
-      "shop_name": "AI 卡券主理人",
-      "platform": "16688",
-      "goods_key": "G62095335",
-      "title": "【质保到账】【IOS渠道】Gemini Google AI Ultra 5x 100刀 月卡 代充",
-      "category_raw": "",
-      "list_price": 556.8,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 556.8,
-      "pay_mode": "rmb",
-      "stock_count": 0,
-      "in_stock": false,
-      "stock_label": "缺货",
-      "url": "https://www.16688.com.cn/goods/G62095335",
-      "goods_category_no": "C342481",
-      "tags": [
-        "自有号直充"
-      ]
-    },
-    {
-      "shop_id": "s16688-s986242",
-      "shop_name": "AI小店",
-      "platform": "16688",
-      "goods_key": "G16449620",
-      "title": "【质保到账】【IOS渠道】Gemini Google AI Ultra 5x 100刀 月卡 代充",
-      "category_raw": "",
-      "list_price": 576,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 576,
-      "pay_mode": "rmb",
-      "stock_count": 0,
-      "in_stock": false,
-      "stock_label": "缺货",
-      "url": "https://www.16688.com.cn/goods/G16449620",
-      "goods_category_no": "C925523",
-      "tags": [
-        "自有号直充"
-      ]
-    },
-    {
-      "shop_id": "s16688-s229772",
-      "shop_name": "AI创星【代理码1122】",
-      "platform": "16688",
-      "goods_key": "G60120608",
-      "title": "【质保到账】【IOS渠道】Gemini Google AI Ultra 5x 100刀 月卡 代充",
-      "category_raw": "",
-      "list_price": 576,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 576,
-      "pay_mode": "rmb",
-      "stock_count": 0,
-      "in_stock": false,
-      "stock_label": "缺货",
-      "url": "https://www.16688.com.cn/goods/G60120608",
-      "goods_category_no": "C306229",
-      "tags": [
-        "自有号直充"
-      ]
-    },
-    {
-      "shop_id": "s16688-sole",
-      "shop_name": "方糖AI",
-      "platform": "16688",
-      "goods_key": "G51837966",
-      "title": "【质保到账】【IOS渠道】Gemini Google AI Ultra 5x 100刀 月卡 代充",
-      "category_raw": "",
-      "list_price": 580,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 580,
-      "pay_mode": "rmb",
-      "stock_count": 0,
-      "in_stock": false,
-      "stock_label": "缺货",
-      "url": "https://www.16688.com.cn/goods/G51837966",
-      "goods_category_no": "C922444",
-      "tags": [
-        "自有号直充"
+        "质保30天",
+        "iOS渠道"
       ]
     },
     {
@@ -4881,7 +5144,8 @@
       "url": "https://www.16688.com.cn/goods/G86759908",
       "goods_category_no": "C194678",
       "tags": [
-        "质保30天"
+        "质保30天",
+        "iOS渠道"
       ]
     },
     {
@@ -4925,7 +5189,9 @@
       "stock_label": "缺货",
       "url": "https://www.16688.com.cn/goods/G27703947",
       "goods_category_no": "C300713",
-      "tags": []
+      "tags": [
+        "卡密/CDK"
+      ]
     },
     {
       "shop_id": "s16688-s229772",
@@ -4946,7 +5212,8 @@
       "url": "https://www.16688.com.cn/goods/G66997119",
       "goods_category_no": "C306229",
       "tags": [
-        "质保30天"
+        "质保30天",
+        "iOS渠道"
       ]
     },
     {
@@ -4990,7 +5257,9 @@
       "stock_label": "缺货",
       "url": "https://www.16688.com.cn/goods/G18974849",
       "goods_category_no": "C194678",
-      "tags": []
+      "tags": [
+        "卡密/CDK"
+      ]
     },
     {
       "shop_id": "ldxp-IY16OXB7",
@@ -5028,7 +5297,9 @@
       "stock_label": "库存未知",
       "url": "https://aisou.pro/?cid=recommend&mid=103",
       "delivery_way": 0,
-      "tags": []
+      "tags": [
+        "美区"
+      ]
     },
     {
       "shop_id": "acg-aisoupro",
@@ -5048,7 +5319,9 @@
       "stock_label": "库存未知",
       "url": "https://aisou.pro/?cid=7&mid=103",
       "delivery_way": 0,
-      "tags": []
+      "tags": [
+        "美区"
+      ]
     },
     {
       "shop_id": "acg-aisoupro",
@@ -5068,7 +5341,9 @@
       "stock_label": "库存未知",
       "url": "https://aisou.pro/?cid=8&mid=103",
       "delivery_way": 0,
-      "tags": []
+      "tags": [
+        "美区"
+      ]
     },
     {
       "shop_id": "acg-aisoupro",
@@ -5088,7 +5363,9 @@
       "stock_label": "库存未知",
       "url": "https://aisou.pro/?cid=9&mid=103",
       "delivery_way": 0,
-      "tags": []
+      "tags": [
+        "美区"
+      ]
     },
     {
       "shop_id": "acg-aisoupro",
@@ -5108,7 +5385,9 @@
       "stock_label": "库存未知",
       "url": "https://aisou.pro/?cid=10&mid=103",
       "delivery_way": 0,
-      "tags": []
+      "tags": [
+        "美区"
+      ]
     },
     {
       "shop_id": "acg-aisoupro",
@@ -5128,7 +5407,9 @@
       "stock_label": "库存未知",
       "url": "https://aisou.pro/?cid=14&mid=103",
       "delivery_way": 0,
-      "tags": []
+      "tags": [
+        "美区"
+      ]
     },
     {
       "shop_id": "acg-aisoupro",
@@ -5148,7 +5429,9 @@
       "stock_label": "库存未知",
       "url": "https://aisou.pro/?cid=15&mid=103",
       "delivery_way": 0,
-      "tags": []
+      "tags": [
+        "美区"
+      ]
     },
     {
       "shop_id": "s16688-aizuidijia",
@@ -5190,7 +5473,9 @@
       "stock_label": "缺货",
       "url": "https://www.16688.com.cn/goods/G60647384",
       "goods_category_no": "C813813",
-      "tags": []
+      "tags": [
+        "卡密/CDK"
+      ]
     },
     {
       "shop_id": "s16688-s165977",
@@ -5211,7 +5496,8 @@
       "url": "https://www.16688.com.cn/goods/G29500267",
       "goods_category_no": "C634006",
       "tags": [
-        "质保30天"
+        "质保30天",
+        "iOS渠道"
       ]
     },
     {
@@ -5357,7 +5643,9 @@
       "stock_label": "库存未知",
       "url": "https://aisou.pro/?cid=recommend&mid=104",
       "delivery_way": 0,
-      "tags": []
+      "tags": [
+        "美区"
+      ]
     },
     {
       "shop_id": "acg-aisoupro",
@@ -5377,7 +5665,9 @@
       "stock_label": "库存未知",
       "url": "https://aisou.pro/?cid=7&mid=104",
       "delivery_way": 0,
-      "tags": []
+      "tags": [
+        "美区"
+      ]
     },
     {
       "shop_id": "acg-aisoupro",
@@ -5397,7 +5687,9 @@
       "stock_label": "库存未知",
       "url": "https://aisou.pro/?cid=8&mid=104",
       "delivery_way": 0,
-      "tags": []
+      "tags": [
+        "美区"
+      ]
     },
     {
       "shop_id": "acg-aisoupro",
@@ -5417,7 +5709,9 @@
       "stock_label": "库存未知",
       "url": "https://aisou.pro/?cid=9&mid=104",
       "delivery_way": 0,
-      "tags": []
+      "tags": [
+        "美区"
+      ]
     },
     {
       "shop_id": "acg-aisoupro",
@@ -5437,7 +5731,9 @@
       "stock_label": "库存未知",
       "url": "https://aisou.pro/?cid=10&mid=104",
       "delivery_way": 0,
-      "tags": []
+      "tags": [
+        "美区"
+      ]
     },
     {
       "shop_id": "acg-aisoupro",
@@ -5457,7 +5753,9 @@
       "stock_label": "库存未知",
       "url": "https://aisou.pro/?cid=14&mid=104",
       "delivery_way": 0,
-      "tags": []
+      "tags": [
+        "美区"
+      ]
     },
     {
       "shop_id": "acg-aisoupro",
@@ -5477,7 +5775,9 @@
       "stock_label": "库存未知",
       "url": "https://aisou.pro/?cid=15&mid=104",
       "delivery_way": 0,
-      "tags": []
+      "tags": [
+        "美区"
+      ]
     },
     {
       "shop_id": "ldxp-IY16OXB7",
@@ -5555,7 +5855,9 @@
       "stock_label": "缺货",
       "url": "https://www.16688.com.cn/goods/G23779059",
       "goods_category_no": "C194678",
-      "tags": []
+      "tags": [
+        "iOS渠道"
+      ]
     },
     {
       "shop_id": "s16688-s345346",
@@ -5575,7 +5877,9 @@
       "stock_label": "缺货",
       "url": "https://www.16688.com.cn/goods/G50659686",
       "goods_category_no": "",
-      "tags": []
+      "tags": [
+        "iOS渠道"
+      ]
     },
     {
       "shop_id": "s16688-s229772",
@@ -5596,7 +5900,8 @@
       "url": "https://www.16688.com.cn/goods/G75683010",
       "goods_category_no": "C306229",
       "tags": [
-        "自有号直充"
+        "自有号直充",
+        "可开票"
       ]
     },
     {
@@ -5639,7 +5944,9 @@
       "stock_label": "缺货",
       "url": "https://www.16688.com.cn/goods/G43608481",
       "goods_category_no": "C677963",
-      "tags": []
+      "tags": [
+        "iOS渠道"
+      ]
     },
     {
       "shop_id": "16688-S678924",
@@ -5659,7 +5966,9 @@
       "stock_label": "缺货",
       "url": "https://www.16688.com.cn/goods/G24707164",
       "goods_category_no": "",
-      "tags": []
+      "tags": [
+        "iOS渠道"
+      ]
     },
     {
       "shop_id": "s16688-sub4ai",
@@ -5679,7 +5988,9 @@
       "stock_label": "缺货",
       "url": "https://www.16688.com.cn/goods/G60525924",
       "goods_category_no": "C433657",
-      "tags": []
+      "tags": [
+        "iOS渠道"
+      ]
     }
   ]
 }
