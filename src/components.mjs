@@ -5,6 +5,25 @@ export const esc = value => String(value ?? "").replaceAll("&", "&amp;").replace
   .replaceAll(">", "&gt;").replaceAll('"', "&quot;").replaceAll("'", "&#39;");
 export const json = value => JSON.stringify(value).replaceAll("<", "\\u003c");
 
+// A 16688 shop can have both a numeric address and a custom alias. Only
+// combine IDs when the name and the complete set of goods for this SKU agree.
+export function quoteAliases(offers) {
+  const catalogs = new Map();
+  for (const o of offers) {
+    if (o.platform !== "16688" || !o.shop_name || !o.goods_key) continue;
+    if (!catalogs.has(o.shop_id)) catalogs.set(o.shop_id, []);
+    catalogs.get(o.shop_id).push([o.shop_name, o.goods_key]);
+  }
+  const owners = new Map();
+  const aliases = new Map();
+  for (const [id, catalog] of catalogs) {
+    const key = JSON.stringify(catalog.sort());
+    if (owners.has(key)) aliases.set(id, owners.get(key));
+    else owners.set(key, id);
+  }
+  return aliases;
+}
+
 export function external(entry) {
   const rel = (entry.sponsored ? "sponsored " : "") + "nofollow noopener noreferrer";
   return `href="${esc(entry.url)}" target="_blank" rel="${rel}"`;

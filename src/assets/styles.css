@@ -432,6 +432,30 @@ td, th { border-top: 1px solid var(--rule) }
 .offer-toolbar [aria-pressed="true"] { box-shadow: none }
 #more-tags { border-style: dashed; color: var(--deep) }
 #more-tags:hover { background: var(--sage) }
+.slot-invite {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  height: 38px;
+  padding: 0 12px;
+  background: var(--tint);
+  border-top: 1px solid var(--rule);
+  color: var(--text-muted);
+  font-size: 12px;
+  white-space: nowrap;
+}
+.slot-invite a {
+  padding: 3px 8px;
+  color: var(--deep);
+  border: 1px solid var(--sage-border);
+  border-radius: 7px;
+  background: var(--surface);
+}
+.slot-invite a:hover { background: var(--sage) }
+@container (max-width: 425px) {
+  .slot-invite span span { display: none }
+}
 
 /* Quotes and the inline category previews */
 .offers { font-size: 13px; line-height: 1.3; overflow-wrap: anywhere }
@@ -450,7 +474,10 @@ td, th { border-top: 1px solid var(--rule) }
 .offers th:nth-child(5), .offers .cost { text-align: right }
 .offers th:last-child, .offers .buy { padding-right: 16px; text-align: right }
 .cost small span { white-space: nowrap }
-.offers tr:nth-child(-n+3)[data-instock="1"] .rank { font-weight: 700; color: var(--brand) }
+.offers tr:nth-child(-n+3 of [data-instock="1"]:not([hidden], .variant)) .rank { font-weight: 700; color: var(--brand) }
+.offers .variant { background: var(--tint); box-shadow: inset 3px 0 var(--sage-border) }
+.shop-toggle { color: var(--brand); font-size: 12px; padding: 2px 4px }
+.shop-toggle:hover, .shop-toggle[aria-expanded="true"] { text-decoration: underline }
 .merchant strong { font-size: 14px }
 .offers small { display: block; margin-top: 1px; font-size: 11px; font-weight: 400; color: var(--text-muted) }
 .goods-title { font-size: 14px }
@@ -626,8 +653,9 @@ body:has(dialog[open]) { overflow: hidden }
   .sku-main .summary .actions { padding-right: 0 }
   .sku-main .toolbar, .offer-toolbar { padding: 10px 12px }
   .sku-main .field input { width: 100% }
-  .offer-toolbar .controls { flex: 1; min-width: 236px; justify-content: flex-end }
+  .offer-toolbar .controls { flex: 1 1 355px; min-width: 0; justify-content: flex-end }
   .offer-toolbar .field { flex: 1; min-width: 0; max-width: 260px }
+  .shop-toggle { padding-block: 6px }
   .offer-toolbar .chip-list { flex-wrap: nowrap; overflow-x: auto; padding: 4px; margin: -4px; scrollbar-width: thin }
   .offer-toolbar .chip-list button { padding: 5px 9px }
   .navbar { padding: 8px 0 }
@@ -707,6 +735,8 @@ body:has(dialog[open]) { overflow: hidden }
   .logo small { font-size: 9px }
 }
 @media (max-width: 389px) {
+  .offer-toolbar .controls { flex-wrap: wrap; justify-content: flex-start }
+  .offer-toolbar .field { flex-basis: 100%; max-width: none }
   .market .chip-list { display: grid; grid-template-columns: repeat(3, 1fr) }
 }
 @media (max-width: 380px) {

@@ -6,9 +6,10 @@ import { fileURLToPath } from "node:url";
 import { beijingDay, loadHistory } from "./history.mjs";
 import { extractTags } from "./classifier.mjs";
 import { outbound } from "./outbound.mjs";
-import { esc, json, external, placements, trend, highlights, infoPages } from "./components.mjs";
+import { esc, json, external, placements, quoteAliases, trend, highlights, infoPages } from "./components.mjs";
 import { guidePages } from "./guides.mjs";
 import { relayPage } from "./relay.mjs";
+import { selectOffers, variantLabel } from "./assets/offer-view.js";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, "..");
@@ -207,7 +208,7 @@ function layout({ title, description, canonical, activeNav, meta, body, jsonLd }
     </div>
   </dialog>
 
-  <script src="/assets/app.js?v=${ASSET_VER}" defer></script>
+  <script type="module" src="/assets/app.js?v=${ASSET_VER}"></script>
 </body>
 </html>`;
 }
@@ -260,19 +261,21 @@ function skuSidebar(skus, current, category) {
 
 const PLATFORM_NAMES = { ldxp: "链动小铺", acgfaka: "异次元发卡", dujiaoka: "独角数卡" };
 
-function renderOffer(o, idx, shopMap) {
-  const shop = shopMap.get(o.shop_id);
+function renderOffer(o, entry, shopMap) {
+  const shop = shopMap.get(o.source_shop_id);
   const platform = o.platform || shop?.platform;
   const sales = shop?.sell_count > 0 ? `销量 ${fmtCount(shop.sell_count)}` : esc(PLATFORM_NAMES[platform] || platform);
   const stock = !o.in_stock ? "缺货" : o.stock_count > 0 ? `库存 ${esc(o.stock_count)}` : "有货";
-  const fee = o.fee_unknown ? "费率待核实" : `+ ${o.buyer_pays_fee ? esc(o.fee_rate) : 0}%`;
+  const fee = o.fee_unknown ? "费率待核实" : o.buyer_pays_fee ? `+ ${esc(o.fee_rate)}%` : "· 免通道费";
+  const extra = entry?.variants?.length;
   const tags = o.tags;
-  return `<tr data-shop="${esc(o.shop_id)}" data-instock="${Number(o.in_stock)}" data-tags="${esc(tags.join("|"))}" data-text="${esc(o.shop_name + " " + o.title)}">
-    <td class="rank">${idx + 1}</td>
+  return `<tr data-shop="${esc(o.shop_id)}" data-instock="${Number(o.in_stock)}" data-tags="${esc(tags.join("|"))}" data-text="${esc(o.shop_name + " " + o.title)}"${entry ? "" : " hidden"}>
+    <td class="rank">${entry?.rank ?? ""}</td>
     <td class="merchant"><strong title="${esc(o.shop_name)}">${esc(o.shop_name)}</strong><small>${sales}</small></td>
     <td class="goods"><div class="goods-title" title="${esc(o.title)}">${esc(o.title)}</div>
       <div class="tag-list">${tags.map(t => `<span class="${tagClass(t)}">${esc(t)}</span>`).join("")}
         ${tags.some(t => /质保|仅保/.test(t)) ? "" : '<span class="tag">质保未标注</span>'}
+        ${extra ? `<button type="button" class="shop-toggle" aria-expanded="false">${variantLabel(extra)}</button>` : ""}
       </div>
     </td>
     <td class="stock">${stock}<small>${shop?.last_success_at ? "历史报价" : "本轮更新"}</small></td>
@@ -283,11 +286,11 @@ function renderOffer(o, idx, shopMap) {
   </tr>`;
 }
 
-function offersTable(offers, shopMap, detail = false) {
+function offersTable(offers, shopMap, detail) {
   return `<table class="offers" aria-label="${detail ? "全部报价" : "现货低价店铺"}">
     <thead><tr><th>#</th><th>店铺</th><th>商品</th><th>库存</th><th>到手价</th><th>操作</th></tr></thead>
     <tbody${detail ? ' id="offer-table-body"' : ""}>
-      ${offers.map((o, i) => renderOffer(o, i, shopMap)).join("")}
+      ${offers.map((o, i) => renderOffer(o, detail ? detail.rows.get(o) : { rank: i + 1 }, shopMap)).join("")}
     </tbody>
   </table>`;
 }
@@ -358,6 +361,8 @@ function workbench(skus, shopMap, all = false) {
 
 function quoteWorkbench(skus, skuData, shopMap, sponsors, home = false) {
   const prices = skuData.offers.filter(o => o.in_stock).map(o => o.final_price);
+  const view = selectOffers(skuData.offers, { stockOnly: prices.length > 0 });
+  const topSlot = placements(sponsors.sku_top_slots, skuData.sku);
   const tagCounts = new Map();
   for (const offer of skuData.offers) {
     for (const tag of offer.tags) tagCounts.set(tag, (tagCounts.get(tag) || 0) + 1);
@@ -379,12 +384,13 @@ function quoteWorkbench(skus, skuData, shopMap, sponsors, home = false) {
           <div><dt>有货店铺</dt><dd>${skuData.in_stock_shops} <small>/ ${skuData.total_shops} 家</small></dd></div>
           <div><dt>官方参考价</dt><dd>${compactPrice(skuData.official_cny)}${skuData.save_percent > 0 ? `<span class="save-pill">省 ${skuData.save_percent}%</span>` : ""}</dd></div>
         </dl>
-        ${home ? placements(sponsors.homepage_slots) : placements(sponsors.sku_top_slots, skuData.sku)}
+        ${home ? placements(sponsors.homepage_slots) : topSlot}
         <section class="offer-panel">
           <div class="offer-toolbar">
-            <div aria-live="polite">共 <strong id="offer-visible-count">${skuData.in_stock_shops || skuData.total_shops}</strong> 家店铺报价</div>
+            <div aria-live="polite">共 <strong id="offer-match-count">${view.count}</strong> 条 · <strong id="offer-visible-count">${view.shopCount}</strong> 家店铺报价</div>
             <div class="controls">
               <label class="instock"><input id="filter-instock" type="checkbox" ${prices.length ? "checked" : ""} />仅看有货</label>
+              <label class="instock"><input id="filter-merge" type="checkbox" checked />同店合并</label>
               <label class="field">${icon("search")}<input id="filter-kw" type="search" aria-label="筛选店铺或关键词" placeholder="搜索店铺、商品…" /></label>
             </div>
             <div class="chip-list" role="group" aria-label="按属性筛选，可多选，数字为全部报价中的命中条数">
@@ -393,7 +399,11 @@ function quoteWorkbench(skus, skuData, shopMap, sponsors, home = false) {
               ${tags.length > limit ? `<button type="button" aria-expanded="false" id="more-tags">更多 ${tags.length - limit} 个</button>` : ""}
             </div>
           </div>
-          ${offersTable(skuData.offers, shopMap, true)}
+          ${topSlot ? "" : `<div class="slot-invite">
+            <span>📌 置顶位虚位以待<span> · 优质源头店 / 品牌置顶合作</span></span>
+            <a href="/submit/">自助投放 / 合作 ↗</a>
+          </div>`}
+          ${offersTable(skuData.offers, shopMap, view)}
           <div class="empty" hidden>${skuData.pending ? "首次采集后将显示店铺报价。" : skuData.offers.length ? "暂无匹配报价" : "暂无店铺报价"} <button type="button" ${skuData.offers.length ? "" : "hidden"}>清空筛选</button></div>
         </section>
       </div>
@@ -441,7 +451,8 @@ async function main() {
   await copyDir(path.join(ROOT, "src", "assets"), path.join(DIST_DIR, "assets"));
   const cssRaw = await fs.readFile(path.join(ROOT, "src", "assets", "styles.css"), "utf8");
   const jsRaw = await fs.readFile(path.join(ROOT, "src", "assets", "app.js"), "utf8");
-  ASSET_VER = crypto.createHash("sha256").update(cssRaw + jsRaw).digest("hex").slice(0, 8);
+  const offerJs = await fs.readFile(path.join(ROOT, "src", "assets", "offer-view.js"), "utf8");
+  ASSET_VER = crypto.createHash("sha256").update(cssRaw + jsRaw + offerJs).digest("hex").slice(0, 8);
 
   await copyDir(path.join(DATA_DIR, "api"), path.join(DIST_DIR, "api"));
   const sitemapUrls = ["/", "/shops/", "/status/", "/about/"];
@@ -453,11 +464,16 @@ async function main() {
       ? JSON.parse(await fs.readFile(path.join(DATA_DIR, "api", "v1", "sku", sku + ".json"), "utf8"))
       : { sku, category: rule.category, category_name: rule.category_name, lowest_price: null,
           in_stock_shops: 0, total_shops: 0, offers: [], pending: true };
-    // Enrich older snapshots once, so counts and filter attributes use the same tags.
+    // Keep original merchant links and status while grouping aliases in the UI.
+    const aliases = quoteAliases(data.offers);
     data.offers = data.offers.map(o => ({
       ...outbound(o, campaigns.get(o.shop_id)),
+      source_shop_id: o.shop_id,
+      shop_id: aliases.get(o.shop_id) ?? o.shop_id,
       tags: [...new Set([...(o.tags || []), ...extractTags(o.title)])],
     }));
+    data.in_stock_shops = new Set(data.offers.filter(o => o.in_stock).map(o => o.shop_id)).size;
+    data.total_shops = new Set(data.offers.map(o => o.shop_id)).size;
     // The latest API snapshot may supersede the history point for that Beijing date.
     const date = data.generated_at && beijingDay(data.generated_at);
     const points = (history[sku] || []).map(p => p.date === date

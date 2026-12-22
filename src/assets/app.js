@@ -1,3 +1,5 @@
+import { matches, selectOffers, variantLabel } from "./offer-view.js";
+
 (() => {
   const $ = selector => document.querySelector(selector);
   const root = document.documentElement;
@@ -10,12 +12,6 @@
     syncTheme();
     try { localStorage.setItem("wx_theme", next); } catch { /* Storage may be disabled. */ }
   });
-
-  // Match multiple terms even if there are extra words between them.
-  function matches(text, query) {
-    const haystack = text.toLowerCase();
-    return query.toLowerCase().trim().split(/\s+/).every(term => haystack.includes(term));
-  }
 
   const modal = $("#search-modal");
   const input = $("#search-input");
@@ -257,7 +253,15 @@
     const offers = $("#offer-table-body");
     if (offers) {
       const stock = $("#filter-instock");
+      const merge = $("#filter-merge");
       const query = $("#filter-kw");
+      const rows = [...offers.rows];
+      const items = rows.map(row => ({
+        row, shop_id: row.dataset.shop, in_stock: row.dataset.instock === "1",
+        tags: row.dataset.tags.split("|"), text: row.dataset.text,
+      }));
+      let moved = false;
+      const variants = new Map();
       const buttons = [...document.querySelectorAll("[data-tag-filter]")];
       const more = $("#more-tags");
       const selected = new Set();
@@ -281,18 +285,57 @@
         more.setAttribute("aria-expanded", more.getAttribute("aria-expanded") !== "true");
         updateTags();
       });
-      function filter() {
-        const shops = new Set();
-        const required = [...selected];
-        for (const row of offers.rows) {
-          const { instock, tags, text, shop } = row.dataset;
-          const attributes = tags.split("|");
-          row.hidden = (stock.checked && instock !== "1") ||
-            !required.every(tag => attributes.includes(tag)) || !matches(text, query.value);
-          if (!row.hidden) shops.add(shop);
+      offers.addEventListener("click", event => {
+        const toggle = event.target.closest(".shop-toggle");
+        if (!toggle) return;
+        const row = toggle.closest("tr");
+        const children = variants.get(row);
+        const open = toggle.getAttribute("aria-expanded") !== "true";
+        toggle.setAttribute("aria-expanded", open);
+        toggle.textContent = variantLabel(children.length, open);
+        if (open) {
+          row.after(...children);
+          moved = true;
         }
-        $("#offer-visible-count").textContent = shops.size;
-        $(".empty").hidden = shops.size > 0;
+        for (const child of children) {
+          child.hidden = !open;
+          child.classList.add("variant");
+          child.cells[0].textContent = "↳";
+        }
+      });
+      function filter() {
+        const view = selectOffers(items, {
+          stockOnly: stock.checked, merge: merge.checked, tags: [...selected], query: query.value,
+        });
+        if (moved) {
+          offers.append(...rows);
+          moved = false;
+        }
+        variants.clear();
+        for (const item of items) {
+          const { row } = item;
+          const entry = view.rows.get(item);
+          row.hidden = !entry;
+          row.classList.remove("variant");
+          if (entry) row.cells[0].textContent = entry.rank;
+          let toggle = row.querySelector(".shop-toggle");
+          if (!entry?.variants.length) {
+            toggle?.remove();
+            continue;
+          }
+          if (!toggle) {
+            toggle = document.createElement("button");
+            toggle.type = "button";
+            toggle.className = "shop-toggle";
+            row.querySelector(".tag-list").append(toggle);
+          }
+          toggle.setAttribute("aria-expanded", "false");
+          toggle.textContent = variantLabel(entry.variants.length);
+          variants.set(row, entry.variants.map(item => item.row));
+        }
+        $("#offer-match-count").textContent = view.count;
+        $("#offer-visible-count").textContent = view.shopCount;
+        $(".empty").hidden = view.count > 0;
       }
       for (const button of buttons) button.addEventListener("click", () => {
         const tag = button.dataset.tagFilter;
@@ -305,6 +348,7 @@
       updateTags();
       query.addEventListener("input", filter);
       stock.addEventListener("change", filter);
+      merge.addEventListener("change", filter);
       $(".empty button").addEventListener("click", () => {
         query.value = "";
         stock.checked = false;

@@ -9,7 +9,8 @@ import { execFile, execFileSync } from "node:child_process";
 import { fileURLToPath } from "node:url";
 import { beijingDay, recordDay } from "../src/history.mjs";
 import { outbound } from "../src/outbound.mjs";
-import { highlights, trend } from "../src/components.mjs";
+import { highlights, quoteAliases, trend } from "../src/components.mjs";
+import { selectOffers } from "../src/assets/offer-view.js";
 import { classifyItem, extractTags } from "../src/classifier.mjs";
 import { parseDujiaoka } from "../src/adapters/dujiaoka.mjs";
 import { scrapeLdxpShop } from "../src/adapters/ldxp.mjs";
@@ -43,6 +44,44 @@ test("7 / 14 day windows, one point, gaps and daily versus window change", () =>
 });
 
 const rules = JSON.parse(read("config/skus.json"));
+test("16688 shop aliases require the same name and goods, even for identical prices", () => {
+  const item = {platform:"16688", shop_id:"S855142", shop_name:"CDK668", goods_key:"G92285725", final_price:105.9};
+  const alias = {...item, shop_id:"AI668"};
+  const offers = [item, alias, {...item, shop_id:"other", goods_key:"another"},
+    {...item, shop_id:"different", shop_name:"other"}, {...item, shop_id:"ldxp", platform:"ldxp"}];
+  assert.deepEqual([...quoteAliases(offers)], [["AI668","S855142"]]);
+  assert.equal(quoteAliases([...offers, {...alias, goods_key:"more"}]).size, 0);
+});
+
+test("shop merging follows stock and price order, counts matches and keeps variants out of ranks", () => {
+  const first = {shop_id:"a", in_stock:true, text:"CDK668 Plus", tags:[]};
+  const other = {shop_id:"b", in_stock:true, text:"B Plus", tags:["菲区"]};
+  const second = {...first, text:"CDK668 Plus PH", tags:["菲区","可开票"]};
+  const third = {...second, text:"CDK668 Plus PH 30天"};
+  const sold = {...second, in_stock:false};
+  const offers = [first, other, second, third, sold];
+  const stock = selectOffers(offers, {stockOnly:true});
+  assert.deepEqual([stock.count, stock.shopCount, ...stock.rows.keys()], [4, 2, first, other]);
+  assert.deepEqual(stock.rows.get(first), {rank:1, variants:[second,third]});
+  assert.equal(stock.rows.get(other).rank, 2);
+  assert.deepEqual(selectOffers(offers).rows.get(first).variants, [second,third,sold]);
+  const all = selectOffers(offers, {merge:false});
+  assert.deepEqual([...all.rows.keys()], offers);
+  assert.deepEqual([...all.rows.values()].map(x=>x.rank), [1,2,3,4,5]);
+  assert.equal(all.shopCount, 2);
+
+  // The first offer misses. The next matching shop now outranks the promoted variant.
+  const tagged = selectOffers(offers, {stockOnly:true, tags:["菲区"]});
+  assert.deepEqual([tagged.count, tagged.shopCount, ...tagged.rows.keys()], [3,2,other,second]);
+  assert.deepEqual(tagged.rows.get(second), {rank:2, variants:[third]});
+  for (const filter of [{query:"ph cdk"}, {tags:["菲区","可开票"]}]) {
+    const result = selectOffers(offers, {...filter, stockOnly:true});
+    assert.deepEqual([result.count, result.shopCount], [2,1]);
+    assert.deepEqual(result.rows.get(second), {rank:1, variants:[third]});
+  }
+  assert.equal(selectOffers(offers, {query:"B Plus", tags:["可开票"]}).count, 0);
+});
+
 test("offer attributes coexist with plan tags and collapse aliases", () => {
   assert.deepEqual(extractTags("直充 质保30天 菲律宾 美区 日本 卡密 CDK iOS INVOICE 秒发 可开发票"),
     ["质保30天", "自有号直充", "菲区", "美区", "日区", "卡密/CDK", "iOS渠道", "带官方账单", "自动发货", "可开票"]);
@@ -184,8 +223,8 @@ test("16688 normalizes aliases, fees, stock and links without losing zero values
     goods_category_no: "c1", category_name: "会员",
   }));
   const { shop, items } = normalize16688Shop({
-    shop_name: "鲸软", sales_count: "81", deposit_money: "99", fee_rate: "2",
-  }, goods, cfg);
+    shop_name: "鲸软", sales_count: "81", deposit_money: "99", fee_rate: "5",
+  }, goods, {...cfg, fee_rate:2});
   assert.equal(shop.url, "https://www.16688.com.cn/shop/0012");
   assert.deepEqual([shop.name, shop.sell_count, shop.deposit_money, shop.item_count, shop.in_stock_count],
     ["鲸软", 81, 99, 4, 3]);
@@ -201,6 +240,13 @@ test("16688 normalizes aliases, fees, stock and links without losing zero values
   assert.deepEqual([alt.name, alt.sell_count, alt.deposit_money], ["备用", 25, 100]);
   const zero = normalize16688Shop({ title: "标题", sales_count: 0, sell_count: 2, fee_rate: 0 }, [], cfg).shop;
   assert.deepEqual([zero.name, zero.sell_count, zero.fee_unknown], ["标题", 0, false]);
+  for (const detail of [{}, {fee_rate:5}]) {
+    const result = normalize16688Shop(detail, goods, cfg);
+    for (const row of [result.shop, ...result.items]) {
+      assert.deepEqual([row.fee_unknown, row.buyer_pays_fee, row.fee_rate], [false,false,0]);
+    }
+    assert.equal(result.items[0].final_price, 65.5);
+  }
 });
 
 test("16688 sends shop headers and paginated POSTs, backing off on 403 and 429", async t => {
@@ -235,6 +281,20 @@ test("16688 sends shop headers and paginated POSTs, backing off on 403 and 429",
     { shop_no: "abc" }, { shop_no: "abc", page: 1, limit: 100 }, { shop_no: "abc", page: 2, limit: 100 },
   ]);
   assert.deepEqual(result.items.map(i => i.goods_key), ["1", "2"]);
+});
+
+test("published 16688 snapshots have known buyer fees across every SKU and shop", () => {
+  const api = "data/api/v1/";
+  const check = row => {
+    if (row.platform !== "16688") return;
+    assert.equal(row.fee_unknown, false);
+    assert.equal(row.buyer_pays_fee, row.fee_rate > 0);
+    if (!row.buyer_pays_fee) assert.equal(row.fee_rate, 0);
+  };
+  JSON.parse(read(api + "shops.json")).shops.forEach(check);
+  for (const {sku} of JSON.parse(read(api + "index.json")).skus) {
+    JSON.parse(read(api + "sku/" + sku + ".json")).offers.forEach(check);
+  }
 });
 
 test("16688 rejects blocked, malformed and incomplete responses", async t => {
@@ -346,6 +406,37 @@ test("offline build, shared navigation, homepage quotes, SEO and sponsorship iso
   assert.match(home, /data-tag-filter="ALL"/);
   assert.match(home, /<th>#<\/th><th>店铺<\/th><th>商品<\/th><th>库存<\/th><th>到手价<\/th><th>操作<\/th>/);
   const quotes = html => html.match(/<tbody id="offer-table-body">([\s\S]*?)<\/tbody>/)[1];
+  for (const html of [home, detail]) {
+    assert.match(html, /id="filter-merge" type="checkbox" checked \/>同店合并/);
+    assert.match(html, /置顶位虚位以待[^<]*[\s\S]*?<a href="\/submit\/">自助投放 \/ 合作 ↗<\/a>\s*<\/div>\s*<table class="offers"/);
+    assert.doesNotMatch(quotes(html), /slot-invite/);
+    assert.match(html, /href="\/relay\/"[^>]*>⚡ API 中转站/);
+  }
+  const offers = JSON.parse(output("api/v1/sku/" + first + ".json")).offers;
+  const rows = [...quotes(home).matchAll(/<tr data-shop="([^"]+)"([^>]*)>([\s\S]*?)<\/tr>/g)];
+  const visible = rows.filter(row => !row[2].includes(" hidden"));
+  const stocked = offers.filter(o => o.in_stock);
+  const aliases = quoteAliases(offers);
+  const shopId = o => aliases.get(o.shop_id) ?? o.shop_id;
+  const idsInOrder = [...new Set(stocked.map(shopId))];
+  assert.deepEqual(visible.map(row => row[1]), idsInOrder);
+  assert.ok(home.includes('id="offer-match-count">' + stocked.length + '</strong>'));
+  assert.ok(home.includes('id="offer-visible-count">' + idsInOrder.length + '</strong>'));
+  for (const [i, row] of visible.entries()) {
+    assert.ok(row[3].includes('<td class="rank">' + (i+1) + '</td>'));
+    const extra = stocked.filter(o => shopId(o) === row[1]).length - 1;
+    if (extra) assert.ok(row[3].includes('aria-expanded="false">同店还有 ' + extra + ' 款 ▾'));
+    else assert.doesNotMatch(row[3], /shop-toggle/);
+  }
+  const whale = new Set(shops.filter(s=>s.platform==="16688" && !s.fee_rate).map(s=>s.id));
+  for (const [,id,,body] of rows) {
+    if (!whale.has(id)) continue;
+    assert.doesNotMatch(body, /费率待核实/);
+    assert.match(body, /标价 ¥[\d.]+ <span>· 免通道费/);
+  }
+  for (const [row] of page("/shops/").matchAll(/<tr>[\s\S]*?<\/tr>/g)) {
+    if (row.includes(">16688</span>")) assert.doesNotMatch(row, /待核实/);
+  }
   assert.match(quotes(home), /data-instock="1"[\s\S]*?查看商品 ↗/);
   assert.equal(quotes(home), quotes(detail));
   const paths = [...output("sitemap.xml").matchAll(/<loc>https:\/\/wuxian66\.com([^<]+)<\/loc>/g)].map(m=>m[1]);
@@ -373,6 +464,9 @@ test("offline build, shared navigation, homepage quotes, SEO and sponsorship iso
   assert.deepEqual(ranks(page("/")),ranks(home));
   assert.match(page("/"), /ref=test[^"]*" target="_blank" rel="sponsored nofollow noopener noreferrer"/);
   for (const url of ["/","/relay/","/sku/gpt_plus_topup/"]) assert.match(page(url), /class="sponsor"/);
+  assert.doesNotMatch(page("/sku/gpt_plus_topup/"), /slot-invite/);
+  if (first === slot.sku) assert.doesNotMatch(page("/"), /slot-invite/);
+  assert.match(page("/sku/gpt_free/"), /slot-invite/);
   assert.doesNotMatch(page("/sku/gpt_free/"), /class="sponsor"/);
 });
 

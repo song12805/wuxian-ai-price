@@ -575,7 +575,7 @@
       "category_raw": "",
       "list_price": 300,
       "fee_rate": 0,
-      "fee_unknown": true,
+      "fee_unknown": false,
       "buyer_pays_fee": false,
       "final_price": 300,
       "pay_mode": "rmb",

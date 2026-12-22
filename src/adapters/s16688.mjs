@@ -19,7 +19,8 @@ export function normalize16688Shop(detail, goodsList, shopCfg) {
     url: shopUrl(no),
     sell_count: Number(detail.sales_count ?? detail.sell_count ?? 0),
     deposit_money: Number(detail.deposit_money ?? detail.deposit ?? 0),
-    ...buyerFee(detail.fee_rate ?? shopCfg.fee_rate),
+    // Platform fees are not a buyer surcharge unless explicitly configured.
+    ...buyerFee(shopCfg.fee_rate ?? 0),
   };
   const items = [];
   for (const g of goodsList) {
