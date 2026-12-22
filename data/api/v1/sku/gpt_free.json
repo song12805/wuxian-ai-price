@@ -106,7 +106,7 @@
       "stock_count": 39,
       "in_stock": true,
       "stock_label": "库存 39",
-      "url": "https://www.16688.com.cn/shop/S482487?goods_no=G96647831",
+      "url": "https://www.16688.com.cn/goods/G96647831",
       "goods_category_no": "C860170",
       "tags": []
     },
@@ -126,7 +126,7 @@
       "stock_count": 39,
       "in_stock": true,
       "stock_label": "库存 39",
-      "url": "https://www.16688.com.cn/shop/AITOPUP?goods_no=G96647831",
+      "url": "https://www.16688.com.cn/goods/G96647831",
       "goods_category_no": "C860170",
       "tags": []
     },
@@ -330,7 +330,7 @@
       "stock_count": 0,
       "in_stock": false,
       "stock_label": "缺货",
-      "url": "https://www.16688.com.cn/shop/AIZUIDIJIA?goods_no=G34060766",
+      "url": "https://www.16688.com.cn/goods/G34060766",
       "goods_category_no": "C175324",
       "tags": []
     }

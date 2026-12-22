@@ -3,6 +3,8 @@
  * 遵循平台限频：串行请求 + 礼貌间隔 + 403/429 指数退避重试，无需登录、无需浏览器。
  */
 
+import { webUrl } from "../outbound.mjs";
+
 const API_BASE = "https://wzyp.cn";
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
@@ -123,6 +125,7 @@ export async function scrapeLdxpShop(shopCfg) {
     const finalPrice = Number((listPrice * (1 + minRate / 100)).toFixed(2));
     const stockCount = Number(g.extend?.stock_count ?? 0);
     const showStockType = Number(g.extend?.show_stock_type ?? 1);
+    const link = webUrl(g.link);
 
     return {
       shop_id: shopCfg.id,
@@ -144,7 +147,9 @@ export async function scrapeLdxpShop(shopCfg) {
           : showStockType === 1
             ? `库存 ${stockCount}`
             : "在售",
-      url: g.link || `${API_BASE}/item/${g.goods_key}`,
+      url: link && link.pathname !== "/" && !/^\/shop(?:\/|$)/i.test(link.pathname)
+        ? link.href
+        : `${API_BASE}/item/${encodeURIComponent(g.goods_key)}`,
     };
   });
 

@@ -10,7 +10,7 @@
   "official_cny": null,
   "lowest_price": 2.35,
   "lowest_shop": "宝藏拼铺",
-  "lowest_url": "https://www.16688.com.cn/shop/S379487?goods_no=G33242596",
+  "lowest_url": "https://www.16688.com.cn/goods/G33242596",
   "avg_price": 2.65,
   "save_percent": null,
   "in_stock_shops": 5,
@@ -34,7 +34,7 @@
       "stock_count": 18,
       "in_stock": true,
       "stock_label": "库存 18",
-      "url": "https://www.16688.com.cn/shop/S379487?goods_no=G33242596",
+      "url": "https://www.16688.com.cn/goods/G33242596",
       "goods_category_no": "",
       "tags": [
         "仅保首登/短效",
@@ -57,7 +57,7 @@
       "stock_count": 18,
       "in_stock": true,
       "stock_label": "库存 18",
-      "url": "https://www.16688.com.cn/shop/S412526?goods_no=G74435192",
+      "url": "https://www.16688.com.cn/goods/G74435192",
       "goods_category_no": "",
       "tags": [
         "仅保首登/短效",
@@ -80,7 +80,7 @@
       "stock_count": 18,
       "in_stock": true,
       "stock_label": "库存 18",
-      "url": "https://www.16688.com.cn/shop/SUSUAI?goods_no=G85619853",
+      "url": "https://www.16688.com.cn/goods/G85619853",
       "goods_category_no": "C818446",
       "tags": [
         "仅保首登/短效",
@@ -103,7 +103,7 @@
       "stock_count": 18,
       "in_stock": true,
       "stock_label": "库存 18",
-      "url": "https://www.16688.com.cn/shop/S291091?goods_no=G92287886",
+      "url": "https://www.16688.com.cn/goods/G92287886",
       "goods_category_no": "C944911",
       "tags": [
         "仅保首登/短效",
@@ -126,7 +126,7 @@
       "stock_count": null,
       "in_stock": true,
       "stock_label": "在售",
-      "url": "https://www.16688.com.cn/shop/S229772?goods_no=G48578418",
+      "url": "https://www.16688.com.cn/goods/G48578418",
       "goods_category_no": "C617097",
       "tags": [
         "仅保首登/短效",
@@ -149,7 +149,7 @@
       "stock_count": 0,
       "in_stock": false,
       "stock_label": "缺货",
-      "url": "https://www.16688.com.cn/shop/S603736?goods_no=G27645053",
+      "url": "https://www.16688.com.cn/goods/G27645053",
       "goods_category_no": "C664302",
       "tags": [
         "仅保首登/短效"
@@ -171,7 +171,7 @@
       "stock_count": 0,
       "in_stock": false,
       "stock_label": "缺货",
-      "url": "https://www.16688.com.cn/shop/S345346?goods_no=G25801396",
+      "url": "https://www.16688.com.cn/goods/G25801396",
       "goods_category_no": "C849788",
       "tags": [
         "仅保首登/短效"
@@ -193,7 +193,7 @@
       "stock_count": 0,
       "in_stock": false,
       "stock_label": "缺货",
-      "url": "https://www.16688.com.cn/shop/S266400?goods_no=G88861906",
+      "url": "https://www.16688.com.cn/goods/G88861906",
       "goods_category_no": "C288824",
       "tags": [
         "仅保首登/短效"
@@ -215,7 +215,7 @@
       "stock_count": 0,
       "in_stock": false,
       "stock_label": "缺货",
-      "url": "https://www.16688.com.cn/shop/SUSUAI?goods_no=G49053457",
+      "url": "https://www.16688.com.cn/goods/G49053457",
       "goods_category_no": "C818446",
       "tags": [
         "仅保首登/短效"
@@ -237,7 +237,7 @@
       "stock_count": 0,
       "in_stock": false,
       "stock_label": "缺货",
-      "url": "https://www.16688.com.cn/shop/S264602?goods_no=G88181848",
+      "url": "https://www.16688.com.cn/goods/G88181848",
       "goods_category_no": "C550626",
       "tags": [
         "仅保首登/短效"
@@ -259,7 +259,7 @@
       "stock_count": 0,
       "in_stock": false,
       "stock_label": "缺货",
-      "url": "https://www.16688.com.cn/shop/S229772?goods_no=G94743340",
+      "url": "https://www.16688.com.cn/goods/G94743340",
       "goods_category_no": "C617097",
       "tags": [
         "仅保首登/短效"
@@ -281,7 +281,7 @@
       "stock_count": 0,
       "in_stock": false,
       "stock_label": "缺货",
-      "url": "https://www.16688.com.cn/shop/S516884?goods_no=G94535475",
+      "url": "https://www.16688.com.cn/goods/G94535475",
       "goods_category_no": "C302723",
       "tags": [
         "仅保首登/短效"

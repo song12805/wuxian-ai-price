@@ -10,7 +10,7 @@
   "official_cny": null,
   "lowest_price": 4.2,
   "lowest_shop": "AI渠道供货商",
-  "lowest_url": "https://www.16688.com.cn/shop/DAKE?goods_no=G72336840",
+  "lowest_url": "https://www.16688.com.cn/goods/G72336840",
   "avg_price": 4.62,
   "save_percent": null,
   "in_stock_shops": 2,
@@ -34,7 +34,7 @@
       "stock_count": null,
       "in_stock": true,
       "stock_label": "在售",
-      "url": "https://www.16688.com.cn/shop/DAKE?goods_no=G72336840",
+      "url": "https://www.16688.com.cn/goods/G72336840",
       "goods_category_no": "C650259",
       "tags": []
     },
@@ -54,7 +54,7 @@
       "stock_count": null,
       "in_stock": true,
       "stock_label": "在售",
-      "url": "https://www.16688.com.cn/shop/S229772?goods_no=G32075230",
+      "url": "https://www.16688.com.cn/goods/G32075230",
       "goods_category_no": "C740158",
       "tags": []
     }

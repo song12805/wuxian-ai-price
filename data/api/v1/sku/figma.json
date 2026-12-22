@@ -10,7 +10,7 @@
   "official_cny": null,
   "lowest_price": 47,
   "lowest_shop": "Plus直充｜全系AI成品",
-  "lowest_url": "https://www.16688.com.cn/shop/S676849?goods_no=G37537707",
+  "lowest_url": "https://www.16688.com.cn/goods/G37537707",
   "avg_price": 48.16,
   "save_percent": null,
   "in_stock_shops": 3,
@@ -34,7 +34,7 @@
       "stock_count": 4,
       "in_stock": true,
       "stock_label": "库存 4",
-      "url": "https://www.16688.com.cn/shop/S676849?goods_no=G37537707",
+      "url": "https://www.16688.com.cn/goods/G37537707",
       "goods_category_no": "C701675",
       "tags": []
     },
@@ -54,7 +54,7 @@
       "stock_count": 4,
       "in_stock": true,
       "stock_label": "库存 4",
-      "url": "https://www.16688.com.cn/shop/S165977?goods_no=G61178369",
+      "url": "https://www.16688.com.cn/goods/G61178369",
       "goods_category_no": "C906513",
       "tags": []
     },
@@ -74,7 +74,7 @@
       "stock_count": null,
       "in_stock": true,
       "stock_label": "在售",
-      "url": "https://www.16688.com.cn/shop/PEPPERAI?goods_no=G41770677",
+      "url": "https://www.16688.com.cn/goods/G41770677",
       "goods_category_no": "",
       "tags": []
     }

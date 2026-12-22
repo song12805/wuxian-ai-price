@@ -27,7 +27,7 @@ export function normalize16688Shop(detail, goodsList, shopCfg) {
     const item = catalogItem(shop, {
       id: g.goods_no, name: g.name, price: g.price, category: g.category_name,
       stock, unlimited: stock === null || Number(stock) < 0,
-      url: `${shop.url}?goods_no=${encodeURIComponent(g.goods_no)}`,
+      url: `${ORIGIN}/goods/${encodeURIComponent(g.goods_no)}`,
     });
     if (item) items.push({ ...item, goods_category_no: g.goods_category_no });
   }

@@ -10,7 +10,7 @@
   "official_cny": null,
   "lowest_price": 40,
   "lowest_shop": "yi",
-  "lowest_url": "https://www.16688.com.cn/shop/S705608?goods_no=G87592985",
+  "lowest_url": "https://www.16688.com.cn/goods/G87592985",
   "avg_price": 56.34,
   "save_percent": null,
   "in_stock_shops": 10,
@@ -34,7 +34,7 @@
       "stock_count": 10,
       "in_stock": true,
       "stock_label": "库存 10",
-      "url": "https://www.16688.com.cn/shop/S705608?goods_no=G87592985",
+      "url": "https://www.16688.com.cn/goods/G87592985",
       "goods_category_no": "C985523",
       "tags": []
     },
@@ -54,7 +54,7 @@
       "stock_count": 10,
       "in_stock": true,
       "stock_label": "库存 10",
-      "url": "https://www.16688.com.cn/shop/AIZUIDIJIA?goods_no=G34956915",
+      "url": "https://www.16688.com.cn/goods/G34956915",
       "goods_category_no": "C656988",
       "tags": []
     },
@@ -74,7 +74,7 @@
       "stock_count": 10,
       "in_stock": true,
       "stock_label": "库存 10",
-      "url": "https://www.16688.com.cn/shop/SUSUAI?goods_no=G91329570",
+      "url": "https://www.16688.com.cn/goods/G91329570",
       "goods_category_no": "C553881",
       "tags": []
     },
@@ -94,7 +94,7 @@
       "stock_count": 10,
       "in_stock": true,
       "stock_label": "库存 10",
-      "url": "https://www.16688.com.cn/shop/S155762?goods_no=G57553792",
+      "url": "https://www.16688.com.cn/goods/G57553792",
       "goods_category_no": "C871952",
       "tags": []
     },
@@ -114,7 +114,7 @@
       "stock_count": 10,
       "in_stock": true,
       "stock_label": "库存 10",
-      "url": "https://www.16688.com.cn/shop/S751933?goods_no=G87297239",
+      "url": "https://www.16688.com.cn/goods/G87297239",
       "goods_category_no": "C901696",
       "tags": []
     },
@@ -134,7 +134,7 @@
       "stock_count": 10,
       "in_stock": true,
       "stock_label": "库存 10",
-      "url": "https://www.16688.com.cn/shop/S986242?goods_no=G24821381",
+      "url": "https://www.16688.com.cn/goods/G24821381",
       "goods_category_no": "C461688",
       "tags": []
     },
@@ -154,7 +154,7 @@
       "stock_count": 10,
       "in_stock": true,
       "stock_label": "库存 10",
-      "url": "https://www.16688.com.cn/shop/DAKE?goods_no=G27496221",
+      "url": "https://www.16688.com.cn/goods/G27496221",
       "goods_category_no": "C612273",
       "tags": []
     },
@@ -174,7 +174,7 @@
       "stock_count": 10,
       "in_stock": true,
       "stock_label": "库存 10",
-      "url": "https://www.16688.com.cn/shop/S676849?goods_no=G10980010",
+      "url": "https://www.16688.com.cn/goods/G10980010",
       "goods_category_no": "C701675",
       "tags": []
     },
@@ -194,7 +194,7 @@
       "stock_count": 10,
       "in_stock": true,
       "stock_label": "库存 10",
-      "url": "https://www.16688.com.cn/shop/S165977?goods_no=G36488536",
+      "url": "https://www.16688.com.cn/goods/G36488536",
       "goods_category_no": "C461913",
       "tags": []
     },
@@ -214,7 +214,7 @@
       "stock_count": null,
       "in_stock": true,
       "stock_label": "在售",
-      "url": "https://www.16688.com.cn/shop/S975721?goods_no=G53973295",
+      "url": "https://www.16688.com.cn/goods/G53973295",
       "goods_category_no": "",
       "tags": []
     },
@@ -234,7 +234,7 @@
       "stock_count": 0,
       "in_stock": false,
       "stock_label": "缺货",
-      "url": "https://www.16688.com.cn/shop/AIZUIDIJIA?goods_no=G60538344",
+      "url": "https://www.16688.com.cn/goods/G60538344",
       "goods_category_no": "C296195",
       "tags": [
         "质保30天",
@@ -257,7 +257,7 @@
       "stock_count": 0,
       "in_stock": false,
       "stock_label": "缺货",
-      "url": "https://www.16688.com.cn/shop/SUSUAI?goods_no=G13025764",
+      "url": "https://www.16688.com.cn/goods/G13025764",
       "goods_category_no": "C553881",
       "tags": [
         "质保30天",
@@ -280,7 +280,7 @@
       "stock_count": 0,
       "in_stock": false,
       "stock_label": "缺货",
-      "url": "https://www.16688.com.cn/shop/XIAOMO?goods_no=G88068890",
+      "url": "https://www.16688.com.cn/goods/G88068890",
       "goods_category_no": "C951864",
       "tags": [
         "质保30天",
@@ -303,7 +303,7 @@
       "stock_count": 0,
       "in_stock": false,
       "stock_label": "缺货",
-      "url": "https://www.16688.com.cn/shop/S396961?goods_no=G88068890",
+      "url": "https://www.16688.com.cn/goods/G88068890",
       "goods_category_no": "C951864",
       "tags": [
         "质保30天",

@@ -10,7 +10,7 @@
   "official_cny": null,
   "lowest_price": 1920,
   "lowest_shop": "低价AI会员订阅，帮您省钱",
-  "lowest_url": "https://www.16688.com.cn/shop/AIZUIDIJIA?goods_no=G73359893",
+  "lowest_url": "https://www.16688.com.cn/goods/G73359893",
   "avg_price": 1920,
   "save_percent": null,
   "in_stock_shops": 1,
@@ -34,7 +34,7 @@
       "stock_count": null,
       "in_stock": true,
       "stock_label": "在售",
-      "url": "https://www.16688.com.cn/shop/AIZUIDIJIA?goods_no=G73359893",
+      "url": "https://www.16688.com.cn/goods/G73359893",
       "goods_category_no": "C725802",
       "tags": []
     }

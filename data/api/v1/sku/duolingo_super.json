@@ -10,7 +10,7 @@
   "official_cny": null,
   "lowest_price": 6,
   "lowest_shop": "AI创星【代理码1122】",
-  "lowest_url": "https://www.16688.com.cn/shop/S229772?goods_no=G49279480",
+  "lowest_url": "https://www.16688.com.cn/goods/G49279480",
   "avg_price": 8.17,
   "save_percent": null,
   "in_stock_shops": 2,
@@ -34,7 +34,7 @@
       "stock_count": 2,
       "in_stock": true,
       "stock_label": "库存 2",
-      "url": "https://www.16688.com.cn/shop/S229772?goods_no=G49279480",
+      "url": "https://www.16688.com.cn/goods/G49279480",
       "goods_category_no": "C740158",
       "tags": []
     },
@@ -54,7 +54,7 @@
       "stock_count": 17,
       "in_stock": true,
       "stock_label": "库存 17",
-      "url": "https://www.16688.com.cn/shop/S229772?goods_no=G48017520",
+      "url": "https://www.16688.com.cn/goods/G48017520",
       "goods_category_no": "C740158",
       "tags": [
         "独享成品号"
@@ -76,7 +76,7 @@
       "stock_count": 17,
       "in_stock": true,
       "stock_label": "库存 17",
-      "url": "https://www.16688.com.cn/shop/S569657?goods_no=G57948590",
+      "url": "https://www.16688.com.cn/goods/G57948590",
       "goods_category_no": "C444259",
       "tags": [
         "独享成品号"
@@ -98,7 +98,7 @@
       "stock_count": 0,
       "in_stock": false,
       "stock_label": "缺货",
-      "url": "https://www.16688.com.cn/shop/S444368?goods_no=G36910205",
+      "url": "https://www.16688.com.cn/goods/G36910205",
       "goods_category_no": "",
       "tags": []
     },
@@ -118,7 +118,7 @@
       "stock_count": 0,
       "in_stock": false,
       "stock_label": "缺货",
-      "url": "https://www.16688.com.cn/shop/S229772?goods_no=G21407969",
+      "url": "https://www.16688.com.cn/goods/G21407969",
       "goods_category_no": "C740158",
       "tags": []
     },
@@ -138,7 +138,7 @@
       "stock_count": 0,
       "in_stock": false,
       "stock_label": "缺货",
-      "url": "https://www.16688.com.cn/shop/S751933?goods_no=G77767313",
+      "url": "https://www.16688.com.cn/goods/G77767313",
       "goods_category_no": "C901696",
       "tags": []
     }

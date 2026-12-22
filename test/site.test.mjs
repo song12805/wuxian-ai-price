@@ -12,6 +12,7 @@ import { outbound } from "../src/outbound.mjs";
 import { highlights, trend } from "../src/components.mjs";
 import { classifyItem, extractTags } from "../src/classifier.mjs";
 import { parseDujiaoka } from "../src/adapters/dujiaoka.mjs";
+import { scrapeLdxpShop } from "../src/adapters/ldxp.mjs";
 import { normalize16688Shop, scrape16688Shop } from "../src/adapters/s16688.mjs";
 import { normalizeAcgfakaItems } from "../src/adapters/acgfaka.mjs";
 
@@ -159,6 +160,23 @@ test("Dujiaoka static Hyper, Unicorn, generic cards and Luna data", () => {
   assert.equal(luna.stock_count,4);
 });
 
+test("ldxp keeps direct product links and falls back to item URLs for shop links", async t => {
+  const originalFetch = globalThis.fetch;
+  t.after(() => { globalThis.fetch = originalFetch; });
+  const shopUrl = "https://wzyp.cn/shop/demo";
+  const direct = "https://wzyp.cn/item/a?ref=1";
+  const list = [
+    { goods_key: "a", link: direct },
+    { goods_key: "b", link: shopUrl + "?ref=2" },
+    { goods_key: "c/d" },
+  ];
+  const responses = [{ link: shopUrl }, [], { total: list.length, list }];
+  globalThis.fetch = async () => Response.json({ code: 1, data: responses.shift() });
+  const { shop, items } = await scrapeLdxpShop({ id: "demo", token: "demo" });
+  assert.equal(shop.url, shopUrl);
+  assert.deepEqual(items.map(i => i.url), [direct, "https://wzyp.cn/item/b", "https://wzyp.cn/item/c%2Fd"]);
+});
+
 test("16688 normalizes aliases, fees, stock and links without losing zero values", () => {
   const cfg = { id: "whale", shop_no: "0012" };
   const goods = [-1, null, "0", "3"].map((stock, i) => ({
@@ -175,7 +193,8 @@ test("16688 normalizes aliases, fees, stock and links without losing zero values
     [null, true, "在售"], [null, true, "在售"], [0, false, "缺货"], [3, true, "库存 3"],
   ]);
   const [first] = items;
-  assert.equal(first.url, shop.url + "?goods_no=g%260");
+  assert.equal(first.url, "https://www.16688.com.cn/goods/g%260");
+  assert.equal(outbound(first, { aff_param: "ref=demo" }).url, "https://www.16688.com.cn/goods/g%260?ref=demo");
   assert.deepEqual([first.title, first.category_raw, first.list_price, first.final_price, first.platform],
     ["Plus", "会员", 65.5, 66.81, "16688"]);
   const alt = normalize16688Shop({ name: "备用", sell_count: "25", deposit: "100" }, [], cfg).shop;
@@ -246,6 +265,7 @@ test("ACG Faka maps categories, stock precedence, delivery and buyer fees", () =
     ["账号", 0, false, 61.8, 1], ["订阅", 2, true, 51.5, 0], ["订阅", null, false, 72.1, undefined],
   ]);
   assert.equal(items[1].url, "https://shop.example/store/?cid=2&mid=11");
+  assert.equal(outbound(items[1], { aff_param: "ref=demo" }).url, "https://shop.example/store/?cid=2&mid=11&ref=demo");
   assert.equal(items[1].shop_name, "示例");
   const [unknown] = normalizeAcgfakaItems(categories, new Map([[1, goods[1]]]), {id:"acg",baseUrl:cfg.url});
   assert.equal(unknown.fee_unknown, true);

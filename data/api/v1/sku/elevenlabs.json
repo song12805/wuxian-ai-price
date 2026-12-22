@@ -10,7 +10,7 @@
   "official_cny": null,
   "lowest_price": 47.93,
   "lowest_shop": "AI渠道供货商",
-  "lowest_url": "https://www.16688.com.cn/shop/DAKE?goods_no=G62998302",
+  "lowest_url": "https://www.16688.com.cn/goods/G62998302",
   "avg_price": 154.92,
   "save_percent": null,
   "in_stock_shops": 2,
@@ -34,7 +34,7 @@
       "stock_count": null,
       "in_stock": true,
       "stock_label": "在售",
-      "url": "https://www.16688.com.cn/shop/DAKE?goods_no=G62998302",
+      "url": "https://www.16688.com.cn/goods/G62998302",
       "goods_category_no": "C950322",
       "tags": [
         "独享成品号"
@@ -56,7 +56,7 @@
       "stock_count": null,
       "in_stock": true,
       "stock_label": "在售",
-      "url": "https://www.16688.com.cn/shop/S229772?goods_no=G43685847",
+      "url": "https://www.16688.com.cn/goods/G43685847",
       "goods_category_no": "C740158",
       "tags": [
         "独享成品号"
@@ -78,7 +78,7 @@
       "stock_count": null,
       "in_stock": true,
       "stock_label": "在售",
-      "url": "https://www.16688.com.cn/shop/S229772?goods_no=G38761571",
+      "url": "https://www.16688.com.cn/goods/G38761571",
       "goods_category_no": "C740158",
       "tags": [
         "无质保"
@@ -100,7 +100,7 @@
       "stock_count": null,
       "in_stock": true,
       "stock_label": "在售",
-      "url": "https://www.16688.com.cn/shop/S229772?goods_no=G81351922",
+      "url": "https://www.16688.com.cn/goods/G81351922",
       "goods_category_no": "C740158",
       "tags": []
     },
@@ -120,7 +120,7 @@
       "stock_count": null,
       "in_stock": true,
       "stock_label": "在售",
-      "url": "https://www.16688.com.cn/shop/S229772?goods_no=G25179321",
+      "url": "https://www.16688.com.cn/goods/G25179321",
       "goods_category_no": "C740158",
       "tags": [
         "质保30天"
