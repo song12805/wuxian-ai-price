@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-22T09:36:25.602Z",
-  "generated_cst": "2026/12/22 17:36",
+  "generated_at": "2026-12-22T09:44:02.650Z",
+  "generated_cst": "2026/12/22 17:44",
   "sku": "gpt_plus_topup",
   "category": "gpt",
   "category_name": "ChatGPT / OpenAI",
@@ -8,60 +8,16 @@
   "desc": "给自己的 ChatGPT 账号充值 1 个月 Plus，保留全部历史对话与自定义 GPTs。",
   "official_usd": 20,
   "official_cny": 145,
-  "lowest_price": 67.5,
-  "lowest_shop": "低价AI会员订阅，帮您省钱",
-  "lowest_url": "https://www.16688.com.cn/shop/AIZUIDIJIA?goods_no=G86953216",
-  "avg_price": 129.65,
-  "save_percent": 53,
-  "in_stock_shops": 106,
-  "total_shops": 109,
-  "in_stock_offers": 399,
-  "total_offers": 462,
+  "lowest_price": 78,
+  "lowest_shop": "AI创星【代理码1122】",
+  "lowest_url": "https://www.16688.com.cn/shop/S229772?goods_no=G58459163",
+  "avg_price": 129.23,
+  "save_percent": 46,
+  "in_stock_shops": 132,
+  "total_shops": 136,
+  "in_stock_offers": 436,
+  "total_offers": 508,
   "offers": [
-    {
-      "shop_id": "s16688-aizuidijia",
-      "shop_name": "低价AI会员订阅，帮您省钱",
-      "platform": "16688",
-      "goods_key": "G86953216",
-      "title": "【GGbond】gro/k   plus（8$）  代充 【质保一个月订阅】",
-      "category_raw": "",
-      "list_price": 67.5,
-      "fee_rate": 0,
-      "fee_unknown": true,
-      "buyer_pays_fee": false,
-      "final_price": 67.5,
-      "pay_mode": "rmb",
-      "stock_count": null,
-      "in_stock": true,
-      "stock_label": "在售",
-      "url": "https://www.16688.com.cn/shop/AIZUIDIJIA?goods_no=G86953216",
-      "goods_category_no": "C411012",
-      "tags": [
-        "自有号直充"
-      ]
-    },
-    {
-      "shop_id": "s16688-s737575",
-      "shop_name": "柠檬AI",
-      "platform": "16688",
-      "goods_key": "G66841270",
-      "title": "Gro Plus 代充 质保订阅",
-      "category_raw": "",
-      "list_price": 70,
-      "fee_rate": 0,
-      "fee_unknown": true,
-      "buyer_pays_fee": false,
-      "final_price": 70,
-      "pay_mode": "rmb",
-      "stock_count": null,
-      "in_stock": true,
-      "stock_label": "在售",
-      "url": "https://www.16688.com.cn/shop/S737575?goods_no=G66841270",
-      "goods_category_no": "C793020",
-      "tags": [
-        "自有号直充"
-      ]
-    },
     {
       "shop_id": "s16688-s229772",
       "shop_name": "AI创星【代理码1122】",
@@ -82,28 +38,6 @@
       "goods_category_no": "C289257",
       "tags": [
         "质保30天",
-        "自有号直充"
-      ]
-    },
-    {
-      "shop_id": "s16688-s229772",
-      "shop_name": "AI创星【代理码1122】",
-      "platform": "16688",
-      "goods_key": "G72747457",
-      "title": "【GGbond】gro/k   plus（8$）  代充 【质保一个月订阅】",
-      "category_raw": "",
-      "list_price": 78,
-      "fee_rate": 0,
-      "fee_unknown": true,
-      "buyer_pays_fee": false,
-      "final_price": 78,
-      "pay_mode": "rmb",
-      "stock_count": null,
-      "in_stock": true,
-      "stock_label": "在售",
-      "url": "https://www.16688.com.cn/shop/S229772?goods_no=G72747457",
-      "goods_category_no": "C598482",
-      "tags": [
         "自有号直充"
       ]
     },
@@ -152,6 +86,28 @@
       ]
     },
     {
+      "shop_id": "s16688-s351467",
+      "shop_name": "ai梦龙（保证金5188，一手源头，交易无忧，）",
+      "platform": "16688",
+      "goods_key": "G31846014",
+      "title": "💥【官网直充】GT-P Plus 1个月会员充自己号（1号1卡1付）同步官方售后 24小时全自动充值",
+      "category_raw": "",
+      "list_price": 105.99,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 105.99,
+      "pay_mode": "rmb",
+      "stock_count": 88,
+      "in_stock": true,
+      "stock_label": "库存 88",
+      "url": "https://www.16688.com.cn/shop/S351467?goods_no=G31846014",
+      "goods_category_no": "C194721",
+      "tags": [
+        "自有号直充"
+      ]
+    },
+    {
       "shop_id": "s16688-s569657",
       "shop_name": "小鸟 ai",
       "platform": "16688",
@@ -168,6 +124,50 @@
       "in_stock": true,
       "stock_label": "库存 629",
       "url": "https://www.16688.com.cn/shop/S569657?goods_no=G15496527",
+      "goods_category_no": "",
+      "tags": [
+        "自有号直充"
+      ]
+    },
+    {
+      "shop_id": "s16688-s447090",
+      "shop_name": "熊猫AI源头直供-诚招代理",
+      "platform": "16688",
+      "goods_key": "G33640262",
+      "title": "【官方直充】G_PT Plus 月卡|菲区正规|卡付自助充值卡密 一个月（质保订阅）",
+      "category_raw": "",
+      "list_price": 106.99,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 106.99,
+      "pay_mode": "rmb",
+      "stock_count": 68,
+      "in_stock": true,
+      "stock_label": "库存 68",
+      "url": "https://www.16688.com.cn/shop/S447090?goods_no=G33640262",
+      "goods_category_no": "C288018",
+      "tags": [
+        "自有号直充"
+      ]
+    },
+    {
+      "shop_id": "s16688-s472238",
+      "shop_name": "拥抱AI",
+      "platform": "16688",
+      "goods_key": "G15251786",
+      "title": "Plus 稳定正规渠道直充1（质保订阅，封号不质保，不支持提前续费）",
+      "category_raw": "",
+      "list_price": 107,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 107,
+      "pay_mode": "rmb",
+      "stock_count": 628,
+      "in_stock": true,
+      "stock_label": "库存 628",
+      "url": "https://www.16688.com.cn/shop/S472238?goods_no=G15251786",
       "goods_category_no": "",
       "tags": [
         "自有号直充"
@@ -193,6 +193,50 @@
       "goods_category_no": "C722903",
       "tags": [
         "质保30天"
+      ]
+    },
+    {
+      "shop_id": "s16688-s161857",
+      "shop_name": "CallAI",
+      "platform": "16688",
+      "goods_key": "G49323738",
+      "title": "CodeX Plus 月卡｜正价代充 · 自动发卡",
+      "category_raw": "",
+      "list_price": 108,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 108,
+      "pay_mode": "rmb",
+      "stock_count": 98,
+      "in_stock": true,
+      "stock_label": "库存 98",
+      "url": "https://www.16688.com.cn/shop/S161857?goods_no=G49323738",
+      "goods_category_no": "",
+      "tags": [
+        "自有号直充"
+      ]
+    },
+    {
+      "shop_id": "s16688-s713539",
+      "shop_name": "AI源头特惠（可开票）",
+      "platform": "16688",
+      "goods_key": "G16532329",
+      "title": "【官方直充 】 菲区G|PT plus 月卡|质保订阅一个月| 无地区限制 一卡一付 极速秒到",
+      "category_raw": "",
+      "list_price": 108,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 108,
+      "pay_mode": "rmb",
+      "stock_count": 65,
+      "in_stock": true,
+      "stock_label": "库存 65",
+      "url": "https://www.16688.com.cn/shop/S713539?goods_no=G16532329",
+      "goods_category_no": "C681108",
+      "tags": [
+        "自有号直充"
       ]
     },
     {
@@ -308,6 +352,29 @@
       ]
     },
     {
+      "shop_id": "s16688-s472238",
+      "shop_name": "拥抱AI",
+      "platform": "16688",
+      "goods_key": "G72380681",
+      "title": "GP Plus 【正价代充】🔥24小时自助充值🔥【质保订阅30天带账单】",
+      "category_raw": "",
+      "list_price": 109.5,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 109.5,
+      "pay_mode": "rmb",
+      "stock_count": 241,
+      "in_stock": true,
+      "stock_label": "库存 241",
+      "url": "https://www.16688.com.cn/shop/S472238?goods_no=G72380681",
+      "goods_category_no": "",
+      "tags": [
+        "质保30天",
+        "自有号直充"
+      ]
+    },
+    {
       "shop_id": "s16688-s412526",
       "shop_name": "Free- life的AI小店",
       "platform": "16688",
@@ -349,6 +416,50 @@
       "goods_category_no": "C629588",
       "tags": [
         "质保30天"
+      ]
+    },
+    {
+      "shop_id": "s16688-s345105",
+      "shop_name": "易购AI",
+      "platform": "16688",
+      "goods_key": "G26574954",
+      "title": "G Plus 菲律宾卡付代充 （同步官方售后）",
+      "category_raw": "",
+      "list_price": 110,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 110,
+      "pay_mode": "rmb",
+      "stock_count": 10,
+      "in_stock": true,
+      "stock_label": "库存 10",
+      "url": "https://www.16688.com.cn/shop/S345105?goods_no=G26574954",
+      "goods_category_no": "C964479",
+      "tags": [
+        "自有号直充"
+      ]
+    },
+    {
+      "shop_id": "s16688-s185834",
+      "shop_name": "JW精选超市",
+      "platform": "16688",
+      "goods_key": "G65606961",
+      "title": "Plus 稳定正规渠道直充1（质保订阅，封号不质保，不支持提前续费）",
+      "category_raw": "",
+      "list_price": 110,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 110,
+      "pay_mode": "rmb",
+      "stock_count": 628,
+      "in_stock": true,
+      "stock_label": "库存 628",
+      "url": "https://www.16688.com.cn/shop/S185834?goods_no=G65606961",
+      "goods_category_no": "C127003",
+      "tags": [
+        "自有号直充"
       ]
     },
     {
@@ -548,6 +659,28 @@
       ]
     },
     {
+      "shop_id": "s16688-newbee",
+      "shop_name": "AI普渡大师的店铺（安富佳文化出海扶持的AI店3）",
+      "platform": "16688",
+      "goods_key": "G22295139",
+      "title": "💥💥💥【官网直充】GT-P Plus 1个月会员充自己号（1号1卡1付）同步官方售后 24小时全自动充值",
+      "category_raw": "",
+      "list_price": 111.83,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 111.83,
+      "pay_mode": "rmb",
+      "stock_count": 80,
+      "in_stock": true,
+      "stock_label": "库存 80",
+      "url": "https://www.16688.com.cn/shop/NEWBEE?goods_no=G22295139",
+      "goods_category_no": "C782715",
+      "tags": [
+        "自有号直充"
+      ]
+    },
+    {
       "shop_id": "s16688-s545395",
       "shop_name": "土豆AI小铺",
       "platform": "16688",
@@ -566,6 +699,29 @@
       "url": "https://www.16688.com.cn/shop/S545395?goods_no=G57212649",
       "goods_category_no": "C962589",
       "tags": [
+        "自有号直充"
+      ]
+    },
+    {
+      "shop_id": "s16688-s561770",
+      "shop_name": "AI会员订阅",
+      "platform": "16688",
+      "goods_key": "G68550585",
+      "title": "GP Plus 【正价代充】🔥24小时自助充值🔥【质保订阅30天带账单】",
+      "category_raw": "",
+      "list_price": 112,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 112,
+      "pay_mode": "rmb",
+      "stock_count": 241,
+      "in_stock": true,
+      "stock_label": "库存 241",
+      "url": "https://www.16688.com.cn/shop/S561770?goods_no=G68550585",
+      "goods_category_no": "C727465",
+      "tags": [
+        "质保30天",
         "自有号直充"
       ]
     },
@@ -651,6 +807,29 @@
       "stock_label": "在售",
       "url": "https://wzyp.cn/item/sa9ki2",
       "tags": [
+        "自有号直充"
+      ]
+    },
+    {
+      "shop_id": "s16688-s149374",
+      "shop_name": "哈基米Gemini源头 | 对接DC2610254DNEEFIK | 源头直出 | 联系QQ: 2952286366",
+      "platform": "16688",
+      "goods_key": "G31482129",
+      "title": "GP Plus 限时特价 【充值简单 自带教程】【官网正价直充】 【质保30天】 有官方账单邮件--24h自动发货",
+      "category_raw": "",
+      "list_price": 112.36,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 112.36,
+      "pay_mode": "rmb",
+      "stock_count": 28,
+      "in_stock": true,
+      "stock_label": "库存 28",
+      "url": "https://www.16688.com.cn/shop/S149374?goods_no=G31482129",
+      "goods_category_no": "C373981",
+      "tags": [
+        "质保30天",
         "自有号直充"
       ]
     },
@@ -810,6 +989,26 @@
         "质保30天",
         "自有号直充"
       ]
+    },
+    {
+      "shop_id": "s16688-s345346",
+      "shop_name": "星陨AI",
+      "platform": "16688",
+      "goods_key": "G77727501",
+      "title": "【新手友好带教程，买过的都说好】🔥🔥🔥Plus限时特价🔥🔥🔥 正价充值【质保订阅】 有官方账单--24h自助充值",
+      "category_raw": "",
+      "list_price": 113.36,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 113.36,
+      "pay_mode": "rmb",
+      "stock_count": 7,
+      "in_stock": true,
+      "stock_label": "库存 7",
+      "url": "https://www.16688.com.cn/shop/S345346?goods_no=G77727501",
+      "goods_category_no": "C313107",
+      "tags": []
     },
     {
       "shop_id": "s16688-aizuidijia",
@@ -988,6 +1187,50 @@
       "tags": [
         "质保30天",
         "自有号直充"
+      ]
+    },
+    {
+      "shop_id": "s16688-s319242",
+      "shop_name": "Orange AI",
+      "platform": "16688",
+      "goods_key": "G28516182",
+      "title": "【官方充值】菲区Gt。p plus cdk24小时（质保30天）正规充值",
+      "category_raw": "",
+      "list_price": 114.01,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 114.01,
+      "pay_mode": "rmb",
+      "stock_count": 281,
+      "in_stock": true,
+      "stock_label": "库存 281",
+      "url": "https://www.16688.com.cn/shop/S319242?goods_no=G28516182",
+      "goods_category_no": "C834780",
+      "tags": [
+        "质保30天"
+      ]
+    },
+    {
+      "shop_id": "s16688-s345346",
+      "shop_name": "星陨AI",
+      "platform": "16688",
+      "goods_key": "G24106131",
+      "title": "🔥【秒充】G|P|T Plus菲区自助充值卡密 质保30天订阅（不可覆盖）",
+      "category_raw": "",
+      "list_price": 114.45,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 114.45,
+      "pay_mode": "rmb",
+      "stock_count": 13,
+      "in_stock": true,
+      "stock_label": "库存 13",
+      "url": "https://www.16688.com.cn/shop/S345346?goods_no=G24106131",
+      "goods_category_no": "C313107",
+      "tags": [
+        "质保30天"
       ]
     },
     {
@@ -1280,6 +1523,28 @@
       ]
     },
     {
+      "shop_id": "s16688-s526627",
+      "shop_name": "AI批发",
+      "platform": "16688",
+      "goods_key": "G12579263",
+      "title": "Gtp Plus 菲律宾卡付代充 （同步官方售后）24小时自动充值",
+      "category_raw": "",
+      "list_price": 115.5,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 115.5,
+      "pay_mode": "rmb",
+      "stock_count": 3,
+      "in_stock": true,
+      "stock_label": "库存 3",
+      "url": "https://www.16688.com.cn/shop/S526627?goods_no=G12579263",
+      "goods_category_no": "",
+      "tags": [
+        "自有号直充"
+      ]
+    },
+    {
       "shop_id": "s16688-aizuidijia",
       "shop_name": "低价AI会员订阅，帮您省钱",
       "platform": "16688",
@@ -1526,6 +1791,28 @@
       ]
     },
     {
+      "shop_id": "s16688-dake",
+      "shop_name": "AI渠道供货商",
+      "platform": "16688",
+      "goods_key": "G13880127",
+      "title": "💥💥💥【官网直充】GT-P Plus 1个月会员充自己号（1号1卡1付）同步官方售后 24小时全自动充值",
+      "category_raw": "",
+      "list_price": 116.5,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 116.5,
+      "pay_mode": "rmb",
+      "stock_count": 85,
+      "in_stock": true,
+      "stock_label": "库存 85",
+      "url": "https://www.16688.com.cn/shop/DAKE?goods_no=G13880127",
+      "goods_category_no": "C758487",
+      "tags": [
+        "自有号直充"
+      ]
+    },
+    {
       "shop_id": "s16688-aizuidijia",
       "shop_name": "低价AI会员订阅，帮您省钱",
       "platform": "16688",
@@ -1543,6 +1830,28 @@
       "stock_label": "库存 8",
       "url": "https://www.16688.com.cn/shop/AIZUIDIJIA?goods_no=G56221452",
       "goods_category_no": "C256324",
+      "tags": [
+        "自有号直充"
+      ]
+    },
+    {
+      "shop_id": "s16688-newbee",
+      "shop_name": "AI普渡大师的店铺（安富佳文化出海扶持的AI店3）",
+      "platform": "16688",
+      "goods_key": "G50841178",
+      "title": "Plus 稳定正规渠道直充1（质保订阅，封号不质保，不支持提前续费）",
+      "category_raw": "",
+      "list_price": 116.6,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 116.6,
+      "pay_mode": "rmb",
+      "stock_count": 628,
+      "in_stock": true,
+      "stock_label": "库存 628",
+      "url": "https://www.16688.com.cn/shop/NEWBEE?goods_no=G50841178",
+      "goods_category_no": "C782715",
       "tags": [
         "自有号直充"
       ]
@@ -1745,6 +2054,50 @@
       "goods_category_no": "",
       "tags": [
         "质保30天",
+        "自有号直充"
+      ]
+    },
+    {
+      "shop_id": "s16688-s149374",
+      "shop_name": "哈基米Gemini源头 | 对接DC2610254DNEEFIK | 源头直出 | 联系QQ: 2952286366",
+      "platform": "16688",
+      "goods_key": "G16804989",
+      "title": "CodeX Plus 月卡｜正价代充 · 自动发卡",
+      "category_raw": "",
+      "list_price": 116.64,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 116.64,
+      "pay_mode": "rmb",
+      "stock_count": 98,
+      "in_stock": true,
+      "stock_label": "库存 98",
+      "url": "https://www.16688.com.cn/shop/S149374?goods_no=G16804989",
+      "goods_category_no": "",
+      "tags": [
+        "自有号直充"
+      ]
+    },
+    {
+      "shop_id": "s16688-dake",
+      "shop_name": "AI渠道供货商",
+      "platform": "16688",
+      "goods_key": "G77967579",
+      "title": "【官方直充】G_PT Plus 月卡|菲区正规|卡付自助充值卡密 一个月（质保订阅）",
+      "category_raw": "",
+      "list_price": 116.88,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 116.88,
+      "pay_mode": "rmb",
+      "stock_count": 68,
+      "in_stock": true,
+      "stock_label": "库存 68",
+      "url": "https://www.16688.com.cn/shop/DAKE?goods_no=G77967579",
+      "goods_category_no": "C758487",
+      "tags": [
         "自有号直充"
       ]
     },
@@ -2083,6 +2436,51 @@
       ]
     },
     {
+      "shop_id": "s16688-dake",
+      "shop_name": "AI渠道供货商",
+      "platform": "16688",
+      "goods_key": "G99865491",
+      "title": "【菲区卡充】G-T-P Plus20刀 官方直充 月卡 【质保订阅30天】",
+      "category_raw": "",
+      "list_price": 117.7,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 117.7,
+      "pay_mode": "rmb",
+      "stock_count": 154,
+      "in_stock": true,
+      "stock_label": "库存 154",
+      "url": "https://www.16688.com.cn/shop/DAKE?goods_no=G99865491",
+      "goods_category_no": "C758487",
+      "tags": [
+        "质保30天",
+        "自有号直充"
+      ]
+    },
+    {
+      "shop_id": "s16688-s282987",
+      "shop_name": "一帆商店",
+      "platform": "16688",
+      "goods_key": "G48822315",
+      "title": "codex Plus 卡付代充 （同步官方售后）",
+      "category_raw": "",
+      "list_price": 117.7,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 117.7,
+      "pay_mode": "rmb",
+      "stock_count": 418,
+      "in_stock": true,
+      "stock_label": "库存 418",
+      "url": "https://www.16688.com.cn/shop/S282987?goods_no=G48822315",
+      "goods_category_no": "C942873",
+      "tags": [
+        "自有号直充"
+      ]
+    },
+    {
       "shop_id": "s16688-s981397",
       "shop_name": "长虹AI",
       "platform": "16688",
@@ -2190,6 +2588,29 @@
       "url": "https://www.16688.com.cn/shop/S412469?goods_no=G77327039",
       "goods_category_no": "",
       "tags": [
+        "自有号直充"
+      ]
+    },
+    {
+      "shop_id": "s16688-s833876",
+      "shop_name": "数卡星球",
+      "platform": "16688",
+      "goods_key": "G25645664",
+      "title": "🔥【官网正价直充渠道二】 Plus 1个月｜ 质保30天售后同步官方 充自己号｜24H全自动秒充",
+      "category_raw": "",
+      "list_price": 118,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 118,
+      "pay_mode": "rmb",
+      "stock_count": 38,
+      "in_stock": true,
+      "stock_label": "库存 38",
+      "url": "https://www.16688.com.cn/shop/S833876?goods_no=G25645664",
+      "goods_category_no": "C868451",
+      "tags": [
+        "质保30天",
         "自有号直充"
       ]
     },
@@ -2303,6 +2724,29 @@
       ]
     },
     {
+      "shop_id": "s16688-s526627",
+      "shop_name": "AI批发",
+      "platform": "16688",
+      "goods_key": "G94414377",
+      "title": "【官网正价直充】 Plus 1个月｜ 质保30天售后同步官方 充自己号｜24H全自动秒充",
+      "category_raw": "",
+      "list_price": 118.8,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 118.8,
+      "pay_mode": "rmb",
+      "stock_count": 98,
+      "in_stock": true,
+      "stock_label": "库存 98",
+      "url": "https://www.16688.com.cn/shop/S526627?goods_no=G94414377",
+      "goods_category_no": "",
+      "tags": [
+        "质保30天",
+        "自有号直充"
+      ]
+    },
+    {
       "shop_id": "s16688-aiexpress",
       "shop_name": "AI极速补给站",
       "platform": "16688",
@@ -2322,6 +2766,28 @@
       "goods_category_no": "C174065",
       "tags": [
         "质保30天"
+      ]
+    },
+    {
+      "shop_id": "s16688-s676849",
+      "shop_name": "Plus直充｜全系AI成品",
+      "platform": "16688",
+      "goods_key": "G29098769",
+      "title": "【官方直充】G_PT Plus 月卡|菲区正规|卡付自助充值卡密 一个月（质保订阅）",
+      "category_raw": "",
+      "list_price": 118.88,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 118.88,
+      "pay_mode": "rmb",
+      "stock_count": 68,
+      "in_stock": true,
+      "stock_label": "库存 68",
+      "url": "https://www.16688.com.cn/shop/S676849?goods_no=G29098769",
+      "goods_category_no": "C418350",
+      "tags": [
+        "自有号直充"
       ]
     },
     {
@@ -2411,6 +2877,29 @@
       "tags": []
     },
     {
+      "shop_id": "s16688-s482487",
+      "shop_name": "AI 卡券主理人",
+      "platform": "16688",
+      "goods_key": "G44443385",
+      "title": "GP Plus 【正价代充】🔥24小时自助充值🔥【质保订阅30天带账单】",
+      "category_raw": "",
+      "list_price": 119.78,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 119.78,
+      "pay_mode": "rmb",
+      "stock_count": 241,
+      "in_stock": true,
+      "stock_label": "库存 241",
+      "url": "https://www.16688.com.cn/shop/S482487?goods_no=G44443385",
+      "goods_category_no": "C860170",
+      "tags": [
+        "质保30天",
+        "自有号直充"
+      ]
+    },
+    {
       "shop_id": "s16688-aitopup",
       "shop_name": "AI 卡券主理人",
       "platform": "16688",
@@ -2428,6 +2917,29 @@
       "stock_label": "库存 59",
       "url": "https://www.16688.com.cn/shop/AITOPUP?goods_no=G44443385",
       "goods_category_no": "C860170",
+      "tags": [
+        "质保30天",
+        "自有号直充"
+      ]
+    },
+    {
+      "shop_id": "s16688-s526627",
+      "shop_name": "AI批发",
+      "platform": "16688",
+      "goods_key": "G11866759",
+      "title": "🔥【官网正价直充渠道二】 Plus 1个月｜ 质保30天售后同步官方 充自己号｜24H全自动秒充",
+      "category_raw": "",
+      "list_price": 119.89,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 119.89,
+      "pay_mode": "rmb",
+      "stock_count": 38,
+      "in_stock": true,
+      "stock_label": "库存 38",
+      "url": "https://www.16688.com.cn/shop/S526627?goods_no=G11866759",
+      "goods_category_no": "",
       "tags": [
         "质保30天",
         "自有号直充"
@@ -3153,6 +3665,29 @@
       "tags": []
     },
     {
+      "shop_id": "s16688-s266400",
+      "shop_name": "小千ai店",
+      "platform": "16688",
+      "goods_key": "G18937161",
+      "title": "🔥【官网正价直充】Plus会员【官方直充】✅【质保订阅30天】✅【售后同步官方】【带官方账单】【正规卡充值】🟢【可开票】支持未用卡密退款Codex",
+      "category_raw": "",
+      "list_price": 122.47,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 122.47,
+      "pay_mode": "rmb",
+      "stock_count": 533,
+      "in_stock": true,
+      "stock_label": "库存 533",
+      "url": "https://www.16688.com.cn/shop/S266400?goods_no=G18937161",
+      "goods_category_no": "C398790",
+      "tags": [
+        "质保30天",
+        "自有号直充"
+      ]
+    },
+    {
       "shop_id": "ldxp-C3C5NVNK",
       "shop_name": "商家6725",
       "platform": "ldxp",
@@ -3170,6 +3705,28 @@
       "url": "https://wzyp.cn/item/pd7dzp",
       "tags": [
         "质保30天"
+      ]
+    },
+    {
+      "shop_id": "s16688-fx666",
+      "shop_name": "plus发卡网",
+      "platform": "16688",
+      "goods_key": "G68747177",
+      "title": "【官方直充】G_PT Plus 月卡|菲区正规|卡付自助充值卡密 一个月（质保订阅）",
+      "category_raw": "",
+      "list_price": 122.88,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 122.88,
+      "pay_mode": "rmb",
+      "stock_count": 67,
+      "in_stock": true,
+      "stock_label": "库存 67",
+      "url": "https://www.16688.com.cn/shop/FX666?goods_no=G68747177",
+      "goods_category_no": "",
+      "tags": [
+        "自有号直充"
       ]
     },
     {
@@ -4419,6 +4976,29 @@
       ]
     },
     {
+      "shop_id": "s16688-newbee",
+      "shop_name": "AI普渡大师的店铺（安富佳文化出海扶持的AI店3）",
+      "platform": "16688",
+      "goods_key": "G96397198",
+      "title": "🔥源头供货🔥【官网正价直充】Plus 质保30天，一卡一付，自动充值",
+      "category_raw": "",
+      "list_price": 128.1,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 128.1,
+      "pay_mode": "rmb",
+      "stock_count": 11,
+      "in_stock": true,
+      "stock_label": "库存 11",
+      "url": "https://www.16688.com.cn/shop/NEWBEE?goods_no=G96397198",
+      "goods_category_no": "C782715",
+      "tags": [
+        "质保30天",
+        "自有号直充"
+      ]
+    },
+    {
       "shop_id": "s16688-s229772",
       "shop_name": "AI创星【代理码1122】",
       "platform": "16688",
@@ -4545,6 +5125,29 @@
       "url": "https://wzyp.cn/item/lizqdt",
       "tags": [
         "质保30天"
+      ]
+    },
+    {
+      "shop_id": "s16688-s382639",
+      "shop_name": "深蓝AI",
+      "platform": "16688",
+      "goods_key": "G42592012",
+      "title": "【菲区卡充】G-T-P Plus20刀 官方直充 月卡 【质保订阅30天】",
+      "category_raw": "",
+      "list_price": 129,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 129,
+      "pay_mode": "rmb",
+      "stock_count": 154,
+      "in_stock": true,
+      "stock_label": "库存 154",
+      "url": "https://www.16688.com.cn/shop/S382639?goods_no=G42592012",
+      "goods_category_no": "C334730",
+      "tags": [
+        "质保30天",
+        "自有号直充"
       ]
     },
     {
@@ -4818,6 +5421,28 @@
       "goods_category_no": "C636017",
       "tags": [
         "质保30天",
+        "自有号直充"
+      ]
+    },
+    {
+      "shop_id": "s16688-s482826",
+      "shop_name": "橘子源头AI",
+      "platform": "16688",
+      "goods_key": "G20137715",
+      "title": "Plus 月卡质保(IOS内购直充）",
+      "category_raw": "",
+      "list_price": 130,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 130,
+      "pay_mode": "rmb",
+      "stock_count": null,
+      "in_stock": true,
+      "stock_label": "在售",
+      "url": "https://www.16688.com.cn/shop/S482826?goods_no=G20137715",
+      "goods_category_no": "",
+      "tags": [
         "自有号直充"
       ]
     },
@@ -5383,6 +6008,29 @@
       ]
     },
     {
+      "shop_id": "s16688-s482487",
+      "shop_name": "AI 卡券主理人",
+      "platform": "16688",
+      "goods_key": "G99455069",
+      "title": "【官网卡充】GP,T Plus20刀 官方直充 月卡 【质保订阅30天】",
+      "category_raw": "",
+      "list_price": 131.1,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 131.1,
+      "pay_mode": "rmb",
+      "stock_count": 19,
+      "in_stock": true,
+      "stock_label": "库存 19",
+      "url": "https://www.16688.com.cn/shop/S482487?goods_no=G99455069",
+      "goods_category_no": "C781675",
+      "tags": [
+        "质保30天",
+        "自有号直充"
+      ]
+    },
+    {
       "shop_id": "s16688-aitopup",
       "shop_name": "AI 卡券主理人",
       "platform": "16688",
@@ -5510,6 +6158,29 @@
       "stock_label": "库存 105",
       "url": "https://www.16688.com.cn/shop/S394476?goods_no=G10664400",
       "goods_category_no": "C343535",
+      "tags": [
+        "质保30天",
+        "自有号直充"
+      ]
+    },
+    {
+      "shop_id": "s16688-s945852",
+      "shop_name": "AI源头代充",
+      "platform": "16688",
+      "goods_key": "G68790361",
+      "title": "【菲区卡充】G-T-P Plus20刀 官方直充 月卡 【质保订阅30天】",
+      "category_raw": "",
+      "list_price": 132,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 132,
+      "pay_mode": "rmb",
+      "stock_count": 154,
+      "in_stock": true,
+      "stock_label": "库存 154",
+      "url": "https://www.16688.com.cn/shop/S945852?goods_no=G68790361",
+      "goods_category_no": "C302093",
       "tags": [
         "质保30天",
         "自有号直充"
@@ -5822,6 +6493,28 @@
       "tags": []
     },
     {
+      "shop_id": "s16688-s345346",
+      "shop_name": "星陨AI",
+      "platform": "16688",
+      "goods_key": "G87964637",
+      "title": "GT.P Codex Plus【IOS美区】正规代充秒到账 【IOS渠道质保订阅】官冲质保",
+      "category_raw": "",
+      "list_price": 133.12,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 133.12,
+      "pay_mode": "rmb",
+      "stock_count": 48,
+      "in_stock": true,
+      "stock_label": "库存 48",
+      "url": "https://www.16688.com.cn/shop/S345346?goods_no=G87964637",
+      "goods_category_no": "C313107",
+      "tags": [
+        "自有号直充"
+      ]
+    },
+    {
       "shop_id": "s16688-s229772",
       "shop_name": "AI创星【代理码1122】",
       "platform": "16688",
@@ -5839,6 +6532,28 @@
       "stock_label": "库存 22",
       "url": "https://www.16688.com.cn/shop/S229772?goods_no=G69827513",
       "goods_category_no": "C100362",
+      "tags": [
+        "自有号直充"
+      ]
+    },
+    {
+      "shop_id": "s16688-s345346",
+      "shop_name": "星陨AI",
+      "platform": "16688",
+      "goods_key": "G81195188",
+      "title": "【官方直充】G_PT Plus 月卡|菲区正规|卡付自助充值卡密 一个月（质保订阅）",
+      "category_raw": "",
+      "list_price": 133.38,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 133.38,
+      "pay_mode": "rmb",
+      "stock_count": 68,
+      "in_stock": true,
+      "stock_label": "库存 68",
+      "url": "https://www.16688.com.cn/shop/S345346?goods_no=G81195188",
+      "goods_category_no": "",
       "tags": [
         "自有号直充"
       ]
@@ -6056,6 +6771,29 @@
       "stock_label": "库存 20",
       "url": "https://www.16688.com.cn/shop/AIXIAOJIA?goods_no=G55261601",
       "goods_category_no": "C922422",
+      "tags": [
+        "质保30天",
+        "自有号直充"
+      ]
+    },
+    {
+      "shop_id": "s16688-s345346",
+      "shop_name": "星陨AI",
+      "platform": "16688",
+      "goods_key": "G98517638",
+      "title": "🔥【🔥已售45000+，可续费，开票快】【IOS美区】GP,T Plus 官方充值30天直充自己号  秒冲秒到 新手友好 质保30天 可开国内发票报销 有官方账单--自动发货--限时优惠",
+      "category_raw": "",
+      "list_price": 134.4,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 134.4,
+      "pay_mode": "rmb",
+      "stock_count": 15,
+      "in_stock": true,
+      "stock_label": "库存 15",
+      "url": "https://www.16688.com.cn/shop/S345346?goods_no=G98517638",
+      "goods_category_no": "C313107",
       "tags": [
         "质保30天",
         "自有号直充"
@@ -6715,6 +7453,28 @@
       ]
     },
     {
+      "shop_id": "s16688-k4399",
+      "shop_name": "蓝博ai",
+      "platform": "16688",
+      "goods_key": "G47315083",
+      "title": "Gtp Plus 菲律宾卡付代充 （同步官方售后）24小时自动充值",
+      "category_raw": "",
+      "list_price": 137.5,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 137.5,
+      "pay_mode": "rmb",
+      "stock_count": 3,
+      "in_stock": true,
+      "stock_label": "库存 3",
+      "url": "https://www.16688.com.cn/shop/K4399?goods_no=G47315083",
+      "goods_category_no": "C412451",
+      "tags": [
+        "自有号直充"
+      ]
+    },
+    {
       "shop_id": "s16688-s229772",
       "shop_name": "AI创星【代理码1122】",
       "platform": "16688",
@@ -6954,6 +7714,49 @@
         "质保30天",
         "自有号直充"
       ]
+    },
+    {
+      "shop_id": "s16688-s606426",
+      "shop_name": "全球Ai服务",
+      "platform": "16688",
+      "goods_key": "G44542896",
+      "title": "【开票快】🔥🔥🔥GP,T Codex Plus充值套餐 【质保订阅30天】【官方直充】【充值到自己的号】【带官方账单】【未使用卡密支持销毁售后】",
+      "category_raw": "",
+      "list_price": 138.5,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 138.5,
+      "pay_mode": "rmb",
+      "stock_count": 503,
+      "in_stock": true,
+      "stock_label": "库存 503",
+      "url": "https://www.16688.com.cn/shop/S606426?goods_no=G44542896",
+      "goods_category_no": "C464268",
+      "tags": [
+        "质保30天",
+        "自有号直充"
+      ]
+    },
+    {
+      "shop_id": "s16688-s833876",
+      "shop_name": "数卡星球",
+      "platform": "16688",
+      "goods_key": "G71757740",
+      "title": "🌟Codex Plus CDK【菲区卡冲~保订阅】（可自助兑换-支持续费）",
+      "category_raw": "",
+      "list_price": 138.81,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 138.81,
+      "pay_mode": "rmb",
+      "stock_count": 14,
+      "in_stock": true,
+      "stock_label": "库存 14",
+      "url": "https://www.16688.com.cn/shop/S833876?goods_no=G71757740",
+      "goods_category_no": "C868451",
+      "tags": []
     },
     {
       "shop_id": "16688-S969433",
@@ -8322,6 +9125,29 @@
       "tags": []
     },
     {
+      "shop_id": "s16688-s377741",
+      "shop_name": "AI全套服务充值",
+      "platform": "16688",
+      "goods_key": "G36814049",
+      "title": "🔥【🔥已售45000+，可续费，开票快】【IOS美区】GP,T Plus 官方充值30天直充自己号  秒冲秒到 新手友好 质保30天 可开国内发票报销 有官方账单--自动发货--限时优惠",
+      "category_raw": "",
+      "list_price": 160,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 160,
+      "pay_mode": "rmb",
+      "stock_count": 15,
+      "in_stock": true,
+      "stock_label": "库存 15",
+      "url": "https://www.16688.com.cn/shop/S377741?goods_no=G36814049",
+      "goods_category_no": "C970178",
+      "tags": [
+        "质保30天",
+        "自有号直充"
+      ]
+    },
+    {
       "shop_id": "s16688-s165977",
       "shop_name": "Muse老大的小点",
       "platform": "16688",
@@ -8770,6 +9596,28 @@
       ]
     },
     {
+      "shop_id": "s16688-s351467",
+      "shop_name": "ai梦龙（保证金5188，一手源头，交易无忧，）",
+      "platform": "16688",
+      "goods_key": "G76865390",
+      "title": "gp plus{正价代充}质保订阅一个月 菲区",
+      "category_raw": "",
+      "list_price": 107.88,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 107.88,
+      "pay_mode": "rmb",
+      "stock_count": 0,
+      "in_stock": false,
+      "stock_label": "缺货",
+      "url": "https://www.16688.com.cn/shop/S351467?goods_no=G76865390",
+      "goods_category_no": "",
+      "tags": [
+        "自有号直充"
+      ]
+    },
+    {
       "shop_id": "16688-GPT16688",
       "shop_name": "AI官方源头(全网销量第一破万,可开发票,有平台保障）",
       "platform": "16688",
@@ -8836,6 +9684,74 @@
       "tags": []
     },
     {
+      "shop_id": "s16688-s472238",
+      "shop_name": "拥抱AI",
+      "platform": "16688",
+      "goods_key": "G56416234",
+      "title": "【质保订阅30天】codex plus官网正价直充  菲区卡充   20刀    plus代充",
+      "category_raw": "",
+      "list_price": 109.98,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 109.98,
+      "pay_mode": "rmb",
+      "stock_count": 0,
+      "in_stock": false,
+      "stock_label": "缺货",
+      "url": "https://www.16688.com.cn/shop/S472238?goods_no=G56416234",
+      "goods_category_no": "",
+      "tags": [
+        "质保30天",
+        "自有号直充"
+      ]
+    },
+    {
+      "shop_id": "s16688-s472238",
+      "shop_name": "拥抱AI",
+      "platform": "16688",
+      "goods_key": "G21195999",
+      "title": "【官方代充】G codex Plus 20刀",
+      "category_raw": "",
+      "list_price": 110,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 110,
+      "pay_mode": "rmb",
+      "stock_count": 0,
+      "in_stock": false,
+      "stock_label": "缺货",
+      "url": "https://www.16688.com.cn/shop/S472238?goods_no=G21195999",
+      "goods_category_no": "",
+      "tags": [
+        "自有号直充"
+      ]
+    },
+    {
+      "shop_id": "s16688-s472238",
+      "shop_name": "拥抱AI",
+      "platform": "16688",
+      "goods_key": "G11338263",
+      "title": "Plus 菲区卡充 正价代充 月卡 质保30天 （可开票10%）",
+      "category_raw": "",
+      "list_price": 110,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 110,
+      "pay_mode": "rmb",
+      "stock_count": 0,
+      "in_stock": false,
+      "stock_label": "缺货",
+      "url": "https://www.16688.com.cn/shop/S472238?goods_no=G11338263",
+      "goods_category_no": "",
+      "tags": [
+        "质保30天",
+        "自有号直充"
+      ]
+    },
+    {
       "shop_id": "s16688-s545395",
       "shop_name": "土豆AI小铺",
       "platform": "16688",
@@ -8855,6 +9771,28 @@
       "goods_category_no": "C962589",
       "tags": [
         "质保30天",
+        "自有号直充"
+      ]
+    },
+    {
+      "shop_id": "s16688-s185834",
+      "shop_name": "JW精选超市",
+      "platform": "16688",
+      "goods_key": "G94267480",
+      "title": "【官方代充】G codex Plus 20刀",
+      "category_raw": "",
+      "list_price": 111.3,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 111.3,
+      "pay_mode": "rmb",
+      "stock_count": 0,
+      "in_stock": false,
+      "stock_label": "缺货",
+      "url": "https://www.16688.com.cn/shop/S185834?goods_no=G94267480",
+      "goods_category_no": "",
+      "tags": [
         "自有号直充"
       ]
     },
@@ -9451,6 +10389,52 @@
       ]
     },
     {
+      "shop_id": "s16688-s482487",
+      "shop_name": "AI 卡券主理人",
+      "platform": "16688",
+      "goods_key": "G85128421",
+      "title": "【🔥已售33000+，可续费，开发票快】官网正价直充 GP,T plus官方充值30天直充自己号 秒冲秒到 新手友好 质保30天 可开国内发票报销 --自动发货--限时优惠",
+      "category_raw": "",
+      "list_price": 120.9,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 120.9,
+      "pay_mode": "rmb",
+      "stock_count": 0,
+      "in_stock": false,
+      "stock_label": "缺货",
+      "url": "https://www.16688.com.cn/shop/S482487?goods_no=G85128421",
+      "goods_category_no": "C860170",
+      "tags": [
+        "质保30天",
+        "自有号直充"
+      ]
+    },
+    {
+      "shop_id": "s16688-lazyai",
+      "shop_name": "Lazy叔的AI订阅站",
+      "platform": "16688",
+      "goods_key": "G85604897",
+      "title": "【🔥已售33000+，可续费，开发票快】官网正价直充 GP,T plus官方充值30天直充自己号 秒冲秒到 新手友好 质保30天 可开国内发票报销 --自动发货--限时优惠",
+      "category_raw": "",
+      "list_price": 121.97,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 121.97,
+      "pay_mode": "rmb",
+      "stock_count": 0,
+      "in_stock": false,
+      "stock_label": "缺货",
+      "url": "https://www.16688.com.cn/shop/LAZYAI?goods_no=G85604897",
+      "goods_category_no": "C106924",
+      "tags": [
+        "质保30天",
+        "自有号直充"
+      ]
+    },
+    {
       "shop_id": "s16688-aizuidijia",
       "shop_name": "低价AI会员订阅，帮您省钱",
       "platform": "16688",
@@ -9510,6 +10494,28 @@
       "url": "https://wzyp.cn/item/kfareb",
       "tags": [
         "质保30天"
+      ]
+    },
+    {
+      "shop_id": "s16688-s345346",
+      "shop_name": "星陨AI",
+      "platform": "16688",
+      "goods_key": "G90531908",
+      "title": "Plus 月卡|官方直充|保订阅不包封号|IOS渠道 可覆盖【美区ios】",
+      "category_raw": "",
+      "list_price": 126,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 126,
+      "pay_mode": "rmb",
+      "stock_count": 0,
+      "in_stock": false,
+      "stock_label": "缺货",
+      "url": "https://www.16688.com.cn/shop/S345346?goods_no=G90531908",
+      "goods_category_no": "C313107",
+      "tags": [
+        "自有号直充"
       ]
     },
     {
@@ -9687,6 +10693,29 @@
       "stock_label": "缺货",
       "url": "https://www.16688.com.cn/shop/S229772?goods_no=G56901070",
       "goods_category_no": "C100362",
+      "tags": [
+        "质保30天",
+        "自有号直充"
+      ]
+    },
+    {
+      "shop_id": "s16688-s945852",
+      "shop_name": "AI源头代充",
+      "platform": "16688",
+      "goods_key": "G94121167",
+      "title": "【🔥已售33000+，可续费，开发票快】官网正价直充 GP,T plus官方充值30天直充自己号 秒冲秒到 新手友好 质保30天 可开国内发票报销 --自动发货--限时优惠",
+      "category_raw": "",
+      "list_price": 131.99,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 131.99,
+      "pay_mode": "rmb",
+      "stock_count": 0,
+      "in_stock": false,
+      "stock_label": "缺货",
+      "url": "https://www.16688.com.cn/shop/S945852?goods_no=G94121167",
+      "goods_category_no": "C302093",
       "tags": [
         "质保30天",
         "自有号直充"

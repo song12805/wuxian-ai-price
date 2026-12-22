@@ -2,89 +2,89 @@
   "gpt_plus_topup": [
     {
       "date": "2026-12-22",
-      "min": 60.95,
-      "avg": 129.18,
-      "shops": 106
+      "min": 67.5,
+      "avg": 128.83,
+      "shops": 132
     }
   ],
   "gpt_plus_month": [
     {
       "date": "2026-12-22",
       "min": 26.29,
-      "avg": 79.62,
-      "shops": 92
+      "avg": 79.26,
+      "shops": 118
     }
   ],
   "gpt_plus_short": [
     {
       "date": "2026-12-22",
       "min": 3,
-      "avg": 24.51,
-      "shops": 42
+      "avg": 24.23,
+      "shops": 50
     }
   ],
   "gpt_pro_100": [
     {
       "date": "2026-12-22",
       "min": 547.8,
-      "avg": 662.86,
-      "shops": 106
+      "avg": 662.26,
+      "shops": 132
     }
   ],
   "gpt_pro_200": [
     {
       "date": "2026-12-22",
       "min": 513,
-      "avg": 1153.04,
-      "shops": 112
+      "avg": 1149.28,
+      "shops": 138
     }
   ],
   "gpt_team": [
     {
       "date": "2026-12-22",
       "min": 6,
-      "avg": 143.92,
-      "shops": 45
+      "avg": 141.85,
+      "shops": 51
     }
   ],
   "codex_credit": [
     {
       "date": "2026-12-22",
       "min": 1,
-      "avg": 177.76,
-      "shops": 82
+      "avg": 182.98,
+      "shops": 100
     }
   ],
   "gemini_pro": [
     {
       "date": "2026-12-22",
       "min": 10.3,
-      "avg": 119.7,
-      "shops": 74
+      "avg": 119.72,
+      "shops": 91
     }
   ],
   "gemini_ultra": [
     {
       "date": "2026-12-22",
       "min": 480,
-      "avg": 974.56,
-      "shops": 48
+      "avg": 975.26,
+      "shops": 61
     }
   ],
   "claude_pro": [
     {
       "date": "2026-12-22",
       "min": 66,
-      "avg": 258.81,
-      "shops": 50
+      "avg": 255.81,
+      "shops": 63
     }
   ],
   "claude_max": [
     {
       "date": "2026-12-22",
       "min": 328.78,
-      "avg": 1469.11,
-      "shops": 53
+      "avg": 1455.16,
+      "shops": 68
     }
   ],
   "claude_kyc": [
@@ -107,32 +107,32 @@
     {
       "date": "2026-12-22",
       "min": 33.31,
-      "avg": 155.74,
-      "shops": 13
+      "avg": 165.72,
+      "shops": 17
     }
   ],
   "mail_account": [
     {
       "date": "2026-12-22",
       "min": 0.05,
-      "avg": 13.24,
-      "shops": 63
+      "avg": 13.2,
+      "shops": 78
     }
   ],
   "ai_otp": [
     {
       "date": "2026-12-22",
       "min": 0.38,
-      "avg": 7.73,
-      "shops": 33
+      "avg": 7.39,
+      "shops": 38
     }
   ],
   "gpt_plus_half": [
     {
       "date": "2026-12-22",
       "min": 56,
-      "avg": 68.74,
-      "shops": 19
+      "avg": 68.21,
+      "shops": 23
     }
   ],
   "gpt_otp": [
@@ -147,32 +147,32 @@
     {
       "date": "2026-12-22",
       "min": 0.02,
-      "avg": 0.69,
-      "shops": 9
+      "avg": 0.66,
+      "shops": 10
     }
   ],
   "claude_free": [
     {
       "date": "2026-12-22",
       "min": 1.7,
-      "avg": 20,
-      "shops": 34
+      "avg": 17.73,
+      "shops": 44
     }
   ],
   "gemini_pro_short": [
     {
       "date": "2026-12-22",
       "min": 25.75,
-      "avg": 68.99,
-      "shops": 17
+      "avg": 68.11,
+      "shops": 19
     }
   ],
   "antigravity": [
     {
       "date": "2026-12-22",
       "min": 17.64,
-      "avg": 143.47,
-      "shops": 51
+      "avg": 142.37,
+      "shops": 61
     }
   ],
   "claude_otp": [
@@ -195,24 +195,24 @@
     {
       "date": "2026-12-22",
       "min": 0.1,
-      "avg": 13.51,
-      "shops": 62
+      "avg": 13.42,
+      "shops": 77
     }
   ],
   "us_ip": [
     {
       "date": "2026-12-22",
-      "min": 48,
-      "avg": 105.22,
-      "shops": 2
+      "min": 19.62,
+      "avg": 72.78,
+      "shops": 5
     }
   ],
   "virtual_card": [
     {
       "date": "2026-12-22",
-      "min": 88,
-      "avg": 92.4,
-      "shops": 2
+      "min": null,
+      "avg": null,
+      "shops": 0
     }
   ],
   "apple_gift_card": [
@@ -259,8 +259,8 @@
     {
       "date": "2026-12-22",
       "min": 40,
-      "avg": 57.92,
-      "shops": 8
+      "avg": 56.34,
+      "shops": 10
     }
   ],
   "tilian": [
@@ -274,17 +274,17 @@
   "runway": [
     {
       "date": "2026-12-22",
-      "min": 500.4,
-      "avg": 500.4,
-      "shops": 1
+      "min": 458.7,
+      "avg": 479.55,
+      "shops": 2
     }
   ],
   "elevenlabs": [
     {
       "date": "2026-12-22",
-      "min": 57.52,
-      "avg": 181.67,
-      "shops": 1
+      "min": 47.93,
+      "avg": 154.92,
+      "shops": 2
     }
   ],
   "heygen": [
@@ -298,9 +298,9 @@
   "figma": [
     {
       "date": "2026-12-22",
-      "min": 47.5,
-      "avg": 48.75,
-      "shops": 2
+      "min": 47,
+      "avg": 48.16,
+      "shops": 3
     }
   ],
   "adobe_firefly": [
@@ -314,9 +314,9 @@
   "adobe_express": [
     {
       "date": "2026-12-22",
-      "min": 5.04,
-      "avg": 5.04,
-      "shops": 1
+      "min": 4.2,
+      "avg": 4.62,
+      "shops": 2
     }
   ],
   "leonardo": [
@@ -330,9 +330,9 @@
   "capcut_pro": [
     {
       "date": "2026-12-22",
-      "min": 14.99,
-      "avg": 21.66,
-      "shops": 7
+      "min": 14.19,
+      "avg": 24.61,
+      "shops": 9
     }
   ],
   "kling_ai": [
@@ -355,8 +355,8 @@
     {
       "date": "2026-12-22",
       "min": 31,
-      "avg": 395.52,
-      "shops": 11
+      "avg": 395.07,
+      "shops": 13
     }
   ],
   "duolingo_super": [

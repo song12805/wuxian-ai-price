@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-22T09:36:25.602Z",
-  "generated_cst": "2026/12/22 17:36",
+  "generated_at": "2026-12-22T09:44:02.650Z",
+  "generated_cst": "2026/12/22 17:44",
   "sku": "claude_pro",
   "category": "claude",
   "category_name": "Anthropic Claude",
@@ -11,12 +11,12 @@
   "lowest_price": 66,
   "lowest_shop": "AI创星【代理码1122】",
   "lowest_url": "https://www.16688.com.cn/shop/S229772?goods_no=G55510832",
-  "avg_price": 258.81,
+  "avg_price": 255.81,
   "save_percent": 54,
-  "in_stock_shops": 50,
-  "total_shops": 60,
-  "in_stock_offers": 191,
-  "total_offers": 252,
+  "in_stock_shops": 63,
+  "total_shops": 74,
+  "in_stock_offers": 207,
+  "total_offers": 269,
   "offers": [
     {
       "shop_id": "s16688-s229772",
@@ -257,6 +257,29 @@
       ]
     },
     {
+      "shop_id": "s16688-s482826",
+      "shop_name": "橘子源头AI",
+      "platform": "16688",
+      "goods_key": "G24210548",
+      "title": "Claude Pro 【质保30天订阅】（iOS内购直充）",
+      "category_raw": "",
+      "list_price": 136,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 136,
+      "pay_mode": "rmb",
+      "stock_count": null,
+      "in_stock": true,
+      "stock_label": "在售",
+      "url": "https://www.16688.com.cn/shop/S482826?goods_no=G24210548",
+      "goods_category_no": "",
+      "tags": [
+        "质保30天",
+        "自有号直充"
+      ]
+    },
+    {
       "shop_id": "acg-aisoupro",
       "shop_name": "aisou.pro",
       "platform": "acgfaka",
@@ -395,6 +418,29 @@
       "url": "https://aisou.pro/?cid=15&mid=95",
       "delivery_way": 0,
       "tags": []
+    },
+    {
+      "shop_id": "s16688-s482826",
+      "shop_name": "橘子源头AI",
+      "platform": "16688",
+      "goods_key": "G27309459",
+      "title": "Claude Pro  月卡质保30天订阅（iOS内购直充）",
+      "category_raw": "",
+      "list_price": 140,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 140,
+      "pay_mode": "rmb",
+      "stock_count": null,
+      "in_stock": true,
+      "stock_label": "在售",
+      "url": "https://www.16688.com.cn/shop/S482826?goods_no=G27309459",
+      "goods_category_no": "",
+      "tags": [
+        "质保30天",
+        "自有号直充"
+      ]
     },
     {
       "shop_id": "s16688-xiaojiu",
@@ -781,6 +827,26 @@
       "tags": []
     },
     {
+      "shop_id": "s16688-s833876",
+      "shop_name": "数卡星球",
+      "platform": "16688",
+      "goods_key": "G78356231",
+      "title": "【卡冲官方充值】Claude pro （质保订阅）",
+      "category_raw": "",
+      "list_price": 153.36,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 153.36,
+      "pay_mode": "rmb",
+      "stock_count": 126,
+      "in_stock": true,
+      "stock_label": "库存 126",
+      "url": "https://www.16688.com.cn/shop/S833876?goods_no=G78356231",
+      "goods_category_no": "C868451",
+      "tags": []
+    },
+    {
       "shop_id": "s16688-s737575",
       "shop_name": "柠檬AI",
       "platform": "16688",
@@ -846,6 +912,46 @@
         "质保30天",
         "自有号直充"
       ]
+    },
+    {
+      "shop_id": "s16688-s319242",
+      "shop_name": "Orange AI",
+      "platform": "16688",
+      "goods_key": "G53242552",
+      "title": "【卡冲官方充值】Claude pro （质保订阅）",
+      "category_raw": "",
+      "list_price": 156.2,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 156.2,
+      "pay_mode": "rmb",
+      "stock_count": 126,
+      "in_stock": true,
+      "stock_label": "库存 126",
+      "url": "https://www.16688.com.cn/shop/S319242?goods_no=G53242552",
+      "goods_category_no": "",
+      "tags": []
+    },
+    {
+      "shop_id": "s16688-dake",
+      "shop_name": "AI渠道供货商",
+      "platform": "16688",
+      "goods_key": "G75099823",
+      "title": "【卡冲官方充值】Claude pro （质保订阅）",
+      "category_raw": "",
+      "list_price": 156.2,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 156.2,
+      "pay_mode": "rmb",
+      "stock_count": 126,
+      "in_stock": true,
+      "stock_label": "库存 126",
+      "url": "https://www.16688.com.cn/shop/DAKE?goods_no=G75099823",
+      "goods_category_no": "C328957",
+      "tags": []
     },
     {
       "shop_id": "s16688-s981397",
@@ -948,6 +1054,26 @@
       "tags": []
     },
     {
+      "shop_id": "s16688-s676849",
+      "shop_name": "Plus直充｜全系AI成品",
+      "platform": "16688",
+      "goods_key": "G31590281",
+      "title": "【卡冲官方充值】Claude pro （质保订阅）",
+      "category_raw": "",
+      "list_price": 157,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 157,
+      "pay_mode": "rmb",
+      "stock_count": 126,
+      "in_stock": true,
+      "stock_label": "库存 126",
+      "url": "https://www.16688.com.cn/shop/S676849?goods_no=G31590281",
+      "goods_category_no": "C250108",
+      "tags": []
+    },
+    {
       "shop_id": "s16688-aizuidijia",
       "shop_name": "低价AI会员订阅，帮您省钱",
       "platform": "16688",
@@ -1030,6 +1156,29 @@
       "tags": []
     },
     {
+      "shop_id": "s16688-s351467",
+      "shop_name": "ai梦龙（保证金5188，一手源头，交易无忧，）",
+      "platform": "16688",
+      "goods_key": "G54981231",
+      "title": "Claude pro【IOS渠道正价直充】质保订阅 ~30天",
+      "category_raw": "",
+      "list_price": 160,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 160,
+      "pay_mode": "rmb",
+      "stock_count": null,
+      "in_stock": true,
+      "stock_label": "在售",
+      "url": "https://www.16688.com.cn/shop/S351467?goods_no=G54981231",
+      "goods_category_no": "",
+      "tags": [
+        "质保30天",
+        "自有号直充"
+      ]
+    },
+    {
       "shop_id": "s16688-s229772",
       "shop_name": "AI创星【代理码1122】",
       "platform": "16688",
@@ -1069,6 +1218,28 @@
       "url": "https://wzyp.cn/item/bnktwt",
       "tags": [
         "自有号直充"
+      ]
+    },
+    {
+      "shop_id": "s16688-lazyai",
+      "shop_name": "Lazy叔的AI订阅站",
+      "platform": "16688",
+      "goods_key": "G87625815",
+      "title": "【质保30天订阅】ClaudePRO  IOS官方充值  下单记得看说明！！！",
+      "category_raw": "",
+      "list_price": 165.3,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 165.3,
+      "pay_mode": "rmb",
+      "stock_count": 50,
+      "in_stock": true,
+      "stock_label": "库存 50",
+      "url": "https://www.16688.com.cn/shop/LAZYAI?goods_no=G87625815",
+      "goods_category_no": "C236098",
+      "tags": [
+        "质保30天"
       ]
     },
     {
@@ -1131,6 +1302,26 @@
       "stock_label": "在售",
       "url": "https://www.16688.com.cn/shop/S229772?goods_no=G18108532",
       "goods_category_no": "C223528",
+      "tags": []
+    },
+    {
+      "shop_id": "s16688-s928966",
+      "shop_name": "全球云充AI旗舰服务",
+      "platform": "16688",
+      "goods_key": "G69812084",
+      "title": "不卖了不卖了今天今天直接杀疯了不想再给这个狗送钱了你们也别下单了有中转站的去用中转站吧claude pro iOS 渠道（质保订阅）-可开发票",
+      "category_raw": "",
+      "list_price": 169,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 169,
+      "pay_mode": "rmb",
+      "stock_count": null,
+      "in_stock": true,
+      "stock_label": "在售",
+      "url": "https://www.16688.com.cn/shop/S928966?goods_no=G69812084",
+      "goods_category_no": "C745070",
       "tags": []
     },
     {
@@ -1442,6 +1633,26 @@
       "tags": [
         "自有号直充"
       ]
+    },
+    {
+      "shop_id": "s16688-s185834",
+      "shop_name": "JW精选超市",
+      "platform": "16688",
+      "goods_key": "G82690762",
+      "title": "Claude Pro 充值月卡 (美区卡付不是ios渠道)（基本不会不到账）",
+      "category_raw": "",
+      "list_price": 198,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 198,
+      "pay_mode": "rmb",
+      "stock_count": null,
+      "in_stock": true,
+      "stock_label": "在售",
+      "url": "https://www.16688.com.cn/shop/S185834?goods_no=G82690762",
+      "goods_category_no": "",
+      "tags": []
     },
     {
       "shop_id": "s16688-s686358",
@@ -2197,6 +2408,28 @@
       "tags": []
     },
     {
+      "shop_id": "s16688-s266400",
+      "shop_name": "小千ai店",
+      "platform": "16688",
+      "goods_key": "G36447700",
+      "title": "【质保首登和30天订阅】Claudepro成品号    急单不接！！！",
+      "category_raw": "",
+      "list_price": 287.37,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 287.37,
+      "pay_mode": "rmb",
+      "stock_count": 50,
+      "in_stock": true,
+      "stock_label": "库存 50",
+      "url": "https://www.16688.com.cn/shop/S266400?goods_no=G36447700",
+      "goods_category_no": "C978276",
+      "tags": [
+        "质保30天"
+      ]
+    },
+    {
       "shop_id": "s16688-s552918",
       "shop_name": "华润",
       "platform": "16688",
@@ -2428,6 +2661,28 @@
       "stock_label": "在售",
       "url": "https://www.16688.com.cn/shop/LUOERL?goods_no=G79109043",
       "goods_category_no": "C407252",
+      "tags": [
+        "独享成品号"
+      ]
+    },
+    {
+      "shop_id": "s16688-s676849",
+      "shop_name": "Plus直充｜全系AI成品",
+      "platform": "16688",
+      "goods_key": "G98362739",
+      "title": "Claude Pro  成品号【独享 ccpro】  美区",
+      "category_raw": "",
+      "list_price": 300,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 300,
+      "pay_mode": "rmb",
+      "stock_count": 4,
+      "in_stock": true,
+      "stock_label": "库存 4",
+      "url": "https://www.16688.com.cn/shop/S676849?goods_no=G98362739",
+      "goods_category_no": "C250108",
       "tags": [
         "独享成品号"
       ]
@@ -2704,6 +2959,28 @@
       "stock_label": "在售",
       "url": "https://www.16688.com.cn/shop/GPTAI?goods_no=G99605329",
       "goods_category_no": "C697590",
+      "tags": [
+        "独享成品号"
+      ]
+    },
+    {
+      "shop_id": "s16688-s482487",
+      "shop_name": "AI 卡券主理人",
+      "platform": "16688",
+      "goods_key": "G92952749",
+      "title": "Claude Pro  成品号【独享 ccpro】  美区",
+      "category_raw": "",
+      "list_price": 312,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 312,
+      "pay_mode": "rmb",
+      "stock_count": 4,
+      "in_stock": true,
+      "stock_label": "库存 4",
+      "url": "https://www.16688.com.cn/shop/S482487?goods_no=G92952749",
+      "goods_category_no": "C801448",
       "tags": [
         "独享成品号"
       ]
@@ -3037,6 +3314,50 @@
       "url": "https://www.16688.com.cn/shop/AIZUIDIJIA?goods_no=G86171990",
       "goods_category_no": "C215802",
       "tags": []
+    },
+    {
+      "shop_id": "s16688-s515788",
+      "shop_name": "明月清风",
+      "platform": "16688",
+      "goods_key": "G95278095",
+      "title": "Claude Pro  成品号【独享 ccpro】  美区   5  20也有",
+      "category_raw": "",
+      "list_price": 325,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 325,
+      "pay_mode": "rmb",
+      "stock_count": 32,
+      "in_stock": true,
+      "stock_label": "库存 32",
+      "url": "https://www.16688.com.cn/shop/S515788?goods_no=G95278095",
+      "goods_category_no": "C853313",
+      "tags": [
+        "独享成品号"
+      ]
+    },
+    {
+      "shop_id": "s16688-s482487",
+      "shop_name": "AI 卡券主理人",
+      "platform": "16688",
+      "goods_key": "G56165988",
+      "title": "Claude Pro  成品号【独享 ccpro】  美区   5  20也有",
+      "category_raw": "",
+      "list_price": 325,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 325,
+      "pay_mode": "rmb",
+      "stock_count": 32,
+      "in_stock": true,
+      "stock_label": "库存 32",
+      "url": "https://www.16688.com.cn/shop/S482487?goods_no=G56165988",
+      "goods_category_no": "C801448",
+      "tags": [
+        "独享成品号"
+      ]
     },
     {
       "shop_id": "s16688-aitopup",
@@ -3621,6 +3942,28 @@
       "url": "https://www.16688.com.cn/shop/S229772?goods_no=G69536707",
       "goods_category_no": "C223528",
       "tags": []
+    },
+    {
+      "shop_id": "s16688-newbee",
+      "shop_name": "AI普渡大师的店铺（安富佳文化出海扶持的AI店3）",
+      "platform": "16688",
+      "goods_key": "G39978400",
+      "title": "Claude Pro 成品号（质保30天订阅！）",
+      "category_raw": "",
+      "list_price": 379.5,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 379.5,
+      "pay_mode": "rmb",
+      "stock_count": null,
+      "in_stock": true,
+      "stock_label": "在售",
+      "url": "https://www.16688.com.cn/shop/NEWBEE?goods_no=G39978400",
+      "goods_category_no": "C494331",
+      "tags": [
+        "质保30天"
+      ]
     },
     {
       "shop_id": "s16688-s981397",
@@ -5184,6 +5527,26 @@
       "stock_label": "缺货",
       "url": "https://www.16688.com.cn/shop/S552918?goods_no=G93058952",
       "goods_category_no": "C646329",
+      "tags": []
+    },
+    {
+      "shop_id": "s16688-sole",
+      "shop_name": "方糖AI",
+      "platform": "16688",
+      "goods_key": "G67114690",
+      "title": "500+人稳定二个多月0封的Claude pro订阅+环境。质保封号",
+      "category_raw": "",
+      "list_price": 490,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 490,
+      "pay_mode": "rmb",
+      "stock_count": 0,
+      "in_stock": false,
+      "stock_label": "缺货",
+      "url": "https://www.16688.com.cn/shop/SOLE?goods_no=G67114690",
+      "goods_category_no": "C543722",
       "tags": []
     }
   ]

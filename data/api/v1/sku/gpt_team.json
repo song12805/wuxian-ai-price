@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-22T09:36:25.602Z",
-  "generated_cst": "2026/12/22 17:36",
+  "generated_at": "2026-12-22T09:44:02.650Z",
+  "generated_cst": "2026/12/22 17:44",
   "sku": "gpt_team",
   "category": "gpt",
   "category_name": "ChatGPT / OpenAI",
@@ -11,12 +11,12 @@
   "lowest_price": 6,
   "lowest_shop": "AI客栈",
   "lowest_url": "https://www.16688.com.cn/shop/S981664?goods_no=G80172845",
-  "avg_price": 143.92,
+  "avg_price": 141.85,
   "save_percent": 97,
-  "in_stock_shops": 45,
-  "total_shops": 59,
-  "in_stock_offers": 208,
-  "total_offers": 413,
+  "in_stock_shops": 51,
+  "total_shops": 70,
+  "in_stock_offers": 216,
+  "total_offers": 428,
   "offers": [
     {
       "shop_id": "16688-S981664",
@@ -685,6 +685,46 @@
       "tags": []
     },
     {
+      "shop_id": "s16688-s266400",
+      "shop_name": "小千ai店",
+      "platform": "16688",
+      "goods_key": "G74845581",
+      "title": "【质保7天】Team 长期标准席位激活码【仅限激活新空间】",
+      "category_raw": "",
+      "list_price": 38.5,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 38.5,
+      "pay_mode": "rmb",
+      "stock_count": 2,
+      "in_stock": true,
+      "stock_label": "库存 2",
+      "url": "https://www.16688.com.cn/shop/S266400?goods_no=G74845581",
+      "goods_category_no": "C463057",
+      "tags": []
+    },
+    {
+      "shop_id": "s16688-s515788",
+      "shop_name": "明月清风",
+      "platform": "16688",
+      "goods_key": "G52539895",
+      "title": "【绝版】5X 真车头 | 1X Team 单席位（个人账号 / 官方正版车位） | 绝不踢车 踢车随时投诉",
+      "category_raw": "",
+      "list_price": 38.5,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 38.5,
+      "pay_mode": "rmb",
+      "stock_count": null,
+      "in_stock": true,
+      "stock_label": "在售",
+      "url": "https://www.16688.com.cn/shop/S515788?goods_no=G52539895",
+      "goods_category_no": "C180882",
+      "tags": []
+    },
+    {
       "shop_id": "s16688-maxai666",
       "shop_name": "小北AI",
       "platform": "16688",
@@ -1337,6 +1377,28 @@
       "tags": []
     },
     {
+      "shop_id": "s16688-s319242",
+      "shop_name": "Orange AI",
+      "platform": "16688",
+      "goods_key": "G60541052",
+      "title": "（源头）Team母号 成品｜5 席位｜未接｜一卡一绑｜可再拉 4 子号（每个子号等于1个plus额度）11号左右的耐活老号｜质保1小时首登｜账号+密码+2FA",
+      "category_raw": "",
+      "list_price": 50,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 50,
+      "pay_mode": "rmb",
+      "stock_count": 1,
+      "in_stock": true,
+      "stock_label": "库存 1",
+      "url": "https://www.16688.com.cn/shop/S319242?goods_no=G60541052",
+      "goods_category_no": "",
+      "tags": [
+        "仅保首登/短效"
+      ]
+    },
+    {
       "shop_id": "s16688-s229772",
       "shop_name": "AI创星【代理码1122】",
       "platform": "16688",
@@ -1517,6 +1579,28 @@
       "tags": []
     },
     {
+      "shop_id": "s16688-s472238",
+      "shop_name": "拥抱AI",
+      "platform": "16688",
+      "goods_key": "G98027345",
+      "title": "（源头）Team母号 成品｜5 席位｜未接｜一卡一绑｜可再拉 4 子号（每个子号等于1个plus额度）11号左右的耐活老号｜质保1小时首登｜账号+密码+2FA",
+      "category_raw": "",
+      "list_price": 54,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 54,
+      "pay_mode": "rmb",
+      "stock_count": 1,
+      "in_stock": true,
+      "stock_label": "库存 1",
+      "url": "https://www.16688.com.cn/shop/S472238?goods_no=G98027345",
+      "goods_category_no": "",
+      "tags": [
+        "仅保首登/短效"
+      ]
+    },
+    {
       "shop_id": "s16688-s998545",
       "shop_name": "蚊子数字工作室（24h自动发卡）",
       "platform": "16688",
@@ -1683,6 +1767,50 @@
       "url": "https://www.16688.com.cn/shop/S229772?goods_no=G57289697",
       "goods_category_no": "C136753",
       "tags": []
+    },
+    {
+      "shop_id": "s16688-s676849",
+      "shop_name": "Plus直充｜全系AI成品",
+      "platform": "16688",
+      "goods_key": "G55077841",
+      "title": "（源头）Team母号 成品｜5 席位｜未接｜一卡一绑｜可再拉 4 子号（每个子号等于1个plus额度）11号左右的耐活老号｜质保1小时首登｜账号+密码+2FA",
+      "category_raw": "",
+      "list_price": 56.25,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 56.25,
+      "pay_mode": "rmb",
+      "stock_count": 1,
+      "in_stock": true,
+      "stock_label": "库存 1",
+      "url": "https://www.16688.com.cn/shop/S676849?goods_no=G55077841",
+      "goods_category_no": "C418350",
+      "tags": [
+        "仅保首登/短效"
+      ]
+    },
+    {
+      "shop_id": "s16688-s482487",
+      "shop_name": "AI 卡券主理人",
+      "platform": "16688",
+      "goods_key": "G50718747",
+      "title": "（源头）Team母号 成品｜5 席位｜未接｜一卡一绑｜可再拉 4 子号（每个子号等于1个plus额度）11号左右的耐活老号｜质保1小时首登｜账号+密码+2FA",
+      "category_raw": "",
+      "list_price": 56.25,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 56.25,
+      "pay_mode": "rmb",
+      "stock_count": 1,
+      "in_stock": true,
+      "stock_label": "库存 1",
+      "url": "https://www.16688.com.cn/shop/S482487?goods_no=G50718747",
+      "goods_category_no": "C860170",
+      "tags": [
+        "仅保首登/短效"
+      ]
     },
     {
       "shop_id": "s16688-s751933",
@@ -3689,6 +3817,50 @@
       ]
     },
     {
+      "shop_id": "s16688-s676849",
+      "shop_name": "Plus直充｜全系AI成品",
+      "platform": "16688",
+      "goods_key": "G52324636",
+      "title": "直登Codex Business Team Plus1.25倍额度｜1母号+4子号｜5个独立额度｜30天质保",
+      "category_raw": "",
+      "list_price": 205,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 205,
+      "pay_mode": "rmb",
+      "stock_count": 2,
+      "in_stock": true,
+      "stock_label": "库存 2",
+      "url": "https://www.16688.com.cn/shop/S676849?goods_no=G52324636",
+      "goods_category_no": "C418350",
+      "tags": [
+        "质保30天"
+      ]
+    },
+    {
+      "shop_id": "s16688-s472238",
+      "shop_name": "拥抱AI",
+      "platform": "16688",
+      "goods_key": "G92226190",
+      "title": "直登Codex Business TeamPIus1.25倍额度｜1母号+4子号｜5个独立额度｜30天质保",
+      "category_raw": "",
+      "list_price": 206.25,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 206.25,
+      "pay_mode": "rmb",
+      "stock_count": 3,
+      "in_stock": true,
+      "stock_label": "库存 3",
+      "url": "https://www.16688.com.cn/shop/S472238?goods_no=G92226190",
+      "goods_category_no": "",
+      "tags": [
+        "质保30天"
+      ]
+    },
+    {
       "shop_id": "ldxp-ODI7TT6O",
       "shop_name": "吾爱API",
       "platform": "ldxp",
@@ -5259,6 +5431,26 @@
       "tags": []
     },
     {
+      "shop_id": "s16688-s526627",
+      "shop_name": "AI批发",
+      "platform": "16688",
+      "goods_key": "G42991898",
+      "title": "【10Xteam 长效不踢】质保炸车1个小时 ，不质保封号 ，不保降智限速，介意勿拍",
+      "category_raw": "",
+      "list_price": 32,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 32,
+      "pay_mode": "rmb",
+      "stock_count": 0,
+      "in_stock": false,
+      "stock_label": "缺货",
+      "url": "https://www.16688.com.cn/shop/S526627?goods_no=G42991898",
+      "goods_category_no": "",
+      "tags": []
+    },
+    {
       "shop_id": "ldxp-7LFUCYI0",
       "shop_name": "FranklyBuilds的AI小店",
       "platform": "ldxp",
@@ -5274,6 +5466,26 @@
       "in_stock": false,
       "stock_label": "缺货",
       "url": "https://wzyp.cn/item/v2zefr",
+      "tags": []
+    },
+    {
+      "shop_id": "s16688-s472238",
+      "shop_name": "拥抱AI",
+      "platform": "16688",
+      "goods_key": "G43395581",
+      "title": "美区卡充team席位-质保28天",
+      "category_raw": "",
+      "list_price": 32.5,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 32.5,
+      "pay_mode": "rmb",
+      "stock_count": 0,
+      "in_stock": false,
+      "stock_label": "缺货",
+      "url": "https://www.16688.com.cn/shop/S472238?goods_no=G43395581",
+      "goods_category_no": "",
       "tags": []
     },
     {
@@ -6072,6 +6284,46 @@
         "仅保首登/短效",
         "拼车/共享"
       ]
+    },
+    {
+      "shop_id": "s16688-s319242",
+      "shop_name": "Orange AI",
+      "platform": "16688",
+      "goods_key": "G15133947",
+      "title": "多绑拉闸 精品 1绑 codex team 5席位（母号+4席位）",
+      "category_raw": "",
+      "list_price": 50,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 50,
+      "pay_mode": "rmb",
+      "stock_count": 0,
+      "in_stock": false,
+      "stock_label": "缺货",
+      "url": "https://www.16688.com.cn/shop/S319242?goods_no=G15133947",
+      "goods_category_no": "",
+      "tags": []
+    },
+    {
+      "shop_id": "s16688-dake",
+      "shop_name": "AI渠道供货商",
+      "platform": "16688",
+      "goods_key": "G91319270",
+      "title": "GhatCPT  Bussiness team 1x   免费fast  标准席位 一个月 质保20天(不可续费）【可开发票另+10手续费】",
+      "category_raw": "",
+      "list_price": 50,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 50,
+      "pay_mode": "rmb",
+      "stock_count": 0,
+      "in_stock": false,
+      "stock_label": "缺货",
+      "url": "https://www.16688.com.cn/shop/DAKE?goods_no=G91319270",
+      "goods_category_no": "C758487",
+      "tags": []
     },
     {
       "shop_id": "s16688-s624296",
@@ -7558,6 +7810,26 @@
       "tags": []
     },
     {
+      "shop_id": "s16688-s723188",
+      "shop_name": "AI星球",
+      "platform": "16688",
+      "goods_key": "G86506928",
+      "title": "【质保一个月且长期稳定】Business/team标准席位【可续费且随时上车】",
+      "category_raw": "",
+      "list_price": 100,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 100,
+      "pay_mode": "rmb",
+      "stock_count": 0,
+      "in_stock": false,
+      "stock_label": "缺货",
+      "url": "https://www.16688.com.cn/shop/S723188?goods_no=G86506928",
+      "goods_category_no": "C323799",
+      "tags": []
+    },
+    {
       "shop_id": "ldxp-V2YZIFWM",
       "shop_name": "哇咔咔的AI小店",
       "platform": "ldxp",
@@ -7716,6 +7988,26 @@
       "tags": [
         "仅保首登/短效"
       ]
+    },
+    {
+      "shop_id": "s16688-iost",
+      "shop_name": "零度小店",
+      "platform": "16688",
+      "goods_key": "G22770959",
+      "title": "team5席位",
+      "category_raw": "",
+      "list_price": 108,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 108,
+      "pay_mode": "rmb",
+      "stock_count": 0,
+      "in_stock": false,
+      "stock_label": "缺货",
+      "url": "https://www.16688.com.cn/shop/IOST?goods_no=G22770959",
+      "goods_category_no": "C755040",
+      "tags": []
     },
     {
       "shop_id": "s16688-s899766",
@@ -7877,6 +8169,26 @@
       "stock_label": "缺货",
       "url": "https://www.16688.com.cn/shop/S394476?goods_no=G42290982",
       "goods_category_no": "C343535",
+      "tags": []
+    },
+    {
+      "shop_id": "s16688-k4399",
+      "shop_name": "蓝博ai",
+      "platform": "16688",
+      "goods_key": "G72504915",
+      "title": "team5席位",
+      "category_raw": "",
+      "list_price": 112.5,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 112.5,
+      "pay_mode": "rmb",
+      "stock_count": 0,
+      "in_stock": false,
+      "stock_label": "缺货",
+      "url": "https://www.16688.com.cn/shop/K4399?goods_no=G72504915",
+      "goods_category_no": "C412451",
       "tags": []
     },
     {

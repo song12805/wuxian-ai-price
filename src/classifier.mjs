@@ -6,7 +6,7 @@ const BRAND_PATTERNS = {
   gpt: /\b(?:chat\s*gpt|gpt|openai|codex)\b|奥特曼/i,
   claude: /\bclaude(?:code)?\b/i,
   gemini: /\bgemini\b|反重力|antigravity/i,
-  grok: /\b(?:super)?g[-.\s]?r[-.\s]?[o0][-.\s]?k\b/i,
+  grok: /\b(?:super)?g[-./\s]?r[-./\s]?[o0][-./\s]?k\b|\bgro\s+(?:plus|super|heavy|premium)\b/i,
   muse: /\bmuse\b/i,
   cursor: /\bcursor\b/i,
   runway: /\brunway(?:ml|gen)?\b/i,

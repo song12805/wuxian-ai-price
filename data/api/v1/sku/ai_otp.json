@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-22T09:36:25.602Z",
-  "generated_cst": "2026/12/22 17:36",
+  "generated_at": "2026-12-22T09:44:02.650Z",
+  "generated_cst": "2026/12/22 17:44",
   "sku": "ai_otp",
   "category": "otp",
   "category_name": "海外接码",
@@ -11,12 +11,12 @@
   "lowest_price": 0.38,
   "lowest_shop": "AI贝贝【对接：aibeibei】",
   "lowest_url": "https://www.16688.com.cn/shop/S335138?goods_no=G33233930",
-  "avg_price": 7.73,
+  "avg_price": 7.39,
   "save_percent": null,
-  "in_stock_shops": 33,
-  "total_shops": 37,
-  "in_stock_offers": 100,
-  "total_offers": 145,
+  "in_stock_shops": 38,
+  "total_shops": 42,
+  "in_stock_offers": 105,
+  "total_offers": 154,
   "offers": [
     {
       "shop_id": "s16688-s335138",
@@ -36,6 +36,28 @@
       "stock_label": "库存 18",
       "url": "https://www.16688.com.cn/shop/S335138?goods_no=G33233930",
       "goods_category_no": "C891111",
+      "tags": [
+        "仅保首登/短效"
+      ]
+    },
+    {
+      "shop_id": "s16688-s266400",
+      "shop_name": "小千ai店",
+      "platform": "16688",
+      "goods_key": "G78466169",
+      "title": "gmail 短效谷歌验证码 接马邮箱（注册openai专用）",
+      "category_raw": "",
+      "list_price": 0.42,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 0.42,
+      "pay_mode": "rmb",
+      "stock_count": 18,
+      "in_stock": true,
+      "stock_label": "库存 18",
+      "url": "https://www.16688.com.cn/shop/S266400?goods_no=G78466169",
+      "goods_category_no": "C193879",
       "tags": [
         "仅保首登/短效"
       ]
@@ -124,6 +146,94 @@
       "stock_label": "库存 18",
       "url": "https://www.16688.com.cn/shop/S986242?goods_no=G27035659",
       "goods_category_no": "C461688",
+      "tags": [
+        "仅保首登/短效"
+      ]
+    },
+    {
+      "shop_id": "s16688-s676849",
+      "shop_name": "Plus直充｜全系AI成品",
+      "platform": "16688",
+      "goods_key": "G10284682",
+      "title": "gmail 短效谷歌验证码 接马邮箱（注册openai专用）",
+      "category_raw": "",
+      "list_price": 0.47,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 0.47,
+      "pay_mode": "rmb",
+      "stock_count": 18,
+      "in_stock": true,
+      "stock_label": "库存 18",
+      "url": "https://www.16688.com.cn/shop/S676849?goods_no=G10284682",
+      "goods_category_no": "C701675",
+      "tags": [
+        "仅保首登/短效"
+      ]
+    },
+    {
+      "shop_id": "s16688-dake",
+      "shop_name": "AI渠道供货商",
+      "platform": "16688",
+      "goods_key": "G44512308",
+      "title": "gmail 短效谷歌验证码 接马邮箱（注册openai专用）",
+      "category_raw": "",
+      "list_price": 0.48,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 0.48,
+      "pay_mode": "rmb",
+      "stock_count": 18,
+      "in_stock": true,
+      "stock_label": "库存 18",
+      "url": "https://www.16688.com.cn/shop/DAKE?goods_no=G44512308",
+      "goods_category_no": "C612273",
+      "tags": [
+        "仅保首登/短效"
+      ]
+    },
+    {
+      "shop_id": "s16688-k4399",
+      "shop_name": "蓝博ai",
+      "platform": "16688",
+      "goods_key": "G15851711",
+      "title": "gmail 短效谷歌验证码 接马邮箱（注册openai专用）",
+      "category_raw": "",
+      "list_price": 0.48,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 0.48,
+      "pay_mode": "rmb",
+      "stock_count": 18,
+      "in_stock": true,
+      "stock_label": "库存 18",
+      "url": "https://www.16688.com.cn/shop/K4399?goods_no=G15851711",
+      "goods_category_no": "C193989",
+      "tags": [
+        "仅保首登/短效"
+      ]
+    },
+    {
+      "shop_id": "s16688-s482487",
+      "shop_name": "AI 卡券主理人",
+      "platform": "16688",
+      "goods_key": "G32194483",
+      "title": "gmail 短效谷歌验证码 接马邮箱（注册openai专用）",
+      "category_raw": "",
+      "list_price": 0.48,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 0.48,
+      "pay_mode": "rmb",
+      "stock_count": 18,
+      "in_stock": true,
+      "stock_label": "库存 18",
+      "url": "https://www.16688.com.cn/shop/S482487?goods_no=G32194483",
+      "goods_category_no": "C861331",
       "tags": [
         "仅保首登/短效"
       ]
@@ -1983,6 +2093,28 @@
       ]
     },
     {
+      "shop_id": "s16688-s266400",
+      "shop_name": "小千ai店",
+      "platform": "16688",
+      "goods_key": "G38468339",
+      "title": "Icloud 短效谷歌验证码 接马邮箱（注册openai专用）",
+      "category_raw": "",
+      "list_price": 0.28,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 0.28,
+      "pay_mode": "rmb",
+      "stock_count": 0,
+      "in_stock": false,
+      "stock_label": "缺货",
+      "url": "https://www.16688.com.cn/shop/S266400?goods_no=G38468339",
+      "goods_category_no": "C193879",
+      "tags": [
+        "仅保首登/短效"
+      ]
+    },
+    {
       "shop_id": "s16688-aiexpress",
       "shop_name": "AI极速补给站",
       "platform": "16688",
@@ -2022,6 +2154,72 @@
       "stock_label": "缺货",
       "url": "https://www.16688.com.cn/shop/S394476?goods_no=G55766896",
       "goods_category_no": "C343535",
+      "tags": [
+        "仅保首登/短效"
+      ]
+    },
+    {
+      "shop_id": "s16688-dake",
+      "shop_name": "AI渠道供货商",
+      "platform": "16688",
+      "goods_key": "G43167724",
+      "title": "Icloud 短效谷歌验证码 接马邮箱（注册openai专用）",
+      "category_raw": "",
+      "list_price": 0.31,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 0.31,
+      "pay_mode": "rmb",
+      "stock_count": 0,
+      "in_stock": false,
+      "stock_label": "缺货",
+      "url": "https://www.16688.com.cn/shop/DAKE?goods_no=G43167724",
+      "goods_category_no": "C612273",
+      "tags": [
+        "仅保首登/短效"
+      ]
+    },
+    {
+      "shop_id": "s16688-k4399",
+      "shop_name": "蓝博ai",
+      "platform": "16688",
+      "goods_key": "G22738816",
+      "title": "Icloud 短效谷歌验证码 接马邮箱（注册openai专用）",
+      "category_raw": "",
+      "list_price": 0.31,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 0.31,
+      "pay_mode": "rmb",
+      "stock_count": 0,
+      "in_stock": false,
+      "stock_label": "缺货",
+      "url": "https://www.16688.com.cn/shop/K4399?goods_no=G22738816",
+      "goods_category_no": "C193989",
+      "tags": [
+        "仅保首登/短效"
+      ]
+    },
+    {
+      "shop_id": "s16688-s676849",
+      "shop_name": "Plus直充｜全系AI成品",
+      "platform": "16688",
+      "goods_key": "G58730802",
+      "title": "Icloud 短效谷歌验证码 接马邮箱（注册openai专用）",
+      "category_raw": "",
+      "list_price": 0.31,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 0.31,
+      "pay_mode": "rmb",
+      "stock_count": 0,
+      "in_stock": false,
+      "stock_label": "缺货",
+      "url": "https://www.16688.com.cn/shop/S676849?goods_no=G58730802",
+      "goods_category_no": "C701675",
       "tags": [
         "仅保首登/短效"
       ]

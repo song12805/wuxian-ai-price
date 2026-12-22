@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-22T09:36:25.602Z",
-  "generated_cst": "2026/12/22 17:36",
+  "generated_at": "2026-12-22T09:44:02.650Z",
+  "generated_cst": "2026/12/22 17:44",
   "sku": "capcut_pro",
   "category": "other",
   "category_name": "其他 AI 周边",
@@ -8,16 +8,39 @@
   "desc": "CapCut（剪映国际版）专业会员、成品号与直充，核对地区和订阅时长。",
   "official_usd": null,
   "official_cny": null,
-  "lowest_price": 14.99,
-  "lowest_shop": "PepperAi",
-  "lowest_url": "https://www.16688.com.cn/shop/PEPPERAI?goods_no=G82972825",
-  "avg_price": 21.66,
+  "lowest_price": 14.19,
+  "lowest_shop": "数卡星球",
+  "lowest_url": "https://www.16688.com.cn/shop/S833876?goods_no=G32055162",
+  "avg_price": 24.61,
   "save_percent": null,
-  "in_stock_shops": 7,
-  "total_shops": 8,
-  "in_stock_offers": 13,
-  "total_offers": 15,
+  "in_stock_shops": 9,
+  "total_shops": 10,
+  "in_stock_offers": 18,
+  "total_offers": 20,
   "offers": [
+    {
+      "shop_id": "s16688-s833876",
+      "shop_name": "数卡星球",
+      "platform": "16688",
+      "goods_key": "G32055162",
+      "title": "CapCut 剪映国际版 Pro 30天独享（500 AI积分·全保）",
+      "category_raw": "",
+      "list_price": 14.19,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 14.19,
+      "pay_mode": "rmb",
+      "stock_count": null,
+      "in_stock": true,
+      "stock_label": "在售",
+      "url": "https://www.16688.com.cn/shop/S833876?goods_no=G32055162",
+      "goods_category_no": "C750809",
+      "tags": [
+        "质保30天",
+        "独享成品号"
+      ]
+    },
     {
       "shop_id": "s16688-pepperai",
       "shop_name": "PepperAi",
@@ -79,6 +102,29 @@
       "stock_label": "在售",
       "url": "https://www.16688.com.cn/shop/S569657?goods_no=G17820341",
       "goods_category_no": "C444259",
+      "tags": [
+        "质保30天",
+        "独享成品号"
+      ]
+    },
+    {
+      "shop_id": "s16688-dake",
+      "shop_name": "AI渠道供货商",
+      "platform": "16688",
+      "goods_key": "G30623773",
+      "title": "【拍前联系确认库存】CapCut pro 一个月 30天 个人版  成品独享账号 带650积分",
+      "category_raw": "",
+      "list_price": 15.7,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 15.7,
+      "pay_mode": "rmb",
+      "stock_count": null,
+      "in_stock": true,
+      "stock_label": "在售",
+      "url": "https://www.16688.com.cn/shop/DAKE?goods_no=G30623773",
+      "goods_category_no": "C533744",
       "tags": [
         "质保30天",
         "独享成品号"
@@ -174,6 +220,28 @@
       "tags": []
     },
     {
+      "shop_id": "s16688-dake",
+      "shop_name": "AI渠道供货商",
+      "platform": "16688",
+      "goods_key": "G14792398",
+      "title": "【拍前联系确认库存】CapCut Pro Team 一个月  成品独享账号 带500积分",
+      "category_raw": "",
+      "list_price": 20,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 20,
+      "pay_mode": "rmb",
+      "stock_count": null,
+      "in_stock": true,
+      "stock_label": "在售",
+      "url": "https://www.16688.com.cn/shop/DAKE?goods_no=G14792398",
+      "goods_category_no": "C533744",
+      "tags": [
+        "独享成品号"
+      ]
+    },
+    {
       "shop_id": "s16688-aizuidijia",
       "shop_name": "低价AI会员订阅，帮您省钱",
       "platform": "16688",
@@ -235,6 +303,28 @@
       "stock_label": "在售",
       "url": "https://www.16688.com.cn/shop/S229772?goods_no=G49425949",
       "goods_category_no": "C571640",
+      "tags": [
+        "独享成品号"
+      ]
+    },
+    {
+      "shop_id": "s16688-dake",
+      "shop_name": "AI渠道供货商",
+      "platform": "16688",
+      "goods_key": "G73387383",
+      "title": "【拍前联系确认库存】CapCut Pro Team 一个月  成品独享账号 带1600积分",
+      "category_raw": "",
+      "list_price": 28,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 28,
+      "pay_mode": "rmb",
+      "stock_count": null,
+      "in_stock": true,
+      "stock_label": "在售",
+      "url": "https://www.16688.com.cn/shop/DAKE?goods_no=G73387383",
+      "goods_category_no": "C533744",
       "tags": [
         "独享成品号"
       ]
@@ -302,6 +392,29 @@
       "url": "https://www.16688.com.cn/shop/S229772?goods_no=G48352034",
       "goods_category_no": "C571640",
       "tags": [
+        "独享成品号"
+      ]
+    },
+    {
+      "shop_id": "s16688-dake",
+      "shop_name": "AI渠道供货商",
+      "platform": "16688",
+      "goods_key": "G44571901",
+      "title": "【拍前联系确认库存】剪映 CapCut Pro 6个月独享会员 | 24h首登保 官方正品",
+      "category_raw": "",
+      "list_price": 83.55,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 83.55,
+      "pay_mode": "rmb",
+      "stock_count": null,
+      "in_stock": true,
+      "stock_label": "在售",
+      "url": "https://www.16688.com.cn/shop/DAKE?goods_no=G44571901",
+      "goods_category_no": "C533744",
+      "tags": [
+        "仅保首登/短效",
         "独享成品号"
       ]
     },

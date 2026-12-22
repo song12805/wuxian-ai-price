@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-22T09:36:25.602Z",
-  "generated_cst": "2026/12/22 17:36",
+  "generated_at": "2026-12-22T09:44:02.650Z",
+  "generated_cst": "2026/12/22 17:44",
   "sku": "grok_super",
   "category": "grok",
   "category_name": "xAI Grok",
@@ -11,12 +11,12 @@
   "lowest_price": 65.15,
   "lowest_shop": "彩头AI",
   "lowest_url": "https://wzyp.cn/item/ommibk",
-  "avg_price": 332.98,
+  "avg_price": 319.28,
   "save_percent": 70,
   "in_stock_shops": 7,
   "total_shops": 7,
-  "in_stock_offers": 19,
-  "total_offers": 21,
+  "in_stock_offers": 16,
+  "total_offers": 18,
   "offers": [
     {
       "shop_id": "ldxp-pricememo",
@@ -150,44 +150,6 @@
       "in_stock": true,
       "stock_label": "在售",
       "url": "https://wzyp.cn/item/3d0zj2",
-      "tags": []
-    },
-    {
-      "shop_id": "ldxp-pricememo",
-      "shop_name": "彩头AI",
-      "platform": "ldxp",
-      "goods_key": "l1rk6b",
-      "title": "Gro(k)格洛克 Premium 30刀 正规充值(需有半价优惠)【质保30天订阅】",
-      "category_raw": "Grok 专区",
-      "list_price": 138,
-      "fee_rate": 3,
-      "buyer_pays_fee": true,
-      "final_price": 142.14,
-      "pay_mode": "rmb",
-      "stock_count": 18,
-      "in_stock": true,
-      "stock_label": "在售",
-      "url": "https://wzyp.cn/item/l1rk6b",
-      "tags": [
-        "质保30天"
-      ]
-    },
-    {
-      "shop_id": "ldxp-pricememo",
-      "shop_name": "彩头AI",
-      "platform": "ldxp",
-      "goods_key": "qm52eu",
-      "title": "旧版哥roK Super充值码，对应30美元一个月的旧版Super订阅",
-      "category_raw": "Grok 专区",
-      "list_price": 193.6,
-      "fee_rate": 3,
-      "buyer_pays_fee": true,
-      "final_price": 199.41,
-      "pay_mode": "rmb",
-      "stock_count": 8,
-      "in_stock": true,
-      "stock_label": "在售",
-      "url": "https://wzyp.cn/item/qm52eu",
       "tags": []
     },
     {
@@ -339,26 +301,6 @@
       "stock_label": "在售",
       "url": "https://wzyp.cn/item/ft0r0y",
       "tags": []
-    },
-    {
-      "shop_id": "ldxp-pricememo",
-      "shop_name": "彩头AI",
-      "platform": "ldxp",
-      "goods_key": "n1859e",
-      "title": "Gro(k)格洛克 Super 100刀新套餐 正规充值|成品  一个月(源头)【安卓IOS通用】【质保30天订阅】",
-      "category_raw": "Grok 专区",
-      "list_price": 851,
-      "fee_rate": 3,
-      "buyer_pays_fee": true,
-      "final_price": 876.53,
-      "pay_mode": "rmb",
-      "stock_count": 21,
-      "in_stock": true,
-      "stock_label": "在售",
-      "url": "https://wzyp.cn/item/n1859e",
-      "tags": [
-        "质保30天"
-      ]
     },
     {
       "shop_id": "ldxp-grok",

@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-22T09:36:25.602Z",
-  "generated_cst": "2026/12/22 17:36",
+  "generated_at": "2026-12-22T09:44:02.650Z",
+  "generated_cst": "2026/12/22 17:44",
   "sku": "gemini_pro",
   "category": "gemini",
   "category_name": "Google Gemini",
@@ -11,12 +11,12 @@
   "lowest_price": 10.3,
   "lowest_shop": "大白AI货源（招代理）",
   "lowest_url": "https://wzyp.cn/item/itt0ep",
-  "avg_price": 119.7,
+  "avg_price": 119.72,
   "save_percent": 93,
-  "in_stock_shops": 74,
-  "total_shops": 82,
-  "in_stock_offers": 180,
-  "total_offers": 239,
+  "in_stock_shops": 91,
+  "total_shops": 99,
+  "in_stock_offers": 207,
+  "total_offers": 267,
   "offers": [
     {
       "shop_id": "ldxp-dabai",
@@ -469,6 +469,29 @@
       "tags": []
     },
     {
+      "shop_id": "s16688-quanqiu",
+      "shop_name": "全球AI订阅",
+      "platform": "16688",
+      "goods_key": "G99224077",
+      "title": "Gemini Pro（iOS渠道） 月卡cdk直充【质保订阅30天】独享，非成品~~~AI咕咕嘎嘎",
+      "category_raw": "",
+      "list_price": 91.5,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 91.5,
+      "pay_mode": "rmb",
+      "stock_count": 96,
+      "in_stock": true,
+      "stock_label": "库存 96",
+      "url": "https://www.16688.com.cn/shop/QUANQIU?goods_no=G99224077",
+      "goods_category_no": "C588622",
+      "tags": [
+        "质保30天",
+        "自有号直充"
+      ]
+    },
+    {
       "shop_id": "s16688-s545395",
       "shop_name": "土豆AI小铺",
       "platform": "16688",
@@ -668,6 +691,98 @@
       "in_stock": true,
       "stock_label": "库存 89",
       "url": "https://www.16688.com.cn/shop/MAXAI666?goods_no=G63237483",
+      "goods_category_no": "",
+      "tags": [
+        "质保30天",
+        "自有号直充"
+      ]
+    },
+    {
+      "shop_id": "s16688-s266400",
+      "shop_name": "小千ai店",
+      "platform": "16688",
+      "goods_key": "G21355073",
+      "title": "Gemini Pro 20刀 【IOS渠道】【质保订阅30天】月套餐月卡【独享正价】(充你的号 不是成品号)",
+      "category_raw": "",
+      "list_price": 95.15,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 95.15,
+      "pay_mode": "rmb",
+      "stock_count": 110,
+      "in_stock": true,
+      "stock_label": "库存 110",
+      "url": "https://www.16688.com.cn/shop/S266400?goods_no=G21355073",
+      "goods_category_no": "C450828",
+      "tags": [
+        "质保30天",
+        "独享成品号"
+      ]
+    },
+    {
+      "shop_id": "s16688-newbee",
+      "shop_name": "AI普渡大师的店铺（安富佳文化出海扶持的AI店3）",
+      "platform": "16688",
+      "goods_key": "G78748114",
+      "title": "Gemini Pro（iOS渠道） 月卡cdk直充【质保订阅30天】独享，非成品~~~AI咕咕嘎嘎",
+      "category_raw": "",
+      "list_price": 95.15,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 95.15,
+      "pay_mode": "rmb",
+      "stock_count": 96,
+      "in_stock": true,
+      "stock_label": "库存 96",
+      "url": "https://www.16688.com.cn/shop/NEWBEE?goods_no=G78748114",
+      "goods_category_no": "C768981",
+      "tags": [
+        "质保30天",
+        "自有号直充"
+      ]
+    },
+    {
+      "shop_id": "s16688-dake",
+      "shop_name": "AI渠道供货商",
+      "platform": "16688",
+      "goods_key": "G48361889",
+      "title": "Gemini Pro（iOS渠道） 月卡cdk直充【质保订阅30天】独享，非成品~~~AI咕咕嘎嘎",
+      "category_raw": "",
+      "list_price": 95.15,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 95.15,
+      "pay_mode": "rmb",
+      "stock_count": 96,
+      "in_stock": true,
+      "stock_label": "库存 96",
+      "url": "https://www.16688.com.cn/shop/DAKE?goods_no=G48361889",
+      "goods_category_no": "",
+      "tags": [
+        "质保30天",
+        "自有号直充"
+      ]
+    },
+    {
+      "shop_id": "s16688-s282987",
+      "shop_name": "一帆商店",
+      "platform": "16688",
+      "goods_key": "G95351472",
+      "title": "Gemini Pro（iOS渠道） 月卡cdk直充【质保订阅30天】独享，非成品~~~AI咕咕嘎嘎",
+      "category_raw": "",
+      "list_price": 95.15,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 95.15,
+      "pay_mode": "rmb",
+      "stock_count": 96,
+      "in_stock": true,
+      "stock_label": "库存 96",
+      "url": "https://www.16688.com.cn/shop/S282987?goods_no=G95351472",
       "goods_category_no": "",
       "tags": [
         "质保30天",
@@ -948,6 +1063,29 @@
       ]
     },
     {
+      "shop_id": "s16688-dake",
+      "shop_name": "AI渠道供货商",
+      "platform": "16688",
+      "goods_key": "G69971060",
+      "title": "Gemini Pro 20刀 【IOS渠道】【质保订阅30天】月套餐月卡【独享正价】(充你的号 不是成品号)",
+      "category_raw": "",
+      "list_price": 101.5,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 101.5,
+      "pay_mode": "rmb",
+      "stock_count": 110,
+      "in_stock": true,
+      "stock_label": "库存 110",
+      "url": "https://www.16688.com.cn/shop/DAKE?goods_no=G69971060",
+      "goods_category_no": "C677963",
+      "tags": [
+        "质保30天",
+        "独享成品号"
+      ]
+    },
+    {
       "shop_id": "s16688-aizuidijia",
       "shop_name": "低价AI会员订阅，帮您省钱",
       "platform": "16688",
@@ -1176,6 +1314,52 @@
       ]
     },
     {
+      "shop_id": "s16688-s345346",
+      "shop_name": "星陨AI",
+      "platform": "16688",
+      "goods_key": "G68840288",
+      "title": "Gemini Pro 20刀 【IOS渠道】【质保订阅30天】月套餐月卡【独享正价】(充你的号 不是成品号)",
+      "category_raw": "",
+      "list_price": 106.5,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 106.5,
+      "pay_mode": "rmb",
+      "stock_count": 110,
+      "in_stock": true,
+      "stock_label": "库存 110",
+      "url": "https://www.16688.com.cn/shop/S345346?goods_no=G68840288",
+      "goods_category_no": "",
+      "tags": [
+        "质保30天",
+        "独享成品号"
+      ]
+    },
+    {
+      "shop_id": "s16688-s345346",
+      "shop_name": "星陨AI",
+      "platform": "16688",
+      "goods_key": "G69501179",
+      "title": "Gemini Pro（iOS渠道） 月卡cdk直充【质保订阅30天】独享，非成品~~~AI咕咕嘎嘎",
+      "category_raw": "",
+      "list_price": 108.12,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 108.12,
+      "pay_mode": "rmb",
+      "stock_count": 96,
+      "in_stock": true,
+      "stock_label": "库存 96",
+      "url": "https://www.16688.com.cn/shop/S345346?goods_no=G69501179",
+      "goods_category_no": "",
+      "tags": [
+        "质保30天",
+        "自有号直充"
+      ]
+    },
+    {
       "shop_id": "s16688-s552918",
       "shop_name": "华润",
       "platform": "16688",
@@ -1193,6 +1377,75 @@
       "stock_label": "库存 111",
       "url": "https://www.16688.com.cn/shop/S552918?goods_no=G94518949",
       "goods_category_no": "C359042",
+      "tags": [
+        "质保30天",
+        "独享成品号"
+      ]
+    },
+    {
+      "shop_id": "s16688-s515788",
+      "shop_name": "明月清风",
+      "platform": "16688",
+      "goods_key": "G87460368",
+      "title": "Gemini Pro 20刀 【IOS渠道】【质保订阅30天】月套餐月卡【独享正价】(充你的号 不是成品号)",
+      "category_raw": "",
+      "list_price": 108.13,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 108.13,
+      "pay_mode": "rmb",
+      "stock_count": 110,
+      "in_stock": true,
+      "stock_label": "库存 110",
+      "url": "https://www.16688.com.cn/shop/S515788?goods_no=G87460368",
+      "goods_category_no": "C853313",
+      "tags": [
+        "质保30天",
+        "独享成品号"
+      ]
+    },
+    {
+      "shop_id": "s16688-s482487",
+      "shop_name": "AI 卡券主理人",
+      "platform": "16688",
+      "goods_key": "G81769311",
+      "title": "Gemini Pro（iOS渠道） 月卡cdk直充【质保订阅30天】独享，非成品~~~AI咕咕嘎嘎",
+      "category_raw": "",
+      "list_price": 108.13,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 108.13,
+      "pay_mode": "rmb",
+      "stock_count": 96,
+      "in_stock": true,
+      "stock_label": "库存 96",
+      "url": "https://www.16688.com.cn/shop/S482487?goods_no=G81769311",
+      "goods_category_no": "C342481",
+      "tags": [
+        "质保30天",
+        "自有号直充"
+      ]
+    },
+    {
+      "shop_id": "s16688-s482487",
+      "shop_name": "AI 卡券主理人",
+      "platform": "16688",
+      "goods_key": "G54102907",
+      "title": "Gemini Pro 20刀 【IOS渠道】【质保订阅30天】月套餐月卡【独享正价】(充你的号 不是成品号)",
+      "category_raw": "",
+      "list_price": 108.13,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 108.13,
+      "pay_mode": "rmb",
+      "stock_count": 110,
+      "in_stock": true,
+      "stock_label": "库存 110",
+      "url": "https://www.16688.com.cn/shop/S482487?goods_no=G54102907",
+      "goods_category_no": "C342481",
       "tags": [
         "质保30天",
         "独享成品号"
@@ -1449,6 +1702,28 @@
       ]
     },
     {
+      "shop_id": "s16688-s713539",
+      "shop_name": "AI源头特惠（可开票）",
+      "platform": "16688",
+      "goods_key": "G54406044",
+      "title": "[I0S渠道】Gemini Google AI Pro 20刀月卡[质保订阅30天】",
+      "category_raw": "",
+      "list_price": 114.99,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 114.99,
+      "pay_mode": "rmb",
+      "stock_count": 1,
+      "in_stock": true,
+      "stock_label": "库存 1",
+      "url": "https://www.16688.com.cn/shop/S713539?goods_no=G54406044",
+      "goods_category_no": "C931873",
+      "tags": [
+        "质保30天"
+      ]
+    },
+    {
       "shop_id": "s16688-s229772",
       "shop_name": "AI创星【代理码1122】",
       "platform": "16688",
@@ -1581,6 +1856,50 @@
       ]
     },
     {
+      "shop_id": "s16688-s345346",
+      "shop_name": "星陨AI",
+      "platform": "16688",
+      "goods_key": "G43384163",
+      "title": "【IOS渠道】Gemini Google AI Pro 20刀 月卡【质保订阅30天】",
+      "category_raw": "",
+      "list_price": 116.63,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 116.63,
+      "pay_mode": "rmb",
+      "stock_count": 96,
+      "in_stock": true,
+      "stock_label": "库存 96",
+      "url": "https://www.16688.com.cn/shop/S345346?goods_no=G43384163",
+      "goods_category_no": "C313107",
+      "tags": [
+        "质保30天"
+      ]
+    },
+    {
+      "shop_id": "s16688-s833876",
+      "shop_name": "数卡星球",
+      "platform": "16688",
+      "goods_key": "G83576458",
+      "title": "【IOS渠道】Gemini Google AI Pro 20刀 月卡【质保订阅30天】",
+      "category_raw": "",
+      "list_price": 117,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 117,
+      "pay_mode": "rmb",
+      "stock_count": 96,
+      "in_stock": true,
+      "stock_label": "库存 96",
+      "url": "https://www.16688.com.cn/shop/S833876?goods_no=G83576458",
+      "goods_category_no": "C868451",
+      "tags": [
+        "质保30天"
+      ]
+    },
+    {
       "shop_id": "s16688-s774661",
       "shop_name": "ialtone的小铺",
       "platform": "16688",
@@ -1646,6 +1965,28 @@
       ]
     },
     {
+      "shop_id": "s16688-fx666",
+      "shop_name": "plus发卡网",
+      "platform": "16688",
+      "goods_key": "G19262731",
+      "title": "【IOS渠道】Gemini Google AI Pro 20刀 月卡【质保订阅30天】",
+      "category_raw": "",
+      "list_price": 119,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 119,
+      "pay_mode": "rmb",
+      "stock_count": 96,
+      "in_stock": true,
+      "stock_label": "库存 96",
+      "url": "https://www.16688.com.cn/shop/FX666?goods_no=G19262731",
+      "goods_category_no": "",
+      "tags": [
+        "质保30天"
+      ]
+    },
+    {
       "shop_id": "16688-S237447",
       "shop_name": "有求必应的打工人",
       "platform": "16688",
@@ -1685,6 +2026,28 @@
       "url": "https://wzyp.cn/item/fwqapf",
       "tags": [
         "自有号直充"
+      ]
+    },
+    {
+      "shop_id": "s16688-s526627",
+      "shop_name": "AI批发",
+      "platform": "16688",
+      "goods_key": "G34188682",
+      "title": "【IOS渠道】Gemini Google AI Pro 20刀 月卡【质保订阅30天】",
+      "category_raw": "",
+      "list_price": 119.9,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 119.9,
+      "pay_mode": "rmb",
+      "stock_count": 96,
+      "in_stock": true,
+      "stock_label": "库存 96",
+      "url": "https://www.16688.com.cn/shop/S526627?goods_no=G34188682",
+      "goods_category_no": "",
+      "tags": [
+        "质保30天"
       ]
     },
     {
@@ -2217,6 +2580,28 @@
       ]
     },
     {
+      "shop_id": "s16688-s482826",
+      "shop_name": "橘子源头AI",
+      "platform": "16688",
+      "goods_key": "G24091556",
+      "title": "Gemini Pro 质保订阅（iOS渠道直充）",
+      "category_raw": "",
+      "list_price": 128,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 128,
+      "pay_mode": "rmb",
+      "stock_count": null,
+      "in_stock": true,
+      "stock_label": "在售",
+      "url": "https://www.16688.com.cn/shop/S482826?goods_no=G24091556",
+      "goods_category_no": "",
+      "tags": [
+        "自有号直充"
+      ]
+    },
+    {
       "shop_id": "s16688-s751933",
       "shop_name": "云边AI小卖部｜反重力Gemini·OpenAI Plus/Team·Claude自动发卡",
       "platform": "16688",
@@ -2235,6 +2620,28 @@
       "url": "https://www.16688.com.cn/shop/S751933?goods_no=G85326560",
       "goods_category_no": "C164069",
       "tags": []
+    },
+    {
+      "shop_id": "s16688-dake",
+      "shop_name": "AI渠道供货商",
+      "platform": "16688",
+      "goods_key": "G31559726",
+      "title": "【IOS渠道】Gemini Google AI Pro 20刀 月卡【质保订阅30天】",
+      "category_raw": "",
+      "list_price": 129,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 129,
+      "pay_mode": "rmb",
+      "stock_count": 96,
+      "in_stock": true,
+      "stock_label": "库存 96",
+      "url": "https://www.16688.com.cn/shop/DAKE?goods_no=G31559726",
+      "goods_category_no": "C677963",
+      "tags": [
+        "质保30天"
+      ]
     },
     {
       "shop_id": "s16688-s264602",
@@ -2256,6 +2663,49 @@
       "goods_category_no": "C767994",
       "tags": [
         "质保30天"
+      ]
+    },
+    {
+      "shop_id": "s16688-s161857",
+      "shop_name": "CallAI",
+      "platform": "16688",
+      "goods_key": "G64891722",
+      "title": "Gemini AI Pro 5TB 日本区月卡｜本人账号充值·自助CDK",
+      "category_raw": "",
+      "list_price": 130,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 130,
+      "pay_mode": "rmb",
+      "stock_count": 6,
+      "in_stock": true,
+      "stock_label": "库存 6",
+      "url": "https://www.16688.com.cn/shop/S161857?goods_no=G64891722",
+      "goods_category_no": "",
+      "tags": []
+    },
+    {
+      "shop_id": "s16688-s351467",
+      "shop_name": "ai梦龙（保证金5188，一手源头，交易无忧，）",
+      "platform": "16688",
+      "goods_key": "G66041861",
+      "title": "Gemini Pro 20刀 【质保订阅30天】月套餐月卡【独享正价】",
+      "category_raw": "",
+      "list_price": 130,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 130,
+      "pay_mode": "rmb",
+      "stock_count": null,
+      "in_stock": true,
+      "stock_label": "在售",
+      "url": "https://www.16688.com.cn/shop/S351467?goods_no=G66041861",
+      "goods_category_no": "C918218",
+      "tags": [
+        "质保30天",
+        "独享成品号"
       ]
     },
     {
@@ -2532,6 +2982,26 @@
       ]
     },
     {
+      "shop_id": "s16688-s319242",
+      "shop_name": "Orange AI",
+      "platform": "16688",
+      "goods_key": "G48858553",
+      "title": "【卡冲官方充值】Gemini Pro 5TB 一个月（质保订阅）",
+      "category_raw": "",
+      "list_price": 132,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 132,
+      "pay_mode": "rmb",
+      "stock_count": 74,
+      "in_stock": true,
+      "stock_label": "库存 74",
+      "url": "https://www.16688.com.cn/shop/S319242?goods_no=G48858553",
+      "goods_category_no": "",
+      "tags": []
+    },
+    {
       "shop_id": "s16688-aizuidijia",
       "shop_name": "低价AI会员订阅，帮您省钱",
       "platform": "16688",
@@ -2633,6 +3103,48 @@
       "stock_label": "在售",
       "url": "https://wzyp.cn/item/4uun92",
       "tags": []
+    },
+    {
+      "shop_id": "s16688-dake",
+      "shop_name": "AI渠道供货商",
+      "platform": "16688",
+      "goods_key": "G32216980",
+      "title": "【卡冲官方充值】Gemini Pro 5TB 一个月（质保订阅）",
+      "category_raw": "",
+      "list_price": 135,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 135,
+      "pay_mode": "rmb",
+      "stock_count": 74,
+      "in_stock": true,
+      "stock_label": "库存 74",
+      "url": "https://www.16688.com.cn/shop/DAKE?goods_no=G32216980",
+      "goods_category_no": "C677963",
+      "tags": []
+    },
+    {
+      "shop_id": "s16688-sole",
+      "shop_name": "方糖AI",
+      "platform": "16688",
+      "goods_key": "G20408047",
+      "title": "【IOS渠道】Gemini Google AI Pro 20刀 月卡【质保订阅30天】",
+      "category_raw": "",
+      "list_price": 135,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 135,
+      "pay_mode": "rmb",
+      "stock_count": 96,
+      "in_stock": true,
+      "stock_label": "库存 96",
+      "url": "https://www.16688.com.cn/shop/SOLE?goods_no=G20408047",
+      "goods_category_no": "C922444",
+      "tags": [
+        "质保30天"
+      ]
     },
     {
       "shop_id": "s16688-s122191",
@@ -3208,6 +3720,26 @@
       "tags": []
     },
     {
+      "shop_id": "s16688-s161857",
+      "shop_name": "CallAI",
+      "platform": "16688",
+      "goods_key": "G66794208",
+      "title": "Gemini AI Pro 5TB 美国区月卡｜本人账号充值·自助CDK",
+      "category_raw": "",
+      "list_price": 145,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 145,
+      "pay_mode": "rmb",
+      "stock_count": 10,
+      "in_stock": true,
+      "stock_label": "库存 10",
+      "url": "https://www.16688.com.cn/shop/S161857?goods_no=G66794208",
+      "goods_category_no": "",
+      "tags": []
+    },
+    {
       "shop_id": "s16688-poem",
       "shop_name": "无岸AI代充",
       "platform": "16688",
@@ -3521,6 +4053,26 @@
       ]
     },
     {
+      "shop_id": "s16688-dake",
+      "shop_name": "AI渠道供货商",
+      "platform": "16688",
+      "goods_key": "G64768578",
+      "title": "【官方充值】Gemini Pro 5TB 一个月（质保订阅）",
+      "category_raw": "",
+      "list_price": 155,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 155,
+      "pay_mode": "rmb",
+      "stock_count": null,
+      "in_stock": true,
+      "stock_label": "在售",
+      "url": "https://www.16688.com.cn/shop/DAKE?goods_no=G64768578",
+      "goods_category_no": "C677963",
+      "tags": []
+    },
+    {
       "shop_id": "s16688-aizuidijia",
       "shop_name": "低价AI会员订阅，帮您省钱",
       "platform": "16688",
@@ -3581,6 +4133,26 @@
       "tags": [
         "质保30天"
       ]
+    },
+    {
+      "shop_id": "s16688-dake",
+      "shop_name": "AI渠道供货商",
+      "platform": "16688",
+      "goods_key": "G93797246",
+      "title": "Gemini Pro 5TB 官方充值--正规卡充非IOS---全自动充值【质保一个月订阅】",
+      "category_raw": "",
+      "list_price": 156.28,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 156.28,
+      "pay_mode": "rmb",
+      "stock_count": 3,
+      "in_stock": true,
+      "stock_label": "库存 3",
+      "url": "https://www.16688.com.cn/shop/DAKE?goods_no=G93797246",
+      "goods_category_no": "C677963",
+      "tags": []
     },
     {
       "shop_id": "s16688-s229772",
@@ -3728,6 +4300,26 @@
       "tags": [
         "质保30天"
       ]
+    },
+    {
+      "shop_id": "s16688-s833876",
+      "shop_name": "数卡星球",
+      "platform": "16688",
+      "goods_key": "G48467348",
+      "title": "Gemini Pro 5TB 官方充值--正规卡充非IOS---全自动充值【质保一个月订阅】",
+      "category_raw": "",
+      "list_price": 160.13,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 160.13,
+      "pay_mode": "rmb",
+      "stock_count": 3,
+      "in_stock": true,
+      "stock_label": "库存 3",
+      "url": "https://www.16688.com.cn/shop/S833876?goods_no=G48467348",
+      "goods_category_no": "C868451",
+      "tags": []
     },
     {
       "shop_id": "s16688-s229772",
@@ -4234,6 +4826,29 @@
       "stock_label": "缺货",
       "url": "https://www.16688.com.cn/shop/S229772?goods_no=G21596506",
       "goods_category_no": "C504604",
+      "tags": [
+        "仅保首登/短效",
+        "独享成品号"
+      ]
+    },
+    {
+      "shop_id": "s16688-dake",
+      "shop_name": "AI渠道供货商",
+      "platform": "16688",
+      "goods_key": "G80432144",
+      "title": "Google AI Pro 独享成品号｜Gemini Pro 网页端 + 5TB云盘 美区带账密2FA 自动秒发【专供Web端/仅保1小时首登】",
+      "category_raw": "",
+      "list_price": 36.1,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 36.1,
+      "pay_mode": "rmb",
+      "stock_count": 0,
+      "in_stock": false,
+      "stock_label": "缺货",
+      "url": "https://www.16688.com.cn/shop/DAKE?goods_no=G80432144",
+      "goods_category_no": "C677963",
       "tags": [
         "仅保首登/短效",
         "独享成品号"

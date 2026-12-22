@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-22T09:36:25.602Z",
-  "generated_cst": "2026/12/22 17:36",
+  "generated_at": "2026-12-22T09:44:02.650Z",
+  "generated_cst": "2026/12/22 17:44",
   "sku": "claude_max",
   "category": "claude",
   "category_name": "Anthropic Claude",
@@ -11,12 +11,12 @@
   "lowest_price": 328.78,
   "lowest_shop": "ai不源头（看公告）",
   "lowest_url": "https://wzyp.cn/item/z81kti",
-  "avg_price": 1469.11,
+  "avg_price": 1455.16,
   "save_percent": 55,
-  "in_stock_shops": 53,
-  "total_shops": 55,
-  "in_stock_offers": 267,
-  "total_offers": 279,
+  "in_stock_shops": 68,
+  "total_shops": 70,
+  "in_stock_offers": 295,
+  "total_offers": 307,
   "offers": [
     {
       "shop_id": "ldxp-3GM9S065",
@@ -381,6 +381,26 @@
       "tags": []
     },
     {
+      "shop_id": "s16688-s676849",
+      "shop_name": "Plus直充｜全系AI成品",
+      "platform": "16688",
+      "goods_key": "G87215131",
+      "title": "【卡冲官方充值】Claude max5x （质保订阅）",
+      "category_raw": "",
+      "list_price": 775,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 775,
+      "pay_mode": "rmb",
+      "stock_count": 39,
+      "in_stock": true,
+      "stock_label": "库存 39",
+      "url": "https://www.16688.com.cn/shop/S676849?goods_no=G87215131",
+      "goods_category_no": "C250108",
+      "tags": []
+    },
+    {
       "shop_id": "s16688-aizuidijia",
       "shop_name": "低价AI会员订阅，帮您省钱",
       "platform": "16688",
@@ -401,6 +421,26 @@
       "tags": [
         "自有号直充"
       ]
+    },
+    {
+      "shop_id": "s16688-dake",
+      "shop_name": "AI渠道供货商",
+      "platform": "16688",
+      "goods_key": "G72609332",
+      "title": "【卡冲官方充值】Claude max5x （质保订阅）",
+      "category_raw": "",
+      "list_price": 792,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 792,
+      "pay_mode": "rmb",
+      "stock_count": 39,
+      "in_stock": true,
+      "stock_label": "库存 39",
+      "url": "https://www.16688.com.cn/shop/DAKE?goods_no=G72609332",
+      "goods_category_no": "C328957",
+      "tags": []
     },
     {
       "shop_id": "s16688-s981397",
@@ -485,6 +525,26 @@
       "tags": [
         "自有号直充"
       ]
+    },
+    {
+      "shop_id": "s16688-s319242",
+      "shop_name": "Orange AI",
+      "platform": "16688",
+      "goods_key": "G14094762",
+      "title": "【卡冲官方充值】Claude max5x （质保订阅）",
+      "category_raw": "",
+      "list_price": 800,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 800,
+      "pay_mode": "rmb",
+      "stock_count": 39,
+      "in_stock": true,
+      "stock_label": "库存 39",
+      "url": "https://www.16688.com.cn/shop/S319242?goods_no=G14094762",
+      "goods_category_no": "",
+      "tags": []
     },
     {
       "shop_id": "s16688-aizuidijia",
@@ -676,6 +736,28 @@
       "stock_label": "库存 22",
       "url": "https://www.16688.com.cn/shop/S229772?goods_no=G18720261",
       "goods_category_no": "C402785",
+      "tags": [
+        "质保30天"
+      ]
+    },
+    {
+      "shop_id": "s16688-lazyai",
+      "shop_name": "Lazy叔的AI订阅站",
+      "platform": "16688",
+      "goods_key": "G32952417",
+      "title": "【质保30天订阅】Claude5x  IOS官方充值    下单前看说明！",
+      "category_raw": "",
+      "list_price": 826.95,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 826.95,
+      "pay_mode": "rmb",
+      "stock_count": 50,
+      "in_stock": true,
+      "stock_label": "库存 50",
+      "url": "https://www.16688.com.cn/shop/LAZYAI?goods_no=G32952417",
+      "goods_category_no": "C236098",
       "tags": [
         "质保30天"
       ]
@@ -1023,6 +1105,26 @@
       ]
     },
     {
+      "shop_id": "s16688-s185834",
+      "shop_name": "JW精选超市",
+      "platform": "16688",
+      "goods_key": "G46264253",
+      "title": "Claude Max 5X 充值月卡 (美区卡付)",
+      "category_raw": "",
+      "list_price": 869,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 869,
+      "pay_mode": "rmb",
+      "stock_count": null,
+      "in_stock": true,
+      "stock_label": "在售",
+      "url": "https://www.16688.com.cn/shop/S185834?goods_no=G46264253",
+      "goods_category_no": "C238511",
+      "tags": []
+    },
+    {
       "shop_id": "ldxp-A8KYS0FY",
       "shop_name": "源头AI - Bot",
       "platform": "ldxp",
@@ -1326,6 +1428,52 @@
       ]
     },
     {
+      "shop_id": "s16688-s266400",
+      "shop_name": "小千ai店",
+      "platform": "16688",
+      "goods_key": "G17803887",
+      "title": "Claude Max 5x 【IOS渠道正价直充】质保订阅 ~30天",
+      "category_raw": "",
+      "list_price": 906.4,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 906.4,
+      "pay_mode": "rmb",
+      "stock_count": null,
+      "in_stock": true,
+      "stock_label": "在售",
+      "url": "https://www.16688.com.cn/shop/S266400?goods_no=G17803887",
+      "goods_category_no": "C978276",
+      "tags": [
+        "质保30天",
+        "自有号直充"
+      ]
+    },
+    {
+      "shop_id": "s16688-s185834",
+      "shop_name": "JW精选超市",
+      "platform": "16688",
+      "goods_key": "G63046805",
+      "title": "Claude Max 5x 【IOS渠道正价直充】质保订阅 ~30天",
+      "category_raw": "",
+      "list_price": 910,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 910,
+      "pay_mode": "rmb",
+      "stock_count": null,
+      "in_stock": true,
+      "stock_label": "在售",
+      "url": "https://www.16688.com.cn/shop/S185834?goods_no=G63046805",
+      "goods_category_no": "C238511",
+      "tags": [
+        "质保30天",
+        "自有号直充"
+      ]
+    },
+    {
       "shop_id": "ldxp-oiai",
       "shop_name": "Oiai",
       "platform": "ldxp",
@@ -1388,6 +1536,51 @@
       ]
     },
     {
+      "shop_id": "s16688-dake",
+      "shop_name": "AI渠道供货商",
+      "platform": "16688",
+      "goods_key": "G21935290",
+      "title": "Claude Max 5x 【IOS渠道正价官方直充】质保订阅",
+      "category_raw": "",
+      "list_price": 930,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 930,
+      "pay_mode": "rmb",
+      "stock_count": null,
+      "in_stock": true,
+      "stock_label": "在售",
+      "url": "https://www.16688.com.cn/shop/DAKE?goods_no=G21935290",
+      "goods_category_no": "C328957",
+      "tags": [
+        "自有号直充"
+      ]
+    },
+    {
+      "shop_id": "s16688-s676849",
+      "shop_name": "Plus直充｜全系AI成品",
+      "platform": "16688",
+      "goods_key": "G45346508",
+      "title": "Claude Max 5x 【IOS渠道正价直充】质保订阅 ~30天",
+      "category_raw": "",
+      "list_price": 930,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 930,
+      "pay_mode": "rmb",
+      "stock_count": null,
+      "in_stock": true,
+      "stock_label": "在售",
+      "url": "https://www.16688.com.cn/shop/S676849?goods_no=G45346508",
+      "goods_category_no": "C250108",
+      "tags": [
+        "质保30天",
+        "自有号直充"
+      ]
+    },
+    {
       "shop_id": "s16688-s552918",
       "shop_name": "华润",
       "platform": "16688",
@@ -1411,6 +1604,28 @@
       ]
     },
     {
+      "shop_id": "s16688-s345346",
+      "shop_name": "星陨AI",
+      "platform": "16688",
+      "goods_key": "G35271175",
+      "title": "Claude Max 5x 【IOS渠道正价官方直充】质保订阅",
+      "category_raw": "",
+      "list_price": 950.4,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 950.4,
+      "pay_mode": "rmb",
+      "stock_count": null,
+      "in_stock": true,
+      "stock_label": "在售",
+      "url": "https://www.16688.com.cn/shop/S345346?goods_no=G35271175",
+      "goods_category_no": "C313107",
+      "tags": [
+        "自有号直充"
+      ]
+    },
+    {
       "shop_id": "s16688-s676320",
       "shop_name": "AI订阅小店",
       "platform": "16688",
@@ -1428,6 +1643,74 @@
       "stock_label": "在售",
       "url": "https://www.16688.com.cn/shop/S676320?goods_no=G31570135",
       "goods_category_no": "C165651",
+      "tags": [
+        "质保30天",
+        "自有号直充"
+      ]
+    },
+    {
+      "shop_id": "s16688-newbee",
+      "shop_name": "AI普渡大师的店铺（安富佳文化出海扶持的AI店3）",
+      "platform": "16688",
+      "goods_key": "G92227233",
+      "title": "Claude Max 5x 【IOS渠道正价官方直充】质保订阅",
+      "category_raw": "",
+      "list_price": 968,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 968,
+      "pay_mode": "rmb",
+      "stock_count": null,
+      "in_stock": true,
+      "stock_label": "在售",
+      "url": "https://www.16688.com.cn/shop/NEWBEE?goods_no=G92227233",
+      "goods_category_no": "C494331",
+      "tags": [
+        "自有号直充"
+      ]
+    },
+    {
+      "shop_id": "s16688-dake",
+      "shop_name": "AI渠道供货商",
+      "platform": "16688",
+      "goods_key": "G57568526",
+      "title": "Claude Max 5x 【IOS渠道正价直充】质保订阅 ~30天",
+      "category_raw": "",
+      "list_price": 968,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 968,
+      "pay_mode": "rmb",
+      "stock_count": null,
+      "in_stock": true,
+      "stock_label": "在售",
+      "url": "https://www.16688.com.cn/shop/DAKE?goods_no=G57568526",
+      "goods_category_no": "C328957",
+      "tags": [
+        "质保30天",
+        "自有号直充"
+      ]
+    },
+    {
+      "shop_id": "s16688-s282987",
+      "shop_name": "一帆商店",
+      "platform": "16688",
+      "goods_key": "G38322214",
+      "title": "Claude Max 5x 【IOS渠道正价直充】质保订阅 ~30天",
+      "category_raw": "",
+      "list_price": 968,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 968,
+      "pay_mode": "rmb",
+      "stock_count": null,
+      "in_stock": true,
+      "stock_label": "在售",
+      "url": "https://www.16688.com.cn/shop/S282987?goods_no=G38322214",
+      "goods_category_no": "C233126",
       "tags": [
         "质保30天",
         "自有号直充"
@@ -1628,6 +1911,29 @@
       ]
     },
     {
+      "shop_id": "s16688-s351467",
+      "shop_name": "ai梦龙（保证金5188，一手源头，交易无忧，）",
+      "platform": "16688",
+      "goods_key": "G93868464",
+      "title": "Claude Max 5x 【IOS渠道正价直充】质保订阅 ~30天",
+      "category_raw": "",
+      "list_price": 980,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 980,
+      "pay_mode": "rmb",
+      "stock_count": null,
+      "in_stock": true,
+      "stock_label": "在售",
+      "url": "https://www.16688.com.cn/shop/S351467?goods_no=G93868464",
+      "goods_category_no": "C977612",
+      "tags": [
+        "质保30天",
+        "自有号直充"
+      ]
+    },
+    {
       "shop_id": "s16688-s603736",
       "shop_name": "兔子AI百宝箱-对接TZTZ945",
       "platform": "16688",
@@ -1775,6 +2081,28 @@
       ]
     },
     {
+      "shop_id": "s16688-s928966",
+      "shop_name": "全球云充AI旗舰服务",
+      "platform": "16688",
+      "goods_key": "G27029117",
+      "title": "Claude MAX 5X直充月卡 (IOS渠道)-可开发票",
+      "category_raw": "",
+      "list_price": 1060,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 1060,
+      "pay_mode": "rmb",
+      "stock_count": null,
+      "in_stock": true,
+      "stock_label": "在售",
+      "url": "https://www.16688.com.cn/shop/S928966?goods_no=G27029117",
+      "goods_category_no": "C745070",
+      "tags": [
+        "自有号直充"
+      ]
+    },
+    {
       "shop_id": "s16688-aizuidijia",
       "shop_name": "低价AI会员订阅，帮您省钱",
       "platform": "16688",
@@ -1831,6 +2159,29 @@
       "stock_label": "在售",
       "url": "https://wzyp.cn/item/dfznzd",
       "tags": [
+        "自有号直充"
+      ]
+    },
+    {
+      "shop_id": "s16688-s833876",
+      "shop_name": "数卡星球",
+      "platform": "16688",
+      "goods_key": "G48028711",
+      "title": "Claude Max 5x 【IOS渠道正价直充】质保订阅 ~30天",
+      "category_raw": "",
+      "list_price": 1100,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 1100,
+      "pay_mode": "rmb",
+      "stock_count": null,
+      "in_stock": true,
+      "stock_label": "在售",
+      "url": "https://www.16688.com.cn/shop/S833876?goods_no=G48028711",
+      "goods_category_no": "C149873",
+      "tags": [
+        "质保30天",
         "自有号直充"
       ]
     },
@@ -2105,6 +2456,26 @@
       "tags": [
         "自有号直充"
       ]
+    },
+    {
+      "shop_id": "s16688-s185834",
+      "shop_name": "JW精选超市",
+      "platform": "16688",
+      "goods_key": "G17140488",
+      "title": "Claude 5x  欧洲实卡免k 企业邮箱",
+      "category_raw": "",
+      "list_price": 1200,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 1200,
+      "pay_mode": "rmb",
+      "stock_count": null,
+      "in_stock": true,
+      "stock_label": "在售",
+      "url": "https://www.16688.com.cn/shop/S185834?goods_no=G17140488",
+      "goods_category_no": "C238511",
+      "tags": []
     },
     {
       "shop_id": "s16688-s560129",
@@ -3145,6 +3516,28 @@
       "tags": []
     },
     {
+      "shop_id": "s16688-newbee",
+      "shop_name": "AI普渡大师的店铺（安富佳文化出海扶持的AI店3）",
+      "platform": "16688",
+      "goods_key": "G19245031",
+      "title": "Claude Max 5x 成品号（质保30天订阅！）",
+      "category_raw": "",
+      "list_price": 1538.9,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 1538.9,
+      "pay_mode": "rmb",
+      "stock_count": null,
+      "in_stock": true,
+      "stock_label": "在售",
+      "url": "https://www.16688.com.cn/shop/NEWBEE?goods_no=G19245031",
+      "goods_category_no": "C494331",
+      "tags": [
+        "质保30天"
+      ]
+    },
+    {
       "shop_id": "s16688-s981397",
       "shop_name": "长虹AI",
       "platform": "16688",
@@ -3274,6 +3667,28 @@
       "goods_category_no": "C402785",
       "tags": [
         "质保30天"
+      ]
+    },
+    {
+      "shop_id": "s16688-s482826",
+      "shop_name": "橘子源头AI",
+      "platform": "16688",
+      "goods_key": "G42330906",
+      "title": "Claude Max 20X 质保封号（ios内购直充）",
+      "category_raw": "",
+      "list_price": 1550,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 1550,
+      "pay_mode": "rmb",
+      "stock_count": null,
+      "in_stock": true,
+      "stock_label": "在售",
+      "url": "https://www.16688.com.cn/shop/S482826?goods_no=G42330906",
+      "goods_category_no": "",
+      "tags": [
+        "自有号直充"
       ]
     },
     {
@@ -3548,6 +3963,26 @@
       "tags": [
         "仅保首登/短效"
       ]
+    },
+    {
+      "shop_id": "s16688-s185834",
+      "shop_name": "JW精选超市",
+      "platform": "16688",
+      "goods_key": "G59984794",
+      "title": "Claude Max 20X 充值月卡 (美区卡付)",
+      "category_raw": "",
+      "list_price": 1630,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 1630,
+      "pay_mode": "rmb",
+      "stock_count": null,
+      "in_stock": true,
+      "stock_label": "在售",
+      "url": "https://www.16688.com.cn/shop/S185834?goods_no=G59984794",
+      "goods_category_no": "C238511",
+      "tags": []
     },
     {
       "shop_id": "s16688-aizuidijia",
@@ -4020,6 +4455,26 @@
       ]
     },
     {
+      "shop_id": "s16688-lazyai",
+      "shop_name": "Lazy叔的AI订阅站",
+      "platform": "16688",
+      "goods_key": "G88841403",
+      "title": "Claude Max 20X 充值月卡 (美区卡付)",
+      "category_raw": "",
+      "list_price": 1738,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 1738,
+      "pay_mode": "rmb",
+      "stock_count": null,
+      "in_stock": true,
+      "stock_label": "在售",
+      "url": "https://www.16688.com.cn/shop/LAZYAI?goods_no=G88841403",
+      "goods_category_no": "C236098",
+      "tags": []
+    },
+    {
       "shop_id": "s16688-aizuidijia",
       "shop_name": "低价AI会员订阅，帮您省钱",
       "platform": "16688",
@@ -4107,6 +4562,29 @@
       ]
     },
     {
+      "shop_id": "s16688-dake",
+      "shop_name": "AI渠道供货商",
+      "platform": "16688",
+      "goods_key": "G71128498",
+      "title": "Claude Max 20x 【IOS渠道】正价直充质保30天订阅",
+      "category_raw": "",
+      "list_price": 1800,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 1800,
+      "pay_mode": "rmb",
+      "stock_count": null,
+      "in_stock": true,
+      "stock_label": "在售",
+      "url": "https://www.16688.com.cn/shop/DAKE?goods_no=G71128498",
+      "goods_category_no": "C328957",
+      "tags": [
+        "质保30天",
+        "自有号直充"
+      ]
+    },
+    {
       "shop_id": "s16688-s627334",
       "shop_name": "森_AI",
       "platform": "16688",
@@ -4168,6 +4646,26 @@
         "质保30天",
         "自有号直充"
       ]
+    },
+    {
+      "shop_id": "s16688-s833876",
+      "shop_name": "数卡星球",
+      "platform": "16688",
+      "goods_key": "G71859172",
+      "title": "【卡冲官方充值】Claude max20x",
+      "category_raw": "",
+      "list_price": 1812.5,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 1812.5,
+      "pay_mode": "rmb",
+      "stock_count": 32,
+      "in_stock": true,
+      "stock_label": "库存 32",
+      "url": "https://www.16688.com.cn/shop/S833876?goods_no=G71859172",
+      "goods_category_no": "C149873",
+      "tags": []
     },
     {
       "shop_id": "ldxp-oiai",
@@ -4234,6 +4732,29 @@
       ]
     },
     {
+      "shop_id": "s16688-s345346",
+      "shop_name": "星陨AI",
+      "platform": "16688",
+      "goods_key": "G24021336",
+      "title": "Claude Max 20x 【IOS渠道】正价直充质保30天订阅",
+      "category_raw": "",
+      "list_price": 1836,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 1836,
+      "pay_mode": "rmb",
+      "stock_count": null,
+      "in_stock": true,
+      "stock_label": "在售",
+      "url": "https://www.16688.com.cn/shop/S345346?goods_no=G24021336",
+      "goods_category_no": "C313107",
+      "tags": [
+        "质保30天",
+        "自有号直充"
+      ]
+    },
+    {
       "shop_id": "ldxp-IY16OXB7",
       "shop_name": "Ai小铺-源头供货-招代理-分销码：k6u37bm4",
       "platform": "ldxp",
@@ -4270,6 +4791,29 @@
       "stock_label": "在售",
       "url": "https://wzyp.cn/item/2pu4nz",
       "tags": []
+    },
+    {
+      "shop_id": "s16688-newbee",
+      "shop_name": "AI普渡大师的店铺（安富佳文化出海扶持的AI店3）",
+      "platform": "16688",
+      "goods_key": "G63422422",
+      "title": "Claude Max 20x 【IOS渠道】正价直充质保30天订阅",
+      "category_raw": "",
+      "list_price": 1870,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 1870,
+      "pay_mode": "rmb",
+      "stock_count": null,
+      "in_stock": true,
+      "stock_label": "在售",
+      "url": "https://www.16688.com.cn/shop/NEWBEE?goods_no=G63422422",
+      "goods_category_no": "C494331",
+      "tags": [
+        "质保30天",
+        "自有号直充"
+      ]
     },
     {
       "shop_id": "s16688-aiexpress",
@@ -5153,6 +5697,50 @@
       ]
     },
     {
+      "shop_id": "s16688-s442331",
+      "shop_name": "Claude Pro独享席位·Claude Max独享席位·Claude Ultra独享席位·美国云Mac mini电脑方案·美国家宽直发·代理对接：sss333",
+      "platform": "16688",
+      "goods_key": "G88136288",
+      "title": "Claude Max 5x ($100) 美区免K成品号【质保30天订阅】【ClaudeMax5x】",
+      "category_raw": "",
+      "list_price": 2362.5,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 2362.5,
+      "pay_mode": "rmb",
+      "stock_count": null,
+      "in_stock": true,
+      "stock_label": "在售",
+      "url": "https://www.16688.com.cn/shop/S442331?goods_no=G88136288",
+      "goods_category_no": "C848498",
+      "tags": [
+        "质保30天"
+      ]
+    },
+    {
+      "shop_id": "s16688-laobaiai",
+      "shop_name": "Claude Pro独享席位·Claude Max独享席位·Claude Ultra独享席位·美国云Mac mini电脑方案·美国家宽直发·代理对接：sss333",
+      "platform": "16688",
+      "goods_key": "G88136288",
+      "title": "Claude Max 5x ($100) 美区免K成品号【质保30天订阅】【ClaudeMax5x】",
+      "category_raw": "",
+      "list_price": 2362.5,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 2362.5,
+      "pay_mode": "rmb",
+      "stock_count": null,
+      "in_stock": true,
+      "stock_label": "在售",
+      "url": "https://www.16688.com.cn/shop/LAOBAIAI?goods_no=G88136288",
+      "goods_category_no": "C848498",
+      "tags": [
+        "质保30天"
+      ]
+    },
+    {
       "shop_id": "s16688-aizuidijia",
       "shop_name": "低价AI会员订阅，帮您省钱",
       "platform": "16688",
@@ -5349,6 +5937,28 @@
       "url": "https://www.16688.com.cn/shop/S229772?goods_no=G55273621",
       "goods_category_no": "C223528",
       "tags": []
+    },
+    {
+      "shop_id": "s16688-newbee",
+      "shop_name": "AI普渡大师的店铺（安富佳文化出海扶持的AI店3）",
+      "platform": "16688",
+      "goods_key": "G99507407",
+      "title": "Claude Max 20 / Ultra  成品号（质保30天订阅！）",
+      "category_raw": "",
+      "list_price": 2585,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 2585,
+      "pay_mode": "rmb",
+      "stock_count": null,
+      "in_stock": true,
+      "stock_label": "在售",
+      "url": "https://www.16688.com.cn/shop/NEWBEE?goods_no=G99507407",
+      "goods_category_no": "C494331",
+      "tags": [
+        "质保30天"
+      ]
     },
     {
       "shop_id": "s16688-s981397",
