@@ -254,13 +254,6 @@ function skuSidebar(skus, current, category) {
       <strong>类目与规格</strong>
       <a ${active(category === ALL)}href="/c/all/">全部规格行情总览</a>
     </div>
-    <div class="category-switch">
-      <button type="button" aria-label="向左滚动类目" data-shift="-1">${icon("down")}</button>
-      <div class="category-tabs" role="group" aria-label="筛选左栏类目">
-        ${NAV_CATEGORIES.map(c => `<button type="button" data-sku-filter="${c.id}" aria-pressed="${c === ALL}">${esc(c.name)}</button>`).join("")}
-      </div>
-      <button type="button" aria-label="向右滚动类目" data-shift="1">${icon("down")}</button>
-    </div>
     <nav class="sibling-bar" aria-label="全站规格切换">${CATEGORIES.map(section).join("")}</nav>
   </aside>`;
 }

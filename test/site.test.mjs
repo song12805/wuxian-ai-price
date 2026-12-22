@@ -306,8 +306,7 @@ test("offline build, shared navigation, homepage quotes, SEO and sponsorship iso
     ids.map(id => "https://wuxian66.com/sku/" + id + "/").sort());
   const sidebar = sidebarOf(home);
   assert.match(sidebar, /href="\/c\/all\/">全部规格行情总览/);
-  assert.deepEqual([...sidebar.matchAll(/data-sku-filter="(\w+)"/g)].map(m => m[1]),
-    ["all", "gpt", "gemini", "claude", "grok", "muse", "mail", "otp", "other"]);
+  assert.ok(!sidebar.includes("category-switch"));
   for (const label of ["ChatGPT / OpenAI", "Google Gemini", "Anthropic Claude", "xAI Grok",
     "Muse AI", "海外邮箱", "海外接码", "其他 AI 周边"]) assert.ok(sidebar.includes(label), label);
   const first = ids.includes("gpt_plus_topup") ? "gpt_plus_topup" : skuLinks(home)[0];
