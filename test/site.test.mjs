@@ -41,15 +41,98 @@ test("7 / 14 day windows, one point, gaps and daily versus window change", () =>
   assert.match(highlights([s]), /Top 3/);
 });
 
-test("25 SKU rules, specific listings win over broad categories", () => {
-  const rules = JSON.parse(read("config/skus.json"));
-  assert.equal(new Set(rules.map(r=>r.sku)).size,25);
+const rules = JSON.parse(read("config/skus.json"));
+const classify = (title, final_price = 58, category_raw = "") =>
+  classifyItem({title, final_price, category_raw}, rules)?.sku;
+
+test("46 unique SKU rules, specific listings win over broad categories", () => {
+  assert.equal(rules.length, 46);
+  assert.equal(new Set(rules.map(r => r.sku)).size, rules.length);
+  assert.equal(rules.find(r => r.sku === "mail_account").category, "mail");
   for (const [title,sku] of [
     ["Google Antigravity 反重力账号","antigravity"],["Plus 半价直充","gpt_plus_half"],
     ["Codex 接码","gpt_otp"],["ChatGPT 免费普号","gpt_free"],["Claude 普号","claude_free"],
     ["Gemini Pro 18 个月促销号","gemini_pro_short"],["Gemini Pro 3个月不支持反重力","gemini_pro_short"],
     ["Gemini Pro 月付","gemini_pro"],["ChatGPT Plus 直充","gpt_plus_topup"],
-  ]) assert.equal(classifyItem({title, final_price:58}, rules)?.sku,sku,title);
+  ]) assert.equal(classify(title),sku,title);
+});
+
+const otherExamples = {
+  us_ip: ["美国双ISP静态住宅 IP 代理节点", "海外独享原生IP", "美国 IP"],
+  virtual_card: ["Visa 虚拟信用卡", "MasterCard 0月租卡", "试用验证卡", "绑卡专用虚拟卡"],
+  apple_gift_card: ["美区苹果礼品卡", "Apple Gift Card", "iTunes 充值卡", "美区礼品卡"],
+  apple_id: ["海外苹果ID", "美区ID", "日区 ID", "Apple ID", "小火箭成品ID"],
+  x_account: ["推特账号", "Twitter 成品号", "X 账号", "X蓝V"],
+  tg_premium: ["TG 大会员", "Telegram Premium 代充", "TG会员开通", "飞机会员"],
+  tg_account: ["Telegram 账号", "纸飞机直登号", "电报协议号", "TG 成品号"],
+  edu_mail: ["教育邮箱 Outlook", "EDU 邮箱 Gmail", "学生邮箱", "美国 .edu 邮箱"],
+  tilian: ["提链", "卡网提链", "成品提链服务", "提取链接"],
+  runway: ["Runway Gen-3", "Runway Unlimited", "Runway Pro", "Runway 积分号"],
+  elevenlabs: ["ElevenLabs 语音合成会员", "11Labs 积分"],
+  heygen: ["HeyGen 数字人视频账号", "HeyGen 积分"],
+  figma: ["Figma Pro", "Figma 教育版", "Figma 专业版成品号"],
+  adobe_firefly: ["Adobe Firefly 积分", "Firefly 会员"],
+  adobe_express: ["Adobe Express 账号", "Adobe Express 会员"],
+  leonardo: ["Leonardo AI", "Leonardo 8500 积分", "Leonardo Artisan", "Leonardo Maestro 账号"],
+  capcut_pro: ["CapCut Pro", "剪映国际版 Pro 直充"],
+  kling_ai: ["Kling AI 会员", "可灵 AI 灵感值", "可灵成品号"],
+  jimeng_ai: ["即梦会员", "Dreamina 积分号"],
+  seedance: ["Seedance 2.0 视频模型额度", "Seedance 账号"],
+  duolingo_super: ["多邻国 Super 家庭组", "Duolingo Max 年卡", "多邻国月卡"],
+};
+
+test("other SKU aliases, title noise and price limits", () => {
+  assert.equal(Object.keys(otherExamples).length, 21);
+  for (const [sku, titles] of Object.entries(otherExamples)) {
+    const rule = rules.find(r => r.sku === sku);
+    assert.equal(rule?.category, "other", sku);
+    assert.equal(rule.category_name, "其他 AI 周边");
+    assert.ok(rule.title_pattern && rule.title_exclude.length, sku);
+    assert.ok(rule.min_valid_price > 0 && rule.max_valid_price > rule.min_valid_price, sku);
+    for (const title of titles) assert.equal(classify(title), sku, title);
+    for (const noise of ["教程","方法","攻略","接码","仅咨询","补差价","1元拍"]) {
+      assert.notEqual(classify(titles[0] + " " + noise), sku, sku + noise);
+    }
+    for (const price of [0.01, rule.max_valid_price + 1]) {
+      assert.equal(classify(titles[0], price), undefined, sku);
+    }
+  }
+});
+
+test("brand isolation, ambiguous categories and account boundaries", () => {
+  for (const [title, expected] of [
+    ["ChatGPT Pro 20X","gpt_pro_200"], ["Claude Max 5X","claude_max"],
+    ["CapCut Pro 100","capcut_pro"], ["Figma Pro 100","figma"],
+    ["Runway Pro 20X","runway"], ["剪映国际版 Pro 100","capcut_pro"],
+    ["FigmaPro100","figma"], ["RunwayPro100","runway"], ["HeyGenPro100","heygen"],
+    ["CapCutPro100","capcut_pro"], ["RunwayML Pro 100","runway"],
+  ]) assert.equal(classify(title, 580), expected, title);
+  for (const title of ["5x 账号","20X账号","20 X 账号","max账号","codex账号","Grok X 账号","Xiaomi 账号"]) {
+    assert.notEqual(classify(title), "x_account", title);
+  }
+  for (const title of ["ChatGPT Plus 成品号", "Claude Pro", "Gemini Pro 成品号", "Cursor Pro", "Grok 会员"]) {
+    assert.equal(classify(title + " 带 EDU 邮箱"), classify(title), title);
+    assert.equal(classify(title + " + CapCut Pro"), undefined, title);
+  }
+  assert.equal(classify("TG 大会员成品号"), "tg_premium");
+  assert.equal(classify("TG 接码"), "ai_otp");
+  assert.equal(classify("Free 普号 一号一住宅IP", 10, "OpenAI"), "gpt_free");
+  assert.equal(classify("Claude Max 5X 虚拟卡代充", 580), "claude_max");
+  assert.equal(classify("即梦 Seedance 2.0 会员"), "seedance");
+  assert.equal(classify("美区 Apple ID 礼品卡"), "apple_gift_card");
+  assert.equal(classify("Gmail 海外邮箱成品号"), "mail_account");
+  assert.equal(classify("Pro 100", 380, "Figma"), undefined);
+  assert.equal(classify("Plus 直充", 58, "Figma / Telegram 专区"), "gpt_plus_topup");
+  assert.equal(classify("TG 成品号", 58, "Telegram Premium / Runway"), "tg_account");
+  assert.equal(classify("HeyGen 会员", 58, "Gemini Pro"), "heygen");
+  for (const [sku, titles] of Object.entries(otherExamples)) {
+    for (const title of titles) assert.equal(classify(title, 58, "Gemini Pro"), sku, title);
+  }
+  for (const title of [
+    "美国 IP 代理软件", "独享VIP会员", "Visa 实体卡", "网盘资源提取链接", "附免费提链网站",
+    "Adobe Firefly Express 会员", "Adobe Express Firefly 账号", "8500 积分",
+    "EDU 邮箱 Gmail 验证教程", "学生邮箱 Outlook 仅咨询", "Runway 教程 Gmail",
+  ]) assert.equal(classify(title, 100), undefined, title);
 });
 
 test("Dujiaoka static Hyper, Unicorn, generic cards and Luna data", () => {
@@ -199,7 +282,8 @@ test("isolated offline build, SEO, missing history, campaigns and sponsorship is
   assert.match(home,/首日建档/);
   assert.doesNotMatch(home,/class="sponsor"/);
   const paths = [...output("sitemap.xml").matchAll(/<loc>https:\/\/wuxian66\.com([^<]+)<\/loc>/g)].map(m=>m[1]);
-  assert.equal(new Set(paths).size,47);
+  assert.equal(new Set(paths).size,22 + rules.length);
+  for (const {sku} of rules) assert.ok(paths.includes("/sku/"+sku+"/"));
   const search = JSON.parse(output("search-index.json"));
   const llms = output("llms.txt");
   for (const route of paths) {
@@ -229,10 +313,13 @@ test("scrape through a local public shop twice, build and preserve data on total
   const file = name => path.join(dir,name);
   for (const folder of ["src","config"]) fs.cpSync(path.join(root,folder),file(folder),{recursive:true});
   let price = 65;
+  const otherCards = Object.values(otherExamples).map(([title], i) =>
+    `<a href="/buy/${i + 2}" class="home-card"><p class="name">${title}</p><div class="price">￥58</div></a>`
+  ).join("") + '<a class="home-card" onclick="sell_out_tip()"><p class="name">Cursor Pro</p><div class="price">￥58</div></a>';
   const server = createServer((req,res) => {
     res.setHeader("Content-Type", "text/html; charset=UTF-8");
     res.end(price ? `<a href="/buy/1" class="home-card"><p class="name">ChatGPT Plus 半价直充</p>
-      <div class="price">￥${price}</div></a>` : "<p>Maintenance</p>");
+      <div class="price">￥${price}</div></a>` + otherCards : "<p>Maintenance</p>");
   });
   await new Promise(resolve=>server.listen(0,"127.0.0.1",resolve));
   t.after(()=>server.close());
@@ -246,8 +333,17 @@ test("scrape through a local public shop twice, build and preserve data on total
   price = 50;
   await run("scrape");
   await run("build");
-  assert.equal(data("api/v1/index").skus.length,25);
-  assert.equal(Object.keys(data("history")).length,25);
+  assert.equal(data("api/v1/index").skus.length,rules.length);
+  assert.equal(Object.keys(data("history")).length,rules.length);
+  const page = route => fs.readFileSync(file("dist/" + route + "index.html"), "utf8");
+  const sidebar = page("sku/duolingo_super/").match(/<aside class="sku-sidebar"[\s\S]*?<\/aside>/)[0];
+  assert.match(sidebar, /aria-current="page" href="\/sku\/duolingo_super\/"/);
+  assert.equal(data("api/v1/sku/cursor_pro").in_stock_shops, 0);
+  assert.equal(data("api/v1/sku/cursor_pro").total_shops, 1);
+  for (const html of [page(""), page("c/other/"), sidebar]) {
+    for (const sku of Object.keys(otherExamples)) assert.ok(html.includes('href="/sku/' + sku + '/"'), sku);
+    assert.ok(!html.includes('href="/sku/cursor_pro/"'));
+  }
   assert.deepEqual(data("history").gpt_plus_half,[{date:beijingDay(),min:51,avg:51,shops:1}]);
   const [offer] = data("api/v1/sku/gpt_plus_half").offers;
   assert.equal(offer.url, url+"/buy/1?ref=local");

@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-22T08:39:41.736Z",
-  "generated_cst": "2026/12/22 16:39",
+  "generated_at": "2026-12-22T09:22:10.389Z",
+  "generated_cst": "2026/12/22 17:22",
   "sku": "gpt_otp",
   "category": "otp",
   "category_name": "海外接码",
@@ -11,12 +11,12 @@
   "lowest_price": 1.02,
   "lowest_shop": "幻境MirageAI",
   "lowest_url": "https://wzyp.cn/item/w1ztki",
-  "avg_price": 3.19,
+  "avg_price": 3.9,
   "save_percent": null,
-  "in_stock_shops": 3,
-  "total_shops": 4,
-  "in_stock_offers": 5,
-  "total_offers": 6,
+  "in_stock_shops": 4,
+  "total_shops": 5,
+  "in_stock_offers": 6,
+  "total_offers": 7,
   "offers": [
     {
       "shop_id": "ldxp-mirage",
@@ -106,6 +106,24 @@
       "in_stock": true,
       "stock_label": "在售",
       "url": "https://wzyp.cn/item/dg07ix",
+      "tags": []
+    },
+    {
+      "shop_id": "ldxp-aishop86",
+      "shop_name": "AI小店",
+      "platform": "ldxp",
+      "goods_key": "woybgn",
+      "title": "👌【精选】单次codex短信验证码收码 codex收码 codex验证码 codex接马 短信接马",
+      "category_raw": "长效-短效-各类接马",
+      "list_price": 7.2,
+      "fee_rate": 3,
+      "buyer_pays_fee": true,
+      "final_price": 7.42,
+      "pay_mode": "rmb",
+      "stock_count": 838,
+      "in_stock": true,
+      "stock_label": "在售",
+      "url": "https://wzyp.cn/item/woybgn",
       "tags": []
     },
     {

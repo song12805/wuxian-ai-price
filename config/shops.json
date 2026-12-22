@@ -628,5 +628,117 @@
     "platform": "16688",
     "shop_no": "S159512",
     "note": "PiKa Ai快充"
+  },
+  {
+    "id": "s16688-sub4ai",
+    "name": "Sub4AI｜AI订阅与数字权益",
+    "platform": "16688",
+    "shop_no": "SUB4AI",
+    "url": "https://www.16688.com.cn/shop/SUB4AI"
+  },
+  {
+    "id": "s16688-luoerl",
+    "name": "与世隔绝的AI店铺",
+    "platform": "16688",
+    "shop_no": "LUOERL",
+    "url": "https://www.16688.com.cn/shop/LUOERL"
+  },
+  {
+    "id": "s16688-pepperai",
+    "name": "PepperAi",
+    "platform": "16688",
+    "shop_no": "PEPPERAI",
+    "url": "https://www.16688.com.cn/shop/PEPPERAI"
+  },
+  {
+    "id": "s16688-kiss",
+    "name": "Melody",
+    "platform": "16688",
+    "shop_no": "KISS",
+    "url": "https://www.16688.com.cn/shop/KISS"
+  },
+  {
+    "id": "s16688-llidme",
+    "name": "出海账号底价批发 对接：LLID",
+    "platform": "16688",
+    "shop_no": "LLIDME",
+    "url": "https://www.16688.com.cn/shop/LLIDME"
+  },
+  {
+    "id": "s16688-s165977",
+    "name": "Muse老大的小点",
+    "platform": "16688",
+    "shop_no": "S165977",
+    "url": "https://www.16688.com.cn/shop/S165977"
+  },
+  {
+    "id": "s16688-aitopup",
+    "name": "AI 卡券主理人",
+    "platform": "16688",
+    "shop_no": "AITOPUP",
+    "url": "https://www.16688.com.cn/shop/AITOPUP"
+  },
+  {
+    "id": "s16688-s603736",
+    "name": "兔子AI百宝箱-对接TZTZ945",
+    "platform": "16688",
+    "shop_no": "S603736",
+    "url": "https://www.16688.com.cn/shop/S603736"
+  },
+  {
+    "id": "s16688-s394476",
+    "name": "AI技术商家对接-马shunfeng",
+    "platform": "16688",
+    "shop_no": "S394476",
+    "url": "https://www.16688.com.cn/shop/S394476"
+  },
+  {
+    "id": "s16688-s741986",
+    "name": "SIMON的AI小铺",
+    "platform": "16688",
+    "shop_no": "S741986",
+    "url": "https://www.16688.com.cn/shop/S741986"
+  },
+  {
+    "id": "s16688-aizuidijia",
+    "name": "低价AI会员订阅，帮您省钱",
+    "platform": "16688",
+    "shop_no": "AIZUIDIJIA",
+    "url": "https://www.16688.com.cn/shop/AIZUIDIJIA"
+  },
+  {
+    "id": "s16688-s396961",
+    "name": "AI小墨（对接🐴：XIAOMO）",
+    "platform": "16688",
+    "shop_no": "S396961",
+    "url": "https://www.16688.com.cn/shop/S396961"
+  },
+  {
+    "id": "s16688-s229772",
+    "name": "AI创星【代理码1122】",
+    "platform": "16688",
+    "shop_no": "S229772",
+    "url": "https://www.16688.com.cn/shop/S229772"
+  },
+  {
+    "id": "s16688-s569657",
+    "name": "小鸟 ai",
+    "platform": "16688",
+    "shop_no": "S569657",
+    "url": "https://www.16688.com.cn/shop/S569657"
+  },
+  {
+    "id": "s16688-s705608",
+    "name": "yi",
+    "platform": "16688",
+    "shop_no": "S705608",
+    "url": "https://www.16688.com.cn/shop/S705608"
+  },
+  {
+    "id": "s16688-s444368",
+    "name": "伽马AI小铺 对接：GMai",
+    "platform": "16688",
+    "shop_no": "S444368",
+    "url": "https://www.16688.com.cn/shop/S444368"
   }
 ]

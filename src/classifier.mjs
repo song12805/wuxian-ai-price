@@ -3,12 +3,26 @@
  */
 
 const BRAND_PATTERNS = {
-  gpt: /\b(?:chatgpt|gpt|openai|codex)\b|奥特曼/i,
-  claude: /\bclaude\b/i,
+  gpt: /\b(?:chat\s*gpt|gpt|openai|codex)\b|奥特曼/i,
+  claude: /\bclaude(?:code)?\b/i,
   gemini: /\bgemini\b|反重力|antigravity/i,
-  grok: /\b(?:supergrok|grok)\b/i,
+  grok: /\b(?:super)?gr[- ]?[o0]k\b/i,
   muse: /\bmuse\b/i,
   cursor: /\bcursor\b/i,
+  runway: /\brunway(?:ml|gen)?\b/i,
+  elevenlabs: /\b(?:eleven|11)\s*labs\b/i,
+  heygen: /\bheygen\b/i,
+  figma: /\bfigma\b/i,
+  capcut: /\bcapcut\b|剪映\s*国际版/i,
+  kling: /\bkling(?:\b|ai\b)|可灵/i,
+  jimeng: /即梦|\bdreamina\b/i,
+  seedance: /\bseedance(?![a-z])/i,
+  duolingo: /多邻国|\bduolingo\b/i,
+  leonardo: /\bleonardo(?:\b|ai\b)/i,
+  adobe: /\b(?:adobe(?:express|firefly)?|firefly)\b/i,
+  telegram: /\b(?:telegram|tg)\b|电报|纸飞机|飞机\s*(?:大?会员|成品|账号|直登|协议号|号)/i,
+  twitter: /推特|\btwitter\b|(?<!\d\s*)\bx\b(?=\s*(?:账号|帐号|蓝|号|成品|直登|新|老|独享|美区|海外|小号|白号))/i,
+  apple: /\b(?:apple(?:id|giftcard)?|itunes)\b(?!\s*pay\b)|苹果\s*(?:美区|日区|成品)?\s*(?:ID|账号|帐号|礼品卡|礼物卡|充值卡)|(?:美区|日区|港区|海外)\s*(?:成品\s*)?ID\b|美区\s*礼品卡|小火箭/i,
 };
 
 const SKU_BRAND_GROUP = {
@@ -18,6 +32,26 @@ const SKU_BRAND_GROUP = {
   grok: "grok",
   muse: "muse",
   cursor_pro: "cursor",
+  gpt_otp: "gpt",
+  claude_otp: "claude",
+  google_otp: "gemini",
+  runway: "runway",
+  elevenlabs: "elevenlabs",
+  heygen: "heygen",
+  figma: "figma",
+  capcut_pro: "capcut",
+  kling_ai: "kling",
+  jimeng_ai: "jimeng",
+  seedance: "seedance",
+  duolingo_super: "duolingo",
+  leonardo: "leonardo",
+  adobe_firefly: "adobe",
+  adobe_express: "adobe",
+  tg_account: "telegram",
+  tg_premium: "telegram",
+  x_account: "twitter",
+  apple_id: "apple",
+  apple_gift_card: "apple",
 };
 
 function detectBrands(text) {
@@ -26,6 +60,15 @@ function detectBrands(text) {
     if (re.test(text)) hits.push(brand);
   }
   return hits;
+}
+
+// 拆开 FigmaPro100、ClaudeMax5X 等连写形式，保留数字与 X 的连接。
+function splitPlanNames(text) {
+  return String(text || "").replace(/([a-z])(?=\d|(?:pro|plus|premium|team|free|max|ultra|super|unlimited|heavy)(?![a-z]))/gi, "$1 ");
+}
+
+function matchesTitle(rule, title) {
+  return !rule.title_pattern || new RegExp(rule.title_pattern, "iu").test(title);
 }
 
 export function extractTags(title) {
@@ -56,21 +99,30 @@ export function extractTags(title) {
 }
 
 export function classifyItem(item, skuRules) {
-  const title = String(item.title || "");
-  const catRaw = String(item.category_raw || "");
+  const title = splitPlanNames(item.title);
+  const catRaw = splitPlanNames(item.category_raw);
   const titleBrands = detectBrands(title);
   const catBrands = detectBrands(catRaw);
 
-  // 如果店铺分类名同时列了多个品牌（如“GPT/Claude/Gemini 充值专区”），分类名不可信，仅用商品标题匹配！
-  const safeCat = catBrands.length <= 1 ? catRaw : "";
-  const haystack = `${title} ${safeCat}`.toLowerCase();
+  // 即梦标题明确标注 Seedance 时归入具体模型。其他跨品牌组合不参与单品比价。
+  const seedance = titleBrands.length === 2 && titleBrands.includes("seedance") && titleBrands.includes("jimeng");
+  if (titleBrands.length > 1 && !seedance) return null;
+
+  // 住宅 IP、虚拟卡、教育邮箱、提链没有品牌，用各自的标题规则隔离店铺分类。
+  const service = !titleBrands.length && skuRules.find(rule =>
+    rule.category === "other" && !SKU_BRAND_GROUP[rule.sku] && rule.title_pattern && matchesTitle(rule, title)
+  );
+  // 忽略多品牌店铺分类和与标题冲突的分类，避免分类中的套餐名污染标题。
+  const catBrand = catBrands.length === 1 ? catBrands[0] : null;
+  const brand = seedance ? "seedance" : titleBrands[0] || service?.sku || catBrand;
+  const safeCat = catBrands.length > 1 || (catBrand && catBrand !== brand) ? "" : catRaw;
+  const lowerTitle = title.toLowerCase();
+  const haystack = `${lowerTitle} ${safeCat.toLowerCase()}`;
 
   for (const rule of skuRules) {
-    // 0. 跨品牌强隔离：如果标题明确写明了品牌，绝不允许串台到其他品牌 SKU
-    const ruleBrand = SKU_BRAND_GROUP[rule.sku] || SKU_BRAND_GROUP[rule.category] || null;
-    if (ruleBrand && titleBrands.length > 0 && !titleBrands.includes(ruleBrand)) {
-      continue;
-    }
+    // 0. 通用接码服务可跨平台，其余商品不能借其他品牌的套餐词或邮箱信息命中。
+    const ruleBrand = SKU_BRAND_GROUP[rule.sku] || SKU_BRAND_GROUP[rule.category] || rule.sku;
+    if (brand && ruleBrand !== brand && rule.sku !== "ai_otp") continue;
 
     // 1. 过滤明显虚假引流价或异常高价
     if (rule.min_valid_price != null && item.final_price < rule.min_valid_price) continue;
@@ -95,8 +147,8 @@ export function classifyItem(item, skuRules) {
     }
 
     // Additional conditions apply to the title only (shop category names may list other tiers).
-    if (rule.title_pattern && !new RegExp(rule.title_pattern, "iu").test(title)) continue;
-    if (rule.title_exclude?.some((kw) => title.toLowerCase().includes(kw.toLowerCase()))) continue;
+    if (!matchesTitle(rule, title)) continue;
+    if (rule.title_exclude?.some((kw) => lowerTitle.includes(kw.toLowerCase()))) continue;
 
     return {
       sku: rule.sku,

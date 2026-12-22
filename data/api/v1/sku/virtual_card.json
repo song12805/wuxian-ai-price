@@ -1,0 +1,42 @@
+{
+  "generated_at": "2026-12-22T09:22:10.389Z",
+  "generated_cst": "2026/12/22 17:22",
+  "sku": "virtual_card",
+  "category": "other",
+  "category_name": "其他 AI 周边",
+  "name": "试用验证虚拟卡",
+  "desc": "试用、验证或绑定订阅用的虚拟卡，核对卡组织、支持平台与费用。",
+  "official_usd": null,
+  "official_cny": null,
+  "lowest_price": null,
+  "lowest_shop": null,
+  "lowest_url": null,
+  "avg_price": null,
+  "save_percent": null,
+  "in_stock_shops": 0,
+  "total_shops": 1,
+  "in_stock_offers": 0,
+  "total_offers": 1,
+  "offers": [
+    {
+      "shop_id": "ldxp-3GM9S065",
+      "shop_name": "ai不源头（看公告）",
+      "platform": "ldxp",
+      "goods_key": "4abgrw",
+      "title": "0刀虚拟卡【485954,不包任何业务，请测试后批量购买，无质保无售后】",
+      "category_raw": "0刀虚拟卡",
+      "list_price": 2.52,
+      "fee_rate": 3,
+      "buyer_pays_fee": true,
+      "final_price": 2.6,
+      "pay_mode": "rmb",
+      "stock_count": 0,
+      "in_stock": false,
+      "stock_label": "缺货",
+      "url": "https://wzyp.cn/item/4abgrw",
+      "tags": [
+        "无质保"
+      ]
+    }
+  ]
+}

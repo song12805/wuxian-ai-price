@@ -66,7 +66,7 @@ export async function scrape16688Shop(shopCfg) {
       if (g.goods_no == null) throw new Error("Missing 16688 goods_no");
       goods.set(String(g.goods_no), g);
     }
-    if (Number.isFinite(total) ? goods.size >= total : data.list.length < LIMIT) break;
+    if (Number.isFinite(total) ? goods.size >= total : data.list.length !== LIMIT) break;
     if (goods.size === before) throw new Error("Incomplete or repeated 16688 page");
   }
   const result = normalize16688Shop(detail, goods.values(), shopCfg);

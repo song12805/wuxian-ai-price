@@ -1,0 +1,42 @@
+{
+  "generated_at": "2026-12-22T09:22:10.389Z",
+  "generated_cst": "2026/12/22 17:22",
+  "sku": "seedance",
+  "category": "other",
+  "category_name": "其他 AI 周边",
+  "name": "Seedance",
+  "desc": "Seedance 视频模型账号与生成额度，核对模型版本、时长和分辨率。",
+  "official_usd": null,
+  "official_cny": null,
+  "lowest_price": 1920,
+  "lowest_shop": "低价AI会员订阅，帮您省钱",
+  "lowest_url": "https://www.16688.com.cn/shop/AIZUIDIJIA?goods_no=G73359893",
+  "avg_price": 1920,
+  "save_percent": null,
+  "in_stock_shops": 1,
+  "total_shops": 1,
+  "in_stock_offers": 1,
+  "total_offers": 1,
+  "offers": [
+    {
+      "shop_id": "s16688-aizuidijia",
+      "shop_name": "低价AI会员订阅，帮您省钱",
+      "platform": "16688",
+      "goods_key": "G73359893",
+      "title": "日区即梦 94k 积分 成品号 seedance sd2/sd2.5",
+      "category_raw": "",
+      "list_price": 1920,
+      "fee_rate": 0,
+      "fee_unknown": true,
+      "buyer_pays_fee": false,
+      "final_price": 1920,
+      "pay_mode": "rmb",
+      "stock_count": null,
+      "in_stock": true,
+      "stock_label": "在售",
+      "url": "https://www.16688.com.cn/shop/AIZUIDIJIA?goods_no=G73359893",
+      "goods_category_no": "C725802",
+      "tags": []
+    }
+  ]
+}

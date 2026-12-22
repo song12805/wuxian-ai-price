@@ -53,7 +53,8 @@
     "include": [],
     "any_of": ["google", "谷歌", "gmail", "gemini"],
     "exclude": ["成品", "已接码", "已接马"],
-    "title_pattern": "接码|短信验证|otp"
+    "title_pattern": "接码|短信验证|otp",
+    "title_exclude": ["免发短信", "免短信", "无需短信", "自助注册"]
   },
   {
     "sku": "gpt_free",
@@ -96,8 +97,9 @@
     "max_valid_price": 600,
     "include": ["gemini"],
     "any_of": ["pro", "会员", "促销", "订阅", "短效"],
-    "exclude": ["ultra", "接码", "二验"],
-    "title_pattern": "短效|(?:^|[^0-9])(?:[3-9]|1[0-8]|[三四五六七八九]|十[一二三四五六七八]?)\\s*个?月"
+    "exclude": ["ultra", "接码", "二验", "教程", "指南", "攻略"],
+    "title_pattern": "短效|(?:^|[^0-9])(?:[3-9]|1[0-8]|[三四五六七八九]|十[一二三四五六七八]?)\\s*个?月",
+    "title_exclude": ["教程", "指南", "攻略", "玩法"]
   },
   {
     "sku": "antigravity",
@@ -112,7 +114,7 @@
     "any_of": ["antigravity", "反重力"],
     "exclude": ["接码", "接马", "代过", "不支持反重力", "不支持antigravity", "无法使用反重力", "不含反重力", "扫码", "解决方法", "二次验证", "焚诀", "教程", "攻略", "过验证"],
     "title_pattern": "反重力|antigravity",
-    "title_exclude": ["不支持反重力", "不含反重力", "扫码", "解决", "方法", "焚诀", "教程", "过验证"]
+    "title_exclude": ["不支持反重力", "不含反重力", "反重力不可用", "不包反重力", "非反重力", "扫码", "解决", "方法", "焚诀", "教程", "过验证"]
   },
   {
     "sku": "gpt_plus_topup",
@@ -125,7 +127,8 @@
     "max_valid_price": 240,
     "include": ["plus"],
     "any_of": ["直充", "代充", "官方订阅", "正规充值", "自助充值", "续费", "代付", "代开"],
-    "exclude": ["半价", "team", "pro", "成品", "日抛", "短效", "拼车", "接码", "优惠券", "优惠卷", "邀请", "年卡", "grok", "gemini", "claude", "点数", "额度", "codex点数"]
+    "exclude": ["半价", "team", "pro", "成品", "日抛", "短效", "拼车", "接码", "优惠券", "优惠卷", "邀请", "年卡", "grok", "gemini", "claude", "点数", "额度", "codex点数"],
+    "title_exclude": ["go会员", "gpt go", "gptgo"]
   },
   {
     "sku": "gpt_plus_month",
@@ -248,7 +251,8 @@
     "include": ["claude"],
     "any_of": ["pro", "直充", "代充", "成品", "独享", "月付", "月卡"],
     "exclude": ["max", "5x", "20x", "kyc", "接码", "免费", "白号", "普号"],
-    "title_pattern": "claude"
+    "title_pattern": "claude",
+    "title_exclude": ["环境检测", "配置器", "防封"]
   },
   {
     "sku": "claude_max",
@@ -318,6 +322,271 @@
     "exclude": ["接码"]
   },
   {
+    "sku": "us_ip",
+    "category": "other",
+    "category_name": "其他 AI 周边",
+    "name": "住宅 / 美国 IP",
+    "desc": "静态、独享或原生住宅 IP 代理节点，购买前核对地区、流量和有效期。",
+    "official_usd": null,
+    "min_valid_price": 1,
+    "max_valid_price": 1500,
+    "title_pattern": "^(?!.*(?:一号一|账密|普号|成品号|2FA))(?=.*(?:静态|独享|原生|住宅|双\\s*ISP|美国|海外|美区)).*(?:(?<![a-z])IP(?:v\\s*[46])?(?![a-z])|双\\s*ISPIP\\b|代理节点)",
+    "title_exclude": ["教程", "方法", "攻略", "接码", "接马", "短信验证", "仅咨询", "补差价", "1元拍", "软件", "客户端", "源码", "脚本", "检测工具", "注册环境", "住宅ip注册", "ip注册", "普通账号", "资格账号", "半价", "成品号", "邮箱", "gmail", "登入", "登录"]
+  },
+  {
+    "sku": "virtual_card",
+    "category": "other",
+    "category_name": "其他 AI 周边",
+    "name": "试用验证虚拟卡",
+    "desc": "试用、验证或绑定订阅用的虚拟卡，核对卡组织、支持平台与费用。",
+    "official_usd": null,
+    "min_valid_price": 0.5,
+    "max_valid_price": 800,
+    "title_pattern": "虚拟\\s*(?:(?:Visa|Master\\s*Card)\\s*)?(?:信用|借记|支付|银行)?卡|试用卡|验证卡|绑卡(?!服务)|0\\s*月租卡|\\b(?:Visa|Master\\s*Card)\\s*(?:信用卡|卡|预付卡)",
+    "title_exclude": ["教程", "方法", "攻略", "接码", "接马", "短信验证", "仅咨询", "补差价", "1元拍", "实体卡", "礼品卡", "礼物卡", "gift card", "giftcard", "充值卡", "无需绑卡", "免绑卡", "需要绑卡", "plus", "pro", "独享成品", "实卡", "月卡"]
+  },
+  {
+    "sku": "apple_gift_card",
+    "category": "other",
+    "category_name": "其他 AI 周边",
+    "name": "苹果礼品卡",
+    "desc": "Apple 礼品卡与 iTunes 充值卡，核对兑换地区、币种和面值。",
+    "official_usd": null,
+    "min_valid_price": 2,
+    "max_valid_price": 3000,
+    "title_pattern": "(?:苹果|Apple|iTunes|美区).*(?:礼品卡|礼物卡|Gift\\s*Card|充值卡)|(?:礼品卡|礼物卡|Gift\\s*Card).*(?:苹果|Apple|iTunes|美区)",
+    "title_exclude": ["教程", "方法", "攻略", "接码", "接马", "短信验证", "仅咨询", "补差价", "1元拍", "谷歌", "Google Play", "Steam", "Amazon"]
+  },
+  {
+    "sku": "apple_id",
+    "category": "other",
+    "category_name": "其他 AI 周边",
+    "name": "海外苹果 ID",
+    "desc": "海外地区 Apple ID 成品号，核对账号地区、登录权限和恢复方式。",
+    "official_usd": null,
+    "min_valid_price": 0.5,
+    "max_valid_price": 500,
+    "title_pattern": "(?:苹果|Apple|美区|日区|港区|海外|小火箭)\\s*(?:成品\\s*)?ID\\b|(?:苹果|Apple|小火箭)\\s*(?:成品)?(?:账号|帐号|号)",
+    "title_exclude": ["教程", "方法", "攻略", "接码", "接马", "短信验证", "仅咨询", "补差价", "1元拍", "礼品卡", "礼物卡", "充值卡", "gift card", "giftcard"]
+  },
+  {
+    "sku": "x_account",
+    "category": "other",
+    "category_name": "其他 AI 周边",
+    "name": "推特 / X 账号",
+    "desc": "Twitter / X 成品账号及蓝 V 账号，核实注册时间与认证状态。",
+    "official_usd": null,
+    "min_valid_price": 0.5,
+    "max_valid_price": 1500,
+    "title_pattern": "(?:推特|\\bTwitter\\b|(?<!\\d\\s*)\\bX\\b)\\s*(?:老|新|成品|独享|直登|美区|海外|蓝\\s*V)?\\s*(?:账号|帐号|号|蓝\\s*V|蓝标|成品|小号|白号)",
+    "title_exclude": ["教程", "方法", "攻略", "接码", "接马", "短信验证", "仅咨询", "补差价", "1元拍"]
+  },
+  {
+    "sku": "tg_premium",
+    "category": "other",
+    "category_name": "其他 AI 周边",
+    "name": "Telegram Premium",
+    "desc": "Telegram 大会员开通与代充，核对订阅时长及到账方式。",
+    "official_usd": null,
+    "min_valid_price": 3,
+    "max_valid_price": 1200,
+    "title_pattern": "(?:\\b(?:Telegram|TG)\\b|电报|飞机).*(?:Premium|会员)|(?:\\bPremium\\b|大?会员).*(?:\\b(?:Telegram|TG)\\b|电报|纸飞机)",
+    "title_exclude": ["教程", "方法", "攻略", "接码", "接马", "短信验证", "仅咨询", "补差价", "1元拍", "非会员", "非premium", "无会员"]
+  },
+  {
+    "sku": "tg_account",
+    "category": "other",
+    "category_name": "其他 AI 周边",
+    "name": "Telegram 账号",
+    "desc": "Telegram 成品号、直登号或协议号，核对号码归属地与交付格式。",
+    "official_usd": null,
+    "min_valid_price": 0.5,
+    "max_valid_price": 800,
+    "any_of": ["成品", "账号", "帐号", "直登", "协议号", "老号", "新号", "白号", "飞机号", "电报号", "tg号", "telegram号"],
+    "title_pattern": "\\b(?:Telegram|TG)\\b|电报|纸飞机|飞机\\s*(?:成品|账号|直登|协议号|号)",
+    "title_exclude": ["教程", "方法", "攻略", "接码", "接马", "短信验证", "仅咨询", "补差价", "1元拍", "premium", "会员", "大会员", "验证码"]
+  },
+  {
+    "sku": "edu_mail",
+    "category": "other",
+    "category_name": "其他 AI 周边",
+    "name": "教育邮箱",
+    "desc": "学校或学生邮箱成品号，核实域名、使用期限与收信权限。",
+    "official_usd": null,
+    "min_valid_price": 0.5,
+    "max_valid_price": 500,
+    "title_pattern": "(?:教育|学生|(?:\\b|\\.)edu(?:\\.[a-z]{2,})?)\\s*(?:电子)?(?:邮箱|邮件|mail\\b)|\\.edu\\b",
+    "title_exclude": ["教程", "方法", "攻略", "接码", "接马", "短信验证", "仅咨询", "补差价", "1元拍", "代验证", "仅验证", "验证服务", "代认证", "验证链接", "会员号"]
+  },
+  {
+    "sku": "tilian",
+    "category": "other",
+    "category_name": "其他 AI 周边",
+    "name": "提链",
+    "desc": "卡网提链或成品链接提取服务，确认支持的平台和提取次数。",
+    "official_usd": null,
+    "min_valid_price": 0.1,
+    "max_valid_price": 500,
+    "title_pattern": "^[\\s【\\[（(]*(?:卡网|成品|自助|自动|批量|在线|一键|代)*\\s*(?:提链|提取链接)(?:服务|代办|卡密|套餐)?(?:[\\s】\\])）·|/-]*(?:单次|按次|包月|\\d+\\s*次|自动发货|秒发))*[\\s】\\])）]*$",
+    "title_exclude": ["教程", "方法", "攻略", "接码", "接马", "短信验证", "仅咨询", "补差价", "1元拍"]
+  },
+  {
+    "sku": "runway",
+    "category": "other",
+    "category_name": "其他 AI 周边",
+    "name": "Runway",
+    "desc": "Runway 视频生成订阅与积分号，核对套餐和剩余额度。",
+    "official_usd": null,
+    "min_valid_price": 3,
+    "max_valid_price": 3000,
+    "any_of": ["会员", "账号", "帐号", "成品", "积分", "额度", "直充", "代充", "订阅", "月卡", "年卡", "gen-3", "gen3", "gen 3", "unlimited", "pro", "标准版", "无限版"],
+    "title_pattern": "\\bRunway(?:ML|Gen)?\\b",
+    "title_exclude": ["教程", "方法", "攻略", "接码", "接马", "短信验证", "仅咨询", "补差价", "1元拍"]
+  },
+  {
+    "sku": "elevenlabs",
+    "category": "other",
+    "category_name": "其他 AI 周边",
+    "name": "ElevenLabs",
+    "desc": "ElevenLabs 语音合成订阅与积分账号，核对可用字符数和有效期。",
+    "official_usd": null,
+    "min_valid_price": 1,
+    "max_valid_price": 2000,
+    "any_of": ["会员", "账号", "帐号", "成品", "积分", "额度", "直充", "代充", "订阅", "月卡", "年卡", "语音合成", "字符", "点数", "creator", "pro", "credits"],
+    "title_pattern": "\\b(?:Eleven|11)\\s*Labs\\b",
+    "title_exclude": ["教程", "方法", "攻略", "接码", "接马", "短信验证", "仅咨询", "补差价", "1元拍"]
+  },
+  {
+    "sku": "heygen",
+    "category": "other",
+    "category_name": "其他 AI 周边",
+    "name": "HeyGen",
+    "desc": "HeyGen 数字人视频会员与积分账号，核对可生成时长和导出规格。",
+    "official_usd": null,
+    "min_valid_price": 3,
+    "max_valid_price": 2500,
+    "any_of": ["会员", "账号", "帐号", "成品", "积分", "额度", "直充", "代充", "订阅", "月卡", "年卡", "数字人", "creator", "pro", "点数", "credits"],
+    "title_pattern": "\\bHeyGen\\b",
+    "title_exclude": ["教程", "方法", "攻略", "接码", "接马", "短信验证", "仅咨询", "补差价", "1元拍"]
+  },
+  {
+    "sku": "figma",
+    "category": "other",
+    "category_name": "其他 AI 周边",
+    "name": "Figma",
+    "desc": "Figma 专业版或教育版，核对席位类型、编辑权限与到期日。",
+    "official_usd": null,
+    "min_valid_price": 2,
+    "max_valid_price": 1800,
+    "any_of": ["会员", "账号", "帐号", "成品", "积分", "额度", "直充", "代充", "订阅", "月卡", "年卡", "pro", "教育版", "专业版", "席位", "education"],
+    "title_pattern": "\\bFigma\\b",
+    "title_exclude": ["教程", "方法", "攻略", "接码", "接马", "短信验证", "仅咨询", "补差价", "1元拍"]
+  },
+  {
+    "sku": "adobe_firefly",
+    "category": "other",
+    "category_name": "其他 AI 周边",
+    "name": "Adobe Firefly",
+    "desc": "Adobe Firefly 生成式 AI 会员与积分账号，核对积分余额和刷新周期。",
+    "official_usd": null,
+    "min_valid_price": 2,
+    "max_valid_price": 2000,
+    "any_of": ["会员", "账号", "帐号", "成品", "积分", "额度", "直充", "代充", "订阅", "月卡", "年卡", "点数", "pro", "credits"],
+    "title_pattern": "\\b(?:Adobe\\s*)?Firefly\\b",
+    "title_exclude": ["教程", "方法", "攻略", "接码", "接马", "短信验证", "仅咨询", "补差价", "1元拍", "express"]
+  },
+  {
+    "sku": "adobe_express",
+    "category": "other",
+    "category_name": "其他 AI 周边",
+    "name": "Adobe Express",
+    "desc": "Adobe Express 设计会员与账号，核对高级功能和授权期限。",
+    "official_usd": null,
+    "min_valid_price": 2,
+    "max_valid_price": 1500,
+    "any_of": ["会员", "账号", "帐号", "成品", "积分", "额度", "直充", "代充", "订阅", "月卡", "年卡", "premium", "pro", "高级版"],
+    "title_pattern": "\\bAdobe\\s*Express\\b",
+    "title_exclude": ["教程", "方法", "攻略", "接码", "接马", "短信验证", "仅咨询", "补差价", "1元拍", "firefly"]
+  },
+  {
+    "sku": "leonardo",
+    "category": "other",
+    "category_name": "其他 AI 周边",
+    "name": "Leonardo 8500 积分",
+    "desc": "Leonardo AI 积分号及 Artisan、Maestro 套餐，核对实际积分与重置时间。",
+    "official_usd": null,
+    "min_valid_price": 2,
+    "max_valid_price": 2500,
+    "any_of": ["会员", "账号", "帐号", "成品", "积分", "额度", "直充", "代充", "订阅", "月卡", "年卡", "ai", "8500", "artisan", "maestro", "token"],
+    "title_pattern": "\\bLeonardo(?:\\b|AI\\b)",
+    "title_exclude": ["教程", "方法", "攻略", "接码", "接马", "短信验证", "仅咨询", "补差价", "1元拍"]
+  },
+  {
+    "sku": "capcut_pro",
+    "category": "other",
+    "category_name": "其他 AI 周边",
+    "name": "CapCut Pro",
+    "desc": "CapCut（剪映国际版）专业会员、成品号与直充，核对地区和订阅时长。",
+    "official_usd": null,
+    "min_valid_price": 2,
+    "max_valid_price": 1500,
+    "any_of": ["会员", "账号", "帐号", "成品", "积分", "额度", "直充", "代充", "订阅", "月卡", "年卡", "pro", "专业版", "充值"],
+    "title_pattern": "\\bCapCut\\b|剪映\\s*国际版",
+    "title_exclude": ["教程", "方法", "攻略", "接码", "接马", "短信验证", "仅咨询", "补差价", "1元拍"]
+  },
+  {
+    "sku": "kling_ai",
+    "category": "other",
+    "category_name": "其他 AI 周边",
+    "name": "Kling 可灵 AI",
+    "desc": "可灵 AI 视频生成会员与积分号，核对灵感值和有效期。",
+    "official_usd": null,
+    "min_valid_price": 1,
+    "max_valid_price": 3000,
+    "any_of": ["会员", "账号", "帐号", "成品", "积分", "额度", "直充", "代充", "订阅", "月卡", "年卡", "灵感值", "点数", "pro", "credits"],
+    "title_pattern": "\\bKling(?:\\b|AI\\b)|可灵",
+    "title_exclude": ["教程", "方法", "攻略", "接码", "接马", "短信验证", "仅咨询", "补差价", "1元拍"]
+  },
+  {
+    "sku": "seedance",
+    "category": "other",
+    "category_name": "其他 AI 周边",
+    "name": "Seedance",
+    "desc": "Seedance 视频模型账号与生成额度，核对模型版本、时长和分辨率。",
+    "official_usd": null,
+    "min_valid_price": 1,
+    "max_valid_price": 3000,
+    "any_of": ["会员", "账号", "帐号", "成品", "积分", "额度", "直充", "代充", "订阅", "月卡", "年卡", "视频模型", "点数", "次数", "credits"],
+    "title_pattern": "\\bSeedance(?![a-z])",
+    "title_exclude": ["教程", "方法", "攻略", "接码", "接马", "短信验证", "仅咨询", "补差价", "1元拍"]
+  },
+  {
+    "sku": "jimeng_ai",
+    "category": "other",
+    "category_name": "其他 AI 周边",
+    "name": "即梦 Dreamina",
+    "desc": "即梦 / Dreamina 生图与视频会员或积分账号，核对版本与积分期限。",
+    "official_usd": null,
+    "min_valid_price": 1,
+    "max_valid_price": 2000,
+    "any_of": ["会员", "账号", "帐号", "成品", "积分", "额度", "直充", "代充", "订阅", "月卡", "年卡", "点数", "pro", "credits"],
+    "title_pattern": "即梦|\\bDreamina\\b",
+    "title_exclude": ["教程", "方法", "攻略", "接码", "接马", "短信验证", "仅咨询", "补差价", "1元拍", "seedance"]
+  },
+  {
+    "sku": "duolingo_super",
+    "category": "other",
+    "category_name": "其他 AI 周边",
+    "name": "多邻国 Super",
+    "desc": "多邻国 Super 或 Max 订阅、家庭组席位和成品号，核对套餐及剩余时长。",
+    "official_usd": null,
+    "min_valid_price": 2,
+    "max_valid_price": 1600,
+    "any_of": ["super", "max", "家庭", "年卡", "月卡", "成品", "账号", "帐号", "会员", "订阅", "直充", "代充"],
+    "title_pattern": "多邻国|\\bDuolingo\\b",
+    "title_exclude": ["教程", "方法", "攻略", "接码", "接马", "短信验证", "仅咨询", "补差价", "1元拍"]
+  },
+  {
     "sku": "mail_account",
     "category": "mail",
     "category_name": "海外邮箱",
@@ -327,8 +596,9 @@
     "min_valid_price": 0.05,
     "max_valid_price": 120,
     "include": [],
-    "any_of": ["gmail", "outlook", "微软邮箱", "谷歌邮箱", "edu邮箱"],
-    "exclude": ["gpt", "claude", "gemini", "grok", "cursor", "plus", "pro", "接码"]
+    "any_of": ["gmail", "outlook", "微软邮箱", "谷歌邮箱"],
+    "exclude": ["gpt", "claude", "gemini", "grok", "cursor", "plus", "pro", "接码", "edu邮箱", "教育邮箱", ".edu", "学生邮箱"],
+    "title_exclude": ["edu 邮箱", "教程", "方法", "攻略", "仅咨询", "补差价", "1元拍"]
   },
   {
     "sku": "ai_otp",

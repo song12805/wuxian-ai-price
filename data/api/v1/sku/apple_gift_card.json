@@ -1,0 +1,40 @@
+{
+  "generated_at": "2026-12-22T09:22:10.389Z",
+  "generated_cst": "2026/12/22 17:22",
+  "sku": "apple_gift_card",
+  "category": "other",
+  "category_name": "其他 AI 周边",
+  "name": "苹果礼品卡",
+  "desc": "Apple 礼品卡与 iTunes 充值卡，核对兑换地区、币种和面值。",
+  "official_usd": null,
+  "official_cny": null,
+  "lowest_price": 129.78,
+  "lowest_shop": "ai不源头（看公告）",
+  "lowest_url": "https://wzyp.cn/item/kt8qwj",
+  "avg_price": 129.78,
+  "save_percent": null,
+  "in_stock_shops": 1,
+  "total_shops": 1,
+  "in_stock_offers": 1,
+  "total_offers": 1,
+  "offers": [
+    {
+      "shop_id": "ldxp-3GM9S065",
+      "shop_name": "ai不源头（看公告）",
+      "platform": "ldxp",
+      "goods_key": "kt8qwj",
+      "title": "苹果礼品卡iTunes Gift Card-500里拉",
+      "category_raw": "G纯手工正规代充！！！",
+      "list_price": 126,
+      "fee_rate": 3,
+      "buyer_pays_fee": true,
+      "final_price": 129.78,
+      "pay_mode": "rmb",
+      "stock_count": 21,
+      "in_stock": true,
+      "stock_label": "在售",
+      "url": "https://wzyp.cn/item/kt8qwj",
+      "tags": []
+    }
+  ]
+}

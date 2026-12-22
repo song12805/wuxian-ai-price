@@ -99,6 +99,10 @@
         bar.scrollLeft = current.getBoundingClientRect().left - bar.getBoundingClientRect().left
           + (current.offsetWidth - bar.clientWidth) / 2;
       }
+      if (bar?.classList.contains("sibling-bar") && bar.scrollHeight > bar.clientHeight) {
+        bar.scrollTop += current.getBoundingClientRect().top - bar.getBoundingClientRect().top
+          + (current.offsetHeight - bar.clientHeight) / 2;
+      }
     }
 
     // Preserve the column labels when informational tables stack on narrow screens.
