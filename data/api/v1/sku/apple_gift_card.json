@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-23T09:58:41.245Z",
-  "generated_cst": "2026/12/23 17:58",
+  "generated_at": "2026-12-23T19:02:54.583Z",
+  "generated_cst": "2026/12/24 03:02",
   "sku": "apple_gift_card",
   "category": "other",
   "category_name": "其他 AI 周边",
@@ -11,12 +11,12 @@
   "lowest_price": 54.6,
   "lowest_shop": "速速上车ai源头专卖——缺货点击进店选购其他渠道——应有尽有",
   "lowest_url": "https://www.16688.com.cn/goods/G53423830",
-  "avg_price": 107.03,
+  "avg_price": 110.45,
   "save_percent": null,
-  "in_stock_shops": 3,
-  "total_shops": 3,
-  "in_stock_offers": 23,
-  "total_offers": 23,
+  "in_stock_shops": 4,
+  "total_shops": 4,
+  "in_stock_offers": 26,
+  "total_offers": 26,
   "offers": [
     {
       "shop_id": "s16688-susuai",
@@ -99,6 +99,28 @@
       "url": "https://www.16688.com.cn/goods/G28265048",
       "goods_category_no": "C577679",
       "tags": []
+    },
+    {
+      "shop_id": "s16688-s379487",
+      "shop_name": "悟道啦",
+      "platform": "16688",
+      "goods_key": "G83405445",
+      "title": "苹果美区10面额礼品卡",
+      "category_raw": "",
+      "list_price": 91.25,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 91.25,
+      "pay_mode": "rmb",
+      "stock_count": null,
+      "in_stock": true,
+      "stock_label": "在售",
+      "url": "https://www.16688.com.cn/goods/G83405445",
+      "goods_category_no": "C373304",
+      "tags": [
+        "美区"
+      ]
     },
     {
       "shop_id": "s16688-susuai",
@@ -419,6 +441,28 @@
       "tags": []
     },
     {
+      "shop_id": "s16688-s379487",
+      "shop_name": "悟道啦",
+      "platform": "16688",
+      "goods_key": "G69244051",
+      "title": "苹果美区15面额礼品卡",
+      "category_raw": "",
+      "list_price": 137.5,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 137.5,
+      "pay_mode": "rmb",
+      "stock_count": null,
+      "in_stock": true,
+      "stock_label": "在售",
+      "url": "https://www.16688.com.cn/goods/G69244051",
+      "goods_category_no": "C373304",
+      "tags": [
+        "美区"
+      ]
+    },
+    {
       "shop_id": "s16688-susuai",
       "shop_name": "速速上车ai源头专卖——缺货点击进店选购其他渠道——应有尽有",
       "platform": "16688",
@@ -456,6 +500,28 @@
       "stock_label": "在售",
       "url": "https://www.16688.com.cn/goods/G50799548",
       "goods_category_no": "C972388",
+      "tags": [
+        "美区"
+      ]
+    },
+    {
+      "shop_id": "s16688-s379487",
+      "shop_name": "悟道啦",
+      "platform": "16688",
+      "goods_key": "G77220924",
+      "title": "苹果美区20面额礼品卡",
+      "category_raw": "",
+      "list_price": 181.25,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 181.25,
+      "pay_mode": "rmb",
+      "stock_count": null,
+      "in_stock": true,
+      "stock_label": "在售",
+      "url": "https://www.16688.com.cn/goods/G77220924",
+      "goods_category_no": "C373304",
       "tags": [
         "美区"
       ]

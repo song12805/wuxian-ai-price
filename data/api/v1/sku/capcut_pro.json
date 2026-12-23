@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-23T09:58:41.245Z",
-  "generated_cst": "2026/12/23 17:58",
+  "generated_at": "2026-12-23T19:02:54.583Z",
+  "generated_cst": "2026/12/24 03:02",
   "sku": "capcut_pro",
   "category": "other",
   "category_name": "其他 AI 周边",
@@ -11,12 +11,12 @@
   "lowest_price": 14.19,
   "lowest_shop": "数卡星球",
   "lowest_url": "https://www.16688.com.cn/goods/G32055162",
-  "avg_price": 24.61,
+  "avg_price": 23.08,
   "save_percent": null,
-  "in_stock_shops": 9,
-  "total_shops": 10,
-  "in_stock_offers": 18,
-  "total_offers": 20,
+  "in_stock_shops": 11,
+  "total_shops": 12,
+  "in_stock_offers": 22,
+  "total_offers": 24,
   "offers": [
     {
       "shop_id": "s16688-s833876",
@@ -60,6 +60,28 @@
       "url": "https://www.16688.com.cn/goods/G82972825",
       "goods_category_no": "",
       "tags": []
+    },
+    {
+      "shop_id": "s16688-aizuidijia",
+      "shop_name": "低价AI会员订阅，帮您省钱",
+      "platform": "16688",
+      "goods_key": "G61696547",
+      "title": "自营 Capcut Pro 一个月 成品 独享",
+      "category_raw": "",
+      "list_price": 15.3,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 15.3,
+      "pay_mode": "rmb",
+      "stock_count": null,
+      "in_stock": true,
+      "stock_label": "在售",
+      "url": "https://www.16688.com.cn/goods/G61696547",
+      "goods_category_no": "C843066",
+      "tags": [
+        "独享成品号"
+      ]
     },
     {
       "shop_id": "s16688-s229772",
@@ -127,6 +149,72 @@
       "goods_category_no": "C533744",
       "tags": [
         "质保30天",
+        "独享成品号"
+      ]
+    },
+    {
+      "shop_id": "16688-S237447",
+      "shop_name": "有求必应的打工人",
+      "platform": "16688",
+      "goods_key": "G62091084",
+      "title": "自营 Capcut Pro 一个月 成品 独享",
+      "category_raw": "",
+      "list_price": 16.27,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 16.27,
+      "pay_mode": "rmb",
+      "stock_count": null,
+      "in_stock": true,
+      "stock_label": "在售",
+      "url": "https://www.16688.com.cn/goods/G62091084",
+      "goods_category_no": "",
+      "tags": [
+        "独享成品号"
+      ]
+    },
+    {
+      "shop_id": "s16688-s751933",
+      "shop_name": "云边AI小卖部｜反重力Gemini·OpenAI Plus/Team·Claude自动发卡",
+      "platform": "16688",
+      "goods_key": "G73156072",
+      "title": "自营 Capcut Pro 一个月 成品 独享",
+      "category_raw": "",
+      "list_price": 16.55,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 16.55,
+      "pay_mode": "rmb",
+      "stock_count": null,
+      "in_stock": true,
+      "stock_label": "在售",
+      "url": "https://www.16688.com.cn/goods/G73156072",
+      "goods_category_no": "C901696",
+      "tags": [
+        "独享成品号"
+      ]
+    },
+    {
+      "shop_id": "s16688-s229772",
+      "shop_name": "AI创星【代理码1122】",
+      "platform": "16688",
+      "goods_key": "G10829173",
+      "title": "自营 Capcut Pro 一个月 成品 独享",
+      "category_raw": "",
+      "list_price": 16.56,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 16.56,
+      "pay_mode": "rmb",
+      "stock_count": null,
+      "in_stock": true,
+      "stock_label": "在售",
+      "url": "https://www.16688.com.cn/goods/G10829173",
+      "goods_category_no": "C571640",
+      "tags": [
         "独享成品号"
       ]
     },

@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-23T09:58:41.245Z",
-  "generated_cst": "2026/12/23 17:58",
-  "duration_ms": 4916,
+  "generated_at": "2026-12-23T19:02:54.583Z",
+  "generated_cst": "2026/12/24 03:02",
+  "duration_ms": 6350,
   "stats": {
     "shops_configured": 235,
     "shops_attempted": 1,
@@ -10,8 +10,8 @@
     "shops_available": 233,
     "shops_fallback": 0,
     "success_rate": 100,
-    "raw_items": 11075,
-    "matched_items": 7630,
+    "raw_items": 11227,
+    "matched_items": 7745,
     "active_skus": 36
   },
   "skus": [
@@ -26,12 +26,12 @@
       "lowest_price": 56,
       "lowest_shop": "aisou.pro",
       "lowest_url": "https://aisou.pro/?cid=recommend&mid=88",
-      "avg_price": 67.76,
+      "avg_price": 67.69,
       "save_percent": null,
-      "in_stock_shops": 23,
-      "total_shops": 23,
-      "in_stock_offers": 53,
-      "total_offers": 53
+      "in_stock_shops": 24,
+      "total_shops": 24,
+      "in_stock_offers": 54,
+      "total_offers": 54
     },
     {
       "sku": "gpt_otp",
@@ -98,12 +98,12 @@
       "lowest_price": 0.02,
       "lowest_shop": "蚂蚁AI",
       "lowest_url": "https://wzyp.cn/item/mft8ka",
-      "avg_price": 0.66,
+      "avg_price": 0.63,
       "save_percent": null,
-      "in_stock_shops": 10,
-      "total_shops": 11,
-      "in_stock_offers": 16,
-      "total_offers": 17
+      "in_stock_shops": 11,
+      "total_shops": 12,
+      "in_stock_offers": 17,
+      "total_offers": 19
     },
     {
       "sku": "claude_free",
@@ -116,7 +116,7 @@
       "lowest_price": 1.7,
       "lowest_shop": "Claude Pro独享席位·Claude Max独享席位·Claude Ultra独享席位·美国云Mac mini电脑方案·美国家宽直发·代理对接：sss333",
       "lowest_url": "https://www.16688.com.cn/goods/G66228581",
-      "avg_price": 17.87,
+      "avg_price": 17.9,
       "save_percent": null,
       "in_stock_shops": 43,
       "total_shops": 47,
@@ -134,12 +134,12 @@
       "lowest_price": 25.75,
       "lowest_shop": "知识平权ai小店铺",
       "lowest_url": "https://wzyp.cn/item/cdwmhe",
-      "avg_price": 63.33,
+      "avg_price": 62.37,
       "save_percent": null,
-      "in_stock_shops": 20,
-      "total_shops": 62,
-      "in_stock_offers": 40,
-      "total_offers": 195
+      "in_stock_shops": 21,
+      "total_shops": 58,
+      "in_stock_offers": 37,
+      "total_offers": 173
     },
     {
       "sku": "antigravity",
@@ -152,12 +152,12 @@
       "lowest_price": 17.64,
       "lowest_shop": "土豆AI小铺",
       "lowest_url": "https://www.16688.com.cn/goods/G82989376",
-      "avg_price": 146.61,
+      "avg_price": 143.18,
       "save_percent": null,
-      "in_stock_shops": 61,
+      "in_stock_shops": 63,
       "total_shops": 71,
-      "in_stock_offers": 247,
-      "total_offers": 377
+      "in_stock_offers": 244,
+      "total_offers": 380
     },
     {
       "sku": "gpt_plus_topup",
@@ -170,12 +170,12 @@
       "lowest_price": 60.6,
       "lowest_shop": "AI创星【代理码1122】",
       "lowest_url": "https://www.16688.com.cn/goods/G30949778",
-      "avg_price": 128.33,
+      "avg_price": 128.65,
       "save_percent": 58,
-      "in_stock_shops": 133,
-      "total_shops": 137,
-      "in_stock_offers": 445,
-      "total_offers": 510
+      "in_stock_shops": 123,
+      "total_shops": 136,
+      "in_stock_offers": 426,
+      "total_offers": 519
     },
     {
       "sku": "gpt_plus_month",
@@ -188,12 +188,12 @@
       "lowest_price": 26.29,
       "lowest_shop": "AI创星【代理码1122】",
       "lowest_url": "https://www.16688.com.cn/goods/G26875752",
-      "avg_price": 78.41,
+      "avg_price": 78.81,
       "save_percent": 82,
-      "in_stock_shops": 117,
-      "total_shops": 127,
-      "in_stock_offers": 631,
-      "total_offers": 781
+      "in_stock_shops": 116,
+      "total_shops": 126,
+      "in_stock_offers": 654,
+      "total_offers": 790
     },
     {
       "sku": "gpt_plus_short",
@@ -203,15 +203,15 @@
       "desc": "几小时至数天有效的临时 Plus 号，价格低但多为仅保首登，仅适合应急测试。",
       "official_usd": null,
       "official_cny": null,
-      "lowest_price": 3,
-      "lowest_shop": "AI创星【代理码1122】",
-      "lowest_url": "https://www.16688.com.cn/goods/G48040399",
-      "avg_price": 25.22,
+      "lowest_price": 8.76,
+      "lowest_shop": "蚂蚁AI",
+      "lowest_url": "https://wzyp.cn/item/ed4dat",
+      "avg_price": 22.72,
       "save_percent": null,
-      "in_stock_shops": 47,
-      "total_shops": 65,
-      "in_stock_offers": 138,
-      "total_offers": 306
+      "in_stock_shops": 50,
+      "total_shops": 66,
+      "in_stock_offers": 179,
+      "total_offers": 318
     },
     {
       "sku": "gpt_pro_100",
@@ -224,12 +224,12 @@
       "lowest_price": 513,
       "lowest_shop": "低价AI会员订阅，帮您省钱",
       "lowest_url": "https://www.16688.com.cn/goods/G63388739",
-      "avg_price": 658.65,
+      "avg_price": 660.64,
       "save_percent": 29,
-      "in_stock_shops": 136,
-      "total_shops": 149,
-      "in_stock_offers": 515,
-      "total_offers": 576
+      "in_stock_shops": 134,
+      "total_shops": 150,
+      "in_stock_offers": 484,
+      "total_offers": 563
     },
     {
       "sku": "gpt_pro_200",
@@ -242,12 +242,12 @@
       "lowest_price": 532.86,
       "lowest_shop": "土豆AI小铺",
       "lowest_url": "https://www.16688.com.cn/goods/G90711350",
-      "avg_price": 1145.86,
+      "avg_price": 1144.52,
       "save_percent": 63,
       "in_stock_shops": 133,
       "total_shops": 145,
-      "in_stock_offers": 493,
-      "total_offers": 539
+      "in_stock_offers": 498,
+      "total_offers": 543
     },
     {
       "sku": "gpt_team",
@@ -260,12 +260,12 @@
       "lowest_price": 6,
       "lowest_shop": "AI客栈",
       "lowest_url": "https://www.16688.com.cn/goods/G80172845",
-      "avg_price": 148.18,
+      "avg_price": 156.11,
       "save_percent": 97,
-      "in_stock_shops": 60,
-      "total_shops": 77,
-      "in_stock_offers": 219,
-      "total_offers": 456
+      "in_stock_shops": 55,
+      "total_shops": 74,
+      "in_stock_offers": 201,
+      "total_offers": 439
     },
     {
       "sku": "codex_credit",
@@ -278,12 +278,12 @@
       "lowest_price": 1,
       "lowest_shop": "AI创星【代理码1122】",
       "lowest_url": "https://www.16688.com.cn/goods/G90103664",
-      "avg_price": 178.9,
+      "avg_price": 181.2,
       "save_percent": null,
-      "in_stock_shops": 102,
-      "total_shops": 107,
-      "in_stock_offers": 620,
-      "total_offers": 683
+      "in_stock_shops": 105,
+      "total_shops": 111,
+      "in_stock_offers": 654,
+      "total_offers": 716
     },
     {
       "sku": "gemini_pro",
@@ -296,12 +296,12 @@
       "lowest_price": 10.3,
       "lowest_shop": "大白AI货源（招代理）",
       "lowest_url": "https://wzyp.cn/item/itt0ep",
-      "avg_price": 123.4,
+      "avg_price": 120.67,
       "save_percent": 93,
-      "in_stock_shops": 91,
-      "total_shops": 100,
-      "in_stock_offers": 201,
-      "total_offers": 270
+      "in_stock_shops": 94,
+      "total_shops": 103,
+      "in_stock_offers": 202,
+      "total_offers": 272
     },
     {
       "sku": "gemini_ultra",
@@ -314,12 +314,12 @@
       "lowest_price": 480,
       "lowest_shop": "柠檬AI",
       "lowest_url": "https://www.16688.com.cn/goods/G67751132",
-      "avg_price": 972.81,
+      "avg_price": 1039.97,
       "save_percent": 34,
       "in_stock_shops": 61,
-      "total_shops": 66,
-      "in_stock_offers": 214,
-      "total_offers": 261
+      "total_shops": 70,
+      "in_stock_offers": 204,
+      "total_offers": 278
     },
     {
       "sku": "claude_pro",
@@ -332,12 +332,12 @@
       "lowest_price": 30,
       "lowest_shop": "AI哈哈小胖（诚招代理）",
       "lowest_url": "https://www.16688.com.cn/goods/G83032855",
-      "avg_price": 251.56,
+      "avg_price": 252.04,
       "save_percent": 79,
       "in_stock_shops": 64,
-      "total_shops": 75,
-      "in_stock_offers": 211,
-      "total_offers": 272
+      "total_shops": 74,
+      "in_stock_offers": 208,
+      "total_offers": 270
     },
     {
       "sku": "claude_max",
@@ -350,12 +350,12 @@
       "lowest_price": 328.78,
       "lowest_shop": "ai不源头（看公告）",
       "lowest_url": "https://wzyp.cn/item/z81kti",
-      "avg_price": 1452.17,
+      "avg_price": 1453.12,
       "save_percent": 55,
       "in_stock_shops": 68,
       "total_shops": 70,
-      "in_stock_offers": 296,
-      "total_offers": 306
+      "in_stock_offers": 297,
+      "total_offers": 307
     },
     {
       "sku": "claude_kyc",
@@ -386,12 +386,12 @@
       "lowest_price": 52.5,
       "lowest_shop": "低价AI会员订阅，帮您省钱",
       "lowest_url": "https://www.16688.com.cn/goods/G32561901",
-      "avg_price": 346.63,
+      "avg_price": 353.31,
       "save_percent": 76,
-      "in_stock_shops": 45,
-      "total_shops": 47,
-      "in_stock_offers": 146,
-      "total_offers": 174
+      "in_stock_shops": 46,
+      "total_shops": 48,
+      "in_stock_offers": 148,
+      "total_offers": 176
     },
     {
       "sku": "muse_account",
@@ -402,14 +402,14 @@
       "official_usd": null,
       "official_cny": null,
       "lowest_price": 0.1,
-      "lowest_shop": "AI创星【代理码1122】",
-      "lowest_url": "https://www.16688.com.cn/goods/G40422111",
-      "avg_price": 14.88,
+      "lowest_shop": "土豆AI小铺",
+      "lowest_url": "https://www.16688.com.cn/goods/G21653819",
+      "avg_price": 14.16,
       "save_percent": null,
       "in_stock_shops": 73,
       "total_shops": 78,
-      "in_stock_offers": 426,
-      "total_offers": 561
+      "in_stock_offers": 435,
+      "total_offers": 611
     },
     {
       "sku": "cursor_pro",
@@ -476,12 +476,12 @@
       "lowest_price": 54.6,
       "lowest_shop": "速速上车ai源头专卖——缺货点击进店选购其他渠道——应有尽有",
       "lowest_url": "https://www.16688.com.cn/goods/G53423830",
-      "avg_price": 107.03,
+      "avg_price": 110.45,
       "save_percent": null,
-      "in_stock_shops": 3,
-      "total_shops": 3,
-      "in_stock_offers": 23,
-      "total_offers": 23
+      "in_stock_shops": 4,
+      "total_shops": 4,
+      "in_stock_offers": 26,
+      "total_offers": 26
     },
     {
       "sku": "apple_id",
@@ -515,9 +515,9 @@
       "avg_price": 2.65,
       "save_percent": null,
       "in_stock_shops": 5,
-      "total_shops": 12,
+      "total_shops": 13,
       "in_stock_offers": 5,
-      "total_offers": 14
+      "total_offers": 16
     },
     {
       "sku": "tg_premium",
@@ -602,12 +602,12 @@
       "lowest_price": 458.7,
       "lowest_shop": "数卡星球",
       "lowest_url": "https://www.16688.com.cn/goods/G95897287",
-      "avg_price": 479.55,
+      "avg_price": 493.45,
       "save_percent": null,
-      "in_stock_shops": 2,
-      "total_shops": 2,
-      "in_stock_offers": 2,
-      "total_offers": 2
+      "in_stock_shops": 3,
+      "total_shops": 3,
+      "in_stock_offers": 3,
+      "total_offers": 3
     },
     {
       "sku": "elevenlabs",
@@ -728,12 +728,12 @@
       "lowest_price": 14.19,
       "lowest_shop": "数卡星球",
       "lowest_url": "https://www.16688.com.cn/goods/G32055162",
-      "avg_price": 24.61,
+      "avg_price": 23.08,
       "save_percent": null,
-      "in_stock_shops": 9,
-      "total_shops": 10,
-      "in_stock_offers": 18,
-      "total_offers": 20
+      "in_stock_shops": 11,
+      "total_shops": 12,
+      "in_stock_offers": 22,
+      "total_offers": 24
     },
     {
       "sku": "kling_ai",
@@ -816,14 +816,14 @@
       "official_usd": null,
       "official_cny": null,
       "lowest_price": 0.05,
-      "lowest_shop": "Muse老大的小点",
-      "lowest_url": "https://www.16688.com.cn/goods/G91930072",
-      "avg_price": 13.14,
+      "lowest_shop": "AI渠道供货商",
+      "lowest_url": "https://www.16688.com.cn/goods/G84240067",
+      "avg_price": 13.45,
       "save_percent": null,
-      "in_stock_shops": 80,
+      "in_stock_shops": 81,
       "total_shops": 94,
-      "in_stock_offers": 456,
-      "total_offers": 779
+      "in_stock_offers": 481,
+      "total_offers": 792
     },
     {
       "sku": "ai_otp",
@@ -836,12 +836,12 @@
       "lowest_price": 0.38,
       "lowest_shop": "AI贝贝【对接：aibeibei】",
       "lowest_url": "https://www.16688.com.cn/goods/G33233930",
-      "avg_price": 7.39,
+      "avg_price": 7.32,
       "save_percent": null,
-      "in_stock_shops": 38,
-      "total_shops": 41,
-      "in_stock_offers": 105,
-      "total_offers": 144
+      "in_stock_shops": 39,
+      "total_shops": 42,
+      "in_stock_offers": 106,
+      "total_offers": 145
     }
   ],
   "errors": []

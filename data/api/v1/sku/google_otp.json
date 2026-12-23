@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-23T09:58:41.245Z",
-  "generated_cst": "2026/12/23 17:58",
+  "generated_at": "2026-12-23T19:02:54.583Z",
+  "generated_cst": "2026/12/24 03:02",
   "sku": "google_otp",
   "category": "otp",
   "category_name": "海外接码",
@@ -31,9 +31,9 @@
       "buyer_pays_fee": false,
       "final_price": 8.98,
       "pay_mode": "rmb",
-      "stock_count": 90,
+      "stock_count": 82,
       "in_stock": true,
-      "stock_label": "库存 90",
+      "stock_label": "库存 82",
       "url": "https://www.16688.com.cn/goods/G82239422",
       "goods_category_no": "C171874",
       "tags": [
@@ -54,9 +54,9 @@
       "buyer_pays_fee": false,
       "final_price": 8.98,
       "pay_mode": "rmb",
-      "stock_count": 90,
+      "stock_count": 82,
       "in_stock": true,
-      "stock_label": "库存 90",
+      "stock_label": "库存 82",
       "url": "https://www.16688.com.cn/goods/G82239422",
       "goods_category_no": "C171874",
       "tags": [

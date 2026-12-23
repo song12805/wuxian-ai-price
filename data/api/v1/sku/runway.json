@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-23T09:58:41.245Z",
-  "generated_cst": "2026/12/23 17:58",
+  "generated_at": "2026-12-23T19:02:54.583Z",
+  "generated_cst": "2026/12/24 03:02",
   "sku": "runway",
   "category": "other",
   "category_name": "其他 AI 周边",
@@ -11,12 +11,12 @@
   "lowest_price": 458.7,
   "lowest_shop": "数卡星球",
   "lowest_url": "https://www.16688.com.cn/goods/G95897287",
-  "avg_price": 479.55,
+  "avg_price": 493.45,
   "save_percent": null,
-  "in_stock_shops": 2,
-  "total_shops": 2,
-  "in_stock_offers": 2,
-  "total_offers": 2,
+  "in_stock_shops": 3,
+  "total_shops": 3,
+  "in_stock_offers": 3,
+  "total_offers": 3,
   "offers": [
     {
       "shop_id": "s16688-s833876",
@@ -58,6 +58,28 @@
       "stock_label": "在售",
       "url": "https://www.16688.com.cn/goods/G37169242",
       "goods_category_no": "C704943",
+      "tags": [
+        "质保30天"
+      ]
+    },
+    {
+      "shop_id": "s16688-s379487",
+      "shop_name": "悟道啦",
+      "platform": "16688",
+      "goods_key": "G17523356",
+      "title": "Runway Pro 12个月（质保30天）｜人工发货",
+      "category_raw": "",
+      "list_price": 521.25,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 521.25,
+      "pay_mode": "rmb",
+      "stock_count": null,
+      "in_stock": true,
+      "stock_label": "在售",
+      "url": "https://www.16688.com.cn/goods/G17523356",
+      "goods_category_no": "C557388",
       "tags": [
         "质保30天"
       ]
