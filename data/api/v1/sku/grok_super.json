@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-22T20:58:10.721Z",
-  "generated_cst": "2026/12/23 04:58",
+  "generated_at": "2026-12-23T01:24:50.001Z",
+  "generated_cst": "2026/12/23 09:24",
   "sku": "grok_super",
   "category": "grok",
   "category_name": "xAI Grok",
@@ -53,9 +53,9 @@
       "buyer_pays_fee": false,
       "final_price": 53.5,
       "pay_mode": "rmb",
-      "stock_count": 11,
+      "stock_count": 9,
       "in_stock": true,
-      "stock_label": "库存 11",
+      "stock_label": "库存 9",
       "url": "https://www.16688.com.cn/goods/G61552816",
       "goods_category_no": "C411012",
       "tags": [
@@ -75,9 +75,9 @@
       "buyer_pays_fee": false,
       "final_price": 54.5,
       "pay_mode": "rmb",
-      "stock_count": 11,
+      "stock_count": 9,
       "in_stock": true,
-      "stock_label": "库存 11",
+      "stock_label": "库存 9",
       "url": "https://www.16688.com.cn/goods/G27115025",
       "goods_category_no": "C411012",
       "tags": [
@@ -132,29 +132,6 @@
       ]
     },
     {
-      "shop_id": "s16688-aiexpress",
-      "shop_name": "AI极速补给站",
-      "platform": "16688",
-      "goods_key": "G72984620",
-      "title": "🔥🔥🔥【美区官方充值】 G.rok Plus 8美金套餐 一个月（可开票）",
-      "category_raw": "",
-      "list_price": 57.2,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 57.2,
-      "pay_mode": "rmb",
-      "stock_count": 9,
-      "in_stock": true,
-      "stock_label": "库存 9",
-      "url": "https://www.16688.com.cn/goods/G72984620",
-      "goods_category_no": "C174065",
-      "tags": [
-        "美区",
-        "可开票"
-      ]
-    },
-    {
       "shop_id": "s16688-kiss",
       "shop_name": "Melody",
       "platform": "16688",
@@ -172,6 +149,29 @@
       "stock_label": "库存 9",
       "url": "https://www.16688.com.cn/goods/G80703358",
       "goods_category_no": "C598604",
+      "tags": [
+        "美区",
+        "可开票"
+      ]
+    },
+    {
+      "shop_id": "s16688-aiexpress",
+      "shop_name": "AI极速补给站",
+      "platform": "16688",
+      "goods_key": "G72984620",
+      "title": "🔥🔥🔥【美区官方充值】 G.rok Plus 8美金套餐 一个月（可开票）",
+      "category_raw": "",
+      "list_price": 57.2,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 57.2,
+      "pay_mode": "rmb",
+      "stock_count": 9,
+      "in_stock": true,
+      "stock_label": "库存 9",
+      "url": "https://www.16688.com.cn/goods/G72984620",
+      "goods_category_no": "C174065",
       "tags": [
         "美区",
         "可开票"
@@ -279,9 +279,9 @@
       "buyer_pays_fee": false,
       "final_price": 59.8,
       "pay_mode": "rmb",
-      "stock_count": 11,
+      "stock_count": 9,
       "in_stock": true,
-      "stock_label": "库存 11",
+      "stock_label": "库存 9",
       "url": "https://www.16688.com.cn/goods/G29079793",
       "goods_category_no": "C755040",
       "tags": [
@@ -438,9 +438,9 @@
       "buyer_pays_fee": false,
       "final_price": 62.4,
       "pay_mode": "rmb",
-      "stock_count": 11,
+      "stock_count": 9,
       "in_stock": true,
-      "stock_label": "库存 11",
+      "stock_label": "库存 9",
       "url": "https://www.16688.com.cn/goods/G32315138",
       "goods_category_no": "C114257",
       "tags": [
@@ -527,9 +527,9 @@
       "buyer_pays_fee": false,
       "final_price": 65,
       "pay_mode": "rmb",
-      "stock_count": 11,
+      "stock_count": 9,
       "in_stock": true,
-      "stock_label": "库存 11",
+      "stock_label": "库存 9",
       "url": "https://www.16688.com.cn/goods/G30792899",
       "goods_category_no": "C701933",
       "tags": [
@@ -864,28 +864,6 @@
       ]
     },
     {
-      "shop_id": "s16688-s981397",
-      "shop_name": "长虹AI",
-      "platform": "16688",
-      "goods_key": "G87069241",
-      "title": "【官充】Gro Plus 8刀 月卡 【质保订阅30天】",
-      "category_raw": "",
-      "list_price": 70.4,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 70.4,
-      "pay_mode": "rmb",
-      "stock_count": 4,
-      "in_stock": true,
-      "stock_label": "库存 4",
-      "url": "https://www.16688.com.cn/goods/G87069241",
-      "goods_category_no": "C235435",
-      "tags": [
-        "质保30天"
-      ]
-    },
-    {
       "shop_id": "s16688-s627299",
       "shop_name": "AI杂货铺",
       "platform": "16688",
@@ -947,6 +925,28 @@
       "stock_label": "库存 4",
       "url": "https://www.16688.com.cn/goods/G56294802",
       "goods_category_no": "",
+      "tags": [
+        "质保30天"
+      ]
+    },
+    {
+      "shop_id": "s16688-s981397",
+      "shop_name": "长虹AI",
+      "platform": "16688",
+      "goods_key": "G87069241",
+      "title": "【官充】Gro Plus 8刀 月卡 【质保订阅30天】",
+      "category_raw": "",
+      "list_price": 70.4,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 70.4,
+      "pay_mode": "rmb",
+      "stock_count": 4,
+      "in_stock": true,
+      "stock_label": "库存 4",
+      "url": "https://www.16688.com.cn/goods/G87069241",
+      "goods_category_no": "C235435",
       "tags": [
         "质保30天"
       ]
@@ -1622,30 +1622,6 @@
       ]
     },
     {
-      "shop_id": "s16688-aiexpress",
-      "shop_name": "AI极速补给站",
-      "platform": "16688",
-      "goods_key": "G65232631",
-      "title": "🔥🔥🔥【美区官方充值】 G.rok Premium 30美金套餐 一个月 质保30天订阅 （可开票）",
-      "category_raw": "",
-      "list_price": 225.5,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 225.5,
-      "pay_mode": "rmb",
-      "stock_count": 23,
-      "in_stock": true,
-      "stock_label": "库存 23",
-      "url": "https://www.16688.com.cn/goods/G65232631",
-      "goods_category_no": "C174065",
-      "tags": [
-        "质保30天",
-        "美区",
-        "可开票"
-      ]
-    },
-    {
       "shop_id": "s16688-kiss",
       "shop_name": "Melody",
       "platform": "16688",
@@ -1663,6 +1639,30 @@
       "stock_label": "库存 23",
       "url": "https://www.16688.com.cn/goods/G45560884",
       "goods_category_no": "C598604",
+      "tags": [
+        "质保30天",
+        "美区",
+        "可开票"
+      ]
+    },
+    {
+      "shop_id": "s16688-aiexpress",
+      "shop_name": "AI极速补给站",
+      "platform": "16688",
+      "goods_key": "G65232631",
+      "title": "🔥🔥🔥【美区官方充值】 G.rok Premium 30美金套餐 一个月 质保30天订阅 （可开票）",
+      "category_raw": "",
+      "list_price": 225.5,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 225.5,
+      "pay_mode": "rmb",
+      "stock_count": 23,
+      "in_stock": true,
+      "stock_label": "库存 23",
+      "url": "https://www.16688.com.cn/goods/G65232631",
+      "goods_category_no": "C174065",
       "tags": [
         "质保30天",
         "美区",
@@ -2880,6 +2880,28 @@
       ]
     },
     {
+      "shop_id": "s16688-s291091",
+      "shop_name": "Fly的AI小店",
+      "platform": "16688",
+      "goods_key": "G95910596",
+      "title": "【官充】Gro Super 15x 100刀 月卡 【质保订阅30天】",
+      "category_raw": "",
+      "list_price": 825,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 825,
+      "pay_mode": "rmb",
+      "stock_count": null,
+      "in_stock": true,
+      "stock_label": "在售",
+      "url": "https://www.16688.com.cn/goods/G95910596",
+      "goods_category_no": "C944911",
+      "tags": [
+        "质保30天"
+      ]
+    },
+    {
       "shop_id": "16688-S617645",
       "shop_name": "LoveX",
       "platform": "16688",
@@ -2919,28 +2941,6 @@
       "stock_label": "在售",
       "url": "https://www.16688.com.cn/goods/G17731451",
       "goods_category_no": "C833859",
-      "tags": [
-        "质保30天"
-      ]
-    },
-    {
-      "shop_id": "s16688-s291091",
-      "shop_name": "Fly的AI小店",
-      "platform": "16688",
-      "goods_key": "G95910596",
-      "title": "【官充】Gro Super 15x 100刀 月卡 【质保订阅30天】",
-      "category_raw": "",
-      "list_price": 825,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 825,
-      "pay_mode": "rmb",
-      "stock_count": null,
-      "in_stock": true,
-      "stock_label": "在售",
-      "url": "https://www.16688.com.cn/goods/G95910596",
-      "goods_category_no": "C944911",
       "tags": [
         "质保30天"
       ]
@@ -2990,28 +2990,6 @@
       ]
     },
     {
-      "shop_id": "s16688-s981397",
-      "shop_name": "长虹AI",
-      "platform": "16688",
-      "goods_key": "G18956011",
-      "title": "【官充】Gro Super 15x 100刀 月卡 【质保订阅30天】",
-      "category_raw": "",
-      "list_price": 825,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 825,
-      "pay_mode": "rmb",
-      "stock_count": null,
-      "in_stock": true,
-      "stock_label": "在售",
-      "url": "https://www.16688.com.cn/goods/G18956011",
-      "goods_category_no": "C235435",
-      "tags": [
-        "质保30天"
-      ]
-    },
-    {
       "shop_id": "s16688-s627299",
       "shop_name": "AI杂货铺",
       "platform": "16688",
@@ -3029,6 +3007,28 @@
       "stock_label": "在售",
       "url": "https://www.16688.com.cn/goods/G59048412",
       "goods_category_no": "C187423",
+      "tags": [
+        "质保30天"
+      ]
+    },
+    {
+      "shop_id": "s16688-s981397",
+      "shop_name": "长虹AI",
+      "platform": "16688",
+      "goods_key": "G18956011",
+      "title": "【官充】Gro Super 15x 100刀 月卡 【质保订阅30天】",
+      "category_raw": "",
+      "list_price": 825,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 825,
+      "pay_mode": "rmb",
+      "stock_count": null,
+      "in_stock": true,
+      "stock_label": "在售",
+      "url": "https://www.16688.com.cn/goods/G18956011",
+      "goods_category_no": "C235435",
       "tags": [
         "质保30天"
       ]

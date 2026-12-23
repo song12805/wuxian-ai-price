@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-22T20:58:10.721Z",
-  "generated_cst": "2026/12/23 04:58",
+  "generated_at": "2026-12-23T01:24:50.001Z",
+  "generated_cst": "2026/12/23 09:24",
   "sku": "figma",
   "category": "other",
   "category_name": "其他 AI 周边",
@@ -31,9 +31,9 @@
       "buyer_pays_fee": false,
       "final_price": 47,
       "pay_mode": "rmb",
-      "stock_count": 4,
+      "stock_count": 3,
       "in_stock": true,
-      "stock_label": "库存 4",
+      "stock_label": "库存 3",
       "url": "https://www.16688.com.cn/goods/G37537707",
       "goods_category_no": "C701675",
       "tags": []
@@ -51,9 +51,9 @@
       "buyer_pays_fee": false,
       "final_price": 47.5,
       "pay_mode": "rmb",
-      "stock_count": 4,
+      "stock_count": 3,
       "in_stock": true,
-      "stock_label": "库存 4",
+      "stock_label": "库存 3",
       "url": "https://www.16688.com.cn/goods/G61178369",
       "goods_category_no": "C906513",
       "tags": []
