@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-23T01:24:50.001Z",
-  "generated_cst": "2026/12/23 09:24",
+  "generated_at": "2026-12-23T09:58:41.245Z",
+  "generated_cst": "2026/12/23 17:58",
   "sku": "gpt_free",
   "category": "gpt",
   "category_name": "ChatGPT / OpenAI",
@@ -103,9 +103,9 @@
       "buyer_pays_fee": false,
       "final_price": 0.19,
       "pay_mode": "rmb",
-      "stock_count": 39,
+      "stock_count": 393,
       "in_stock": true,
-      "stock_label": "库存 39",
+      "stock_label": "库存 393",
       "url": "https://www.16688.com.cn/goods/G96647831",
       "goods_category_no": "C860170",
       "tags": []
@@ -123,9 +123,9 @@
       "buyer_pays_fee": false,
       "final_price": 0.19,
       "pay_mode": "rmb",
-      "stock_count": 39,
+      "stock_count": 393,
       "in_stock": true,
-      "stock_label": "库存 39",
+      "stock_label": "库存 393",
       "url": "https://www.16688.com.cn/goods/G96647831",
       "goods_category_no": "C860170",
       "tags": []

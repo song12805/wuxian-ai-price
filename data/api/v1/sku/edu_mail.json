@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-23T01:24:50.001Z",
-  "generated_cst": "2026/12/23 09:24",
+  "generated_at": "2026-12-23T09:58:41.245Z",
+  "generated_cst": "2026/12/23 17:58",
   "sku": "edu_mail",
   "category": "other",
   "category_name": "其他 AI 周边",
@@ -53,9 +53,9 @@
       "buyer_pays_fee": false,
       "final_price": 41.5,
       "pay_mode": "rmb",
-      "stock_count": 6,
+      "stock_count": 5,
       "in_stock": true,
-      "stock_label": "库存 6",
+      "stock_label": "库存 5",
       "url": "https://www.16688.com.cn/goods/G34956915",
       "goods_category_no": "C656988",
       "tags": [
@@ -75,9 +75,9 @@
       "buyer_pays_fee": false,
       "final_price": 44,
       "pay_mode": "rmb",
-      "stock_count": 6,
+      "stock_count": 5,
       "in_stock": true,
-      "stock_label": "库存 6",
+      "stock_label": "库存 5",
       "url": "https://www.16688.com.cn/goods/G91329570",
       "goods_category_no": "C553881",
       "tags": [
@@ -97,9 +97,9 @@
       "buyer_pays_fee": false,
       "final_price": 44,
       "pay_mode": "rmb",
-      "stock_count": 6,
+      "stock_count": 5,
       "in_stock": true,
-      "stock_label": "库存 6",
+      "stock_label": "库存 5",
       "url": "https://www.16688.com.cn/goods/G57553792",
       "goods_category_no": "C871952",
       "tags": [
@@ -119,9 +119,9 @@
       "buyer_pays_fee": false,
       "final_price": 45.9,
       "pay_mode": "rmb",
-      "stock_count": 6,
+      "stock_count": 5,
       "in_stock": true,
-      "stock_label": "库存 6",
+      "stock_label": "库存 5",
       "url": "https://www.16688.com.cn/goods/G87297239",
       "goods_category_no": "C901696",
       "tags": [
@@ -141,11 +141,33 @@
       "buyer_pays_fee": false,
       "final_price": 48,
       "pay_mode": "rmb",
-      "stock_count": 6,
+      "stock_count": 5,
       "in_stock": true,
-      "stock_label": "库存 6",
+      "stock_label": "库存 5",
       "url": "https://www.16688.com.cn/goods/G24821381",
       "goods_category_no": "C461688",
+      "tags": [
+        "美区"
+      ]
+    },
+    {
+      "shop_id": "s16688-s165977",
+      "shop_name": "Muse老大的小点",
+      "platform": "16688",
+      "goods_key": "G36488536",
+      "title": "【教育邮箱】【美区】edu 结尾【成品号非租用】【附姓名学号】",
+      "category_raw": "",
+      "list_price": 50,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 50,
+      "pay_mode": "rmb",
+      "stock_count": 5,
+      "in_stock": true,
+      "stock_label": "库存 5",
+      "url": "https://www.16688.com.cn/goods/G36488536",
+      "goods_category_no": "C461913",
       "tags": [
         "美区"
       ]
@@ -168,28 +190,6 @@
       "stock_label": "库存 6",
       "url": "https://www.16688.com.cn/goods/G27496221",
       "goods_category_no": "C612273",
-      "tags": [
-        "美区"
-      ]
-    },
-    {
-      "shop_id": "s16688-s165977",
-      "shop_name": "Muse老大的小点",
-      "platform": "16688",
-      "goods_key": "G36488536",
-      "title": "【教育邮箱】【美区】edu 结尾【成品号非租用】【附姓名学号】",
-      "category_raw": "",
-      "list_price": 50,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 50,
-      "pay_mode": "rmb",
-      "stock_count": 6,
-      "in_stock": true,
-      "stock_label": "库存 6",
-      "url": "https://www.16688.com.cn/goods/G36488536",
-      "goods_category_no": "C461913",
       "tags": [
         "美区"
       ]
