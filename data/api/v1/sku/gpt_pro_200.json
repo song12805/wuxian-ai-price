@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-24T10:19:01.443Z",
-  "generated_cst": "2026/12/24 18:19",
+  "generated_at": "2026-12-24T18:47:43.010Z",
+  "generated_cst": "2026/12/25 02:47",
   "sku": "gpt_pro_200",
   "category": "gpt",
   "category_name": "ChatGPT / OpenAI",
@@ -8,38 +8,16 @@
   "desc": "官方 $200 档高配 Pro 会员（部分卡网标 20X），重度开发者与高频任务主力档位。",
   "official_usd": 200,
   "official_cny": 1450,
-  "lowest_price": 532.86,
-  "lowest_shop": "土豆AI小铺",
-  "lowest_url": "https://www.16688.com.cn/goods/G90711350",
-  "avg_price": 1144.17,
-  "save_percent": 63,
-  "in_stock_shops": 135,
+  "lowest_price": 711,
+  "lowest_shop": "低价AI会员订阅，帮您省钱",
+  "lowest_url": "https://www.16688.com.cn/goods/G14912072",
+  "avg_price": 1144.72,
+  "save_percent": 51,
+  "in_stock_shops": 131,
   "total_shops": 146,
-  "in_stock_offers": 490,
-  "total_offers": 540,
+  "in_stock_offers": 478,
+  "total_offers": 535,
   "offers": [
-    {
-      "shop_id": "s16688-s545395",
-      "shop_name": "土豆AI小铺",
-      "platform": "16688",
-      "goods_key": "G90711350",
-      "title": "CX PRO 20X 速刷，使用180分钟，无质保，看清在拍",
-      "category_raw": "",
-      "list_price": 532.86,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 532.86,
-      "pay_mode": "rmb",
-      "stock_count": null,
-      "in_stock": true,
-      "stock_label": "在售",
-      "url": "https://www.16688.com.cn/goods/G90711350",
-      "goods_category_no": "C723322",
-      "tags": [
-        "无质保"
-      ]
-    },
     {
       "shop_id": "s16688-aizuidijia",
       "shop_name": "低价AI会员订阅，帮您省钱",
@@ -47,15 +25,15 @@
       "goods_key": "G14912072",
       "title": "预定！预定！预定！  独享账号🐔PT Pro 200 成品号 1个月 24小时质保",
       "category_raw": "",
-      "list_price": 695,
+      "list_price": 711,
       "fee_rate": 0,
       "fee_unknown": false,
       "buyer_pays_fee": false,
-      "final_price": 695,
+      "final_price": 711,
       "pay_mode": "rmb",
-      "stock_count": 293,
+      "stock_count": 292,
       "in_stock": true,
-      "stock_label": "库存 293",
+      "stock_label": "库存 292",
       "url": "https://www.16688.com.cn/goods/G14912072",
       "goods_category_no": "C496926",
       "tags": [
@@ -69,16 +47,60 @@
       "goods_key": "G47758812",
       "title": "预定！预定！预定！  独享账号🐔PT Pro 200 成品号 1个月 24小时质保",
       "category_raw": "",
-      "list_price": 718,
+      "list_price": 734,
       "fee_rate": 0,
       "fee_unknown": false,
       "buyer_pays_fee": false,
-      "final_price": 718,
+      "final_price": 734,
       "pay_mode": "rmb",
-      "stock_count": 297,
+      "stock_count": 292,
       "in_stock": true,
-      "stock_label": "库存 297",
+      "stock_label": "库存 292",
       "url": "https://www.16688.com.cn/goods/G47758812",
+      "goods_category_no": "C723322",
+      "tags": [
+        "独享成品号"
+      ]
+    },
+    {
+      "shop_id": "s16688-aizuidijia",
+      "shop_name": "低价AI会员订阅，帮您省钱",
+      "platform": "16688",
+      "goods_key": "G68990858",
+      "title": "🔥【20x高配·现配独享】G Pro 200 1个月成品号 24h现配 支持Codex 24小时质保",
+      "category_raw": "",
+      "list_price": 744.99,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 744.99,
+      "pay_mode": "rmb",
+      "stock_count": 4,
+      "in_stock": true,
+      "stock_label": "库存 4",
+      "url": "https://www.16688.com.cn/goods/G68990858",
+      "goods_category_no": "C496926",
+      "tags": [
+        "独享成品号"
+      ]
+    },
+    {
+      "shop_id": "s16688-s545395",
+      "shop_name": "土豆AI小铺",
+      "platform": "16688",
+      "goods_key": "G58906955",
+      "title": "🔥【20x高配·现配独享】G Pro 200 1个月成品号 24h现配 支持Codex 24小时质保",
+      "category_raw": "",
+      "list_price": 751.99,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 751.99,
+      "pay_mode": "rmb",
+      "stock_count": 4,
+      "in_stock": true,
+      "stock_label": "库存 4",
+      "url": "https://www.16688.com.cn/goods/G58906955",
       "goods_category_no": "C723322",
       "tags": [
         "独享成品号"
@@ -91,15 +113,15 @@
       "goods_key": "G42060273",
       "title": "预定！预定！预定！  独享账号🐔PT Pro 200 成品号 1个月 24小时质保",
       "category_raw": "",
-      "list_price": 748,
+      "list_price": 765.6,
       "fee_rate": 0,
       "fee_unknown": false,
       "buyer_pays_fee": false,
-      "final_price": 748,
+      "final_price": 765.6,
       "pay_mode": "rmb",
-      "stock_count": 293,
+      "stock_count": 292,
       "in_stock": true,
-      "stock_label": "库存 293",
+      "stock_label": "库存 292",
       "url": "https://www.16688.com.cn/goods/G42060273",
       "goods_category_no": "",
       "tags": [
@@ -107,48 +129,24 @@
       ]
     },
     {
-      "shop_id": "s16688-aizuidijia",
-      "shop_name": "低价AI会员订阅，帮您省钱",
+      "shop_id": "s16688-s569657",
+      "shop_name": "小鸟 ai",
       "platform": "16688",
-      "goods_key": "G68990858",
-      "title": "G Pro 200 独享月卡 · 20x进阶高配 24h现配 24h首登保",
+      "goods_key": "G11838475",
+      "title": "🔥【20x高配·现配独享】G Pro 200 1个月成品号 24h现配 支持Codex 24小时质保",
       "category_raw": "",
-      "list_price": 783,
+      "list_price": 789.99,
       "fee_rate": 0,
       "fee_unknown": false,
       "buyer_pays_fee": false,
-      "final_price": 783,
+      "final_price": 789.99,
       "pay_mode": "rmb",
-      "stock_count": 3,
+      "stock_count": 4,
       "in_stock": true,
-      "stock_label": "库存 3",
-      "url": "https://www.16688.com.cn/goods/G68990858",
-      "goods_category_no": "C496926",
+      "stock_label": "库存 4",
+      "url": "https://www.16688.com.cn/goods/G11838475",
+      "goods_category_no": "C444259",
       "tags": [
-        "仅保首登/短效",
-        "独享成品号"
-      ]
-    },
-    {
-      "shop_id": "s16688-s545395",
-      "shop_name": "土豆AI小铺",
-      "platform": "16688",
-      "goods_key": "G58906955",
-      "title": "G Pro 200 独享月卡 · 20x进阶高配 24h现配 24h首登保",
-      "category_raw": "",
-      "list_price": 790,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 790,
-      "pay_mode": "rmb",
-      "stock_count": 3,
-      "in_stock": true,
-      "stock_label": "库存 3",
-      "url": "https://www.16688.com.cn/goods/G58906955",
-      "goods_category_no": "C723322",
-      "tags": [
-        "仅保首登/短效",
         "独享成品号"
       ]
     },
@@ -172,6 +170,28 @@
       "goods_category_no": "C496926",
       "tags": [
         "仅保首登/短效"
+      ]
+    },
+    {
+      "shop_id": "s16688-s229772",
+      "shop_name": "AI创星【代理码1122】",
+      "platform": "16688",
+      "goods_key": "G18077027",
+      "title": "🔥【20x高配·现配独享】G Pro 200 1个月成品号 24h现配 支持Codex 24小时质保",
+      "category_raw": "",
+      "list_price": 802.99,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 802.99,
+      "pay_mode": "rmb",
+      "stock_count": 4,
+      "in_stock": true,
+      "stock_label": "库存 4",
+      "url": "https://www.16688.com.cn/goods/G18077027",
+      "goods_category_no": "C918031",
+      "tags": [
+        "独享成品号"
       ]
     },
     {
@@ -216,52 +236,6 @@
       "url": "https://www.16688.com.cn/goods/G24979429",
       "goods_category_no": "C234950",
       "tags": []
-    },
-    {
-      "shop_id": "s16688-s569657",
-      "shop_name": "小鸟 ai",
-      "platform": "16688",
-      "goods_key": "G11838475",
-      "title": "G Pro 200 独享月卡 · 20x进阶高配 24h现配 24h首登保",
-      "category_raw": "",
-      "list_price": 828,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 828,
-      "pay_mode": "rmb",
-      "stock_count": 3,
-      "in_stock": true,
-      "stock_label": "库存 3",
-      "url": "https://www.16688.com.cn/goods/G11838475",
-      "goods_category_no": "C444259",
-      "tags": [
-        "仅保首登/短效",
-        "独享成品号"
-      ]
-    },
-    {
-      "shop_id": "s16688-s229772",
-      "shop_name": "AI创星【代理码1122】",
-      "platform": "16688",
-      "goods_key": "G18077027",
-      "title": "G Pro 200 独享月卡 · 20x进阶高配 24h现配 24h首登保",
-      "category_raw": "",
-      "list_price": 844.8,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 844.8,
-      "pay_mode": "rmb",
-      "stock_count": 3,
-      "in_stock": true,
-      "stock_label": "库存 3",
-      "url": "https://www.16688.com.cn/goods/G18077027",
-      "goods_category_no": "C918031",
-      "tags": [
-        "仅保首登/短效",
-        "独享成品号"
-      ]
     },
     {
       "shop_id": "16688-S975721",
@@ -328,27 +302,25 @@
       ]
     },
     {
-      "shop_id": "s16688-s568276",
-      "shop_name": "汪汪AI【源头批发商】欢迎企业和代理对接",
+      "shop_id": "s16688-s569657",
+      "shop_name": "小鸟 ai",
       "platform": "16688",
-      "goods_key": "G91740622",
-      "title": "🔥🔥🔥【官网直充】G-TP Pro200（20x） 菲区卡充 质保订阅30天 | 同步官方售后 | 自助充值 | 支持续费升级",
+      "goods_key": "G49857276",
+      "title": "🔥🔥🔥Codex PRO200 20X 200$ 官方充值月卡(质保一个月) 24小时全自动充值 冲个人账号 ---自动发货",
       "category_raw": "",
-      "list_price": 964.98,
+      "list_price": 964.95,
       "fee_rate": 0,
       "fee_unknown": false,
       "buyer_pays_fee": false,
-      "final_price": 964.98,
+      "final_price": 964.95,
       "pay_mode": "rmb",
-      "stock_count": 19,
+      "stock_count": 11,
       "in_stock": true,
-      "stock_label": "库存 19",
-      "url": "https://www.16688.com.cn/goods/G91740622",
-      "goods_category_no": "C629588",
+      "stock_label": "库存 11",
+      "url": "https://www.16688.com.cn/goods/G49857276",
+      "goods_category_no": "C444259",
       "tags": [
-        "质保30天",
-        "自有号直充",
-        "菲区"
+        "自动发货"
       ]
     },
     {
@@ -364,9 +336,9 @@
       "buyer_pays_fee": false,
       "final_price": 968,
       "pay_mode": "rmb",
-      "stock_count": 147,
+      "stock_count": 125,
       "in_stock": true,
-      "stock_label": "库存 147",
+      "stock_label": "库存 125",
       "url": "https://www.16688.com.cn/goods/G62216395",
       "goods_category_no": "C444259",
       "tags": [
@@ -388,9 +360,9 @@
       "buyer_pays_fee": false,
       "final_price": 970,
       "pay_mode": "rmb",
-      "stock_count": 9,
+      "stock_count": 3,
       "in_stock": true,
-      "stock_label": "库存 9",
+      "stock_label": "库存 3",
       "url": "https://www.16688.com.cn/goods/G31516293",
       "goods_category_no": "",
       "tags": [
@@ -410,13 +382,37 @@
       "buyer_pays_fee": false,
       "final_price": 970,
       "pay_mode": "rmb",
-      "stock_count": 9,
+      "stock_count": 3,
       "in_stock": true,
-      "stock_label": "库存 9",
+      "stock_label": "库存 3",
       "url": "https://www.16688.com.cn/goods/G31516293",
       "goods_category_no": "",
       "tags": [
         "自有号直充"
+      ]
+    },
+    {
+      "shop_id": "s16688-s568276",
+      "shop_name": "汪汪AI【源头批发商】欢迎企业和代理对接",
+      "platform": "16688",
+      "goods_key": "G39976958",
+      "title": "🔥🔥🔥【官网直充】G-TP Pro200（20x） 菲区卡充 质保订阅30天 | 同步官方售后 | 自助充值 | 支持续费升级",
+      "category_raw": "",
+      "list_price": 970.78,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 970.78,
+      "pay_mode": "rmb",
+      "stock_count": 1,
+      "in_stock": true,
+      "stock_label": "库存 1",
+      "url": "https://www.16688.com.cn/goods/G39976958",
+      "goods_category_no": "C629588",
+      "tags": [
+        "质保30天",
+        "自有号直充",
+        "菲区"
       ]
     },
     {
@@ -426,15 +422,15 @@
       "goods_key": "G40212266",
       "title": "💥💥💥【官网直充】G-TP Pro200 1个月会员充自己号（1号1卡1付）同步官方售后 24小时全自动充值",
       "category_raw": "",
-      "list_price": 972.99,
+      "list_price": 972.98,
       "fee_rate": 0,
       "fee_unknown": false,
       "buyer_pays_fee": false,
-      "final_price": 972.99,
+      "final_price": 972.98,
       "pay_mode": "rmb",
-      "stock_count": 9,
+      "stock_count": 3,
       "in_stock": true,
-      "stock_label": "库存 9",
+      "stock_label": "库存 3",
       "url": "https://www.16688.com.cn/goods/G40212266",
       "goods_category_no": "C444259",
       "tags": [
@@ -448,15 +444,15 @@
       "goods_key": "G70407813",
       "title": "🔥🔥🔥官方正价直充 GP,T Pro200(20x)30天会员直充自己号 质保30天 加手续费可开发票 带官方账单  24小时全自动充值",
       "category_raw": "",
-      "list_price": 972.99,
+      "list_price": 972.98,
       "fee_rate": 0,
       "fee_unknown": false,
       "buyer_pays_fee": false,
-      "final_price": 972.99,
+      "final_price": 972.98,
       "pay_mode": "rmb",
-      "stock_count": 7,
+      "stock_count": 1,
       "in_stock": true,
-      "stock_label": "库存 7",
+      "stock_label": "库存 1",
       "url": "https://www.16688.com.cn/goods/G70407813",
       "goods_category_no": "C444259",
       "tags": [
@@ -464,6 +460,28 @@
         "自有号直充",
         "带官方账单",
         "可开票"
+      ]
+    },
+    {
+      "shop_id": "s16688-aizuidijia",
+      "shop_name": "低价AI会员订阅，帮您省钱",
+      "platform": "16688",
+      "goods_key": "G68759250",
+      "title": "🔥🔥🔥Codex PRO200 20X 200$ 官方充值月卡(质保一个月) 24小时全自动充值 冲个人账号 ---自动发货",
+      "category_raw": "",
+      "list_price": 975,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 975,
+      "pay_mode": "rmb",
+      "stock_count": 11,
+      "in_stock": true,
+      "stock_label": "库存 11",
+      "url": "https://www.16688.com.cn/goods/G68759250",
+      "goods_category_no": "C990732",
+      "tags": [
+        "自动发货"
       ]
     },
     {
@@ -479,9 +497,9 @@
       "buyer_pays_fee": false,
       "final_price": 985,
       "pay_mode": "rmb",
-      "stock_count": 147,
+      "stock_count": 125,
       "in_stock": true,
-      "stock_label": "库存 147",
+      "stock_label": "库存 125",
       "url": "https://www.16688.com.cn/goods/G82471783",
       "goods_category_no": "C990732",
       "tags": [
@@ -503,14 +521,38 @@
       "buyer_pays_fee": false,
       "final_price": 985,
       "pay_mode": "rmb",
-      "stock_count": 8,
+      "stock_count": 7,
       "in_stock": true,
-      "stock_label": "库存 8",
+      "stock_label": "库存 7",
       "url": "https://www.16688.com.cn/goods/G32270306",
       "goods_category_no": "C990732",
       "tags": [
         "菲区",
         "卡密/CDK"
+      ]
+    },
+    {
+      "shop_id": "s16688-s545395",
+      "shop_name": "土豆AI小铺",
+      "platform": "16688",
+      "goods_key": "G70897364",
+      "title": "Pro 200 稳定正规渠道直充2（质保订阅30天，封号不质保，可开票。能拍就是有货，不用问有没有货）",
+      "category_raw": "",
+      "list_price": 985,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 985,
+      "pay_mode": "rmb",
+      "stock_count": 125,
+      "in_stock": true,
+      "stock_label": "库存 125",
+      "url": "https://www.16688.com.cn/goods/G70897364",
+      "goods_category_no": "C723322",
+      "tags": [
+        "质保30天",
+        "自有号直充",
+        "可开票"
       ]
     },
     {
@@ -560,11 +602,11 @@
       ]
     },
     {
-      "shop_id": "s16688-s545395",
-      "shop_name": "土豆AI小铺",
+      "shop_id": "16688-GUGUGAGA",
+      "shop_name": "AI咕咕嘎嘎【直充源头】【对公 合同 开票 质保一条龙服务】 售后群：1136189788 【万人群售后群】",
       "platform": "16688",
-      "goods_key": "G70897364",
-      "title": "Pro 200 稳定正规渠道直充2（质保订阅30天，封号不质保，可开票。能拍就是有货，不用问有没有货）",
+      "goods_key": "G14319080",
+      "title": "【pro 20x】G JPT 【菲区20x卡充带账单】 CDK 24小时充值 20x",
       "category_raw": "",
       "list_price": 985,
       "fee_rate": 0,
@@ -572,15 +614,15 @@
       "buyer_pays_fee": false,
       "final_price": 985,
       "pay_mode": "rmb",
-      "stock_count": 201,
+      "stock_count": null,
       "in_stock": true,
-      "stock_label": "库存 201",
-      "url": "https://www.16688.com.cn/goods/G70897364",
-      "goods_category_no": "C723322",
+      "stock_label": "在售",
+      "url": "https://www.16688.com.cn/goods/G14319080",
+      "goods_category_no": "C513243",
       "tags": [
-        "质保30天",
-        "自有号直充",
-        "可开票"
+        "菲区",
+        "卡密/CDK",
+        "带官方账单"
       ]
     },
     {
@@ -596,9 +638,9 @@
       "buyer_pays_fee": false,
       "final_price": 988,
       "pay_mode": "rmb",
-      "stock_count": 6,
+      "stock_count": 11,
       "in_stock": true,
-      "stock_label": "库存 6",
+      "stock_label": "库存 11",
       "url": "https://www.16688.com.cn/goods/G63981639",
       "goods_category_no": "C723322",
       "tags": [
@@ -688,9 +730,9 @@
       "buyer_pays_fee": false,
       "final_price": 990,
       "pay_mode": "rmb",
-      "stock_count": 18,
+      "stock_count": 68,
       "in_stock": true,
-      "stock_label": "库存 18",
+      "stock_label": "库存 68",
       "url": "https://aisou.pro/?cid=recommend&mid=24",
       "delivery_way": 0,
       "tags": [
@@ -733,9 +775,9 @@
       "buyer_pays_fee": false,
       "final_price": 990,
       "pay_mode": "rmb",
-      "stock_count": 18,
+      "stock_count": 68,
       "in_stock": true,
-      "stock_label": "库存 18",
+      "stock_label": "库存 68",
       "url": "https://aisou.pro/?cid=7&mid=24",
       "delivery_way": 0,
       "tags": [
@@ -778,9 +820,9 @@
       "buyer_pays_fee": false,
       "final_price": 990,
       "pay_mode": "rmb",
-      "stock_count": 18,
+      "stock_count": 68,
       "in_stock": true,
-      "stock_label": "库存 18",
+      "stock_label": "库存 68",
       "url": "https://aisou.pro/?cid=8&mid=24",
       "delivery_way": 0,
       "tags": [
@@ -823,9 +865,9 @@
       "buyer_pays_fee": false,
       "final_price": 990,
       "pay_mode": "rmb",
-      "stock_count": 18,
+      "stock_count": 68,
       "in_stock": true,
-      "stock_label": "库存 18",
+      "stock_label": "库存 68",
       "url": "https://aisou.pro/?cid=9&mid=24",
       "delivery_way": 0,
       "tags": [
@@ -868,9 +910,9 @@
       "buyer_pays_fee": false,
       "final_price": 990,
       "pay_mode": "rmb",
-      "stock_count": 18,
+      "stock_count": 68,
       "in_stock": true,
-      "stock_label": "库存 18",
+      "stock_label": "库存 68",
       "url": "https://aisou.pro/?cid=10&mid=24",
       "delivery_way": 0,
       "tags": [
@@ -913,9 +955,9 @@
       "buyer_pays_fee": false,
       "final_price": 990,
       "pay_mode": "rmb",
-      "stock_count": 18,
+      "stock_count": 68,
       "in_stock": true,
-      "stock_label": "库存 18",
+      "stock_label": "库存 68",
       "url": "https://aisou.pro/?cid=18&mid=24",
       "delivery_way": 0,
       "tags": [
@@ -958,9 +1000,9 @@
       "buyer_pays_fee": false,
       "final_price": 990,
       "pay_mode": "rmb",
-      "stock_count": 18,
+      "stock_count": 68,
       "in_stock": true,
-      "stock_label": "库存 18",
+      "stock_label": "库存 68",
       "url": "https://aisou.pro/?cid=14&mid=24",
       "delivery_way": 0,
       "tags": [
@@ -1003,9 +1045,9 @@
       "buyer_pays_fee": false,
       "final_price": 990,
       "pay_mode": "rmb",
-      "stock_count": 18,
+      "stock_count": 68,
       "in_stock": true,
-      "stock_label": "库存 18",
+      "stock_label": "库存 68",
       "url": "https://aisou.pro/?cid=15&mid=24",
       "delivery_way": 0,
       "tags": [
@@ -1086,32 +1128,6 @@
       "shop_id": "s16688-aizuidijia",
       "shop_name": "低价AI会员订阅，帮您省钱",
       "platform": "16688",
-      "goods_key": "G50587923",
-      "title": "GP【保证金两万有保障可开票】 OpenAI Pro200 20x 菲区正价CDK秒冲🔥24小时自助充值🔥【质保订阅30天带账单】",
-      "category_raw": "",
-      "list_price": 990,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 990,
-      "pay_mode": "rmb",
-      "stock_count": 1,
-      "in_stock": true,
-      "stock_label": "库存 1",
-      "url": "https://www.16688.com.cn/goods/G50587923",
-      "goods_category_no": "C990732",
-      "tags": [
-        "质保30天",
-        "菲区",
-        "卡密/CDK",
-        "带官方账单",
-        "可开票"
-      ]
-    },
-    {
-      "shop_id": "s16688-aizuidijia",
-      "shop_name": "低价AI会员订阅，帮您省钱",
-      "platform": "16688",
       "goods_key": "G36956391",
       "title": "💥💥💥【官网直充】G-TP Pro200 1个月会员充自己号（1号1卡1付）同步官方售后 24小时全自动充值",
       "category_raw": "",
@@ -1121,9 +1137,9 @@
       "buyer_pays_fee": false,
       "final_price": 990,
       "pay_mode": "rmb",
-      "stock_count": 9,
+      "stock_count": 3,
       "in_stock": true,
-      "stock_label": "库存 9",
+      "stock_label": "库存 3",
       "url": "https://www.16688.com.cn/goods/G36956391",
       "goods_category_no": "C990732",
       "tags": [
@@ -1143,9 +1159,9 @@
       "buyer_pays_fee": false,
       "final_price": 990,
       "pay_mode": "rmb",
-      "stock_count": 14,
+      "stock_count": 13,
       "in_stock": true,
-      "stock_label": "库存 14",
+      "stock_label": "库存 13",
       "url": "https://www.16688.com.cn/goods/G84401617",
       "goods_category_no": "C990732",
       "tags": [
@@ -1189,9 +1205,9 @@
       "buyer_pays_fee": false,
       "final_price": 990,
       "pay_mode": "rmb",
-      "stock_count": 7,
+      "stock_count": 1,
       "in_stock": true,
-      "stock_label": "库存 7",
+      "stock_label": "库存 1",
       "url": "https://www.16688.com.cn/goods/G18467500",
       "goods_category_no": "C990732",
       "tags": [
@@ -1302,9 +1318,9 @@
       "buyer_pays_fee": false,
       "final_price": 995,
       "pay_mode": "rmb",
-      "stock_count": 147,
+      "stock_count": 125,
       "in_stock": true,
-      "stock_label": "库存 147",
+      "stock_label": "库存 125",
       "url": "https://www.16688.com.cn/goods/G50774231",
       "goods_category_no": "C127003",
       "tags": [
@@ -1326,9 +1342,9 @@
       "buyer_pays_fee": false,
       "final_price": 995,
       "pay_mode": "rmb",
-      "stock_count": 9,
+      "stock_count": 3,
       "in_stock": true,
-      "stock_label": "库存 9",
+      "stock_label": "库存 3",
       "url": "https://www.16688.com.cn/goods/G53611113",
       "goods_category_no": "C989452",
       "tags": [
@@ -1348,9 +1364,9 @@
       "buyer_pays_fee": false,
       "final_price": 995,
       "pay_mode": "rmb",
-      "stock_count": 8,
+      "stock_count": 7,
       "in_stock": true,
-      "stock_label": "库存 8",
+      "stock_label": "库存 7",
       "url": "https://www.16688.com.cn/goods/G17194033",
       "goods_category_no": "",
       "tags": [
@@ -1371,9 +1387,9 @@
       "buyer_pays_fee": false,
       "final_price": 995,
       "pay_mode": "rmb",
-      "stock_count": 146,
+      "stock_count": 125,
       "in_stock": true,
-      "stock_label": "库存 146",
+      "stock_label": "库存 125",
       "url": "https://www.16688.com.cn/goods/G99169209",
       "goods_category_no": "",
       "tags": [
@@ -1395,9 +1411,9 @@
       "buyer_pays_fee": false,
       "final_price": 995.88,
       "pay_mode": "rmb",
-      "stock_count": 32,
+      "stock_count": 27,
       "in_stock": true,
-      "stock_label": "库存 32",
+      "stock_label": "库存 27",
       "url": "https://www.16688.com.cn/goods/G32199668",
       "goods_category_no": "C288018",
       "tags": [
@@ -1442,9 +1458,9 @@
       "buyer_pays_fee": false,
       "final_price": 998,
       "pay_mode": "rmb",
-      "stock_count": 11,
+      "stock_count": 10,
       "in_stock": true,
-      "stock_label": "库存 11",
+      "stock_label": "库存 10",
       "url": "https://www.16688.com.cn/goods/G94460108",
       "goods_category_no": "",
       "tags": [
@@ -1512,9 +1528,9 @@
       "buyer_pays_fee": false,
       "final_price": 1000,
       "pay_mode": "rmb",
-      "stock_count": 8,
+      "stock_count": 6,
       "in_stock": true,
-      "stock_label": "库存 8",
+      "stock_label": "库存 6",
       "url": "https://www.16688.com.cn/goods/G49257940",
       "goods_category_no": "C990732",
       "tags": [
@@ -1628,9 +1644,9 @@
       "buyer_pays_fee": false,
       "final_price": 1000,
       "pay_mode": "rmb",
-      "stock_count": 87,
+      "stock_count": 86,
       "in_stock": true,
-      "stock_label": "库存 87",
+      "stock_label": "库存 86",
       "url": "https://www.16688.com.cn/goods/G17122276",
       "goods_category_no": "C722903",
       "tags": [
@@ -1651,9 +1667,9 @@
       "buyer_pays_fee": false,
       "final_price": 1000,
       "pay_mode": "rmb",
-      "stock_count": 51,
+      "stock_count": 50,
       "in_stock": true,
-      "stock_label": "库存 51",
+      "stock_label": "库存 50",
       "url": "https://www.16688.com.cn/goods/G55372022",
       "goods_category_no": "C580531",
       "tags": [
@@ -1675,9 +1691,9 @@
       "buyer_pays_fee": false,
       "final_price": 1002,
       "pay_mode": "rmb",
-      "stock_count": 32,
+      "stock_count": 27,
       "in_stock": true,
-      "stock_label": "库存 32",
+      "stock_label": "库存 27",
       "url": "https://www.16688.com.cn/goods/G47096759",
       "goods_category_no": "C637837",
       "tags": [
@@ -1699,9 +1715,9 @@
       "buyer_pays_fee": false,
       "final_price": 1004,
       "pay_mode": "rmb",
-      "stock_count": 10,
+      "stock_count": 9,
       "in_stock": true,
-      "stock_label": "库存 10",
+      "stock_label": "库存 9",
       "url": "https://www.16688.com.cn/goods/G25102705",
       "goods_category_no": "C990732",
       "tags": [
@@ -1776,6 +1792,30 @@
       "tags": [
         "菲区",
         "卡密/CDK"
+      ]
+    },
+    {
+      "shop_id": "s16688-aizuidijia",
+      "shop_name": "低价AI会员订阅，帮您省钱",
+      "platform": "16688",
+      "goods_key": "G39296903",
+      "title": "【pro 20x】G JPT 【菲区20x卡充带账单】 CDK 24小时充值 20x",
+      "category_raw": "",
+      "list_price": 1005,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 1005,
+      "pay_mode": "rmb",
+      "stock_count": null,
+      "in_stock": true,
+      "stock_label": "在售",
+      "url": "https://www.16688.com.cn/goods/G39296903",
+      "goods_category_no": "C990732",
+      "tags": [
+        "菲区",
+        "卡密/CDK",
+        "带官方账单"
       ]
     },
     {
@@ -1931,31 +1971,6 @@
       "tags": []
     },
     {
-      "shop_id": "s16688-s472238",
-      "shop_name": "拥抱AI",
-      "platform": "16688",
-      "goods_key": "G87053158",
-      "title": "Pro 200 稳定正规渠道直充1(菲区质保订阅30天，封号不质保，可开票。支持卡充菲区提前续费苹果不支持)",
-      "category_raw": "",
-      "list_price": 1010,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 1010,
-      "pay_mode": "rmb",
-      "stock_count": 10,
-      "in_stock": true,
-      "stock_label": "库存 10",
-      "url": "https://www.16688.com.cn/goods/G87053158",
-      "goods_category_no": "",
-      "tags": [
-        "质保30天",
-        "自有号直充",
-        "菲区",
-        "可开票"
-      ]
-    },
-    {
       "shop_id": "s16688-aizuidijia",
       "shop_name": "低价AI会员订阅，帮您省钱",
       "platform": "16688",
@@ -1968,9 +1983,9 @@
       "buyer_pays_fee": false,
       "final_price": 1010.8,
       "pay_mode": "rmb",
-      "stock_count": 32,
+      "stock_count": 27,
       "in_stock": true,
-      "stock_label": "库存 32",
+      "stock_label": "库存 27",
       "url": "https://www.16688.com.cn/goods/G98466734",
       "goods_category_no": "C990732",
       "tags": [
@@ -2062,9 +2077,9 @@
       "buyer_pays_fee": false,
       "final_price": 1015,
       "pay_mode": "rmb",
-      "stock_count": 8,
+      "stock_count": 6,
       "in_stock": true,
-      "stock_label": "库存 8",
+      "stock_label": "库存 6",
       "url": "https://www.16688.com.cn/goods/G72166161",
       "goods_category_no": "",
       "tags": [
@@ -2112,40 +2127,14 @@
       "buyer_pays_fee": false,
       "final_price": 1018,
       "pay_mode": "rmb",
-      "stock_count": 11,
+      "stock_count": 10,
       "in_stock": true,
-      "stock_label": "库存 11",
+      "stock_label": "库存 10",
       "url": "https://www.16688.com.cn/goods/G82618977",
       "goods_category_no": "C990732",
       "tags": [
         "自有号直充",
         "自动发货"
-      ]
-    },
-    {
-      "shop_id": "s16688-s488801",
-      "shop_name": "反重力Pro·Gemini·Codex全系AI源头｜对接DC261126MPHW2BXM",
-      "platform": "16688",
-      "goods_key": "G46334114",
-      "title": "GP【保证金两万有保障可开票】 OpenAI Pro200 20x 菲区正价CDK秒冲🔥24小时自助充值🔥【质保订阅30天带账单】",
-      "category_raw": "",
-      "list_price": 1018.5,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 1018.5,
-      "pay_mode": "rmb",
-      "stock_count": 1,
-      "in_stock": true,
-      "stock_label": "库存 1",
-      "url": "https://www.16688.com.cn/goods/G46334114",
-      "goods_category_no": "C551566",
-      "tags": [
-        "质保30天",
-        "菲区",
-        "卡密/CDK",
-        "带官方账单",
-        "可开票"
       ]
     },
     {
@@ -2161,9 +2150,9 @@
       "buyer_pays_fee": false,
       "final_price": 1018.5,
       "pay_mode": "rmb",
-      "stock_count": 9,
+      "stock_count": 3,
       "in_stock": true,
-      "stock_label": "库存 9",
+      "stock_label": "库存 3",
       "url": "https://www.16688.com.cn/goods/G59687160",
       "goods_category_no": "C782715",
       "tags": [
@@ -2312,9 +2301,9 @@
       "buyer_pays_fee": false,
       "final_price": 1020,
       "pay_mode": "rmb",
-      "stock_count": 51,
+      "stock_count": 50,
       "in_stock": true,
-      "stock_label": "库存 51",
+      "stock_label": "库存 50",
       "url": "https://www.16688.com.cn/goods/G71687888",
       "goods_category_no": "C990732",
       "tags": [
@@ -2463,6 +2452,29 @@
       "tags": []
     },
     {
+      "shop_id": "s16688-aizuidijia",
+      "shop_name": "低价AI会员订阅，帮您省钱",
+      "platform": "16688",
+      "goods_key": "G86060623",
+      "title": "GP【保证金两万有保障】 OpenAI Pro200 20x 菲区正价CDK秒冲🔥24小时自助充值🔥【质保订阅3",
+      "category_raw": "",
+      "list_price": 1020,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 1020,
+      "pay_mode": "rmb",
+      "stock_count": null,
+      "in_stock": true,
+      "stock_label": "在售",
+      "url": "https://www.16688.com.cn/goods/G86060623",
+      "goods_category_no": "C990732",
+      "tags": [
+        "菲区",
+        "卡密/CDK"
+      ]
+    },
+    {
       "shop_id": "s16688-s185834",
       "shop_name": "JW精选超市",
       "platform": "16688",
@@ -2483,30 +2495,6 @@
       "tags": [
         "菲区",
         "卡密/CDK"
-      ]
-    },
-    {
-      "shop_id": "16688-GUGUGAGA",
-      "shop_name": "AI咕咕嘎嘎【直充源头】【对公 合同 开票 质保一条龙服务】 售后群：1136189788 【万人群售后群】",
-      "platform": "16688",
-      "goods_key": "G14319080",
-      "title": "【pro 20x】G JPT 【菲区20x卡充带账单】 CDK 24小时充值 20x",
-      "category_raw": "",
-      "list_price": 1020,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 1020,
-      "pay_mode": "rmb",
-      "stock_count": null,
-      "in_stock": true,
-      "stock_label": "在售",
-      "url": "https://www.16688.com.cn/goods/G14319080",
-      "goods_category_no": "C513243",
-      "tags": [
-        "菲区",
-        "卡密/CDK",
-        "带官方账单"
       ]
     },
     {
@@ -2545,9 +2533,9 @@
       "buyer_pays_fee": false,
       "final_price": 1023,
       "pay_mode": "rmb",
-      "stock_count": 6,
+      "stock_count": 5,
       "in_stock": true,
-      "stock_label": "库存 6",
+      "stock_label": "库存 5",
       "url": "https://www.16688.com.cn/goods/G27592168",
       "goods_category_no": "C723322",
       "tags": [
@@ -2618,9 +2606,9 @@
       "buyer_pays_fee": false,
       "final_price": 1030,
       "pay_mode": "rmb",
-      "stock_count": 12,
+      "stock_count": 10,
       "in_stock": true,
-      "stock_label": "库存 12",
+      "stock_label": "库存 10",
       "url": "https://www.16688.com.cn/goods/G47131065",
       "goods_category_no": "C990732",
       "tags": [
@@ -2779,32 +2767,6 @@
       "goods_category_no": "C441256",
       "tags": [
         "质保30天"
-      ]
-    },
-    {
-      "shop_id": "s16688-s561770",
-      "shop_name": "AI会员订阅",
-      "platform": "16688",
-      "goods_key": "G86870094",
-      "title": "GP【保证金两万有保障可开票】 OpenAI Pro200 20x 菲区正价CDK秒冲🔥24小时自助充值🔥【质保订阅30天带账单】",
-      "category_raw": "",
-      "list_price": 1030,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 1030,
-      "pay_mode": "rmb",
-      "stock_count": 1,
-      "in_stock": true,
-      "stock_label": "库存 1",
-      "url": "https://www.16688.com.cn/goods/G86870094",
-      "goods_category_no": "C727465",
-      "tags": [
-        "质保30天",
-        "菲区",
-        "卡密/CDK",
-        "带官方账单",
-        "可开票"
       ]
     },
     {
@@ -2974,9 +2936,9 @@
       "buyer_pays_fee": false,
       "final_price": 1040,
       "pay_mode": "rmb",
-      "stock_count": 6,
+      "stock_count": 98,
       "in_stock": true,
-      "stock_label": "库存 6",
+      "stock_label": "库存 98",
       "url": "https://www.16688.com.cn/goods/G25672036",
       "goods_category_no": "C990732",
       "tags": [
@@ -2999,9 +2961,9 @@
       "buyer_pays_fee": false,
       "final_price": 1040,
       "pay_mode": "rmb",
-      "stock_count": 57,
+      "stock_count": 56,
       "in_stock": true,
-      "stock_label": "库存 57",
+      "stock_label": "库存 56",
       "url": "https://www.16688.com.cn/goods/G88104759",
       "goods_category_no": "C990732",
       "tags": [
@@ -3024,9 +2986,9 @@
       "buyer_pays_fee": false,
       "final_price": 1040,
       "pay_mode": "rmb",
-      "stock_count": 62,
+      "stock_count": 57,
       "in_stock": true,
-      "stock_label": "库存 62",
+      "stock_label": "库存 57",
       "url": "https://www.16688.com.cn/goods/G24318874",
       "goods_category_no": "C990732",
       "tags": [
@@ -3034,30 +2996,6 @@
         "自有号直充",
         "带官方账单",
         "可开票"
-      ]
-    },
-    {
-      "shop_id": "s16688-aizuidijia",
-      "shop_name": "低价AI会员订阅，帮您省钱",
-      "platform": "16688",
-      "goods_key": "G39296903",
-      "title": "【pro 20x】G JPT 【菲区20x卡充带账单】 CDK 24小时充值 20x",
-      "category_raw": "",
-      "list_price": 1040,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 1040,
-      "pay_mode": "rmb",
-      "stock_count": null,
-      "in_stock": true,
-      "stock_label": "在售",
-      "url": "https://www.16688.com.cn/goods/G39296903",
-      "goods_category_no": "C990732",
-      "tags": [
-        "菲区",
-        "卡密/CDK",
-        "带官方账单"
       ]
     },
     {
@@ -3082,29 +3020,6 @@
         "质保30天",
         "自有号直充",
         "菲区"
-      ]
-    },
-    {
-      "shop_id": "s16688-aizuidijia",
-      "shop_name": "低价AI会员订阅，帮您省钱",
-      "platform": "16688",
-      "goods_key": "G19041477",
-      "title": "OpenAI Pro 10/20x 菲区正价充值【带官方账单】【质保一个月】(200刀套餐)",
-      "category_raw": "",
-      "list_price": 1040,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 1040,
-      "pay_mode": "rmb",
-      "stock_count": 49,
-      "in_stock": true,
-      "stock_label": "库存 49",
-      "url": "https://www.16688.com.cn/goods/G19041477",
-      "goods_category_no": "C990732",
-      "tags": [
-        "菲区",
-        "带官方账单"
       ]
     },
     {
@@ -3177,29 +3092,6 @@
       "shop_id": "s16688-aizuidijia",
       "shop_name": "低价AI会员订阅，帮您省钱",
       "platform": "16688",
-      "goods_key": "G86060623",
-      "title": "GP【保证金两万有保障】 OpenAI Pro200 20x 菲区正价CDK秒冲🔥24小时自助充值🔥【质保订阅3",
-      "category_raw": "",
-      "list_price": 1040,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 1040,
-      "pay_mode": "rmb",
-      "stock_count": null,
-      "in_stock": true,
-      "stock_label": "在售",
-      "url": "https://www.16688.com.cn/goods/G86060623",
-      "goods_category_no": "C990732",
-      "tags": [
-        "菲区",
-        "卡密/CDK"
-      ]
-    },
-    {
-      "shop_id": "s16688-aizuidijia",
-      "shop_name": "低价AI会员订阅，帮您省钱",
-      "platform": "16688",
       "goods_key": "G50608231",
       "title": "【菲区官充】Codex Pro200(20x) 月卡代充｜质保30天｜新开/续费均可｜自动发货",
       "category_raw": "",
@@ -3209,9 +3101,9 @@
       "buyer_pays_fee": false,
       "final_price": 1040,
       "pay_mode": "rmb",
-      "stock_count": 24,
+      "stock_count": 23,
       "in_stock": true,
-      "stock_label": "库存 24",
+      "stock_label": "库存 23",
       "url": "https://www.16688.com.cn/goods/G50608231",
       "goods_category_no": "C990732",
       "tags": [
@@ -3234,9 +3126,9 @@
       "buyer_pays_fee": false,
       "final_price": 1040,
       "pay_mode": "rmb",
-      "stock_count": 32,
+      "stock_count": 27,
       "in_stock": true,
-      "stock_label": "库存 32",
+      "stock_label": "库存 27",
       "url": "https://www.16688.com.cn/goods/G81761792",
       "goods_category_no": "C418350",
       "tags": [
@@ -3250,7 +3142,7 @@
       "shop_name": "卡卡AI",
       "platform": "16688",
       "goods_key": "G97114151",
-      "title": "Pro200 10X 200$  菲区  官方充值月卡(质保一个月)",
+      "title": "Pro200 10X 200$  卡付  官方充值月卡(质保一个月)",
       "category_raw": "",
       "list_price": 1040,
       "fee_rate": 0,
@@ -3263,9 +3155,7 @@
       "stock_label": "在售",
       "url": "https://www.16688.com.cn/goods/G97114151",
       "goods_category_no": "C234950",
-      "tags": [
-        "菲区"
-      ]
+      "tags": []
     },
     {
       "shop_id": "s16688-s319242",
@@ -3280,9 +3170,9 @@
       "buyer_pays_fee": false,
       "final_price": 1040,
       "pay_mode": "rmb",
-      "stock_count": 87,
+      "stock_count": 86,
       "in_stock": true,
-      "stock_label": "库存 87",
+      "stock_label": "库存 86",
       "url": "https://www.16688.com.cn/goods/G73274900",
       "goods_category_no": "C834780",
       "tags": [
@@ -3303,9 +3193,9 @@
       "buyer_pays_fee": false,
       "final_price": 1040.34,
       "pay_mode": "rmb",
-      "stock_count": 32,
+      "stock_count": 27,
       "in_stock": true,
-      "stock_label": "库存 32",
+      "stock_label": "库存 27",
       "url": "https://www.16688.com.cn/goods/G11059255",
       "goods_category_no": "C507979",
       "tags": [
@@ -3482,9 +3372,9 @@
       "buyer_pays_fee": false,
       "final_price": 1050,
       "pay_mode": "rmb",
-      "stock_count": 9,
+      "stock_count": 3,
       "in_stock": true,
-      "stock_label": "库存 9",
+      "stock_label": "库存 3",
       "url": "https://www.16688.com.cn/goods/G21598836",
       "goods_category_no": "C758487",
       "tags": [
@@ -3514,6 +3404,29 @@
         "自有号直充",
         "带官方账单",
         "可开票"
+      ]
+    },
+    {
+      "shop_id": "s16688-maxai666",
+      "shop_name": "小北AI",
+      "platform": "16688",
+      "goods_key": "G20159822",
+      "title": "GP,T Codex Pro 200菲区充值卡密",
+      "category_raw": "",
+      "list_price": 1050,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 1050,
+      "pay_mode": "rmb",
+      "stock_count": 7,
+      "in_stock": true,
+      "stock_label": "库存 7",
+      "url": "https://www.16688.com.cn/goods/G20159822",
+      "goods_category_no": "",
+      "tags": [
+        "菲区",
+        "卡密/CDK"
       ]
     },
     {
@@ -3601,9 +3514,9 @@
       "buyer_pays_fee": false,
       "final_price": 1054,
       "pay_mode": "rmb",
-      "stock_count": 32,
+      "stock_count": 27,
       "in_stock": true,
-      "stock_label": "库存 32",
+      "stock_label": "库存 27",
       "url": "https://www.16688.com.cn/goods/G66226427",
       "goods_category_no": "",
       "tags": [
@@ -3745,9 +3658,9 @@
       "buyer_pays_fee": false,
       "final_price": 1060.01,
       "pay_mode": "rmb",
-      "stock_count": 57,
+      "stock_count": 56,
       "in_stock": true,
-      "stock_label": "库存 57",
+      "stock_label": "库存 56",
       "url": "https://www.16688.com.cn/goods/G96155089",
       "goods_category_no": "C552406",
       "tags": [
@@ -3770,9 +3683,9 @@
       "buyer_pays_fee": false,
       "final_price": 1060.5,
       "pay_mode": "rmb",
-      "stock_count": 12,
+      "stock_count": 10,
       "in_stock": true,
-      "stock_label": "库存 12",
+      "stock_label": "库存 10",
       "url": "https://www.16688.com.cn/goods/G17482068",
       "goods_category_no": "C818028",
       "tags": [
@@ -3844,10 +3757,10 @@
       ]
     },
     {
-      "shop_id": "s16688-maxai666",
-      "shop_name": "小北AI",
+      "shop_id": "s16688-newbee",
+      "shop_name": "AI普渡大师的店铺（安富佳文化出海扶持的AI店3）",
       "platform": "16688",
-      "goods_key": "G83812372",
+      "goods_key": "G13948434",
       "title": "Pro 200 稳定正规渠道直充2（质保订阅30天，封号不质保，可开票。能拍就是有货，不用问有没有货）",
       "category_raw": "",
       "list_price": 1061.5,
@@ -3856,11 +3769,11 @@
       "buyer_pays_fee": false,
       "final_price": 1061.5,
       "pay_mode": "rmb",
-      "stock_count": 147,
+      "stock_count": 125,
       "in_stock": true,
-      "stock_label": "库存 147",
-      "url": "https://www.16688.com.cn/goods/G83812372",
-      "goods_category_no": "",
+      "stock_label": "库存 125",
+      "url": "https://www.16688.com.cn/goods/G13948434",
+      "goods_category_no": "C782715",
       "tags": [
         "质保30天",
         "自有号直充",
@@ -3880,35 +3793,11 @@
       "buyer_pays_fee": false,
       "final_price": 1061.5,
       "pay_mode": "rmb",
-      "stock_count": 146,
+      "stock_count": 125,
       "in_stock": true,
-      "stock_label": "库存 146",
+      "stock_label": "库存 125",
       "url": "https://www.16688.com.cn/goods/G28557614",
       "goods_category_no": "C483592",
-      "tags": [
-        "质保30天",
-        "自有号直充",
-        "可开票"
-      ]
-    },
-    {
-      "shop_id": "s16688-newbee",
-      "shop_name": "AI普渡大师的店铺（安富佳文化出海扶持的AI店3）",
-      "platform": "16688",
-      "goods_key": "G13948434",
-      "title": "Pro 200 稳定正规渠道直充2（质保订阅30天，封号不质保，可开票。能拍就是有货，不用问有没有货）",
-      "category_raw": "",
-      "list_price": 1061.5,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 1061.5,
-      "pay_mode": "rmb",
-      "stock_count": 146,
-      "in_stock": true,
-      "stock_label": "库存 146",
-      "url": "https://www.16688.com.cn/goods/G13948434",
-      "goods_category_no": "C782715",
       "tags": [
         "质保30天",
         "自有号直充",
@@ -3936,32 +3825,6 @@
       "tags": [
         "菲区",
         "卡密/CDK"
-      ]
-    },
-    {
-      "shop_id": "s16688-s394476",
-      "shop_name": "AI技术源头商家秒发",
-      "platform": "16688",
-      "goods_key": "G54859382",
-      "title": "GP【保证金两万有保障可开票】 OpenAI Pro200 20x 菲区正价CDK秒冲🔥24小时自助充值🔥【质保订阅30天带账单】",
-      "category_raw": "",
-      "list_price": 1067,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 1067,
-      "pay_mode": "rmb",
-      "stock_count": 1,
-      "in_stock": true,
-      "stock_label": "库存 1",
-      "url": "https://www.16688.com.cn/goods/G54859382",
-      "goods_category_no": "C343535",
-      "tags": [
-        "质保30天",
-        "菲区",
-        "卡密/CDK",
-        "带官方账单",
-        "可开票"
       ]
     },
     {
@@ -4163,9 +4026,9 @@
       "buyer_pays_fee": false,
       "final_price": 1070,
       "pay_mode": "rmb",
-      "stock_count": 62,
+      "stock_count": 57,
       "in_stock": true,
-      "stock_label": "库存 62",
+      "stock_label": "库存 57",
       "url": "https://www.16688.com.cn/goods/G29036391",
       "goods_category_no": "C127003",
       "tags": [
@@ -4173,6 +4036,28 @@
         "自有号直充",
         "带官方账单",
         "可开票"
+      ]
+    },
+    {
+      "shop_id": "s16688-s627334",
+      "shop_name": "森_AI",
+      "platform": "16688",
+      "goods_key": "G76484664",
+      "title": "【官方代充】G codex Pro 200刀 20x 1-5分钟到账",
+      "category_raw": "",
+      "list_price": 1070,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 1070,
+      "pay_mode": "rmb",
+      "stock_count": 2,
+      "in_stock": true,
+      "stock_label": "库存 2",
+      "url": "https://www.16688.com.cn/goods/G76484664",
+      "goods_category_no": "C593343",
+      "tags": [
+        "自有号直充"
       ]
     },
     {
@@ -4188,9 +4073,9 @@
       "buyer_pays_fee": false,
       "final_price": 1071,
       "pay_mode": "rmb",
-      "stock_count": 6,
+      "stock_count": 98,
       "in_stock": true,
-      "stock_label": "库存 6",
+      "stock_label": "库存 98",
       "url": "https://www.16688.com.cn/goods/G22280177",
       "goods_category_no": "C218140",
       "tags": [
@@ -4231,9 +4116,9 @@
       "buyer_pays_fee": false,
       "final_price": 1072,
       "pay_mode": "rmb",
-      "stock_count": 5,
+      "stock_count": 98,
       "in_stock": true,
-      "stock_label": "库存 5",
+      "stock_label": "库存 98",
       "url": "https://www.16688.com.cn/goods/G84156746",
       "goods_category_no": "C593343",
       "tags": [
@@ -4452,9 +4337,9 @@
       "buyer_pays_fee": false,
       "final_price": 1080,
       "pay_mode": "rmb",
-      "stock_count": 4,
+      "stock_count": 3,
       "in_stock": true,
-      "stock_label": "库存 4",
+      "stock_label": "库存 3",
       "url": "https://www.16688.com.cn/goods/G65140867",
       "goods_category_no": "C990732",
       "tags": [
@@ -4475,9 +4360,9 @@
       "buyer_pays_fee": false,
       "final_price": 1080,
       "pay_mode": "rmb",
-      "stock_count": 17,
+      "stock_count": 15,
       "in_stock": true,
-      "stock_label": "库存 17",
+      "stock_label": "库存 15",
       "url": "https://www.16688.com.cn/goods/G88083478",
       "goods_category_no": "C990732",
       "tags": [
@@ -4522,9 +4407,9 @@
       "buyer_pays_fee": false,
       "final_price": 1080,
       "pay_mode": "rmb",
-      "stock_count": 9,
+      "stock_count": 3,
       "in_stock": true,
-      "stock_label": "库存 9",
+      "stock_label": "库存 3",
       "url": "https://www.16688.com.cn/goods/G32272738",
       "goods_category_no": "C334730",
       "tags": [
@@ -4686,6 +4571,30 @@
       "shop_id": "s16688-aiexpress",
       "shop_name": "AI极速补给站",
       "platform": "16688",
+      "goods_key": "G27430226",
+      "title": "【pro 20x】G JPT 【菲区20x卡充带账单】 CDK 24小时充值 20x",
+      "category_raw": "",
+      "list_price": 1083.5,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 1083.5,
+      "pay_mode": "rmb",
+      "stock_count": null,
+      "in_stock": true,
+      "stock_label": "在售",
+      "url": "https://www.16688.com.cn/goods/G27430226",
+      "goods_category_no": "C174065",
+      "tags": [
+        "菲区",
+        "卡密/CDK",
+        "带官方账单"
+      ]
+    },
+    {
+      "shop_id": "s16688-aiexpress",
+      "shop_name": "AI极速补给站",
+      "platform": "16688",
       "goods_key": "G33066777",
       "title": "【pro 20x】G JPT 【菲区卡充20x】 CDK 24小时充值 20x续费",
       "category_raw": "",
@@ -4726,6 +4635,30 @@
       "tags": [
         "菲区",
         "卡密/CDK"
+      ]
+    },
+    {
+      "shop_id": "s16688-s155762",
+      "shop_name": "ai小铺",
+      "platform": "16688",
+      "goods_key": "G92935012",
+      "title": "【pro 20x】G JPT 【菲区20x卡充带账单】 CDK 24小时充值 20x",
+      "category_raw": "",
+      "list_price": 1083.5,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 1083.5,
+      "pay_mode": "rmb",
+      "stock_count": null,
+      "in_stock": true,
+      "stock_label": "在售",
+      "url": "https://www.16688.com.cn/goods/G92935012",
+      "goods_category_no": "C274095",
+      "tags": [
+        "菲区",
+        "卡密/CDK",
+        "带官方账单"
       ]
     },
     {
@@ -4817,32 +4750,6 @@
         "质保30天",
         "自有号直充",
         "菲区"
-      ]
-    },
-    {
-      "shop_id": "s16688-s552918",
-      "shop_name": "华润",
-      "platform": "16688",
-      "goods_key": "G77954398",
-      "title": "GP【保证金两万有保障可开票】 OpenAI Pro200 20x 菲区正价CDK秒冲🔥24小时自助充值🔥【质保订阅30天带账单】",
-      "category_raw": "",
-      "list_price": 1088,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 1088,
-      "pay_mode": "rmb",
-      "stock_count": 1,
-      "in_stock": true,
-      "stock_label": "库存 1",
-      "url": "https://www.16688.com.cn/goods/G77954398",
-      "goods_category_no": "C487960",
-      "tags": [
-        "质保30天",
-        "菲区",
-        "卡密/CDK",
-        "带官方账单",
-        "可开票"
       ]
     },
     {
@@ -5016,9 +4923,9 @@
       "buyer_pays_fee": false,
       "final_price": 1091.8,
       "pay_mode": "rmb",
-      "stock_count": 17,
+      "stock_count": 15,
       "in_stock": true,
-      "stock_label": "库存 17",
+      "stock_label": "库存 15",
       "url": "https://www.16688.com.cn/goods/G98290862",
       "goods_category_no": "C424356",
       "tags": [
@@ -5241,66 +5148,14 @@
       "buyer_pays_fee": false,
       "final_price": 1096.1,
       "pay_mode": "rmb",
-      "stock_count": 14,
+      "stock_count": 13,
       "in_stock": true,
-      "stock_label": "库存 14",
+      "stock_label": "库存 13",
       "url": "https://www.16688.com.cn/goods/G94666558",
       "goods_category_no": "C202967",
       "tags": [
         "自有号直充",
         "菲区"
-      ]
-    },
-    {
-      "shop_id": "s16688-aitopup",
-      "shop_name": "AI 卡券主理人",
-      "platform": "16688",
-      "goods_key": "G54635027",
-      "title": "GP【保证金两万有保障可开票】 OpenAI Pro200 20x 菲区正价CDK秒冲🔥24小时自助充值🔥【质保订阅30天带账单】",
-      "category_raw": "",
-      "list_price": 1096.1,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 1096.1,
-      "pay_mode": "rmb",
-      "stock_count": 1,
-      "in_stock": true,
-      "stock_label": "库存 1",
-      "url": "https://www.16688.com.cn/goods/G54635027",
-      "goods_category_no": "C860170",
-      "tags": [
-        "质保30天",
-        "菲区",
-        "卡密/CDK",
-        "带官方账单",
-        "可开票"
-      ]
-    },
-    {
-      "shop_id": "s16688-s482487",
-      "shop_name": "AI 卡券主理人",
-      "platform": "16688",
-      "goods_key": "G54635027",
-      "title": "GP【保证金两万有保障可开票】 OpenAI Pro200 20x 菲区正价CDK秒冲🔥24小时自助充值🔥【质保订阅30天带账单】",
-      "category_raw": "",
-      "list_price": 1096.1,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 1096.1,
-      "pay_mode": "rmb",
-      "stock_count": 1,
-      "in_stock": true,
-      "stock_label": "库存 1",
-      "url": "https://www.16688.com.cn/goods/G54635027",
-      "goods_category_no": "C860170",
-      "tags": [
-        "质保30天",
-        "菲区",
-        "卡密/CDK",
-        "带官方账单",
-        "可开票"
       ]
     },
     {
@@ -5572,9 +5427,9 @@
       "buyer_pays_fee": false,
       "final_price": 1100,
       "pay_mode": "rmb",
-      "stock_count": 87,
+      "stock_count": 86,
       "in_stock": true,
-      "stock_label": "库存 87",
+      "stock_label": "库存 86",
       "url": "https://www.16688.com.cn/goods/G84609514",
       "goods_category_no": "C235435",
       "tags": [
@@ -5707,9 +5562,9 @@
       "buyer_pays_fee": false,
       "final_price": 1102.92,
       "pay_mode": "rmb",
-      "stock_count": 12,
+      "stock_count": 10,
       "in_stock": true,
-      "stock_label": "库存 12",
+      "stock_label": "库存 10",
       "url": "https://www.16688.com.cn/goods/G71382372",
       "goods_category_no": "C483592",
       "tags": [
@@ -5828,32 +5683,6 @@
       "url": "https://www.16688.com.cn/goods/G54187852",
       "goods_category_no": "C990732",
       "tags": []
-    },
-    {
-      "shop_id": "s16688-s986242",
-      "shop_name": "AI小店",
-      "platform": "16688",
-      "goods_key": "G88740440",
-      "title": "GP【保证金两万有保障可开票】 OpenAI Pro200 20x 菲区正价CDK秒冲🔥24小时自助充值🔥【质保订阅30天带账单】",
-      "category_raw": "",
-      "list_price": 1105.8,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 1105.8,
-      "pay_mode": "rmb",
-      "stock_count": 1,
-      "in_stock": true,
-      "stock_label": "库存 1",
-      "url": "https://www.16688.com.cn/goods/G88740440",
-      "goods_category_no": "C660026",
-      "tags": [
-        "质保30天",
-        "菲区",
-        "卡密/CDK",
-        "带官方账单",
-        "可开票"
-      ]
     },
     {
       "shop_id": "ldxp-mirage",
@@ -5986,9 +5815,9 @@
       "buyer_pays_fee": false,
       "final_price": 1110,
       "pay_mode": "rmb",
-      "stock_count": 12,
+      "stock_count": 10,
       "in_stock": true,
-      "stock_label": "库存 12",
+      "stock_label": "库存 10",
       "url": "https://www.16688.com.cn/goods/G15367642",
       "goods_category_no": "C487960",
       "tags": [
@@ -6032,9 +5861,9 @@
       "buyer_pays_fee": false,
       "final_price": 1110.88,
       "pay_mode": "rmb",
-      "stock_count": 5,
+      "stock_count": 98,
       "in_stock": true,
-      "stock_label": "库存 5",
+      "stock_label": "库存 98",
       "url": "https://www.16688.com.cn/goods/G10631929",
       "goods_category_no": "C221066",
       "tags": [
@@ -6134,9 +5963,9 @@
       "buyer_pays_fee": false,
       "final_price": 1118,
       "pay_mode": "rmb",
-      "stock_count": 51,
+      "stock_count": 50,
       "in_stock": true,
-      "stock_label": "库存 51",
+      "stock_label": "库存 50",
       "url": "https://www.16688.com.cn/goods/G51442380",
       "goods_category_no": "C487960",
       "tags": [
@@ -6295,9 +6124,9 @@
       "buyer_pays_fee": false,
       "final_price": 1122,
       "pay_mode": "rmb",
-      "stock_count": 5,
+      "stock_count": 98,
       "in_stock": true,
-      "stock_label": "库存 5",
+      "stock_label": "库存 98",
       "url": "https://www.16688.com.cn/goods/G10469042",
       "goods_category_no": "C343535",
       "tags": [
@@ -6320,9 +6149,9 @@
       "buyer_pays_fee": false,
       "final_price": 1122,
       "pay_mode": "rmb",
-      "stock_count": 57,
+      "stock_count": 56,
       "in_stock": true,
-      "stock_label": "库存 57",
+      "stock_label": "库存 56",
       "url": "https://www.16688.com.cn/goods/G39400872",
       "goods_category_no": "C378270",
       "tags": [
@@ -6330,30 +6159,6 @@
         "自有号直充",
         "带官方账单",
         "可开票"
-      ]
-    },
-    {
-      "shop_id": "s16688-aiexpress",
-      "shop_name": "AI极速补给站",
-      "platform": "16688",
-      "goods_key": "G27430226",
-      "title": "【pro 20x】G JPT 【菲区20x卡充带账单】 CDK 24小时充值 20x",
-      "category_raw": "",
-      "list_price": 1122,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 1122,
-      "pay_mode": "rmb",
-      "stock_count": null,
-      "in_stock": true,
-      "stock_label": "在售",
-      "url": "https://www.16688.com.cn/goods/G27430226",
-      "goods_category_no": "C174065",
-      "tags": [
-        "菲区",
-        "卡密/CDK",
-        "带官方账单"
       ]
     },
     {
@@ -6369,9 +6174,9 @@
       "buyer_pays_fee": false,
       "final_price": 1122,
       "pay_mode": "rmb",
-      "stock_count": 5,
+      "stock_count": 98,
       "in_stock": true,
-      "stock_label": "库存 5",
+      "stock_label": "库存 98",
       "url": "https://www.16688.com.cn/goods/G35610415",
       "goods_category_no": "C274095",
       "tags": [
@@ -6379,54 +6184,6 @@
         "自有号直充",
         "卡密/CDK",
         "可开票"
-      ]
-    },
-    {
-      "shop_id": "s16688-s155762",
-      "shop_name": "ai小铺",
-      "platform": "16688",
-      "goods_key": "G92935012",
-      "title": "【pro 20x】G JPT 【菲区20x卡充带账单】 CDK 24小时充值 20x",
-      "category_raw": "",
-      "list_price": 1122,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 1122,
-      "pay_mode": "rmb",
-      "stock_count": null,
-      "in_stock": true,
-      "stock_label": "在售",
-      "url": "https://www.16688.com.cn/goods/G92935012",
-      "goods_category_no": "C274095",
-      "tags": [
-        "菲区",
-        "卡密/CDK",
-        "带官方账单"
-      ]
-    },
-    {
-      "shop_id": "s16688-newbee",
-      "shop_name": "AI普渡大师的店铺（安富佳文化出海扶持的AI店3）",
-      "platform": "16688",
-      "goods_key": "G15589166",
-      "title": "【pro 20x】G JPT 【菲区20x卡充带账单】 CDK 24小时充值 20x",
-      "category_raw": "",
-      "list_price": 1122,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 1122,
-      "pay_mode": "rmb",
-      "stock_count": null,
-      "in_stock": true,
-      "stock_label": "在售",
-      "url": "https://www.16688.com.cn/goods/G15589166",
-      "goods_category_no": "C502681",
-      "tags": [
-        "菲区",
-        "卡密/CDK",
-        "带官方账单"
       ]
     },
     {
@@ -6525,9 +6282,9 @@
       "buyer_pays_fee": false,
       "final_price": 1131.6,
       "pay_mode": "rmb",
-      "stock_count": 10,
+      "stock_count": 9,
       "in_stock": true,
-      "stock_label": "库存 10",
+      "stock_label": "库存 9",
       "url": "https://www.16688.com.cn/goods/G50666129",
       "goods_category_no": "C273595",
       "tags": [
@@ -6637,9 +6394,9 @@
       "buyer_pays_fee": false,
       "final_price": 1134.2,
       "pay_mode": "rmb",
-      "stock_count": 17,
+      "stock_count": 15,
       "in_stock": true,
-      "stock_label": "库存 17",
+      "stock_label": "库存 15",
       "url": "https://www.16688.com.cn/goods/G75796624",
       "goods_category_no": "",
       "tags": [
@@ -6795,9 +6552,9 @@
       "buyer_pays_fee": false,
       "final_price": 1144.8,
       "pay_mode": "rmb",
-      "stock_count": 4,
+      "stock_count": 3,
       "in_stock": true,
-      "stock_label": "库存 4",
+      "stock_label": "库存 3",
       "url": "https://www.16688.com.cn/goods/G39610198",
       "goods_category_no": "",
       "tags": [
@@ -6826,7 +6583,7 @@
       ]
     },
     {
-      "shop_id": "16688-S315247",
+      "shop_id": "16688-GPT16688",
       "shop_name": "AI官方源头(全网销量第一破万,可开发票,有平台保障）",
       "platform": "16688",
       "goods_key": "G49319421",
@@ -6848,7 +6605,7 @@
       ]
     },
     {
-      "shop_id": "16688-GPT16688",
+      "shop_id": "16688-S315247",
       "shop_name": "AI官方源头(全网销量第一破万,可开发票,有平台保障）",
       "platform": "16688",
       "goods_key": "G49319421",
@@ -7110,32 +6867,6 @@
       "tags": []
     },
     {
-      "shop_id": "s16688-s229772",
-      "shop_name": "AI创星【代理码1122】",
-      "platform": "16688",
-      "goods_key": "G11740289",
-      "title": "GP【保证金两万有保障可开票】 OpenAI Pro200 20x 菲区正价CDK秒冲🔥24小时自助充值🔥【质保订阅30天带账单】",
-      "category_raw": "",
-      "list_price": 1164,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 1164,
-      "pay_mode": "rmb",
-      "stock_count": 1,
-      "in_stock": true,
-      "stock_label": "库存 1",
-      "url": "https://www.16688.com.cn/goods/G11740289",
-      "goods_category_no": "C918031",
-      "tags": [
-        "质保30天",
-        "菲区",
-        "卡密/CDK",
-        "带官方账单",
-        "可开票"
-      ]
-    },
-    {
       "shop_id": "s16688-s394476",
       "shop_name": "AI技术源头商家秒发",
       "platform": "16688",
@@ -7148,9 +6879,9 @@
       "buyer_pays_fee": false,
       "final_price": 1166,
       "pay_mode": "rmb",
-      "stock_count": 17,
+      "stock_count": 15,
       "in_stock": true,
-      "stock_label": "库存 17",
+      "stock_label": "库存 15",
       "url": "https://www.16688.com.cn/goods/G22552559",
       "goods_category_no": "C343535",
       "tags": [
@@ -7171,9 +6902,9 @@
       "buyer_pays_fee": false,
       "final_price": 1166,
       "pay_mode": "rmb",
-      "stock_count": 4,
+      "stock_count": 3,
       "in_stock": true,
-      "stock_label": "库存 4",
+      "stock_label": "库存 3",
       "url": "https://www.16688.com.cn/goods/G88917079",
       "goods_category_no": "C343535",
       "tags": [
@@ -7194,9 +6925,9 @@
       "buyer_pays_fee": false,
       "final_price": 1166,
       "pay_mode": "rmb",
-      "stock_count": 17,
+      "stock_count": 15,
       "in_stock": true,
-      "stock_label": "库存 17",
+      "stock_label": "库存 15",
       "url": "https://www.16688.com.cn/goods/G15058132",
       "goods_category_no": "C235435",
       "tags": [
@@ -7217,9 +6948,9 @@
       "buyer_pays_fee": false,
       "final_price": 1166,
       "pay_mode": "rmb",
-      "stock_count": 17,
+      "stock_count": 15,
       "in_stock": true,
-      "stock_label": "库存 17",
+      "stock_label": "库存 15",
       "url": "https://www.16688.com.cn/goods/G38196830",
       "goods_category_no": "C274095",
       "tags": [
@@ -7240,9 +6971,9 @@
       "buyer_pays_fee": false,
       "final_price": 1166,
       "pay_mode": "rmb",
-      "stock_count": 4,
+      "stock_count": 3,
       "in_stock": true,
-      "stock_label": "库存 4",
+      "stock_label": "库存 3",
       "url": "https://www.16688.com.cn/goods/G55361862",
       "goods_category_no": "C274095",
       "tags": [
@@ -7263,9 +6994,9 @@
       "buyer_pays_fee": false,
       "final_price": 1166,
       "pay_mode": "rmb",
-      "stock_count": 4,
+      "stock_count": 3,
       "in_stock": true,
-      "stock_label": "库存 4",
+      "stock_label": "库存 3",
       "url": "https://www.16688.com.cn/goods/G16053430",
       "goods_category_no": "C424356",
       "tags": [
@@ -7440,6 +7171,31 @@
       ]
     },
     {
+      "shop_id": "s16688-s229772",
+      "shop_name": "AI创星【代理码1122】",
+      "platform": "16688",
+      "goods_key": "G44604225",
+      "title": "【爆单】GP Pro200【正价代充】🔥24小时自助充值🔥【质保订阅30天带账单】【可开票】【极速充值】【5200平台保证金】",
+      "category_raw": "",
+      "list_price": 1174.8,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 1174.8,
+      "pay_mode": "rmb",
+      "stock_count": 1,
+      "in_stock": true,
+      "stock_label": "库存 1",
+      "url": "https://www.16688.com.cn/goods/G44604225",
+      "goods_category_no": "C918031",
+      "tags": [
+        "质保30天",
+        "自有号直充",
+        "带官方账单",
+        "可开票"
+      ]
+    },
+    {
       "shop_id": "s16688-s394476",
       "shop_name": "AI技术源头商家秒发",
       "platform": "16688",
@@ -7585,9 +7341,9 @@
       "buyer_pays_fee": false,
       "final_price": 1180,
       "pay_mode": "rmb",
-      "stock_count": 5,
+      "stock_count": 4,
       "in_stock": true,
-      "stock_label": "库存 5",
+      "stock_label": "库存 4",
       "url": "https://www.16688.com.cn/goods/G67428345",
       "goods_category_no": "C990732",
       "tags": [
@@ -7608,9 +7364,9 @@
       "buyer_pays_fee": false,
       "final_price": 1180,
       "pay_mode": "rmb",
-      "stock_count": 5,
+      "stock_count": 98,
       "in_stock": true,
-      "stock_label": "库存 5",
+      "stock_label": "库存 98",
       "url": "https://www.16688.com.cn/goods/G64856639",
       "goods_category_no": "C182041",
       "tags": [
@@ -7618,6 +7374,30 @@
         "自有号直充",
         "卡密/CDK",
         "可开票"
+      ]
+    },
+    {
+      "shop_id": "16688-S679986",
+      "shop_name": "ZeroAi.Si",
+      "platform": "16688",
+      "goods_key": "G45839077",
+      "title": "【pro 20x】G JPT 【菲区20x卡充带账单】 CDK 24小时充值 20x",
+      "category_raw": "",
+      "list_price": 1182,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 1182,
+      "pay_mode": "rmb",
+      "stock_count": null,
+      "in_stock": true,
+      "stock_label": "在售",
+      "url": "https://www.16688.com.cn/goods/G45839077",
+      "goods_category_no": "C336266",
+      "tags": [
+        "菲区",
+        "卡密/CDK",
+        "带官方账单"
       ]
     },
     {
@@ -7965,9 +7745,9 @@
       "buyer_pays_fee": false,
       "final_price": 1209.02,
       "pay_mode": "rmb",
-      "stock_count": 12,
+      "stock_count": 10,
       "in_stock": true,
-      "stock_label": "库存 12",
+      "stock_label": "库存 10",
       "url": "https://www.16688.com.cn/goods/G21942696",
       "goods_category_no": "C449592",
       "tags": [
@@ -8045,32 +7825,6 @@
       ]
     },
     {
-      "shop_id": "s16688-s379487",
-      "shop_name": "悟道啦",
-      "platform": "16688",
-      "goods_key": "G39555202",
-      "title": "GP【保证金两万有保障可开票】 OpenAI Pro200 20x 菲区正价CDK秒冲🔥24小时自助充值🔥【质保订阅30天带账单】",
-      "category_raw": "",
-      "list_price": 1212.5,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 1212.5,
-      "pay_mode": "rmb",
-      "stock_count": 1,
-      "in_stock": true,
-      "stock_label": "库存 1",
-      "url": "https://www.16688.com.cn/goods/G39555202",
-      "goods_category_no": "C670962",
-      "tags": [
-        "质保30天",
-        "菲区",
-        "卡密/CDK",
-        "带官方账单",
-        "可开票"
-      ]
-    },
-    {
       "shop_id": "ldxp-A8KYS0FY",
       "shop_name": "源头AI - Bot",
       "platform": "ldxp",
@@ -8142,9 +7896,9 @@
       "buyer_pays_fee": false,
       "final_price": 1218,
       "pay_mode": "rmb",
-      "stock_count": 5,
+      "stock_count": 4,
       "in_stock": true,
-      "stock_label": "库存 5",
+      "stock_label": "库存 4",
       "url": "https://www.16688.com.cn/goods/G98975869",
       "goods_category_no": "C782715",
       "tags": [
@@ -8174,30 +7928,6 @@
         "质保30天",
         "日区",
         "卡密/CDK"
-      ]
-    },
-    {
-      "shop_id": "16688-S679986",
-      "shop_name": "ZeroAi.Si",
-      "platform": "16688",
-      "goods_key": "G45839077",
-      "title": "【pro 20x】G JPT 【菲区20x卡充带账单】 CDK 24小时充值 20x",
-      "category_raw": "",
-      "list_price": 1224,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 1224,
-      "pay_mode": "rmb",
-      "stock_count": null,
-      "in_stock": true,
-      "stock_label": "在售",
-      "url": "https://www.16688.com.cn/goods/G45839077",
-      "goods_category_no": "C336266",
-      "tags": [
-        "菲区",
-        "卡密/CDK",
-        "带官方账单"
       ]
     },
     {
@@ -8324,9 +8054,9 @@
       "buyer_pays_fee": false,
       "final_price": 1250,
       "pay_mode": "rmb",
-      "stock_count": 1,
+      "stock_count": 2,
       "in_stock": true,
-      "stock_label": "库存 1",
+      "stock_label": "库存 2",
       "url": "https://aisou.pro/?cid=recommend&mid=32",
       "delivery_way": 0,
       "tags": [
@@ -8348,9 +8078,9 @@
       "buyer_pays_fee": false,
       "final_price": 1250,
       "pay_mode": "rmb",
-      "stock_count": 1,
+      "stock_count": 2,
       "in_stock": true,
-      "stock_label": "库存 1",
+      "stock_label": "库存 2",
       "url": "https://aisou.pro/?cid=7&mid=32",
       "delivery_way": 0,
       "tags": [
@@ -8372,9 +8102,9 @@
       "buyer_pays_fee": false,
       "final_price": 1250,
       "pay_mode": "rmb",
-      "stock_count": 1,
+      "stock_count": 2,
       "in_stock": true,
-      "stock_label": "库存 1",
+      "stock_label": "库存 2",
       "url": "https://aisou.pro/?cid=8&mid=32",
       "delivery_way": 0,
       "tags": [
@@ -8396,9 +8126,9 @@
       "buyer_pays_fee": false,
       "final_price": 1250,
       "pay_mode": "rmb",
-      "stock_count": 1,
+      "stock_count": 2,
       "in_stock": true,
-      "stock_label": "库存 1",
+      "stock_label": "库存 2",
       "url": "https://aisou.pro/?cid=9&mid=32",
       "delivery_way": 0,
       "tags": [
@@ -8420,9 +8150,9 @@
       "buyer_pays_fee": false,
       "final_price": 1250,
       "pay_mode": "rmb",
-      "stock_count": 1,
+      "stock_count": 2,
       "in_stock": true,
-      "stock_label": "库存 1",
+      "stock_label": "库存 2",
       "url": "https://aisou.pro/?cid=10&mid=32",
       "delivery_way": 0,
       "tags": [
@@ -8444,9 +8174,9 @@
       "buyer_pays_fee": false,
       "final_price": 1250,
       "pay_mode": "rmb",
-      "stock_count": 1,
+      "stock_count": 2,
       "in_stock": true,
-      "stock_label": "库存 1",
+      "stock_label": "库存 2",
       "url": "https://aisou.pro/?cid=18&mid=32",
       "delivery_way": 0,
       "tags": [
@@ -8468,9 +8198,9 @@
       "buyer_pays_fee": false,
       "final_price": 1250,
       "pay_mode": "rmb",
-      "stock_count": 1,
+      "stock_count": 2,
       "in_stock": true,
-      "stock_label": "库存 1",
+      "stock_label": "库存 2",
       "url": "https://aisou.pro/?cid=14&mid=32",
       "delivery_way": 0,
       "tags": [
@@ -8492,9 +8222,9 @@
       "buyer_pays_fee": false,
       "final_price": 1250,
       "pay_mode": "rmb",
-      "stock_count": 1,
+      "stock_count": 2,
       "in_stock": true,
-      "stock_label": "库存 1",
+      "stock_label": "库存 2",
       "url": "https://aisou.pro/?cid=15&mid=32",
       "delivery_way": 0,
       "tags": [
@@ -8796,29 +8526,6 @@
       ]
     },
     {
-      "shop_id": "s16688-aizuidijia",
-      "shop_name": "低价AI会员订阅，帮您省钱",
-      "platform": "16688",
-      "goods_key": "G42053759",
-      "title": "OpenAI Pro 10x 日本区正价充值【带官方账单】【质保一个月】(200刀套餐)",
-      "category_raw": "",
-      "list_price": 1270,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 1270,
-      "pay_mode": "rmb",
-      "stock_count": 50,
-      "in_stock": true,
-      "stock_label": "库存 50",
-      "url": "https://www.16688.com.cn/goods/G42053759",
-      "goods_category_no": "C990732",
-      "tags": [
-        "日区",
-        "带官方账单"
-      ]
-    },
-    {
       "shop_id": "16688-S969433",
       "shop_name": "Gemini 小当家 【代理对接 X-AI-HEIMAO】",
       "platform": "16688",
@@ -8853,9 +8560,9 @@
       "buyer_pays_fee": false,
       "final_price": 1272,
       "pay_mode": "rmb",
-      "stock_count": 17,
+      "stock_count": 15,
       "in_stock": true,
-      "stock_label": "库存 17",
+      "stock_label": "库存 15",
       "url": "https://www.16688.com.cn/goods/G99731797",
       "goods_category_no": "C918031",
       "tags": [
@@ -8876,9 +8583,9 @@
       "buyer_pays_fee": false,
       "final_price": 1272,
       "pay_mode": "rmb",
-      "stock_count": 4,
+      "stock_count": 3,
       "in_stock": true,
-      "stock_label": "库存 4",
+      "stock_label": "库存 3",
       "url": "https://www.16688.com.cn/goods/G67471589",
       "goods_category_no": "C918031",
       "tags": [
@@ -9156,9 +8863,9 @@
       "buyer_pays_fee": false,
       "final_price": 1293.2,
       "pay_mode": "rmb",
-      "stock_count": 4,
+      "stock_count": 3,
       "in_stock": true,
-      "stock_label": "库存 4",
+      "stock_label": "库存 3",
       "url": "https://www.16688.com.cn/goods/G19670259",
       "goods_category_no": "",
       "tags": [
@@ -9179,9 +8886,9 @@
       "buyer_pays_fee": false,
       "final_price": 1293.2,
       "pay_mode": "rmb",
-      "stock_count": 17,
+      "stock_count": 15,
       "in_stock": true,
-      "stock_label": "库存 17",
+      "stock_label": "库存 15",
       "url": "https://www.16688.com.cn/goods/G73015968",
       "goods_category_no": "",
       "tags": [
@@ -10762,29 +10469,6 @@
       "tags": []
     },
     {
-      "shop_id": "s16688-aizuidijia",
-      "shop_name": "低价AI会员订阅，帮您省钱",
-      "platform": "16688",
-      "goods_key": "G13976012",
-      "title": "OpenAI Pro 10x 美国区正价充值【带官方账单】【质保一个月】(200刀套餐)",
-      "category_raw": "",
-      "list_price": 1490,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 1490,
-      "pay_mode": "rmb",
-      "stock_count": 49,
-      "in_stock": true,
-      "stock_label": "库存 49",
-      "url": "https://www.16688.com.cn/goods/G13976012",
-      "goods_category_no": "C990732",
-      "tags": [
-        "美区",
-        "带官方账单"
-      ]
-    },
-    {
       "shop_id": "s16688-s229772",
       "shop_name": "AI创星【代理码1122】",
       "platform": "16688",
@@ -11169,39 +10853,17 @@
       "tags": []
     },
     {
-      "shop_id": "s16688-s569657",
-      "shop_name": "小鸟 ai",
-      "platform": "16688",
-      "goods_key": "G49857276",
-      "title": "🔥🔥🔥Codex PRO200 20X 200$ 官方充值月卡(质保一个月) 24小时全自动充值 冲个人账号 ---自动发货",
-      "category_raw": "",
-      "list_price": 964.98,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 964.98,
-      "pay_mode": "rmb",
-      "stock_count": 0,
-      "in_stock": false,
-      "stock_label": "缺货",
-      "url": "https://www.16688.com.cn/goods/G49857276",
-      "goods_category_no": "C444259",
-      "tags": [
-        "自动发货"
-      ]
-    },
-    {
       "shop_id": "s16688-s351467",
       "shop_name": "ai梦龙（保证金5188，一手源头，交易无忧，）",
       "platform": "16688",
       "goods_key": "G96675618",
       "title": "💥💥【官网直充】G-TP Pro200 1个月会员充自己号（1号1卡1付）同步官方售后 24小时全自动充值",
       "category_raw": "",
-      "list_price": 965,
+      "list_price": 964.78,
       "fee_rate": 0,
       "fee_unknown": false,
       "buyer_pays_fee": false,
-      "final_price": 965,
+      "final_price": 964.78,
       "pay_mode": "rmb",
       "stock_count": 0,
       "in_stock": false,
@@ -11210,28 +10872,6 @@
       "goods_category_no": "C194721",
       "tags": [
         "自有号直充"
-      ]
-    },
-    {
-      "shop_id": "s16688-aizuidijia",
-      "shop_name": "低价AI会员订阅，帮您省钱",
-      "platform": "16688",
-      "goods_key": "G68759250",
-      "title": "🔥🔥🔥Codex PRO200 20X 200$ 官方充值月卡(质保一个月) 24小时全自动充值 冲个人账号 ---自动发货",
-      "category_raw": "",
-      "list_price": 975,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 975,
-      "pay_mode": "rmb",
-      "stock_count": 0,
-      "in_stock": false,
-      "stock_label": "缺货",
-      "url": "https://www.16688.com.cn/goods/G68759250",
-      "goods_category_no": "C990732",
-      "tags": [
-        "自动发货"
       ]
     },
     {
@@ -11276,6 +10916,32 @@
       "goods_category_no": "C723322",
       "tags": [
         "自有号直充"
+      ]
+    },
+    {
+      "shop_id": "s16688-aizuidijia",
+      "shop_name": "低价AI会员订阅，帮您省钱",
+      "platform": "16688",
+      "goods_key": "G50587923",
+      "title": "GP【保证金两万有保障可开票】 OpenAI Pro200 20x 菲区正价CDK秒冲🔥24小时自助充值🔥【质保订阅30天带账单】",
+      "category_raw": "",
+      "list_price": 990,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 990,
+      "pay_mode": "rmb",
+      "stock_count": 0,
+      "in_stock": false,
+      "stock_label": "缺货",
+      "url": "https://www.16688.com.cn/goods/G50587923",
+      "goods_category_no": "C990732",
+      "tags": [
+        "质保30天",
+        "菲区",
+        "卡密/CDK",
+        "带官方账单",
+        "可开票"
       ]
     },
     {
@@ -11636,6 +11302,32 @@
       ]
     },
     {
+      "shop_id": "s16688-s488801",
+      "shop_name": "反重力Pro·Gemini·Codex全系AI源头｜对接DC261126MPHW2BXM",
+      "platform": "16688",
+      "goods_key": "G46334114",
+      "title": "GP【保证金两万有保障可开票】 OpenAI Pro200 20x 菲区正价CDK秒冲🔥24小时自助充值🔥【质保订阅30天带账单】",
+      "category_raw": "",
+      "list_price": 1018.5,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 1018.5,
+      "pay_mode": "rmb",
+      "stock_count": 0,
+      "in_stock": false,
+      "stock_label": "缺货",
+      "url": "https://www.16688.com.cn/goods/G46334114",
+      "goods_category_no": "C551566",
+      "tags": [
+        "质保30天",
+        "菲区",
+        "卡密/CDK",
+        "带官方账单",
+        "可开票"
+      ]
+    },
+    {
       "shop_id": "s16688-s241900",
       "shop_name": "CDKMAX（AI批发丨自助充值）",
       "platform": "16688",
@@ -11725,6 +11417,32 @@
       "goods_category_no": "C990732",
       "tags": [
         "质保30天"
+      ]
+    },
+    {
+      "shop_id": "s16688-s561770",
+      "shop_name": "AI会员订阅",
+      "platform": "16688",
+      "goods_key": "G86870094",
+      "title": "GP【保证金两万有保障可开票】 OpenAI Pro200 20x 菲区正价CDK秒冲🔥24小时自助充值🔥【质保订阅30天带账单】",
+      "category_raw": "",
+      "list_price": 1030,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 1030,
+      "pay_mode": "rmb",
+      "stock_count": 0,
+      "in_stock": false,
+      "stock_label": "缺货",
+      "url": "https://www.16688.com.cn/goods/G86870094",
+      "goods_category_no": "C727465",
+      "tags": [
+        "质保30天",
+        "菲区",
+        "卡密/CDK",
+        "带官方账单",
+        "可开票"
       ]
     },
     {
@@ -11860,6 +11578,32 @@
       "goods_category_no": "C865684",
       "tags": [
         "自动发货",
+        "可开票"
+      ]
+    },
+    {
+      "shop_id": "s16688-s394476",
+      "shop_name": "AI技术源头商家秒发",
+      "platform": "16688",
+      "goods_key": "G54859382",
+      "title": "GP【保证金两万有保障可开票】 OpenAI Pro200 20x 菲区正价CDK秒冲🔥24小时自助充值🔥【质保订阅30天带账单】",
+      "category_raw": "",
+      "list_price": 1067,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 1067,
+      "pay_mode": "rmb",
+      "stock_count": 0,
+      "in_stock": false,
+      "stock_label": "缺货",
+      "url": "https://www.16688.com.cn/goods/G54859382",
+      "goods_category_no": "C343535",
+      "tags": [
+        "质保30天",
+        "菲区",
+        "卡密/CDK",
+        "带官方账单",
         "可开票"
       ]
     },
@@ -12026,6 +11770,84 @@
       ]
     },
     {
+      "shop_id": "s16688-s552918",
+      "shop_name": "华润",
+      "platform": "16688",
+      "goods_key": "G77954398",
+      "title": "GP【保证金两万有保障可开票】 OpenAI Pro200 20x 菲区正价CDK秒冲🔥24小时自助充值🔥【质保订阅30天带账单】",
+      "category_raw": "",
+      "list_price": 1088,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 1088,
+      "pay_mode": "rmb",
+      "stock_count": 0,
+      "in_stock": false,
+      "stock_label": "缺货",
+      "url": "https://www.16688.com.cn/goods/G77954398",
+      "goods_category_no": "C487960",
+      "tags": [
+        "质保30天",
+        "菲区",
+        "卡密/CDK",
+        "带官方账单",
+        "可开票"
+      ]
+    },
+    {
+      "shop_id": "s16688-aitopup",
+      "shop_name": "AI 卡券主理人",
+      "platform": "16688",
+      "goods_key": "G54635027",
+      "title": "GP【保证金两万有保障可开票】 OpenAI Pro200 20x 菲区正价CDK秒冲🔥24小时自助充值🔥【质保订阅30天带账单】",
+      "category_raw": "",
+      "list_price": 1096.1,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 1096.1,
+      "pay_mode": "rmb",
+      "stock_count": 0,
+      "in_stock": false,
+      "stock_label": "缺货",
+      "url": "https://www.16688.com.cn/goods/G54635027",
+      "goods_category_no": "C860170",
+      "tags": [
+        "质保30天",
+        "菲区",
+        "卡密/CDK",
+        "带官方账单",
+        "可开票"
+      ]
+    },
+    {
+      "shop_id": "s16688-s482487",
+      "shop_name": "AI 卡券主理人",
+      "platform": "16688",
+      "goods_key": "G54635027",
+      "title": "GP【保证金两万有保障可开票】 OpenAI Pro200 20x 菲区正价CDK秒冲🔥24小时自助充值🔥【质保订阅30天带账单】",
+      "category_raw": "",
+      "list_price": 1096.1,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 1096.1,
+      "pay_mode": "rmb",
+      "stock_count": 0,
+      "in_stock": false,
+      "stock_label": "缺货",
+      "url": "https://www.16688.com.cn/goods/G54635027",
+      "goods_category_no": "C860170",
+      "tags": [
+        "质保30天",
+        "菲区",
+        "卡密/CDK",
+        "带官方账单",
+        "可开票"
+      ]
+    },
+    {
       "shop_id": "s16688-iost",
       "shop_name": "零度小店",
       "platform": "16688",
@@ -12045,6 +11867,32 @@
       "goods_category_no": "C755040",
       "tags": [
         "自动发货",
+        "可开票"
+      ]
+    },
+    {
+      "shop_id": "s16688-s986242",
+      "shop_name": "AI小店",
+      "platform": "16688",
+      "goods_key": "G88740440",
+      "title": "GP【保证金两万有保障可开票】 OpenAI Pro200 20x 菲区正价CDK秒冲🔥24小时自助充值🔥【质保订阅30天带账单】",
+      "category_raw": "",
+      "list_price": 1105.8,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 1105.8,
+      "pay_mode": "rmb",
+      "stock_count": 0,
+      "in_stock": false,
+      "stock_label": "缺货",
+      "url": "https://www.16688.com.cn/goods/G88740440",
+      "goods_category_no": "C660026",
+      "tags": [
+        "质保30天",
+        "菲区",
+        "卡密/CDK",
+        "带官方账单",
         "可开票"
       ]
     },
@@ -12098,23 +11946,24 @@
       "shop_id": "s16688-s229772",
       "shop_name": "AI创星【代理码1122】",
       "platform": "16688",
-      "goods_key": "G44604225",
-      "title": "【爆单】GP Pro200【正价代充】🔥24小时自助充值🔥【质保订阅30天带账单】【可开票】【极速充值】【5200平台保证金】",
+      "goods_key": "G11740289",
+      "title": "GP【保证金两万有保障可开票】 OpenAI Pro200 20x 菲区正价CDK秒冲🔥24小时自助充值🔥【质保订阅30天带账单】",
       "category_raw": "",
-      "list_price": 1174.8,
+      "list_price": 1164,
       "fee_rate": 0,
       "fee_unknown": false,
       "buyer_pays_fee": false,
-      "final_price": 1174.8,
+      "final_price": 1164,
       "pay_mode": "rmb",
       "stock_count": 0,
       "in_stock": false,
       "stock_label": "缺货",
-      "url": "https://www.16688.com.cn/goods/G44604225",
+      "url": "https://www.16688.com.cn/goods/G11740289",
       "goods_category_no": "C918031",
       "tags": [
         "质保30天",
-        "自有号直充",
+        "菲区",
+        "卡密/CDK",
         "带官方账单",
         "可开票"
       ]
@@ -12159,6 +12008,32 @@
       "stock_label": "缺货",
       "url": "https://wzyp.cn/item/lw28vn",
       "tags": []
+    },
+    {
+      "shop_id": "s16688-s379487",
+      "shop_name": "悟道啦",
+      "platform": "16688",
+      "goods_key": "G39555202",
+      "title": "GP【保证金两万有保障可开票】 OpenAI Pro200 20x 菲区正价CDK秒冲🔥24小时自助充值🔥【质保订阅30天带账单】",
+      "category_raw": "",
+      "list_price": 1212.5,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 1212.5,
+      "pay_mode": "rmb",
+      "stock_count": 0,
+      "in_stock": false,
+      "stock_label": "缺货",
+      "url": "https://www.16688.com.cn/goods/G39555202",
+      "goods_category_no": "C670962",
+      "tags": [
+        "质保30天",
+        "菲区",
+        "卡密/CDK",
+        "带官方账单",
+        "可开票"
+      ]
     },
     {
       "shop_id": "s16688-aizuidijia",

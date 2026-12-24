@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-24T10:19:01.443Z",
-  "generated_cst": "2026/12/24 18:19",
+  "generated_at": "2026-12-24T18:47:43.010Z",
+  "generated_cst": "2026/12/25 02:47",
   "sku": "jimeng_ai",
   "category": "other",
   "category_name": "其他 AI 周边",
@@ -519,6 +519,26 @@
       "tags": []
     },
     {
+      "shop_id": "s16688-s833876",
+      "shop_name": "数卡星球",
+      "platform": "16688",
+      "goods_key": "G89196934",
+      "title": "【正规实付】即梦高级会员3万9千积分成品号 质保订阅 27 天 国际版Dreamina AI",
+      "category_raw": "",
+      "list_price": 386.1,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 386.1,
+      "pay_mode": "rmb",
+      "stock_count": null,
+      "in_stock": true,
+      "stock_label": "在售",
+      "url": "https://www.16688.com.cn/goods/G89196934",
+      "goods_category_no": "C868451",
+      "tags": []
+    },
+    {
       "shop_id": "s16688-maxai666",
       "shop_name": "小北AI",
       "platform": "16688",
@@ -656,26 +676,6 @@
       "stock_label": "在售",
       "url": "https://www.16688.com.cn/goods/G58754412",
       "goods_category_no": "",
-      "tags": []
-    },
-    {
-      "shop_id": "s16688-s833876",
-      "shop_name": "数卡星球",
-      "platform": "16688",
-      "goods_key": "G89196934",
-      "title": "【正规实付】即梦高级会员3万9千积分成品号 质保订阅 27 天 国际版Dreamina AI",
-      "category_raw": "",
-      "list_price": 386.1,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 386.1,
-      "pay_mode": "rmb",
-      "stock_count": null,
-      "in_stock": true,
-      "stock_label": "在售",
-      "url": "https://www.16688.com.cn/goods/G89196934",
-      "goods_category_no": "C868451",
       "tags": []
     },
     {

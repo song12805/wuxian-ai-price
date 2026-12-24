@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-24T10:19:01.443Z",
-  "generated_cst": "2026/12/24 18:19",
+  "generated_at": "2026-12-24T18:47:43.010Z",
+  "generated_cst": "2026/12/25 02:47",
   "sku": "apple_gift_card",
   "category": "other",
   "category_name": "其他 AI 周边",
@@ -11,11 +11,11 @@
   "lowest_price": 54.6,
   "lowest_shop": "速速上车ai源头专卖——缺货点击进店选购其他渠道——应有尽有",
   "lowest_url": "https://www.16688.com.cn/goods/G53423830",
-  "avg_price": 113.4,
+  "avg_price": 112.1,
   "save_percent": null,
   "in_stock_shops": 5,
   "total_shops": 5,
-  "in_stock_offers": 29,
+  "in_stock_offers": 28,
   "total_offers": 29,
   "offers": [
     {
@@ -73,9 +73,9 @@
       "buyer_pays_fee": false,
       "final_price": 76,
       "pay_mode": "rmb",
-      "stock_count": 5,
+      "stock_count": 3,
       "in_stock": true,
-      "stock_label": "库存 5",
+      "stock_label": "库存 3",
       "url": "https://www.16688.com.cn/goods/G31779507",
       "goods_category_no": "C444259",
       "tags": [
@@ -486,29 +486,6 @@
       ]
     },
     {
-      "shop_id": "s16688-s569657",
-      "shop_name": "小鸟 ai",
-      "platform": "16688",
-      "goods_key": "G47162293",
-      "title": "ios苹果美区礼品卡20美元",
-      "category_raw": "",
-      "list_price": 150,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 150,
-      "pay_mode": "rmb",
-      "stock_count": 3,
-      "in_stock": true,
-      "stock_label": "库存 3",
-      "url": "https://www.16688.com.cn/goods/G47162293",
-      "goods_category_no": "C444259",
-      "tags": [
-        "美区",
-        "iOS渠道"
-      ]
-    },
-    {
       "shop_id": "s16688-susuai",
       "shop_name": "速速上车ai源头专卖——缺货点击进店选购其他渠道——应有尽有",
       "platform": "16688",
@@ -614,6 +591,29 @@
       "url": "https://www.16688.com.cn/goods/G73503208",
       "goods_category_no": "C577679",
       "tags": []
+    },
+    {
+      "shop_id": "s16688-s569657",
+      "shop_name": "小鸟 ai",
+      "platform": "16688",
+      "goods_key": "G47162293",
+      "title": "ios苹果美区礼品卡20美元",
+      "category_raw": "",
+      "list_price": 150,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 150,
+      "pay_mode": "rmb",
+      "stock_count": 0,
+      "in_stock": false,
+      "stock_label": "缺货",
+      "url": "https://www.16688.com.cn/goods/G47162293",
+      "goods_category_no": "C444259",
+      "tags": [
+        "美区",
+        "iOS渠道"
+      ]
     }
   ]
 }
