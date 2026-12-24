@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-23T19:02:54.583Z",
-  "generated_cst": "2026/12/24 03:02",
+  "generated_at": "2026-12-24T01:37:05.426Z",
+  "generated_cst": "2026/12/24 09:37",
   "sku": "mail_account",
   "category": "mail",
   "category_name": "海外邮箱",
@@ -9,15 +9,95 @@
   "official_usd": null,
   "official_cny": null,
   "lowest_price": 0.05,
-  "lowest_shop": "AI渠道供货商",
-  "lowest_url": "https://www.16688.com.cn/goods/G84240067",
-  "avg_price": 13.45,
+  "lowest_shop": "悟道啦",
+  "lowest_url": "https://www.16688.com.cn/goods/G91540415",
+  "avg_price": 13.34,
   "save_percent": null,
   "in_stock_shops": 81,
   "total_shops": 94,
-  "in_stock_offers": 481,
-  "total_offers": 792,
+  "in_stock_offers": 473,
+  "total_offers": 790,
   "offers": [
+    {
+      "shop_id": "s16688-s379487",
+      "shop_name": "悟道啦",
+      "platform": "16688",
+      "goods_key": "G91540415",
+      "title": "【零】全新 微软邮箱Outlook Hotmail-令牌长效(已授权oauth2，IMAP GRAPH)",
+      "category_raw": "",
+      "list_price": 0.05,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 0.05,
+      "pay_mode": "rmb",
+      "stock_count": 14239,
+      "in_stock": true,
+      "stock_label": "库存 14239",
+      "url": "https://www.16688.com.cn/goods/G91540415",
+      "goods_category_no": "C876707",
+      "tags": []
+    },
+    {
+      "shop_id": "s16688-s394476",
+      "shop_name": "AI技术源头商家秒发",
+      "platform": "16688",
+      "goods_key": "G82030505",
+      "title": "【零】全新 微软邮箱Outlook Hotmail-令牌长效(已授权oauth2，IMAP GRAPH)",
+      "category_raw": "",
+      "list_price": 0.05,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 0.05,
+      "pay_mode": "rmb",
+      "stock_count": 14239,
+      "in_stock": true,
+      "stock_label": "库存 14239",
+      "url": "https://www.16688.com.cn/goods/G82030505",
+      "goods_category_no": "C343535",
+      "tags": []
+    },
+    {
+      "shop_id": "s16688-qyai",
+      "shop_name": "七月AI服务商",
+      "platform": "16688",
+      "goods_key": "G26697754",
+      "title": "【零】全新 微软邮箱Outlook Hotmail-令牌长效(已授权oauth2，IMAP GRAPH)",
+      "category_raw": "",
+      "list_price": 0.05,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 0.05,
+      "pay_mode": "rmb",
+      "stock_count": 14239,
+      "in_stock": true,
+      "stock_label": "库存 14239",
+      "url": "https://www.16688.com.cn/goods/G26697754",
+      "goods_category_no": "",
+      "tags": []
+    },
+    {
+      "shop_id": "s16688-iost",
+      "shop_name": "零度小店",
+      "platform": "16688",
+      "goods_key": "G23430512",
+      "title": "【零】全新 微软邮箱Outlook Hotmail-令牌长效(已授权oauth2，IMAP GRAPH)",
+      "category_raw": "",
+      "list_price": 0.05,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 0.05,
+      "pay_mode": "rmb",
+      "stock_count": 14239,
+      "in_stock": true,
+      "stock_label": "库存 14239",
+      "url": "https://www.16688.com.cn/goods/G23430512",
+      "goods_category_no": "",
+      "tags": []
+    },
     {
       "shop_id": "s16688-dake",
       "shop_name": "AI渠道供货商",
@@ -79,26 +159,6 @@
       "tags": []
     },
     {
-      "shop_id": "s16688-s379487",
-      "shop_name": "悟道啦",
-      "platform": "16688",
-      "goods_key": "G91540415",
-      "title": "【零】全新 微软邮箱Outlook Hotmail-令牌长效(已授权oauth2，IMAP GRAPH)",
-      "category_raw": "",
-      "list_price": 0.05,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 0.05,
-      "pay_mode": "rmb",
-      "stock_count": 14479,
-      "in_stock": true,
-      "stock_label": "库存 14479",
-      "url": "https://www.16688.com.cn/goods/G91540415",
-      "goods_category_no": "C876707",
-      "tags": []
-    },
-    {
       "shop_id": "s16688-s774661",
       "shop_name": "ialtone的小铺",
       "platform": "16688",
@@ -116,66 +176,6 @@
       "stock_label": "库存 14479",
       "url": "https://www.16688.com.cn/goods/G11731541",
       "goods_category_no": "C294309",
-      "tags": []
-    },
-    {
-      "shop_id": "s16688-s394476",
-      "shop_name": "AI技术源头商家秒发",
-      "platform": "16688",
-      "goods_key": "G82030505",
-      "title": "【零】全新 微软邮箱Outlook Hotmail-令牌长效(已授权oauth2，IMAP GRAPH)",
-      "category_raw": "",
-      "list_price": 0.05,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 0.05,
-      "pay_mode": "rmb",
-      "stock_count": 14479,
-      "in_stock": true,
-      "stock_label": "库存 14479",
-      "url": "https://www.16688.com.cn/goods/G82030505",
-      "goods_category_no": "C343535",
-      "tags": []
-    },
-    {
-      "shop_id": "s16688-qyai",
-      "shop_name": "七月AI服务商",
-      "platform": "16688",
-      "goods_key": "G26697754",
-      "title": "【零】全新 微软邮箱Outlook Hotmail-令牌长效(已授权oauth2，IMAP GRAPH)",
-      "category_raw": "",
-      "list_price": 0.05,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 0.05,
-      "pay_mode": "rmb",
-      "stock_count": 14479,
-      "in_stock": true,
-      "stock_label": "库存 14479",
-      "url": "https://www.16688.com.cn/goods/G26697754",
-      "goods_category_no": "",
-      "tags": []
-    },
-    {
-      "shop_id": "s16688-iost",
-      "shop_name": "零度小店",
-      "platform": "16688",
-      "goods_key": "G23430512",
-      "title": "【零】全新 微软邮箱Outlook Hotmail-令牌长效(已授权oauth2，IMAP GRAPH)",
-      "category_raw": "",
-      "list_price": 0.05,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 0.05,
-      "pay_mode": "rmb",
-      "stock_count": 14479,
-      "in_stock": true,
-      "stock_label": "库存 14479",
-      "url": "https://www.16688.com.cn/goods/G23430512",
-      "goods_category_no": "",
       "tags": []
     },
     {
@@ -234,6 +234,26 @@
       "in_stock": true,
       "stock_label": "在售",
       "url": "https://wzyp.cn/item/b7v35t",
+      "tags": []
+    },
+    {
+      "shop_id": "s16688-s394476",
+      "shop_name": "AI技术源头商家秒发",
+      "platform": "16688",
+      "goods_key": "G40098553",
+      "title": "全新 微软邮箱 Outlook Hotmail-令牌长效【可网页登录 可快捷取件】",
+      "category_raw": "",
+      "list_price": 0.07,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 0.07,
+      "pay_mode": "rmb",
+      "stock_count": 891,
+      "in_stock": true,
+      "stock_label": "库存 891",
+      "url": "https://www.16688.com.cn/goods/G40098553",
+      "goods_category_no": "C343535",
       "tags": []
     },
     {
@@ -357,26 +377,6 @@
       "tags": []
     },
     {
-      "shop_id": "s16688-s394476",
-      "shop_name": "AI技术源头商家秒发",
-      "platform": "16688",
-      "goods_key": "G40098553",
-      "title": "全新 微软邮箱 Outlook Hotmail-令牌长效【可网页登录 可快捷取件】",
-      "category_raw": "",
-      "list_price": 0.07,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 0.07,
-      "pay_mode": "rmb",
-      "stock_count": 931,
-      "in_stock": true,
-      "stock_label": "库存 931",
-      "url": "https://www.16688.com.cn/goods/G40098553",
-      "goods_category_no": "C343535",
-      "tags": []
-    },
-    {
       "shop_id": "ldxp-7LFUCYI0",
       "shop_name": "FranklyBuilds的AI小店",
       "platform": "ldxp",
@@ -392,6 +392,46 @@
       "in_stock": true,
       "stock_label": "库存 741",
       "url": "https://wzyp.cn/item/hvdqbz",
+      "tags": []
+    },
+    {
+      "shop_id": "s16688-s379487",
+      "shop_name": "悟道啦",
+      "platform": "16688",
+      "goods_key": "G40854941",
+      "title": "全新 微软邮箱 Outlook Hotmail-令牌长效【可网页登录 可快捷取件】",
+      "category_raw": "",
+      "list_price": 0.08,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 0.08,
+      "pay_mode": "rmb",
+      "stock_count": 891,
+      "in_stock": true,
+      "stock_label": "库存 891",
+      "url": "https://www.16688.com.cn/goods/G40854941",
+      "goods_category_no": "C876707",
+      "tags": []
+    },
+    {
+      "shop_id": "s16688-iost",
+      "shop_name": "零度小店",
+      "platform": "16688",
+      "goods_key": "G21197215",
+      "title": "全新 微软邮箱 Outlook Hotmail-令牌长效【可网页登录 可快捷取件】",
+      "category_raw": "",
+      "list_price": 0.08,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 0.08,
+      "pay_mode": "rmb",
+      "stock_count": 891,
+      "in_stock": true,
+      "stock_label": "库存 891",
+      "url": "https://www.16688.com.cn/goods/G21197215",
+      "goods_category_no": "",
       "tags": []
     },
     {
@@ -472,46 +512,6 @@
       "stock_label": "库存 931",
       "url": "https://www.16688.com.cn/goods/G41322822",
       "goods_category_no": "C701675",
-      "tags": []
-    },
-    {
-      "shop_id": "s16688-s379487",
-      "shop_name": "悟道啦",
-      "platform": "16688",
-      "goods_key": "G40854941",
-      "title": "全新 微软邮箱 Outlook Hotmail-令牌长效【可网页登录 可快捷取件】",
-      "category_raw": "",
-      "list_price": 0.08,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 0.08,
-      "pay_mode": "rmb",
-      "stock_count": 931,
-      "in_stock": true,
-      "stock_label": "库存 931",
-      "url": "https://www.16688.com.cn/goods/G40854941",
-      "goods_category_no": "C876707",
-      "tags": []
-    },
-    {
-      "shop_id": "s16688-iost",
-      "shop_name": "零度小店",
-      "platform": "16688",
-      "goods_key": "G21197215",
-      "title": "全新 微软邮箱 Outlook Hotmail-令牌长效【可网页登录 可快捷取件】",
-      "category_raw": "",
-      "list_price": 0.08,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 0.08,
-      "pay_mode": "rmb",
-      "stock_count": 931,
-      "in_stock": true,
-      "stock_label": "库存 931",
-      "url": "https://www.16688.com.cn/goods/G21197215",
-      "goods_category_no": "",
       "tags": []
     },
     {
@@ -617,9 +617,9 @@
       "buyer_pays_fee": false,
       "final_price": 0.1,
       "pay_mode": "rmb",
-      "stock_count": 223,
+      "stock_count": 213,
       "in_stock": true,
-      "stock_label": "库存 223",
+      "stock_label": "库存 213",
       "url": "https://www.16688.com.cn/goods/G30634124",
       "goods_category_no": "C490381",
       "tags": []
@@ -1045,6 +1045,46 @@
       "tags": []
     },
     {
+      "shop_id": "s16688-susuai",
+      "shop_name": "速速上车ai源头专卖——缺货点击进店选购其他渠道——应有尽有",
+      "platform": "16688",
+      "goods_key": "G25737096",
+      "title": "【KIRO】 KIRO 普号 -固定50额度 -  gmail 非常稳定 - json导入格式",
+      "category_raw": "",
+      "list_price": 0.63,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 0.63,
+      "pay_mode": "rmb",
+      "stock_count": 462,
+      "in_stock": true,
+      "stock_label": "库存 462",
+      "url": "https://www.16688.com.cn/goods/G25737096",
+      "goods_category_no": "C674856",
+      "tags": []
+    },
+    {
+      "shop_id": "s16688-s482487",
+      "shop_name": "AI 卡券主理人",
+      "platform": "16688",
+      "goods_key": "G65854851",
+      "title": "【KIRO】 KIRO 普号 -固定50额度 -  gmail 非常稳定 - json导入格式",
+      "category_raw": "",
+      "list_price": 0.63,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 0.63,
+      "pay_mode": "rmb",
+      "stock_count": 462,
+      "in_stock": true,
+      "stock_label": "库存 462",
+      "url": "https://www.16688.com.cn/goods/G65854851",
+      "goods_category_no": "",
+      "tags": []
+    },
+    {
       "shop_id": "s16688-s229772",
       "shop_name": "AI创星【代理码1122】",
       "platform": "16688",
@@ -1085,26 +1125,6 @@
       "tags": []
     },
     {
-      "shop_id": "s16688-susuai",
-      "shop_name": "速速上车ai源头专卖——缺货点击进店选购其他渠道——应有尽有",
-      "platform": "16688",
-      "goods_key": "G25737096",
-      "title": "【KIRO】 KIRO 普号 -固定50额度 -  gmail 非常稳定 - json导入格式",
-      "category_raw": "",
-      "list_price": 0.63,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 0.63,
-      "pay_mode": "rmb",
-      "stock_count": 478,
-      "in_stock": true,
-      "stock_label": "库存 478",
-      "url": "https://www.16688.com.cn/goods/G25737096",
-      "goods_category_no": "C674856",
-      "tags": []
-    },
-    {
       "shop_id": "s16688-s833876",
       "shop_name": "数卡星球",
       "platform": "16688",
@@ -1122,26 +1142,6 @@
       "stock_label": "库存 478",
       "url": "https://www.16688.com.cn/goods/G93853079",
       "goods_category_no": "C416835",
-      "tags": []
-    },
-    {
-      "shop_id": "s16688-s482487",
-      "shop_name": "AI 卡券主理人",
-      "platform": "16688",
-      "goods_key": "G65854851",
-      "title": "【KIRO】 KIRO 普号 -固定50额度 -  gmail 非常稳定 - json导入格式",
-      "category_raw": "",
-      "list_price": 0.63,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 0.63,
-      "pay_mode": "rmb",
-      "stock_count": 478,
-      "in_stock": true,
-      "stock_label": "库存 478",
-      "url": "https://www.16688.com.cn/goods/G65854851",
-      "goods_category_no": "",
       "tags": []
     },
     {
@@ -1203,6 +1203,26 @@
       "tags": []
     },
     {
+      "shop_id": "s16688-susuai",
+      "shop_name": "速速上车ai源头专卖——缺货点击进店选购其他渠道——应有尽有",
+      "platform": "16688",
+      "goods_key": "G74101817",
+      "title": "GitHub账号，Gmail邮箱注册 带2FA+恢复码 | 不能登陆Gmail)",
+      "category_raw": "",
+      "list_price": 0.81,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 0.81,
+      "pay_mode": "rmb",
+      "stock_count": 1585,
+      "in_stock": true,
+      "stock_label": "库存 1585",
+      "url": "https://www.16688.com.cn/goods/G74101817",
+      "goods_category_no": "C404777",
+      "tags": []
+    },
+    {
       "shop_id": "s16688-s229772",
       "shop_name": "AI创星【代理码1122】",
       "platform": "16688",
@@ -1240,26 +1260,6 @@
       "stock_label": "库存 1685",
       "url": "https://www.16688.com.cn/goods/G28781564",
       "goods_category_no": "C740158",
-      "tags": []
-    },
-    {
-      "shop_id": "s16688-susuai",
-      "shop_name": "速速上车ai源头专卖——缺货点击进店选购其他渠道——应有尽有",
-      "platform": "16688",
-      "goods_key": "G74101817",
-      "title": "GitHub账号，Gmail邮箱注册 带2FA+恢复码 | 不能登陆Gmail)",
-      "category_raw": "",
-      "list_price": 0.81,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 0.81,
-      "pay_mode": "rmb",
-      "stock_count": 1685,
-      "in_stock": true,
-      "stock_label": "库存 1685",
-      "url": "https://www.16688.com.cn/goods/G74101817",
-      "goods_category_no": "C404777",
       "tags": []
     },
     {
@@ -2453,9 +2453,9 @@
       "buyer_pays_fee": false,
       "final_price": 9.1,
       "pay_mode": "rmb",
-      "stock_count": 30,
+      "stock_count": 29,
       "in_stock": true,
-      "stock_label": "库存 30",
+      "stock_label": "库存 29",
       "url": "https://www.16688.com.cn/goods/G84551597",
       "goods_category_no": "C985523",
       "tags": [
@@ -2523,6 +2523,28 @@
       "tags": []
     },
     {
+      "shop_id": "s16688-s394476",
+      "shop_name": "AI技术源头商家秒发",
+      "platform": "16688",
+      "goods_key": "G19680891",
+      "title": "【优质】【7-30天】【随机地区】 Gmail【2fa】【首登弹验证包退包换】",
+      "category_raw": "",
+      "list_price": 10.01,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 10.01,
+      "pay_mode": "rmb",
+      "stock_count": 29,
+      "in_stock": true,
+      "stock_label": "库存 29",
+      "url": "https://www.16688.com.cn/goods/G19680891",
+      "goods_category_no": "C343535",
+      "tags": [
+        "质保30天"
+      ]
+    },
+    {
       "shop_id": "s16688-s229772",
       "shop_name": "AI创星【代理码1122】",
       "platform": "16688",
@@ -2562,28 +2584,6 @@
       "stock_label": "库存 30",
       "url": "https://www.16688.com.cn/goods/G88703587",
       "goods_category_no": "",
-      "tags": [
-        "质保30天"
-      ]
-    },
-    {
-      "shop_id": "s16688-s394476",
-      "shop_name": "AI技术源头商家秒发",
-      "platform": "16688",
-      "goods_key": "G19680891",
-      "title": "【优质】【7-30天】【随机地区】 Gmail【2fa】【首登弹验证包退包换】",
-      "category_raw": "",
-      "list_price": 10.01,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 10.01,
-      "pay_mode": "rmb",
-      "stock_count": 30,
-      "in_stock": true,
-      "stock_label": "库存 30",
-      "url": "https://www.16688.com.cn/goods/G19680891",
-      "goods_category_no": "C343535",
       "tags": [
         "质保30天"
       ]
@@ -2805,9 +2805,9 @@
       "buyer_pays_fee": false,
       "final_price": 11.1,
       "pay_mode": "rmb",
-      "stock_count": 6,
+      "stock_count": 5,
       "in_stock": true,
-      "stock_label": "库存 6",
+      "stock_label": "库存 5",
       "url": "https://www.16688.com.cn/goods/G64791247",
       "goods_category_no": "C985523",
       "tags": [
@@ -2868,9 +2868,9 @@
       "buyer_pays_fee": false,
       "final_price": 11.38,
       "pay_mode": "rmb",
-      "stock_count": 30,
+      "stock_count": 29,
       "in_stock": true,
-      "stock_label": "库存 30",
+      "stock_label": "库存 29",
       "url": "https://www.16688.com.cn/goods/G64190290",
       "goods_category_no": "C344271",
       "tags": [
@@ -2934,9 +2934,9 @@
       "buyer_pays_fee": false,
       "final_price": 11.7,
       "pay_mode": "rmb",
-      "stock_count": 41,
+      "stock_count": 40,
       "in_stock": true,
-      "stock_label": "库存 41",
+      "stock_label": "库存 40",
       "url": "https://www.16688.com.cn/goods/G28518237",
       "goods_category_no": "C985523",
       "tags": [
@@ -3067,9 +3067,9 @@
       "buyer_pays_fee": false,
       "final_price": 12.08,
       "pay_mode": "rmb",
-      "stock_count": 36,
+      "stock_count": 35,
       "in_stock": true,
-      "stock_label": "库存 36",
+      "stock_label": "库存 35",
       "url": "https://www.16688.com.cn/goods/G31686094",
       "goods_category_no": "C470801",
       "tags": [
@@ -3089,9 +3089,9 @@
       "buyer_pays_fee": false,
       "final_price": 12.08,
       "pay_mode": "rmb",
-      "stock_count": 36,
+      "stock_count": 35,
       "in_stock": true,
-      "stock_label": "库存 36",
+      "stock_label": "库存 35",
       "url": "https://www.16688.com.cn/goods/G56132016",
       "goods_category_no": "C189089",
       "tags": [
@@ -3244,6 +3244,28 @@
       "tags": []
     },
     {
+      "shop_id": "s16688-s526627",
+      "shop_name": "AI批发",
+      "platform": "16688",
+      "goods_key": "G97375256",
+      "title": "【渠道一美区 Google个人gmail邮箱】2026新号｜2FA",
+      "category_raw": "",
+      "list_price": 12.71,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 12.71,
+      "pay_mode": "rmb",
+      "stock_count": 25,
+      "in_stock": true,
+      "stock_label": "库存 25",
+      "url": "https://www.16688.com.cn/goods/G97375256",
+      "goods_category_no": "",
+      "tags": [
+        "美区"
+      ]
+    },
+    {
       "shop_id": "s16688-maxai666",
       "shop_name": "小北AI",
       "platform": "16688",
@@ -3327,28 +3349,6 @@
       "stock_label": "库存 31",
       "url": "https://www.16688.com.cn/goods/G90739602",
       "goods_category_no": "C829863",
-      "tags": [
-        "美区"
-      ]
-    },
-    {
-      "shop_id": "s16688-s526627",
-      "shop_name": "AI批发",
-      "platform": "16688",
-      "goods_key": "G97375256",
-      "title": "【渠道一美区 Google个人gmail邮箱】2026新号｜2FA",
-      "category_raw": "",
-      "list_price": 12.71,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 12.71,
-      "pay_mode": "rmb",
-      "stock_count": 26,
-      "in_stock": true,
-      "stock_label": "库存 26",
-      "url": "https://www.16688.com.cn/goods/G97375256",
-      "goods_category_no": "",
       "tags": [
         "美区"
       ]
@@ -3464,6 +3464,29 @@
       ]
     },
     {
+      "shop_id": "s16688-s394476",
+      "shop_name": "AI技术源头商家秒发",
+      "platform": "16688",
+      "goods_key": "G38691933",
+      "title": "【优质】【7-30 天】【美区】 【Gmail】【2fa双重保护】【首登弹验证包退包换】【谷歌邮箱】",
+      "category_raw": "",
+      "list_price": 12.87,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 12.87,
+      "pay_mode": "rmb",
+      "stock_count": 40,
+      "in_stock": true,
+      "stock_label": "库存 40",
+      "url": "https://www.16688.com.cn/goods/G38691933",
+      "goods_category_no": "C343535",
+      "tags": [
+        "仅保首登/短效",
+        "美区"
+      ]
+    },
+    {
       "shop_id": "s16688-maxai666",
       "shop_name": "小北AI",
       "platform": "16688",
@@ -3487,46 +3510,45 @@
       ]
     },
     {
-      "shop_id": "s16688-s394476",
-      "shop_name": "AI技术源头商家秒发",
+      "shop_id": "s16688-susuai",
+      "shop_name": "速速上车ai源头专卖——缺货点击进店选购其他渠道——应有尽有",
       "platform": "16688",
-      "goods_key": "G38691933",
-      "title": "【优质】【7-30 天】【美区】 【Gmail】【2fa双重保护】【首登弹验证包退包换】【谷歌邮箱】",
+      "goods_key": "G29237844",
+      "title": "【美区一】个人谷歌邮箱gmail邮箱【稳定周号-带2fa-独立环境产出超稳定】",
       "category_raw": "",
-      "list_price": 12.87,
+      "list_price": 12.98,
       "fee_rate": 0,
       "fee_unknown": false,
       "buyer_pays_fee": false,
-      "final_price": 12.87,
+      "final_price": 12.98,
       "pay_mode": "rmb",
-      "stock_count": 41,
+      "stock_count": 133,
       "in_stock": true,
-      "stock_label": "库存 41",
-      "url": "https://www.16688.com.cn/goods/G38691933",
-      "goods_category_no": "C343535",
+      "stock_label": "库存 133",
+      "url": "https://www.16688.com.cn/goods/G29237844",
+      "goods_category_no": "C189089",
       "tags": [
-        "仅保首登/短效",
         "美区"
       ]
     },
     {
-      "shop_id": "s16688-s545395",
-      "shop_name": "土豆AI小铺",
+      "shop_id": "s16688-luoerl",
+      "shop_name": "与世隔绝的AI店铺",
       "platform": "16688",
-      "goods_key": "G47236444",
+      "goods_key": "G80396445",
       "title": "【美区一】个人谷歌邮箱gmail邮箱【稳定周号-带2fa-独立环境产出超稳定】",
       "category_raw": "",
-      "list_price": 12.96,
+      "list_price": 12.98,
       "fee_rate": 0,
       "fee_unknown": false,
       "buyer_pays_fee": false,
-      "final_price": 12.96,
+      "final_price": 12.98,
       "pay_mode": "rmb",
-      "stock_count": 173,
+      "stock_count": 133,
       "in_stock": true,
-      "stock_label": "库存 173",
-      "url": "https://www.16688.com.cn/goods/G47236444",
-      "goods_category_no": "C470801",
+      "stock_label": "库存 133",
+      "url": "https://www.16688.com.cn/goods/G80396445",
+      "goods_category_no": "C406130",
       "tags": [
         "美区"
       ]
@@ -3549,28 +3571,6 @@
       "stock_label": "库存 173",
       "url": "https://www.16688.com.cn/goods/G53669332",
       "goods_category_no": "C617097",
-      "tags": [
-        "美区"
-      ]
-    },
-    {
-      "shop_id": "s16688-susuai",
-      "shop_name": "速速上车ai源头专卖——缺货点击进店选购其他渠道——应有尽有",
-      "platform": "16688",
-      "goods_key": "G29237844",
-      "title": "【美区一】个人谷歌邮箱gmail邮箱【稳定周号-带2fa-独立环境产出超稳定】",
-      "category_raw": "",
-      "list_price": 12.98,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 12.98,
-      "pay_mode": "rmb",
-      "stock_count": 173,
-      "in_stock": true,
-      "stock_label": "库存 173",
-      "url": "https://www.16688.com.cn/goods/G29237844",
-      "goods_category_no": "C189089",
       "tags": [
         "美区"
       ]
@@ -3657,28 +3657,6 @@
       "stock_label": "库存 173",
       "url": "https://www.16688.com.cn/goods/G17971562",
       "goods_category_no": "C174065",
-      "tags": [
-        "美区"
-      ]
-    },
-    {
-      "shop_id": "s16688-luoerl",
-      "shop_name": "与世隔绝的AI店铺",
-      "platform": "16688",
-      "goods_key": "G80396445",
-      "title": "【美区一】个人谷歌邮箱gmail邮箱【稳定周号-带2fa-独立环境产出超稳定】",
-      "category_raw": "",
-      "list_price": 12.98,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 12.98,
-      "pay_mode": "rmb",
-      "stock_count": 173,
-      "in_stock": true,
-      "stock_label": "库存 173",
-      "url": "https://www.16688.com.cn/goods/G80396445",
-      "goods_category_no": "C406130",
       "tags": [
         "美区"
       ]
@@ -3846,9 +3824,9 @@
       "buyer_pays_fee": false,
       "final_price": 13.18,
       "pay_mode": "rmb",
-      "stock_count": 36,
+      "stock_count": 35,
       "in_stock": true,
-      "stock_label": "库存 36",
+      "stock_label": "库存 35",
       "url": "https://www.16688.com.cn/goods/G70882893",
       "goods_category_no": "C461688",
       "tags": [
@@ -3972,9 +3950,9 @@
       "buyer_pays_fee": false,
       "final_price": 13.22,
       "pay_mode": "rmb",
-      "stock_count": 173,
+      "stock_count": 133,
       "in_stock": true,
-      "stock_label": "库存 173",
+      "stock_label": "库存 133",
       "url": "https://www.16688.com.cn/goods/G28946960",
       "goods_category_no": "",
       "tags": [
@@ -4056,14 +4034,34 @@
       "buyer_pays_fee": false,
       "final_price": 13.45,
       "pay_mode": "rmb",
-      "stock_count": 173,
+      "stock_count": 133,
       "in_stock": true,
-      "stock_label": "库存 173",
+      "stock_label": "库存 133",
       "url": "https://www.16688.com.cn/goods/G94467293",
       "goods_category_no": "C471187",
       "tags": [
         "美区"
       ]
+    },
+    {
+      "shop_id": "s16688-s705608",
+      "shop_name": "yi",
+      "platform": "16688",
+      "goods_key": "G18340436",
+      "title": "【精品】【5年左右老号】【随机地区】 Gmail【2fa双重保护】",
+      "category_raw": "",
+      "list_price": 13.5,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 13.5,
+      "pay_mode": "rmb",
+      "stock_count": 33,
+      "in_stock": true,
+      "stock_label": "库存 33",
+      "url": "https://www.16688.com.cn/goods/G18340436",
+      "goods_category_no": "C985523",
+      "tags": []
     },
     {
       "shop_id": "s16688-aizuidijia",
@@ -4106,26 +4104,6 @@
       "tags": [
         "美区"
       ]
-    },
-    {
-      "shop_id": "s16688-s705608",
-      "shop_name": "yi",
-      "platform": "16688",
-      "goods_key": "G18340436",
-      "title": "【精品】【5年左右老号】【随机地区】 Gmail【2fa双重保护】",
-      "category_raw": "",
-      "list_price": 13.5,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 13.5,
-      "pay_mode": "rmb",
-      "stock_count": 35,
-      "in_stock": true,
-      "stock_label": "库存 35",
-      "url": "https://www.16688.com.cn/goods/G18340436",
-      "goods_category_no": "C985523",
-      "tags": []
     },
     {
       "shop_id": "s16688-s319242",
@@ -4210,6 +4188,72 @@
       "tags": []
     },
     {
+      "shop_id": "s16688-s379487",
+      "shop_name": "悟道啦",
+      "platform": "16688",
+      "goods_key": "G46938558",
+      "title": "【爆款4500单-纯新美区】谷歌Gmail  | 2FA验证  | 干净白号 | 渠道C",
+      "category_raw": "",
+      "list_price": 13.73,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 13.73,
+      "pay_mode": "rmb",
+      "stock_count": 35,
+      "in_stock": true,
+      "stock_label": "库存 35",
+      "url": "https://www.16688.com.cn/goods/G46938558",
+      "goods_category_no": "C876707",
+      "tags": [
+        "美区"
+      ]
+    },
+    {
+      "shop_id": "s16688-s627334",
+      "shop_name": "森_AI",
+      "platform": "16688",
+      "goods_key": "G59360759",
+      "title": "【爆款4500单-纯新美区】谷歌Gmail  | 2FA验证  | 干净白号 | 渠道C",
+      "category_raw": "",
+      "list_price": 13.73,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 13.73,
+      "pay_mode": "rmb",
+      "stock_count": 35,
+      "in_stock": true,
+      "stock_label": "库存 35",
+      "url": "https://www.16688.com.cn/goods/G59360759",
+      "goods_category_no": "C173786",
+      "tags": [
+        "美区"
+      ]
+    },
+    {
+      "shop_id": "s16688-s155762",
+      "shop_name": "ai小铺",
+      "platform": "16688",
+      "goods_key": "G36051352",
+      "title": "【爆款4500单-纯新美区】谷歌Gmail  | 2FA验证  | 干净白号 | 渠道C",
+      "category_raw": "",
+      "list_price": 13.73,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 13.73,
+      "pay_mode": "rmb",
+      "stock_count": 35,
+      "in_stock": true,
+      "stock_label": "库存 35",
+      "url": "https://www.16688.com.cn/goods/G36051352",
+      "goods_category_no": "C871952",
+      "tags": [
+        "美区"
+      ]
+    },
+    {
       "shop_id": "s16688-s229772",
       "shop_name": "AI创星【代理码1122】",
       "platform": "16688",
@@ -4276,28 +4320,6 @@
       ]
     },
     {
-      "shop_id": "s16688-s379487",
-      "shop_name": "悟道啦",
-      "platform": "16688",
-      "goods_key": "G46938558",
-      "title": "【爆款4500单-纯新美区】谷歌Gmail  | 2FA验证  | 干净白号 | 渠道C",
-      "category_raw": "",
-      "list_price": 13.73,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 13.73,
-      "pay_mode": "rmb",
-      "stock_count": 36,
-      "in_stock": true,
-      "stock_label": "库存 36",
-      "url": "https://www.16688.com.cn/goods/G46938558",
-      "goods_category_no": "C876707",
-      "tags": [
-        "美区"
-      ]
-    },
-    {
       "shop_id": "s16688-s396961",
       "shop_name": "AI小墨（对接🐴：XIAOMO）",
       "platform": "16688",
@@ -4342,50 +4364,6 @@
       ]
     },
     {
-      "shop_id": "s16688-s627334",
-      "shop_name": "森_AI",
-      "platform": "16688",
-      "goods_key": "G59360759",
-      "title": "【爆款4500单-纯新美区】谷歌Gmail  | 2FA验证  | 干净白号 | 渠道C",
-      "category_raw": "",
-      "list_price": 13.73,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 13.73,
-      "pay_mode": "rmb",
-      "stock_count": 36,
-      "in_stock": true,
-      "stock_label": "库存 36",
-      "url": "https://www.16688.com.cn/goods/G59360759",
-      "goods_category_no": "C173786",
-      "tags": [
-        "美区"
-      ]
-    },
-    {
-      "shop_id": "s16688-s155762",
-      "shop_name": "ai小铺",
-      "platform": "16688",
-      "goods_key": "G36051352",
-      "title": "【爆款4500单-纯新美区】谷歌Gmail  | 2FA验证  | 干净白号 | 渠道C",
-      "category_raw": "",
-      "list_price": 13.73,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 13.73,
-      "pay_mode": "rmb",
-      "stock_count": 36,
-      "in_stock": true,
-      "stock_label": "库存 36",
-      "url": "https://www.16688.com.cn/goods/G36051352",
-      "goods_category_no": "C871952",
-      "tags": [
-        "美区"
-      ]
-    },
-    {
       "shop_id": "s16688-newbee",
       "shop_name": "AI普渡大师的店铺（安富佳文化出海扶持的AI店3）",
       "platform": "16688",
@@ -4420,9 +4398,9 @@
       "buyer_pays_fee": false,
       "final_price": 13.8,
       "pay_mode": "rmb",
-      "stock_count": 26,
+      "stock_count": 25,
       "in_stock": true,
-      "stock_label": "库存 26",
+      "stock_label": "库存 25",
       "url": "https://www.16688.com.cn/goods/G87214345",
       "goods_category_no": "C755280",
       "tags": [
@@ -4622,23 +4600,23 @@
       ]
     },
     {
-      "shop_id": "s16688-s545395",
-      "shop_name": "土豆AI小铺",
+      "shop_id": "s16688-susuai",
+      "shop_name": "速速上车ai源头专卖——缺货点击进店选购其他渠道——应有尽有",
       "platform": "16688",
-      "goods_key": "G67456931",
+      "goods_key": "G92119890",
       "title": "【美区二】个人谷歌邮箱gmail邮箱【稳定周号-带2fa-独立环境产出超稳定】",
       "category_raw": "",
-      "list_price": 14.05,
+      "list_price": 14.08,
       "fee_rate": 0,
       "fee_unknown": false,
       "buyer_pays_fee": false,
-      "final_price": 14.05,
+      "final_price": 14.08,
       "pay_mode": "rmb",
-      "stock_count": 62,
+      "stock_count": 61,
       "in_stock": true,
-      "stock_label": "库存 62",
-      "url": "https://www.16688.com.cn/goods/G67456931",
-      "goods_category_no": "C470801",
+      "stock_label": "库存 61",
+      "url": "https://www.16688.com.cn/goods/G92119890",
+      "goods_category_no": "C189089",
       "tags": [
         "美区"
       ]
@@ -4661,28 +4639,6 @@
       "stock_label": "库存 62",
       "url": "https://www.16688.com.cn/goods/G91670176",
       "goods_category_no": "C617097",
-      "tags": [
-        "美区"
-      ]
-    },
-    {
-      "shop_id": "s16688-susuai",
-      "shop_name": "速速上车ai源头专卖——缺货点击进店选购其他渠道——应有尽有",
-      "platform": "16688",
-      "goods_key": "G92119890",
-      "title": "【美区二】个人谷歌邮箱gmail邮箱【稳定周号-带2fa-独立环境产出超稳定】",
-      "category_raw": "",
-      "list_price": 14.08,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 14.08,
-      "pay_mode": "rmb",
-      "stock_count": 62,
-      "in_stock": true,
-      "stock_label": "库存 62",
-      "url": "https://www.16688.com.cn/goods/G92119890",
-      "goods_category_no": "C189089",
       "tags": [
         "美区"
       ]
@@ -4772,6 +4728,28 @@
       "tags": []
     },
     {
+      "shop_id": "s16688-s986242",
+      "shop_name": "AI小店",
+      "platform": "16688",
+      "goods_key": "G39107694",
+      "title": "【美区一】个人谷歌邮箱gmail邮箱【稳定周号-带2fa-独立环境产出超稳定】",
+      "category_raw": "",
+      "list_price": 14.16,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 14.16,
+      "pay_mode": "rmb",
+      "stock_count": 133,
+      "in_stock": true,
+      "stock_label": "库存 133",
+      "url": "https://www.16688.com.cn/goods/G39107694",
+      "goods_category_no": "C461688",
+      "tags": [
+        "美区"
+      ]
+    },
+    {
       "shop_id": "s16688-s229772",
       "shop_name": "AI创星【代理码1122】",
       "platform": "16688",
@@ -4809,28 +4787,6 @@
       "stock_label": "库存 173",
       "url": "https://www.16688.com.cn/goods/G48831797",
       "goods_category_no": "C629733",
-      "tags": [
-        "美区"
-      ]
-    },
-    {
-      "shop_id": "s16688-s986242",
-      "shop_name": "AI小店",
-      "platform": "16688",
-      "goods_key": "G39107694",
-      "title": "【美区一】个人谷歌邮箱gmail邮箱【稳定周号-带2fa-独立环境产出超稳定】",
-      "category_raw": "",
-      "list_price": 14.16,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 14.16,
-      "pay_mode": "rmb",
-      "stock_count": 173,
-      "in_stock": true,
-      "stock_label": "库存 173",
-      "url": "https://www.16688.com.cn/goods/G39107694",
-      "goods_category_no": "C461688",
       "tags": [
         "美区"
       ]
@@ -4940,6 +4896,28 @@
       ]
     },
     {
+      "shop_id": "s16688-s986242",
+      "shop_name": "AI小店",
+      "platform": "16688",
+      "goods_key": "G56003479",
+      "title": "【爆款3500+美区尖货】谷歌Gmail | 2FA安全保障 | 店主精选美区 | 渠道A",
+      "category_raw": "",
+      "list_price": 14.4,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 14.4,
+      "pay_mode": "rmb",
+      "stock_count": 149,
+      "in_stock": true,
+      "stock_label": "库存 149",
+      "url": "https://www.16688.com.cn/goods/G56003479",
+      "goods_category_no": "C461688",
+      "tags": [
+        "美区"
+      ]
+    },
+    {
       "shop_id": "s16688-s229772",
       "shop_name": "AI创星【代理码1122】",
       "platform": "16688",
@@ -4958,28 +4936,6 @@
       "url": "https://www.16688.com.cn/goods/G80898624",
       "goods_category_no": "C590723",
       "tags": []
-    },
-    {
-      "shop_id": "s16688-s986242",
-      "shop_name": "AI小店",
-      "platform": "16688",
-      "goods_key": "G56003479",
-      "title": "【爆款3500+美区尖货】谷歌Gmail | 2FA安全保障 | 店主精选美区 | 渠道A",
-      "category_raw": "",
-      "list_price": 14.4,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 14.4,
-      "pay_mode": "rmb",
-      "stock_count": 150,
-      "in_stock": true,
-      "stock_label": "库存 150",
-      "url": "https://www.16688.com.cn/goods/G56003479",
-      "goods_category_no": "C461688",
-      "tags": [
-        "美区"
-      ]
     },
     {
       "shop_id": "ldxp-A8KYS0FY",
@@ -5017,6 +4973,28 @@
       "stock_label": "库存 26",
       "url": "https://www.16688.com.cn/goods/G89530342",
       "goods_category_no": "C902761",
+      "tags": [
+        "美区"
+      ]
+    },
+    {
+      "shop_id": "s16688-iost",
+      "shop_name": "零度小店",
+      "platform": "16688",
+      "goods_key": "G10109804",
+      "title": "【渠道一美区 Google个人gmail邮箱】2026新号｜2FA",
+      "category_raw": "",
+      "list_price": 14.44,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 14.44,
+      "pay_mode": "rmb",
+      "stock_count": 25,
+      "in_stock": true,
+      "stock_label": "库存 25",
+      "url": "https://www.16688.com.cn/goods/G10109804",
+      "goods_category_no": "C741461",
       "tags": [
         "美区"
       ]
@@ -5066,28 +5044,6 @@
       ]
     },
     {
-      "shop_id": "s16688-iost",
-      "shop_name": "零度小店",
-      "platform": "16688",
-      "goods_key": "G10109804",
-      "title": "【渠道一美区 Google个人gmail邮箱】2026新号｜2FA",
-      "category_raw": "",
-      "list_price": 14.44,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 14.44,
-      "pay_mode": "rmb",
-      "stock_count": 26,
-      "in_stock": true,
-      "stock_label": "库存 26",
-      "url": "https://www.16688.com.cn/goods/G10109804",
-      "goods_category_no": "C741461",
-      "tags": [
-        "美区"
-      ]
-    },
-    {
       "shop_id": "s16688-s751933",
       "shop_name": "云边AI小卖部｜反重力Gemini·OpenAI Plus/Team·Claude自动发卡",
       "platform": "16688",
@@ -5105,6 +5061,50 @@
       "stock_label": "库存 105",
       "url": "https://www.16688.com.cn/goods/G16977495",
       "goods_category_no": "C164069",
+      "tags": [
+        "美区"
+      ]
+    },
+    {
+      "shop_id": "s16688-s379487",
+      "shop_name": "悟道啦",
+      "platform": "16688",
+      "goods_key": "G95370196",
+      "title": "【爆款3600+美区个人】谷歌Gmail |  2FA已设置  | 干净白号 | 渠道B |",
+      "category_raw": "",
+      "list_price": 14.48,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 14.48,
+      "pay_mode": "rmb",
+      "stock_count": 105,
+      "in_stock": true,
+      "stock_label": "库存 105",
+      "url": "https://www.16688.com.cn/goods/G95370196",
+      "goods_category_no": "C876707",
+      "tags": [
+        "美区"
+      ]
+    },
+    {
+      "shop_id": "s16688-s155762",
+      "shop_name": "ai小铺",
+      "platform": "16688",
+      "goods_key": "G29755653",
+      "title": "【爆款3600+美区个人】谷歌Gmail |  2FA已设置  | 干净白号 | 渠道B |",
+      "category_raw": "",
+      "list_price": 14.48,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 14.48,
+      "pay_mode": "rmb",
+      "stock_count": 105,
+      "in_stock": true,
+      "stock_label": "库存 105",
+      "url": "https://www.16688.com.cn/goods/G29755653",
+      "goods_category_no": "C871952",
       "tags": [
         "美区"
       ]
@@ -5198,28 +5198,6 @@
       ]
     },
     {
-      "shop_id": "s16688-s379487",
-      "shop_name": "悟道啦",
-      "platform": "16688",
-      "goods_key": "G95370196",
-      "title": "【爆款3600+美区个人】谷歌Gmail |  2FA已设置  | 干净白号 | 渠道B |",
-      "category_raw": "",
-      "list_price": 14.48,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 14.48,
-      "pay_mode": "rmb",
-      "stock_count": 105,
-      "in_stock": true,
-      "stock_label": "库存 105",
-      "url": "https://www.16688.com.cn/goods/G95370196",
-      "goods_category_no": "C876707",
-      "tags": [
-        "美区"
-      ]
-    },
-    {
       "shop_id": "s16688-s396961",
       "shop_name": "AI小墨（对接🐴：XIAOMO）",
       "platform": "16688",
@@ -5259,28 +5237,6 @@
       "stock_label": "库存 105",
       "url": "https://www.16688.com.cn/goods/G43876345",
       "goods_category_no": "C507762",
-      "tags": [
-        "美区"
-      ]
-    },
-    {
-      "shop_id": "s16688-s155762",
-      "shop_name": "ai小铺",
-      "platform": "16688",
-      "goods_key": "G29755653",
-      "title": "【爆款3600+美区个人】谷歌Gmail |  2FA已设置  | 干净白号 | 渠道B |",
-      "category_raw": "",
-      "list_price": 14.48,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 14.48,
-      "pay_mode": "rmb",
-      "stock_count": 105,
-      "in_stock": true,
-      "stock_label": "库存 105",
-      "url": "https://www.16688.com.cn/goods/G29755653",
-      "goods_category_no": "C871952",
       "tags": [
         "美区"
       ]
@@ -5417,6 +5373,28 @@
       "tags": []
     },
     {
+      "shop_id": "s16688-s394476",
+      "shop_name": "AI技术源头商家秒发",
+      "platform": "16688",
+      "goods_key": "G47368039",
+      "title": "【美区二】个人谷歌邮箱gmail邮箱【稳定周号-带2fa-独立环境产出超稳定】",
+      "category_raw": "",
+      "list_price": 14.59,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 14.59,
+      "pay_mode": "rmb",
+      "stock_count": 61,
+      "in_stock": true,
+      "stock_label": "库存 61",
+      "url": "https://www.16688.com.cn/goods/G47368039",
+      "goods_category_no": "C471187",
+      "tags": [
+        "美区"
+      ]
+    },
+    {
       "shop_id": "s16688-s482487",
       "shop_name": "AI 卡券主理人",
       "platform": "16688",
@@ -5429,9 +5407,9 @@
       "buyer_pays_fee": false,
       "final_price": 14.59,
       "pay_mode": "rmb",
-      "stock_count": 62,
+      "stock_count": 60,
       "in_stock": true,
-      "stock_label": "库存 62",
+      "stock_label": "库存 60",
       "url": "https://www.16688.com.cn/goods/G76026687",
       "goods_category_no": "C344271",
       "tags": [
@@ -5461,24 +5439,48 @@
       ]
     },
     {
-      "shop_id": "s16688-s394476",
-      "shop_name": "AI技术源头商家秒发",
+      "shop_id": "s16688-s155762",
+      "shop_name": "ai小铺",
       "platform": "16688",
-      "goods_key": "G47368039",
-      "title": "【美区二】个人谷歌邮箱gmail邮箱【稳定周号-带2fa-独立环境产出超稳定】",
+      "goods_key": "G92996734",
+      "title": "【优质】【7-30 天】【美区】 【Gmail】【2fa双重保护】【首登弹验证包退包换】【谷歌邮箱】",
       "category_raw": "",
-      "list_price": 14.59,
+      "list_price": 14.63,
       "fee_rate": 0,
       "fee_unknown": false,
       "buyer_pays_fee": false,
-      "final_price": 14.59,
+      "final_price": 14.63,
       "pay_mode": "rmb",
-      "stock_count": 62,
+      "stock_count": 40,
       "in_stock": true,
-      "stock_label": "库存 62",
-      "url": "https://www.16688.com.cn/goods/G47368039",
-      "goods_category_no": "C471187",
+      "stock_label": "库存 40",
+      "url": "https://www.16688.com.cn/goods/G92996734",
+      "goods_category_no": "C871952",
       "tags": [
+        "仅保首登/短效",
+        "美区"
+      ]
+    },
+    {
+      "shop_id": "s16688-k4399",
+      "shop_name": "蓝博ai",
+      "platform": "16688",
+      "goods_key": "G36927339",
+      "title": "【优质】【7-30 天】【美区】 【Gmail】【2fa双重保护】【首登弹验证包退包换】【谷歌邮箱】",
+      "category_raw": "",
+      "list_price": 14.63,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 14.63,
+      "pay_mode": "rmb",
+      "stock_count": 40,
+      "in_stock": true,
+      "stock_label": "库存 40",
+      "url": "https://www.16688.com.cn/goods/G36927339",
+      "goods_category_no": "C755280",
+      "tags": [
+        "仅保首登/短效",
         "美区"
       ]
     },
@@ -5529,29 +5531,6 @@
       ]
     },
     {
-      "shop_id": "s16688-s155762",
-      "shop_name": "ai小铺",
-      "platform": "16688",
-      "goods_key": "G92996734",
-      "title": "【优质】【7-30 天】【美区】 【Gmail】【2fa双重保护】【首登弹验证包退包换】【谷歌邮箱】",
-      "category_raw": "",
-      "list_price": 14.63,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 14.63,
-      "pay_mode": "rmb",
-      "stock_count": 41,
-      "in_stock": true,
-      "stock_label": "库存 41",
-      "url": "https://www.16688.com.cn/goods/G92996734",
-      "goods_category_no": "C871952",
-      "tags": [
-        "仅保首登/短效",
-        "美区"
-      ]
-    },
-    {
       "shop_id": "s16688-s965138",
       "shop_name": "Ai小店",
       "platform": "16688",
@@ -5569,29 +5548,6 @@
       "stock_label": "库存 41",
       "url": "https://www.16688.com.cn/goods/G66438480",
       "goods_category_no": "C190301",
-      "tags": [
-        "仅保首登/短效",
-        "美区"
-      ]
-    },
-    {
-      "shop_id": "s16688-k4399",
-      "shop_name": "蓝博ai",
-      "platform": "16688",
-      "goods_key": "G36927339",
-      "title": "【优质】【7-30 天】【美区】 【Gmail】【2fa双重保护】【首登弹验证包退包换】【谷歌邮箱】",
-      "category_raw": "",
-      "list_price": 14.63,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 14.63,
-      "pay_mode": "rmb",
-      "stock_count": 41,
-      "in_stock": true,
-      "stock_label": "库存 41",
-      "url": "https://www.16688.com.cn/goods/G36927339",
-      "goods_category_no": "C755280",
       "tags": [
         "仅保首登/短效",
         "美区"
@@ -5616,6 +5572,138 @@
       "url": "https://www.16688.com.cn/goods/G25672380",
       "goods_category_no": "C461688",
       "tags": []
+    },
+    {
+      "shop_id": "s16688-s379487",
+      "shop_name": "悟道啦",
+      "platform": "16688",
+      "goods_key": "G94348909",
+      "title": "【美区一】个人谷歌邮箱gmail邮箱【稳定周号-带2fa-独立环境产出超稳定】",
+      "category_raw": "",
+      "list_price": 14.75,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 14.75,
+      "pay_mode": "rmb",
+      "stock_count": 133,
+      "in_stock": true,
+      "stock_label": "库存 133",
+      "url": "https://www.16688.com.cn/goods/G94348909",
+      "goods_category_no": "C876707",
+      "tags": [
+        "美区"
+      ]
+    },
+    {
+      "shop_id": "s16688-s627334",
+      "shop_name": "森_AI",
+      "platform": "16688",
+      "goods_key": "G80501296",
+      "title": "【美区一】个人谷歌邮箱gmail邮箱【稳定周号-带2fa-独立环境产出超稳定】",
+      "category_raw": "",
+      "list_price": 14.75,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 14.75,
+      "pay_mode": "rmb",
+      "stock_count": 133,
+      "in_stock": true,
+      "stock_label": "库存 133",
+      "url": "https://www.16688.com.cn/goods/G80501296",
+      "goods_category_no": "C173786",
+      "tags": [
+        "美区"
+      ]
+    },
+    {
+      "shop_id": "16688-S516884",
+      "shop_name": "AI数字仓/低价/稳定",
+      "platform": "16688",
+      "goods_key": "G87883892",
+      "title": "【美区一】个人谷歌邮箱gmail邮箱【稳定周号-带2fa-独立环境产出超稳定】",
+      "category_raw": "",
+      "list_price": 14.75,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 14.75,
+      "pay_mode": "rmb",
+      "stock_count": 133,
+      "in_stock": true,
+      "stock_label": "库存 133",
+      "url": "https://www.16688.com.cn/goods/G87883892",
+      "goods_category_no": "C651171",
+      "tags": [
+        "美区"
+      ]
+    },
+    {
+      "shop_id": "s16688-s155762",
+      "shop_name": "ai小铺",
+      "platform": "16688",
+      "goods_key": "G78825354",
+      "title": "【美区一】个人谷歌邮箱gmail邮箱【稳定周号-带2fa-独立环境产出超稳定】",
+      "category_raw": "",
+      "list_price": 14.75,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 14.75,
+      "pay_mode": "rmb",
+      "stock_count": 133,
+      "in_stock": true,
+      "stock_label": "库存 133",
+      "url": "https://www.16688.com.cn/goods/G78825354",
+      "goods_category_no": "C871952",
+      "tags": [
+        "美区"
+      ]
+    },
+    {
+      "shop_id": "s16688-qyai",
+      "shop_name": "七月AI服务商",
+      "platform": "16688",
+      "goods_key": "G83259256",
+      "title": "【美区一】个人谷歌邮箱gmail邮箱【稳定周号-带2fa-独立环境产出超稳定】",
+      "category_raw": "",
+      "list_price": 14.75,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 14.75,
+      "pay_mode": "rmb",
+      "stock_count": 133,
+      "in_stock": true,
+      "stock_label": "库存 133",
+      "url": "https://www.16688.com.cn/goods/G83259256",
+      "goods_category_no": "",
+      "tags": [
+        "美区"
+      ]
+    },
+    {
+      "shop_id": "s16688-s541072",
+      "shop_name": "小猫猫ai",
+      "platform": "16688",
+      "goods_key": "G67747766",
+      "title": "【美区一】个人谷歌邮箱gmail邮箱【稳定周号-带2fa-独立环境产出超稳定】",
+      "category_raw": "",
+      "list_price": 14.75,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 14.75,
+      "pay_mode": "rmb",
+      "stock_count": 133,
+      "in_stock": true,
+      "stock_label": "库存 133",
+      "url": "https://www.16688.com.cn/goods/G67747766",
+      "goods_category_no": "",
+      "tags": [
+        "美区"
+      ]
     },
     {
       "shop_id": "s16688-dake",
@@ -5684,28 +5772,6 @@
       ]
     },
     {
-      "shop_id": "s16688-s379487",
-      "shop_name": "悟道啦",
-      "platform": "16688",
-      "goods_key": "G94348909",
-      "title": "【美区一】个人谷歌邮箱gmail邮箱【稳定周号-带2fa-独立环境产出超稳定】",
-      "category_raw": "",
-      "list_price": 14.75,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 14.75,
-      "pay_mode": "rmb",
-      "stock_count": 173,
-      "in_stock": true,
-      "stock_label": "库存 173",
-      "url": "https://www.16688.com.cn/goods/G94348909",
-      "goods_category_no": "C876707",
-      "tags": [
-        "美区"
-      ]
-    },
-    {
       "shop_id": "s16688-s396961",
       "shop_name": "AI小墨（对接🐴：XIAOMO）",
       "platform": "16688",
@@ -5748,28 +5814,6 @@
       "tags": []
     },
     {
-      "shop_id": "s16688-s627334",
-      "shop_name": "森_AI",
-      "platform": "16688",
-      "goods_key": "G80501296",
-      "title": "【美区一】个人谷歌邮箱gmail邮箱【稳定周号-带2fa-独立环境产出超稳定】",
-      "category_raw": "",
-      "list_price": 14.75,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 14.75,
-      "pay_mode": "rmb",
-      "stock_count": 173,
-      "in_stock": true,
-      "stock_label": "库存 173",
-      "url": "https://www.16688.com.cn/goods/G80501296",
-      "goods_category_no": "C173786",
-      "tags": [
-        "美区"
-      ]
-    },
-    {
       "shop_id": "16688-S237447",
       "shop_name": "有求必应的打工人",
       "platform": "16688",
@@ -5792,28 +5836,6 @@
       ]
     },
     {
-      "shop_id": "16688-S516884",
-      "shop_name": "AI数字仓/低价/稳定",
-      "platform": "16688",
-      "goods_key": "G87883892",
-      "title": "【美区一】个人谷歌邮箱gmail邮箱【稳定周号-带2fa-独立环境产出超稳定】",
-      "category_raw": "",
-      "list_price": 14.75,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 14.75,
-      "pay_mode": "rmb",
-      "stock_count": 173,
-      "in_stock": true,
-      "stock_label": "库存 173",
-      "url": "https://www.16688.com.cn/goods/G87883892",
-      "goods_category_no": "C651171",
-      "tags": [
-        "美区"
-      ]
-    },
-    {
       "shop_id": "s16688-s552918",
       "shop_name": "华润",
       "platform": "16688",
@@ -5831,72 +5853,6 @@
       "stock_label": "库存 173",
       "url": "https://www.16688.com.cn/goods/G97127654",
       "goods_category_no": "C562954",
-      "tags": [
-        "美区"
-      ]
-    },
-    {
-      "shop_id": "s16688-s155762",
-      "shop_name": "ai小铺",
-      "platform": "16688",
-      "goods_key": "G78825354",
-      "title": "【美区一】个人谷歌邮箱gmail邮箱【稳定周号-带2fa-独立环境产出超稳定】",
-      "category_raw": "",
-      "list_price": 14.75,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 14.75,
-      "pay_mode": "rmb",
-      "stock_count": 173,
-      "in_stock": true,
-      "stock_label": "库存 173",
-      "url": "https://www.16688.com.cn/goods/G78825354",
-      "goods_category_no": "C871952",
-      "tags": [
-        "美区"
-      ]
-    },
-    {
-      "shop_id": "s16688-qyai",
-      "shop_name": "七月AI服务商",
-      "platform": "16688",
-      "goods_key": "G83259256",
-      "title": "【美区一】个人谷歌邮箱gmail邮箱【稳定周号-带2fa-独立环境产出超稳定】",
-      "category_raw": "",
-      "list_price": 14.75,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 14.75,
-      "pay_mode": "rmb",
-      "stock_count": 173,
-      "in_stock": true,
-      "stock_label": "库存 173",
-      "url": "https://www.16688.com.cn/goods/G83259256",
-      "goods_category_no": "",
-      "tags": [
-        "美区"
-      ]
-    },
-    {
-      "shop_id": "s16688-s541072",
-      "shop_name": "小猫猫ai",
-      "platform": "16688",
-      "goods_key": "G67747766",
-      "title": "【美区一】个人谷歌邮箱gmail邮箱【稳定周号-带2fa-独立环境产出超稳定】",
-      "category_raw": "",
-      "list_price": 14.75,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 14.75,
-      "pay_mode": "rmb",
-      "stock_count": 173,
-      "in_stock": true,
-      "stock_label": "库存 173",
-      "url": "https://www.16688.com.cn/goods/G67747766",
-      "goods_category_no": "",
       "tags": [
         "美区"
       ]
@@ -5990,6 +5946,134 @@
       ]
     },
     {
+      "shop_id": "s16688-s379487",
+      "shop_name": "悟道啦",
+      "platform": "16688",
+      "goods_key": "G91713520",
+      "title": "【爆款3500+美区尖货】谷歌Gmail | 2FA安全保障 | 店主精选美区 | 渠道A",
+      "category_raw": "",
+      "list_price": 15,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 15,
+      "pay_mode": "rmb",
+      "stock_count": 150,
+      "in_stock": true,
+      "stock_label": "库存 150",
+      "url": "https://www.16688.com.cn/goods/G91713520",
+      "goods_category_no": "C876707",
+      "tags": [
+        "美区"
+      ]
+    },
+    {
+      "shop_id": "s16688-s819399",
+      "shop_name": "极客AI数字小铺",
+      "platform": "16688",
+      "goods_key": "G64520985",
+      "title": "【自有号协助】Google / Gmail 家庭组进组异常协助｜不在同一国家地区｜付款资料冲突排查",
+      "category_raw": "",
+      "list_price": 15,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 15,
+      "pay_mode": "rmb",
+      "stock_count": null,
+      "in_stock": true,
+      "stock_label": "在售",
+      "url": "https://www.16688.com.cn/goods/G64520985",
+      "goods_category_no": "C799561",
+      "tags": []
+    },
+    {
+      "shop_id": "s16688-geekai",
+      "shop_name": "极客AI数字小铺",
+      "platform": "16688",
+      "goods_key": "G64520985",
+      "title": "【自有号协助】Google / Gmail 家庭组进组异常协助｜不在同一国家地区｜付款资料冲突排查",
+      "category_raw": "",
+      "list_price": 15,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 15,
+      "pay_mode": "rmb",
+      "stock_count": null,
+      "in_stock": true,
+      "stock_label": "在售",
+      "url": "https://www.16688.com.cn/goods/G64520985",
+      "goods_category_no": "C799561",
+      "tags": []
+    },
+    {
+      "shop_id": "s16688-s155762",
+      "shop_name": "ai小铺",
+      "platform": "16688",
+      "goods_key": "G83762481",
+      "title": "【爆款3500+美区尖货】谷歌Gmail | 2FA安全保障 | 店主精选美区 | 渠道A",
+      "category_raw": "",
+      "list_price": 15,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 15,
+      "pay_mode": "rmb",
+      "stock_count": 149,
+      "in_stock": true,
+      "stock_label": "库存 149",
+      "url": "https://www.16688.com.cn/goods/G83762481",
+      "goods_category_no": "C871952",
+      "tags": [
+        "美区"
+      ]
+    },
+    {
+      "shop_id": "s16688-k4399",
+      "shop_name": "蓝博ai",
+      "platform": "16688",
+      "goods_key": "G39821817",
+      "title": "【爆款3500+美区尖货】谷歌Gmail | 2FA安全保障 | 店主精选美区 | 渠道A",
+      "category_raw": "",
+      "list_price": 15,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 15,
+      "pay_mode": "rmb",
+      "stock_count": 149,
+      "in_stock": true,
+      "stock_label": "库存 149",
+      "url": "https://www.16688.com.cn/goods/G39821817",
+      "goods_category_no": "C755280",
+      "tags": [
+        "美区"
+      ]
+    },
+    {
+      "shop_id": "s16688-s482487",
+      "shop_name": "AI 卡券主理人",
+      "platform": "16688",
+      "goods_key": "G25494118",
+      "title": "【爆款3500+美区尖货】谷歌Gmail | 2FA安全保障 | 店主精选美区 | 渠道A",
+      "category_raw": "",
+      "list_price": 15,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 15,
+      "pay_mode": "rmb",
+      "stock_count": 149,
+      "in_stock": true,
+      "stock_label": "库存 149",
+      "url": "https://www.16688.com.cn/goods/G25494118",
+      "goods_category_no": "C344271",
+      "tags": [
+        "美区"
+      ]
+    },
+    {
       "shop_id": "s16688-s229772",
       "shop_name": "AI创星【代理码1122】",
       "platform": "16688",
@@ -6056,26 +6140,6 @@
       ]
     },
     {
-      "shop_id": "s16688-s819399",
-      "shop_name": "极客AI数字小铺",
-      "platform": "16688",
-      "goods_key": "G64520985",
-      "title": "【自有号协助】Google / Gmail 家庭组进组异常协助｜不在同一国家地区｜付款资料冲突排查",
-      "category_raw": "",
-      "list_price": 15,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 15,
-      "pay_mode": "rmb",
-      "stock_count": null,
-      "in_stock": true,
-      "stock_label": "在售",
-      "url": "https://www.16688.com.cn/goods/G64520985",
-      "goods_category_no": "C799561",
-      "tags": []
-    },
-    {
       "shop_id": "16688-XIAOMO",
       "shop_name": "AI小墨（对接🐴：XIAOMO）",
       "platform": "16688",
@@ -6096,48 +6160,6 @@
       "tags": [
         "美区"
       ]
-    },
-    {
-      "shop_id": "s16688-s379487",
-      "shop_name": "悟道啦",
-      "platform": "16688",
-      "goods_key": "G91713520",
-      "title": "【爆款3500+美区尖货】谷歌Gmail | 2FA安全保障 | 店主精选美区 | 渠道A",
-      "category_raw": "",
-      "list_price": 15,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 15,
-      "pay_mode": "rmb",
-      "stock_count": 150,
-      "in_stock": true,
-      "stock_label": "库存 150",
-      "url": "https://www.16688.com.cn/goods/G91713520",
-      "goods_category_no": "C876707",
-      "tags": [
-        "美区"
-      ]
-    },
-    {
-      "shop_id": "s16688-geekai",
-      "shop_name": "极客AI数字小铺",
-      "platform": "16688",
-      "goods_key": "G64520985",
-      "title": "【自有号协助】Google / Gmail 家庭组进组异常协助｜不在同一国家地区｜付款资料冲突排查",
-      "category_raw": "",
-      "list_price": 15,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 15,
-      "pay_mode": "rmb",
-      "stock_count": null,
-      "in_stock": true,
-      "stock_label": "在售",
-      "url": "https://www.16688.com.cn/goods/G64520985",
-      "goods_category_no": "C799561",
-      "tags": []
     },
     {
       "shop_id": "s16688-s396961",
@@ -6179,28 +6201,6 @@
       "stock_label": "库存 150",
       "url": "https://www.16688.com.cn/goods/G74587694",
       "goods_category_no": "C378923",
-      "tags": [
-        "美区"
-      ]
-    },
-    {
-      "shop_id": "s16688-s482487",
-      "shop_name": "AI 卡券主理人",
-      "platform": "16688",
-      "goods_key": "G25494118",
-      "title": "【爆款3500+美区尖货】谷歌Gmail | 2FA安全保障 | 店主精选美区 | 渠道A",
-      "category_raw": "",
-      "list_price": 15,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 15,
-      "pay_mode": "rmb",
-      "stock_count": 150,
-      "in_stock": true,
-      "stock_label": "库存 150",
-      "url": "https://www.16688.com.cn/goods/G25494118",
-      "goods_category_no": "C344271",
       "tags": [
         "美区"
       ]
@@ -6272,50 +6272,6 @@
       ]
     },
     {
-      "shop_id": "s16688-s155762",
-      "shop_name": "ai小铺",
-      "platform": "16688",
-      "goods_key": "G83762481",
-      "title": "【爆款3500+美区尖货】谷歌Gmail | 2FA安全保障 | 店主精选美区 | 渠道A",
-      "category_raw": "",
-      "list_price": 15,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 15,
-      "pay_mode": "rmb",
-      "stock_count": 150,
-      "in_stock": true,
-      "stock_label": "库存 150",
-      "url": "https://www.16688.com.cn/goods/G83762481",
-      "goods_category_no": "C871952",
-      "tags": [
-        "美区"
-      ]
-    },
-    {
-      "shop_id": "s16688-k4399",
-      "shop_name": "蓝博ai",
-      "platform": "16688",
-      "goods_key": "G39821817",
-      "title": "【爆款3500+美区尖货】谷歌Gmail | 2FA安全保障 | 店主精选美区 | 渠道A",
-      "category_raw": "",
-      "list_price": 15,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 15,
-      "pay_mode": "rmb",
-      "stock_count": 150,
-      "in_stock": true,
-      "stock_label": "库存 150",
-      "url": "https://www.16688.com.cn/goods/G39821817",
-      "goods_category_no": "C755280",
-      "tags": [
-        "美区"
-      ]
-    },
-    {
       "shop_id": "s16688-s515788",
       "shop_name": "明月清风",
       "platform": "16688",
@@ -6380,6 +6336,86 @@
       "tags": [
         "美区"
       ]
+    },
+    {
+      "shop_id": "s16688-s379487",
+      "shop_name": "悟道啦",
+      "platform": "16688",
+      "goods_key": "G23214913",
+      "title": "【店主主推号】谷歌Gmail | 2FA+辅助邮箱双保险 | 全项目可测 | 登录不弹扫码  | 独家货源 | 渠道A",
+      "category_raw": "",
+      "list_price": 15.35,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 15.35,
+      "pay_mode": "rmb",
+      "stock_count": 31,
+      "in_stock": true,
+      "stock_label": "库存 31",
+      "url": "https://www.16688.com.cn/goods/G23214913",
+      "goods_category_no": "C876707",
+      "tags": []
+    },
+    {
+      "shop_id": "s16688-s155762",
+      "shop_name": "ai小铺",
+      "platform": "16688",
+      "goods_key": "G61266784",
+      "title": "【店主主推号】谷歌Gmail | 2FA+辅助邮箱双保险 | 全项目可测 | 登录不弹扫码  | 独家货源 | 渠道A",
+      "category_raw": "",
+      "list_price": 15.35,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 15.35,
+      "pay_mode": "rmb",
+      "stock_count": 31,
+      "in_stock": true,
+      "stock_label": "库存 31",
+      "url": "https://www.16688.com.cn/goods/G61266784",
+      "goods_category_no": "C871952",
+      "tags": []
+    },
+    {
+      "shop_id": "s16688-k4399",
+      "shop_name": "蓝博ai",
+      "platform": "16688",
+      "goods_key": "G40475885",
+      "title": "【店主主推号】谷歌Gmail | 2FA+辅助邮箱双保险 | 全项目可测 | 登录不弹扫码  | 独家货源 | 渠道A",
+      "category_raw": "",
+      "list_price": 15.35,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 15.35,
+      "pay_mode": "rmb",
+      "stock_count": 31,
+      "in_stock": true,
+      "stock_label": "库存 31",
+      "url": "https://www.16688.com.cn/goods/G40475885",
+      "goods_category_no": "C755280",
+      "tags": []
+    },
+    {
+      "shop_id": "s16688-s482487",
+      "shop_name": "AI 卡券主理人",
+      "platform": "16688",
+      "goods_key": "G38026412",
+      "title": "【店主主推号】谷歌Gmail | 2FA+辅助邮箱双保险 | 全项目可测 | 登录不弹扫码  | 独家货源 | 渠道A",
+      "category_raw": "",
+      "list_price": 15.35,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 15.35,
+      "pay_mode": "rmb",
+      "stock_count": 31,
+      "in_stock": true,
+      "stock_label": "库存 31",
+      "url": "https://www.16688.com.cn/goods/G38026412",
+      "goods_category_no": "C344271",
+      "tags": []
     },
     {
       "shop_id": "s16688-s229772",
@@ -6462,26 +6498,6 @@
       "tags": []
     },
     {
-      "shop_id": "s16688-s379487",
-      "shop_name": "悟道啦",
-      "platform": "16688",
-      "goods_key": "G23214913",
-      "title": "【店主主推号】谷歌Gmail | 2FA+辅助邮箱双保险 | 全项目可测 | 登录不弹扫码  | 独家货源 | 渠道A",
-      "category_raw": "",
-      "list_price": 15.35,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 15.35,
-      "pay_mode": "rmb",
-      "stock_count": 31,
-      "in_stock": true,
-      "stock_label": "库存 31",
-      "url": "https://www.16688.com.cn/goods/G23214913",
-      "goods_category_no": "C876707",
-      "tags": []
-    },
-    {
       "shop_id": "s16688-s396961",
       "shop_name": "AI小墨（对接🐴：XIAOMO）",
       "platform": "16688",
@@ -6522,26 +6538,6 @@
       "tags": []
     },
     {
-      "shop_id": "s16688-s482487",
-      "shop_name": "AI 卡券主理人",
-      "platform": "16688",
-      "goods_key": "G38026412",
-      "title": "【店主主推号】谷歌Gmail | 2FA+辅助邮箱双保险 | 全项目可测 | 登录不弹扫码  | 独家货源 | 渠道A",
-      "category_raw": "",
-      "list_price": 15.35,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 15.35,
-      "pay_mode": "rmb",
-      "stock_count": 31,
-      "in_stock": true,
-      "stock_label": "库存 31",
-      "url": "https://www.16688.com.cn/goods/G38026412",
-      "goods_category_no": "C344271",
-      "tags": []
-    },
-    {
       "shop_id": "s16688-aitopup",
       "shop_name": "AI 卡券主理人",
       "platform": "16688",
@@ -6579,46 +6575,6 @@
       "stock_label": "库存 31",
       "url": "https://www.16688.com.cn/goods/G17061996",
       "goods_category_no": "C507762",
-      "tags": []
-    },
-    {
-      "shop_id": "s16688-s155762",
-      "shop_name": "ai小铺",
-      "platform": "16688",
-      "goods_key": "G61266784",
-      "title": "【店主主推号】谷歌Gmail | 2FA+辅助邮箱双保险 | 全项目可测 | 登录不弹扫码  | 独家货源 | 渠道A",
-      "category_raw": "",
-      "list_price": 15.35,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 15.35,
-      "pay_mode": "rmb",
-      "stock_count": 31,
-      "in_stock": true,
-      "stock_label": "库存 31",
-      "url": "https://www.16688.com.cn/goods/G61266784",
-      "goods_category_no": "C871952",
-      "tags": []
-    },
-    {
-      "shop_id": "s16688-k4399",
-      "shop_name": "蓝博ai",
-      "platform": "16688",
-      "goods_key": "G40475885",
-      "title": "【店主主推号】谷歌Gmail | 2FA+辅助邮箱双保险 | 全项目可测 | 登录不弹扫码  | 独家货源 | 渠道A",
-      "category_raw": "",
-      "list_price": 15.35,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 15.35,
-      "pay_mode": "rmb",
-      "stock_count": 31,
-      "in_stock": true,
-      "stock_label": "库存 31",
-      "url": "https://www.16688.com.cn/goods/G40475885",
-      "goods_category_no": "C755280",
       "tags": []
     },
     {
@@ -6680,6 +6636,28 @@
       "tags": []
     },
     {
+      "shop_id": "s16688-s986242",
+      "shop_name": "AI小店",
+      "platform": "16688",
+      "goods_key": "G35644156",
+      "title": "【美区二】个人谷歌邮箱gmail邮箱【稳定周号-带2fa-独立环境产出超稳定】",
+      "category_raw": "",
+      "list_price": 15.36,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 15.36,
+      "pay_mode": "rmb",
+      "stock_count": 60,
+      "in_stock": true,
+      "stock_label": "库存 60",
+      "url": "https://www.16688.com.cn/goods/G35644156",
+      "goods_category_no": "C461688",
+      "tags": [
+        "美区"
+      ]
+    },
+    {
       "shop_id": "16688-AIXIAOJIA",
       "shop_name": "AI小家",
       "platform": "16688",
@@ -6697,28 +6675,6 @@
       "stock_label": "库存 62",
       "url": "https://www.16688.com.cn/goods/G98880968",
       "goods_category_no": "C629733",
-      "tags": [
-        "美区"
-      ]
-    },
-    {
-      "shop_id": "s16688-s986242",
-      "shop_name": "AI小店",
-      "platform": "16688",
-      "goods_key": "G35644156",
-      "title": "【美区二】个人谷歌邮箱gmail邮箱【稳定周号-带2fa-独立环境产出超稳定】",
-      "category_raw": "",
-      "list_price": 15.36,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 15.36,
-      "pay_mode": "rmb",
-      "stock_count": 62,
-      "in_stock": true,
-      "stock_label": "库存 62",
-      "url": "https://www.16688.com.cn/goods/G35644156",
-      "goods_category_no": "C461688",
       "tags": [
         "美区"
       ]
@@ -6964,9 +6920,9 @@
       "buyer_pays_fee": false,
       "final_price": 15.88,
       "pay_mode": "rmb",
-      "stock_count": 62,
+      "stock_count": 60,
       "in_stock": true,
-      "stock_label": "库存 62",
+      "stock_label": "库存 60",
       "url": "https://www.16688.com.cn/goods/G67647318",
       "goods_category_no": "C221066",
       "tags": [
@@ -6990,6 +6946,50 @@
       "stock_label": "在售",
       "url": "https://wzyp.cn/item/6vklig",
       "tags": []
+    },
+    {
+      "shop_id": "s16688-s379487",
+      "shop_name": "悟道啦",
+      "platform": "16688",
+      "goods_key": "G72247799",
+      "title": "【美区二】个人谷歌邮箱gmail邮箱【稳定周号-带2fa-独立环境产出超稳定】",
+      "category_raw": "",
+      "list_price": 16,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 16,
+      "pay_mode": "rmb",
+      "stock_count": 61,
+      "in_stock": true,
+      "stock_label": "库存 61",
+      "url": "https://www.16688.com.cn/goods/G72247799",
+      "goods_category_no": "C876707",
+      "tags": [
+        "美区"
+      ]
+    },
+    {
+      "shop_id": "s16688-s541072",
+      "shop_name": "小猫猫ai",
+      "platform": "16688",
+      "goods_key": "G26283296",
+      "title": "【美区二】个人谷歌邮箱gmail邮箱【稳定周号-带2fa-独立环境产出超稳定】",
+      "category_raw": "",
+      "list_price": 16,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 16,
+      "pay_mode": "rmb",
+      "stock_count": 60,
+      "in_stock": true,
+      "stock_label": "库存 60",
+      "url": "https://www.16688.com.cn/goods/G26283296",
+      "goods_category_no": "",
+      "tags": [
+        "美区"
+      ]
     },
     {
       "shop_id": "s16688-dake",
@@ -7031,28 +7031,6 @@
       "stock_label": "库存 62",
       "url": "https://www.16688.com.cn/goods/G52181553",
       "goods_category_no": "C403984",
-      "tags": [
-        "美区"
-      ]
-    },
-    {
-      "shop_id": "s16688-s379487",
-      "shop_name": "悟道啦",
-      "platform": "16688",
-      "goods_key": "G72247799",
-      "title": "【美区二】个人谷歌邮箱gmail邮箱【稳定周号-带2fa-独立环境产出超稳定】",
-      "category_raw": "",
-      "list_price": 16,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 16,
-      "pay_mode": "rmb",
-      "stock_count": 62,
-      "in_stock": true,
-      "stock_label": "库存 62",
-      "url": "https://www.16688.com.cn/goods/G72247799",
-      "goods_category_no": "C876707",
       "tags": [
         "美区"
       ]
@@ -7119,28 +7097,6 @@
       "stock_label": "库存 62",
       "url": "https://www.16688.com.cn/goods/G98630207",
       "goods_category_no": "C920562",
-      "tags": [
-        "美区"
-      ]
-    },
-    {
-      "shop_id": "s16688-s541072",
-      "shop_name": "小猫猫ai",
-      "platform": "16688",
-      "goods_key": "G26283296",
-      "title": "【美区二】个人谷歌邮箱gmail邮箱【稳定周号-带2fa-独立环境产出超稳定】",
-      "category_raw": "",
-      "list_price": 16,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 16,
-      "pay_mode": "rmb",
-      "stock_count": 62,
-      "in_stock": true,
-      "stock_label": "库存 62",
-      "url": "https://www.16688.com.cn/goods/G26283296",
-      "goods_category_no": "",
       "tags": [
         "美区"
       ]
@@ -7246,6 +7202,28 @@
       "tags": []
     },
     {
+      "shop_id": "s16688-s394476",
+      "shop_name": "AI技术源头商家秒发",
+      "platform": "16688",
+      "goods_key": "G40520445",
+      "title": "【美区个人老号】谷歌Gmail | 号龄2年+ | 2FA 保障 | 独家货源 | 老号专区",
+      "category_raw": "",
+      "list_price": 16.5,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 16.5,
+      "pay_mode": "rmb",
+      "stock_count": 36,
+      "in_stock": true,
+      "stock_label": "库存 36",
+      "url": "https://www.16688.com.cn/goods/G40520445",
+      "goods_category_no": "C343535",
+      "tags": [
+        "美区"
+      ]
+    },
+    {
       "shop_id": "s16688-s229772",
       "shop_name": "AI创星【代理码1122】",
       "platform": "16688",
@@ -7334,28 +7312,6 @@
       ]
     },
     {
-      "shop_id": "s16688-s394476",
-      "shop_name": "AI技术源头商家秒发",
-      "platform": "16688",
-      "goods_key": "G40520445",
-      "title": "【美区个人老号】谷歌Gmail | 号龄2年+ | 2FA 保障 | 独家货源 | 老号专区",
-      "category_raw": "",
-      "list_price": 16.5,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 16.5,
-      "pay_mode": "rmb",
-      "stock_count": 36,
-      "in_stock": true,
-      "stock_label": "库存 36",
-      "url": "https://www.16688.com.cn/goods/G40520445",
-      "goods_category_no": "C343535",
-      "tags": [
-        "美区"
-      ]
-    },
-    {
       "shop_id": "s16688-s319242",
       "shop_name": "Orange AI",
       "platform": "16688",
@@ -7390,9 +7346,9 @@
       "buyer_pays_fee": false,
       "final_price": 16.88,
       "pay_mode": "rmb",
-      "stock_count": 35,
+      "stock_count": 32,
       "in_stock": true,
-      "stock_label": "库存 35",
+      "stock_label": "库存 32",
       "url": "https://www.16688.com.cn/goods/G91069614",
       "goods_category_no": "C344271",
       "tags": []
@@ -7438,6 +7394,26 @@
       "tags": []
     },
     {
+      "shop_id": "s16688-s986242",
+      "shop_name": "AI小店",
+      "platform": "16688",
+      "goods_key": "G45614327",
+      "title": "【个人老号】谷歌Gmail | 号龄2年+ | 2FA 保障 | 独家货源 | 老号专区",
+      "category_raw": "",
+      "list_price": 16.9,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 16.9,
+      "pay_mode": "rmb",
+      "stock_count": 60,
+      "in_stock": true,
+      "stock_label": "库存 60",
+      "url": "https://www.16688.com.cn/goods/G45614327",
+      "goods_category_no": "C461688",
+      "tags": []
+    },
+    {
       "shop_id": "s16688-llidme",
       "shop_name": "出海账号底价批发 对接：LLID",
       "platform": "16688",
@@ -7458,26 +7434,6 @@
       "tags": [
         "美区"
       ]
-    },
-    {
-      "shop_id": "s16688-s986242",
-      "shop_name": "AI小店",
-      "platform": "16688",
-      "goods_key": "G45614327",
-      "title": "【个人老号】谷歌Gmail | 号龄2年+ | 2FA 保障 | 独家货源 | 老号专区",
-      "category_raw": "",
-      "list_price": 16.9,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 16.9,
-      "pay_mode": "rmb",
-      "stock_count": 60,
-      "in_stock": true,
-      "stock_label": "库存 60",
-      "url": "https://www.16688.com.cn/goods/G45614327",
-      "goods_category_no": "C461688",
-      "tags": []
     },
     {
       "shop_id": "s16688-s986242",
@@ -7560,6 +7516,66 @@
       "in_stock": true,
       "stock_label": "库存 12",
       "url": "https://wzyp.cn/item/5mwg73",
+      "tags": []
+    },
+    {
+      "shop_id": "s16688-s379487",
+      "shop_name": "悟道啦",
+      "platform": "16688",
+      "goods_key": "G67448500",
+      "title": "【个人老号】谷歌Gmail | 号龄2年+ | 2FA 保障 | 独家货源 | 老号专区",
+      "category_raw": "",
+      "list_price": 17.6,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 17.6,
+      "pay_mode": "rmb",
+      "stock_count": 60,
+      "in_stock": true,
+      "stock_label": "库存 60",
+      "url": "https://www.16688.com.cn/goods/G67448500",
+      "goods_category_no": "C876707",
+      "tags": []
+    },
+    {
+      "shop_id": "s16688-s627334",
+      "shop_name": "森_AI",
+      "platform": "16688",
+      "goods_key": "G95997919",
+      "title": "【个人老号】谷歌Gmail | 号龄2年+ | 2FA 保障 | 独家货源 | 老号专区",
+      "category_raw": "",
+      "list_price": 17.6,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 17.6,
+      "pay_mode": "rmb",
+      "stock_count": 60,
+      "in_stock": true,
+      "stock_label": "库存 60",
+      "url": "https://www.16688.com.cn/goods/G95997919",
+      "goods_category_no": "C173786",
+      "tags": []
+    },
+    {
+      "shop_id": "s16688-s155762",
+      "shop_name": "ai小铺",
+      "platform": "16688",
+      "goods_key": "G54521377",
+      "title": "【个人老号】谷歌Gmail | 号龄2年+ | 2FA 保障 | 独家货源 | 老号专区",
+      "category_raw": "",
+      "list_price": 17.6,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 17.6,
+      "pay_mode": "rmb",
+      "stock_count": 60,
+      "in_stock": true,
+      "stock_label": "库存 60",
+      "url": "https://www.16688.com.cn/goods/G54521377",
+      "goods_category_no": "C871952",
       "tags": []
     },
     {
@@ -7685,26 +7701,6 @@
       "tags": []
     },
     {
-      "shop_id": "s16688-s379487",
-      "shop_name": "悟道啦",
-      "platform": "16688",
-      "goods_key": "G67448500",
-      "title": "【个人老号】谷歌Gmail | 号龄2年+ | 2FA 保障 | 独家货源 | 老号专区",
-      "category_raw": "",
-      "list_price": 17.6,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 17.6,
-      "pay_mode": "rmb",
-      "stock_count": 60,
-      "in_stock": true,
-      "stock_label": "库存 60",
-      "url": "https://www.16688.com.cn/goods/G67448500",
-      "goods_category_no": "C876707",
-      "tags": []
-    },
-    {
       "shop_id": "s16688-s396961",
       "shop_name": "AI小墨（对接🐴：XIAOMO）",
       "platform": "16688",
@@ -7725,26 +7721,6 @@
       "tags": []
     },
     {
-      "shop_id": "s16688-s627334",
-      "shop_name": "森_AI",
-      "platform": "16688",
-      "goods_key": "G95997919",
-      "title": "【个人老号】谷歌Gmail | 号龄2年+ | 2FA 保障 | 独家货源 | 老号专区",
-      "category_raw": "",
-      "list_price": 17.6,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 17.6,
-      "pay_mode": "rmb",
-      "stock_count": 60,
-      "in_stock": true,
-      "stock_label": "库存 60",
-      "url": "https://www.16688.com.cn/goods/G95997919",
-      "goods_category_no": "C173786",
-      "tags": []
-    },
-    {
       "shop_id": "s16688-s291091",
       "shop_name": "Fly的AI小店",
       "platform": "16688",
@@ -7762,26 +7738,6 @@
       "stock_label": "库存 60",
       "url": "https://www.16688.com.cn/goods/G84758900",
       "goods_category_no": "C507762",
-      "tags": []
-    },
-    {
-      "shop_id": "s16688-s155762",
-      "shop_name": "ai小铺",
-      "platform": "16688",
-      "goods_key": "G54521377",
-      "title": "【个人老号】谷歌Gmail | 号龄2年+ | 2FA 保障 | 独家货源 | 老号专区",
-      "category_raw": "",
-      "list_price": 17.6,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 17.6,
-      "pay_mode": "rmb",
-      "stock_count": 60,
-      "in_stock": true,
-      "stock_label": "库存 60",
-      "url": "https://www.16688.com.cn/goods/G54521377",
-      "goods_category_no": "C871952",
       "tags": []
     },
     {
@@ -7885,6 +7841,72 @@
       ]
     },
     {
+      "shop_id": "s16688-s379487",
+      "shop_name": "悟道啦",
+      "platform": "16688",
+      "goods_key": "G92410844",
+      "title": "【纯正美区个人】谷歌Gmail  | 2FA+辅助邮箱认证  | 稀缺货源 | 渠道A",
+      "category_raw": "",
+      "list_price": 17.98,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 17.98,
+      "pay_mode": "rmb",
+      "stock_count": 30,
+      "in_stock": true,
+      "stock_label": "库存 30",
+      "url": "https://www.16688.com.cn/goods/G92410844",
+      "goods_category_no": "C876707",
+      "tags": [
+        "美区"
+      ]
+    },
+    {
+      "shop_id": "s16688-s155762",
+      "shop_name": "ai小铺",
+      "platform": "16688",
+      "goods_key": "G60252943",
+      "title": "【纯正美区个人】谷歌Gmail  | 2FA+辅助邮箱认证  | 稀缺货源 | 渠道A",
+      "category_raw": "",
+      "list_price": 17.98,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 17.98,
+      "pay_mode": "rmb",
+      "stock_count": 30,
+      "in_stock": true,
+      "stock_label": "库存 30",
+      "url": "https://www.16688.com.cn/goods/G60252943",
+      "goods_category_no": "C871952",
+      "tags": [
+        "美区"
+      ]
+    },
+    {
+      "shop_id": "s16688-k4399",
+      "shop_name": "蓝博ai",
+      "platform": "16688",
+      "goods_key": "G53534364",
+      "title": "【纯正美区个人】谷歌Gmail  | 2FA+辅助邮箱认证  | 稀缺货源 | 渠道A",
+      "category_raw": "",
+      "list_price": 17.98,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 17.98,
+      "pay_mode": "rmb",
+      "stock_count": 30,
+      "in_stock": true,
+      "stock_label": "库存 30",
+      "url": "https://www.16688.com.cn/goods/G53534364",
+      "goods_category_no": "C755280",
+      "tags": [
+        "美区"
+      ]
+    },
+    {
       "shop_id": "s16688-s229772",
       "shop_name": "AI创星【代理码1122】",
       "platform": "16688",
@@ -7973,28 +7995,6 @@
       ]
     },
     {
-      "shop_id": "s16688-s379487",
-      "shop_name": "悟道啦",
-      "platform": "16688",
-      "goods_key": "G92410844",
-      "title": "【纯正美区个人】谷歌Gmail  | 2FA+辅助邮箱认证  | 稀缺货源 | 渠道A",
-      "category_raw": "",
-      "list_price": 17.98,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 17.98,
-      "pay_mode": "rmb",
-      "stock_count": 30,
-      "in_stock": true,
-      "stock_label": "库存 30",
-      "url": "https://www.16688.com.cn/goods/G92410844",
-      "goods_category_no": "C876707",
-      "tags": [
-        "美区"
-      ]
-    },
-    {
       "shop_id": "s16688-s396961",
       "shop_name": "AI小墨（对接🐴：XIAOMO）",
       "platform": "16688",
@@ -8034,50 +8034,6 @@
       "stock_label": "库存 30",
       "url": "https://www.16688.com.cn/goods/G12673379",
       "goods_category_no": "C507762",
-      "tags": [
-        "美区"
-      ]
-    },
-    {
-      "shop_id": "s16688-s155762",
-      "shop_name": "ai小铺",
-      "platform": "16688",
-      "goods_key": "G60252943",
-      "title": "【纯正美区个人】谷歌Gmail  | 2FA+辅助邮箱认证  | 稀缺货源 | 渠道A",
-      "category_raw": "",
-      "list_price": 17.98,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 17.98,
-      "pay_mode": "rmb",
-      "stock_count": 30,
-      "in_stock": true,
-      "stock_label": "库存 30",
-      "url": "https://www.16688.com.cn/goods/G60252943",
-      "goods_category_no": "C871952",
-      "tags": [
-        "美区"
-      ]
-    },
-    {
-      "shop_id": "s16688-k4399",
-      "shop_name": "蓝博ai",
-      "platform": "16688",
-      "goods_key": "G53534364",
-      "title": "【纯正美区个人】谷歌Gmail  | 2FA+辅助邮箱认证  | 稀缺货源 | 渠道A",
-      "category_raw": "",
-      "list_price": 17.98,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 17.98,
-      "pay_mode": "rmb",
-      "stock_count": 30,
-      "in_stock": true,
-      "stock_label": "库存 30",
-      "url": "https://www.16688.com.cn/goods/G53534364",
-      "goods_category_no": "C755280",
       "tags": [
         "美区"
       ]
@@ -8145,28 +8101,6 @@
       "tags": []
     },
     {
-      "shop_id": "s16688-s229772",
-      "shop_name": "AI创星【代理码1122】",
-      "platform": "16688",
-      "goods_key": "G41445235",
-      "title": "【美区2】个人谷歌邮箱gmail邮箱【无内置号码--2fa已开--99%能登陆进去--全新精养满周-请用美国IP登入】",
-      "category_raw": "",
-      "list_price": 18,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 18,
-      "pay_mode": "rmb",
-      "stock_count": 5,
-      "in_stock": true,
-      "stock_label": "库存 5",
-      "url": "https://www.16688.com.cn/goods/G41445235",
-      "goods_category_no": "C590723",
-      "tags": [
-        "美区"
-      ]
-    },
-    {
       "shop_id": "s16688-s986242",
       "shop_name": "AI小店",
       "platform": "16688",
@@ -8184,6 +8118,28 @@
       "stock_label": "库存 36",
       "url": "https://www.16688.com.cn/goods/G53519081",
       "goods_category_no": "C461688",
+      "tags": [
+        "美区"
+      ]
+    },
+    {
+      "shop_id": "s16688-s229772",
+      "shop_name": "AI创星【代理码1122】",
+      "platform": "16688",
+      "goods_key": "G41445235",
+      "title": "【美区2】个人谷歌邮箱gmail邮箱【无内置号码--2fa已开--99%能登陆进去--全新精养满周-请用美国IP登入】",
+      "category_raw": "",
+      "list_price": 18,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 18,
+      "pay_mode": "rmb",
+      "stock_count": 5,
+      "in_stock": true,
+      "stock_label": "库存 5",
+      "url": "https://www.16688.com.cn/goods/G41445235",
+      "goods_category_no": "C590723",
       "tags": [
         "美区"
       ]
@@ -8208,6 +8164,28 @@
       "goods_category_no": "C296195",
       "tags": [
         "iOS渠道"
+      ]
+    },
+    {
+      "shop_id": "s16688-s379487",
+      "shop_name": "悟道啦",
+      "platform": "16688",
+      "goods_key": "G99826907",
+      "title": "【美区个人老号】谷歌Gmail | 号龄2年+ | 2FA 保障 | 独家货源 | 老号专区",
+      "category_raw": "",
+      "list_price": 18.75,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 18.75,
+      "pay_mode": "rmb",
+      "stock_count": 36,
+      "in_stock": true,
+      "stock_label": "库存 36",
+      "url": "https://www.16688.com.cn/goods/G99826907",
+      "goods_category_no": "C876707",
+      "tags": [
+        "美区"
       ]
     },
     {
@@ -8250,28 +8228,6 @@
       "stock_label": "库存 36",
       "url": "https://www.16688.com.cn/goods/G93801652",
       "goods_category_no": "C951864",
-      "tags": [
-        "美区"
-      ]
-    },
-    {
-      "shop_id": "s16688-s379487",
-      "shop_name": "悟道啦",
-      "platform": "16688",
-      "goods_key": "G99826907",
-      "title": "【美区个人老号】谷歌Gmail | 号龄2年+ | 2FA 保障 | 独家货源 | 老号专区",
-      "category_raw": "",
-      "list_price": 18.75,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 18.75,
-      "pay_mode": "rmb",
-      "stock_count": 36,
-      "in_stock": true,
-      "stock_label": "库存 36",
-      "url": "https://www.16688.com.cn/goods/G99826907",
-      "goods_category_no": "C876707",
       "tags": [
         "美区"
       ]
@@ -8629,28 +8585,6 @@
       ]
     },
     {
-      "shop_id": "s16688-susuai",
-      "shop_name": "速速上车ai源头专卖——缺货点击进店选购其他渠道——应有尽有",
-      "platform": "16688",
-      "goods_key": "G36061753",
-      "title": "【18-24老美区】个人谷歌邮箱gmail邮箱【带2fa-老邮箱稳定】",
-      "category_raw": "",
-      "list_price": 20.9,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 20.9,
-      "pay_mode": "rmb",
-      "stock_count": 2,
-      "in_stock": true,
-      "stock_label": "库存 2",
-      "url": "https://www.16688.com.cn/goods/G36061753",
-      "goods_category_no": "C189089",
-      "tags": [
-        "美区"
-      ]
-    },
-    {
       "shop_id": "s16688-maxai666",
       "shop_name": "小北AI",
       "platform": "16688",
@@ -8825,28 +8759,6 @@
       ]
     },
     {
-      "shop_id": "s16688-s394476",
-      "shop_name": "AI技术源头商家秒发",
-      "platform": "16688",
-      "goods_key": "G83194357",
-      "title": "【18-24老美区】个人谷歌邮箱gmail邮箱【带2fa-老邮箱稳定】",
-      "category_raw": "",
-      "list_price": 21.66,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 21.66,
-      "pay_mode": "rmb",
-      "stock_count": 2,
-      "in_stock": true,
-      "stock_label": "库存 2",
-      "url": "https://www.16688.com.cn/goods/G83194357",
-      "goods_category_no": "C471187",
-      "tags": [
-        "美区"
-      ]
-    },
-    {
       "shop_id": "s16688-s229772",
       "shop_name": "AI创星【代理码1122】",
       "platform": "16688",
@@ -8881,9 +8793,9 @@
       "buyer_pays_fee": false,
       "final_price": 21.96,
       "pay_mode": "rmb",
-      "stock_count": 229,
+      "stock_count": 228,
       "in_stock": true,
-      "stock_label": "库存 229",
+      "stock_label": "库存 228",
       "url": "https://www.16688.com.cn/goods/G19122500",
       "goods_category_no": "C470801",
       "tags": [
@@ -9067,28 +8979,6 @@
       ]
     },
     {
-      "shop_id": "s16688-s986242",
-      "shop_name": "AI小店",
-      "platform": "16688",
-      "goods_key": "G83629792",
-      "title": "【18-24老美区】个人谷歌邮箱gmail邮箱【带2fa-老邮箱稳定】",
-      "category_raw": "",
-      "list_price": 22.8,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 22.8,
-      "pay_mode": "rmb",
-      "stock_count": 2,
-      "in_stock": true,
-      "stock_label": "库存 2",
-      "url": "https://www.16688.com.cn/goods/G83629792",
-      "goods_category_no": "C461688",
-      "tags": [
-        "美区"
-      ]
-    },
-    {
       "shop_id": "ldxp-C3C5NVNK",
       "shop_name": "商家6725",
       "platform": "ldxp",
@@ -9234,28 +9124,6 @@
       ]
     },
     {
-      "shop_id": "s16688-s379487",
-      "shop_name": "悟道啦",
-      "platform": "16688",
-      "goods_key": "G62856648",
-      "title": "【18-24老美区】个人谷歌邮箱gmail邮箱【带2fa-老邮箱稳定】",
-      "category_raw": "",
-      "list_price": 23.75,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 23.75,
-      "pay_mode": "rmb",
-      "stock_count": 2,
-      "in_stock": true,
-      "stock_label": "库存 2",
-      "url": "https://www.16688.com.cn/goods/G62856648",
-      "goods_category_no": "C876707",
-      "tags": [
-        "美区"
-      ]
-    },
-    {
       "shop_id": "s16688-s396961",
       "shop_name": "AI小墨（对接🐴：XIAOMO）",
       "platform": "16688",
@@ -9316,50 +9184,6 @@
       "in_stock": true,
       "stock_label": "库存 2",
       "url": "https://www.16688.com.cn/goods/G68996169",
-      "goods_category_no": "",
-      "tags": [
-        "美区"
-      ]
-    },
-    {
-      "shop_id": "s16688-k4399",
-      "shop_name": "蓝博ai",
-      "platform": "16688",
-      "goods_key": "G21111369",
-      "title": "【18-24老美区】个人谷歌邮箱gmail邮箱【带2fa-老邮箱稳定】",
-      "category_raw": "",
-      "list_price": 23.75,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 23.75,
-      "pay_mode": "rmb",
-      "stock_count": 2,
-      "in_stock": true,
-      "stock_label": "库存 2",
-      "url": "https://www.16688.com.cn/goods/G21111369",
-      "goods_category_no": "C755280",
-      "tags": [
-        "美区"
-      ]
-    },
-    {
-      "shop_id": "s16688-s541072",
-      "shop_name": "小猫猫ai",
-      "platform": "16688",
-      "goods_key": "G24910157",
-      "title": "【18-24老美区】个人谷歌邮箱gmail邮箱【带2fa-老邮箱稳定】",
-      "category_raw": "",
-      "list_price": 23.75,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 23.75,
-      "pay_mode": "rmb",
-      "stock_count": 2,
-      "in_stock": true,
-      "stock_label": "库存 2",
-      "url": "https://www.16688.com.cn/goods/G24910157",
       "goods_category_no": "",
       "tags": [
         "美区"
@@ -11167,28 +10991,6 @@
       "tags": []
     },
     {
-      "shop_id": "s16688-s229772",
-      "shop_name": "AI创星【代理码1122】",
-      "platform": "16688",
-      "goods_key": "G37137219",
-      "title": "Gmail 邮箱 随机地区 注册15天 以上 包首登",
-      "category_raw": "",
-      "list_price": 4.79,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 4.79,
-      "pay_mode": "rmb",
-      "stock_count": 0,
-      "in_stock": false,
-      "stock_label": "缺货",
-      "url": "https://www.16688.com.cn/goods/G37137219",
-      "goods_category_no": "C590723",
-      "tags": [
-        "仅保首登/短效"
-      ]
-    },
-    {
       "shop_id": "s16688-s282987",
       "shop_name": "一帆商店",
       "platform": "16688",
@@ -11206,6 +11008,28 @@
       "stock_label": "缺货",
       "url": "https://www.16688.com.cn/goods/G11797047",
       "goods_category_no": "",
+      "tags": [
+        "仅保首登/短效"
+      ]
+    },
+    {
+      "shop_id": "s16688-s229772",
+      "shop_name": "AI创星【代理码1122】",
+      "platform": "16688",
+      "goods_key": "G37137219",
+      "title": "Gmail 邮箱 随机地区 注册15天 以上 包首登",
+      "category_raw": "",
+      "list_price": 4.79,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 4.79,
+      "pay_mode": "rmb",
+      "stock_count": 0,
+      "in_stock": false,
+      "stock_label": "缺货",
+      "url": "https://www.16688.com.cn/goods/G37137219",
+      "goods_category_no": "C590723",
       "tags": [
         "仅保首登/短效"
       ]
@@ -11251,26 +11075,6 @@
       "tags": []
     },
     {
-      "shop_id": "s16688-s981397",
-      "shop_name": "长虹AI",
-      "platform": "16688",
-      "goods_key": "G98160133",
-      "title": "【Google 个人邮箱】谷歌 Gmail新号",
-      "category_raw": "",
-      "list_price": 4.95,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 4.95,
-      "pay_mode": "rmb",
-      "stock_count": 0,
-      "in_stock": false,
-      "stock_label": "缺货",
-      "url": "https://www.16688.com.cn/goods/G98160133",
-      "goods_category_no": "C235435",
-      "tags": []
-    },
-    {
       "shop_id": "s16688-youzhi",
       "shop_name": "优质AI科技",
       "platform": "16688",
@@ -11288,6 +11092,26 @@
       "stock_label": "缺货",
       "url": "https://www.16688.com.cn/goods/G81658569",
       "goods_category_no": "C745480",
+      "tags": []
+    },
+    {
+      "shop_id": "s16688-s981397",
+      "shop_name": "长虹AI",
+      "platform": "16688",
+      "goods_key": "G98160133",
+      "title": "【Google 个人邮箱】谷歌 Gmail新号",
+      "category_raw": "",
+      "list_price": 4.95,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 4.95,
+      "pay_mode": "rmb",
+      "stock_count": 0,
+      "in_stock": false,
+      "stock_label": "缺货",
+      "url": "https://www.16688.com.cn/goods/G98160133",
+      "goods_category_no": "C235435",
       "tags": []
     },
     {
@@ -11371,46 +11195,6 @@
       "tags": []
     },
     {
-      "shop_id": "s16688-dake",
-      "shop_name": "AI渠道供货商",
-      "platform": "16688",
-      "goods_key": "G80441462",
-      "title": "【Google 个人邮箱】谷歌 Gmail新号",
-      "category_raw": "",
-      "list_price": 5.63,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 5.63,
-      "pay_mode": "rmb",
-      "stock_count": 0,
-      "in_stock": false,
-      "stock_label": "缺货",
-      "url": "https://www.16688.com.cn/goods/G80441462",
-      "goods_category_no": "C612273",
-      "tags": []
-    },
-    {
-      "shop_id": "s16688-s165977",
-      "shop_name": "Muse老大的小点",
-      "platform": "16688",
-      "goods_key": "G36618677",
-      "title": "【Google 个人邮箱】谷歌 Gmail新号",
-      "category_raw": "",
-      "list_price": 5.63,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 5.63,
-      "pay_mode": "rmb",
-      "stock_count": 0,
-      "in_stock": false,
-      "stock_label": "缺货",
-      "url": "https://www.16688.com.cn/goods/G36618677",
-      "goods_category_no": "C461913",
-      "tags": []
-    },
-    {
       "shop_id": "s16688-s155762",
       "shop_name": "ai小铺",
       "platform": "16688",
@@ -11448,6 +11232,46 @@
       "stock_label": "缺货",
       "url": "https://www.16688.com.cn/goods/G68306467",
       "goods_category_no": "",
+      "tags": []
+    },
+    {
+      "shop_id": "s16688-dake",
+      "shop_name": "AI渠道供货商",
+      "platform": "16688",
+      "goods_key": "G80441462",
+      "title": "【Google 个人邮箱】谷歌 Gmail新号",
+      "category_raw": "",
+      "list_price": 5.63,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 5.63,
+      "pay_mode": "rmb",
+      "stock_count": 0,
+      "in_stock": false,
+      "stock_label": "缺货",
+      "url": "https://www.16688.com.cn/goods/G80441462",
+      "goods_category_no": "C612273",
+      "tags": []
+    },
+    {
+      "shop_id": "s16688-s165977",
+      "shop_name": "Muse老大的小点",
+      "platform": "16688",
+      "goods_key": "G36618677",
+      "title": "【Google 个人邮箱】谷歌 Gmail新号",
+      "category_raw": "",
+      "list_price": 5.63,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 5.63,
+      "pay_mode": "rmb",
+      "stock_count": 0,
+      "in_stock": false,
+      "stock_label": "缺货",
+      "url": "https://www.16688.com.cn/goods/G36618677",
+      "goods_category_no": "C461913",
       "tags": []
     },
     {
@@ -11491,26 +11315,6 @@
       "tags": []
     },
     {
-      "shop_id": "s16688-s165977",
-      "shop_name": "Muse老大的小点",
-      "platform": "16688",
-      "goods_key": "G91191071",
-      "title": "谷歌邮箱Gmail 新号 手工注册 手机登录 不要电脑登录",
-      "category_raw": "",
-      "list_price": 5.88,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 5.88,
-      "pay_mode": "rmb",
-      "stock_count": 0,
-      "in_stock": false,
-      "stock_label": "缺货",
-      "url": "https://www.16688.com.cn/goods/G91191071",
-      "goods_category_no": "C461913",
-      "tags": []
-    },
-    {
       "shop_id": "s16688-s472238",
       "shop_name": "拥抱AI",
       "platform": "16688",
@@ -11528,6 +11332,26 @@
       "stock_label": "缺货",
       "url": "https://www.16688.com.cn/goods/G37699664",
       "goods_category_no": "",
+      "tags": []
+    },
+    {
+      "shop_id": "s16688-s165977",
+      "shop_name": "Muse老大的小点",
+      "platform": "16688",
+      "goods_key": "G91191071",
+      "title": "谷歌邮箱Gmail 新号 手工注册 手机登录 不要电脑登录",
+      "category_raw": "",
+      "list_price": 5.88,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 5.88,
+      "pay_mode": "rmb",
+      "stock_count": 0,
+      "in_stock": false,
+      "stock_label": "缺货",
+      "url": "https://www.16688.com.cn/goods/G91191071",
+      "goods_category_no": "C461913",
       "tags": []
     },
     {
@@ -12041,26 +11865,6 @@
       ]
     },
     {
-      "shop_id": "s16688-s229772",
-      "shop_name": "AI创星【代理码1122】",
-      "platform": "16688",
-      "goods_key": "G87840196",
-      "title": "【 2FA Google 邮箱  白号 未绑手机号 可改密码】谷歌 Gmail",
-      "category_raw": "",
-      "list_price": 9.38,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 9.38,
-      "pay_mode": "rmb",
-      "stock_count": 0,
-      "in_stock": false,
-      "stock_label": "缺货",
-      "url": "https://www.16688.com.cn/goods/G87840196",
-      "goods_category_no": "C590723",
-      "tags": []
-    },
-    {
       "shop_id": "s16688-susuai",
       "shop_name": "速速上车ai源头专卖——缺货点击进店选购其他渠道——应有尽有",
       "platform": "16688",
@@ -12081,26 +11885,6 @@
       "tags": []
     },
     {
-      "shop_id": "s16688-dake",
-      "shop_name": "AI渠道供货商",
-      "platform": "16688",
-      "goods_key": "G45112284",
-      "title": "【 2FA Google 邮箱  白号 未绑手机号 可改密码】谷歌 Gmail",
-      "category_raw": "",
-      "list_price": 9.38,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 9.38,
-      "pay_mode": "rmb",
-      "stock_count": 0,
-      "in_stock": false,
-      "stock_label": "缺货",
-      "url": "https://www.16688.com.cn/goods/G45112284",
-      "goods_category_no": "C612273",
-      "tags": []
-    },
-    {
       "shop_id": "s16688-s155762",
       "shop_name": "ai小铺",
       "platform": "16688",
@@ -12118,6 +11902,46 @@
       "stock_label": "缺货",
       "url": "https://www.16688.com.cn/goods/G38699015",
       "goods_category_no": "C871952",
+      "tags": []
+    },
+    {
+      "shop_id": "s16688-s229772",
+      "shop_name": "AI创星【代理码1122】",
+      "platform": "16688",
+      "goods_key": "G87840196",
+      "title": "【 2FA Google 邮箱  白号 未绑手机号 可改密码】谷歌 Gmail",
+      "category_raw": "",
+      "list_price": 9.38,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 9.38,
+      "pay_mode": "rmb",
+      "stock_count": 0,
+      "in_stock": false,
+      "stock_label": "缺货",
+      "url": "https://www.16688.com.cn/goods/G87840196",
+      "goods_category_no": "C590723",
+      "tags": []
+    },
+    {
+      "shop_id": "s16688-dake",
+      "shop_name": "AI渠道供货商",
+      "platform": "16688",
+      "goods_key": "G45112284",
+      "title": "【 2FA Google 邮箱  白号 未绑手机号 可改密码】谷歌 Gmail",
+      "category_raw": "",
+      "list_price": 9.38,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 9.38,
+      "pay_mode": "rmb",
+      "stock_count": 0,
+      "in_stock": false,
+      "stock_label": "缺货",
+      "url": "https://www.16688.com.cn/goods/G45112284",
+      "goods_category_no": "C612273",
       "tags": []
     },
     {
@@ -12375,6 +12199,26 @@
       "tags": []
     },
     {
+      "shop_id": "s16688-s155762",
+      "shop_name": "ai小铺",
+      "platform": "16688",
+      "goods_key": "G52713192",
+      "title": "个人谷歌邮箱Gmail丨精养满周独立环境丨带2FA可改密自用丨随机地区质保6h",
+      "category_raw": "",
+      "list_price": 10,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 10,
+      "pay_mode": "rmb",
+      "stock_count": 0,
+      "in_stock": false,
+      "stock_label": "缺货",
+      "url": "https://www.16688.com.cn/goods/G52713192",
+      "goods_category_no": "C871952",
+      "tags": []
+    },
+    {
       "shop_id": "s16688-s229772",
       "shop_name": "AI创星【代理码1122】",
       "platform": "16688",
@@ -12412,26 +12256,6 @@
       "stock_label": "缺货",
       "url": "https://www.16688.com.cn/goods/G70341037",
       "goods_category_no": "C296195",
-      "tags": []
-    },
-    {
-      "shop_id": "s16688-s155762",
-      "shop_name": "ai小铺",
-      "platform": "16688",
-      "goods_key": "G52713192",
-      "title": "个人谷歌邮箱Gmail丨精养满周独立环境丨带2FA可改密自用丨随机地区质保6h",
-      "category_raw": "",
-      "list_price": 10,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 10,
-      "pay_mode": "rmb",
-      "stock_count": 0,
-      "in_stock": false,
-      "stock_label": "缺货",
-      "url": "https://www.16688.com.cn/goods/G52713192",
-      "goods_category_no": "C871952",
       "tags": []
     },
     {
@@ -12783,26 +12607,6 @@
       ]
     },
     {
-      "shop_id": "s16688-s229772",
-      "shop_name": "AI创星【代理码1122】",
-      "platform": "16688",
-      "goods_key": "G13196519",
-      "title": "【随机】个人谷歌邮箱gmail邮箱【稳定周号-带2fa-独立环境产出超稳定】",
-      "category_raw": "",
-      "list_price": 10.56,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 10.56,
-      "pay_mode": "rmb",
-      "stock_count": 0,
-      "in_stock": false,
-      "stock_label": "缺货",
-      "url": "https://www.16688.com.cn/goods/G13196519",
-      "goods_category_no": "C590723",
-      "tags": []
-    },
-    {
       "shop_id": "s16688-s986242",
       "shop_name": "AI小店",
       "platform": "16688",
@@ -12820,6 +12624,26 @@
       "stock_label": "缺货",
       "url": "https://www.16688.com.cn/goods/G58270000",
       "goods_category_no": "C461688",
+      "tags": []
+    },
+    {
+      "shop_id": "s16688-s229772",
+      "shop_name": "AI创星【代理码1122】",
+      "platform": "16688",
+      "goods_key": "G13196519",
+      "title": "【随机】个人谷歌邮箱gmail邮箱【稳定周号-带2fa-独立环境产出超稳定】",
+      "category_raw": "",
+      "list_price": 10.56,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 10.56,
+      "pay_mode": "rmb",
+      "stock_count": 0,
+      "in_stock": false,
+      "stock_label": "缺货",
+      "url": "https://www.16688.com.cn/goods/G13196519",
+      "goods_category_no": "C590723",
       "tags": []
     },
     {
@@ -12860,6 +12684,28 @@
       "stock_label": "缺货",
       "url": "https://www.16688.com.cn/goods/G13457345",
       "goods_category_no": "C189089",
+      "tags": [
+        "美区"
+      ]
+    },
+    {
+      "shop_id": "s16688-s155762",
+      "shop_name": "ai小铺",
+      "platform": "16688",
+      "goods_key": "G81752800",
+      "title": "【美区 Google 个人邮箱 2FA】谷歌 Gmail 精品 稳定",
+      "category_raw": "",
+      "list_price": 10.63,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 10.63,
+      "pay_mode": "rmb",
+      "stock_count": 0,
+      "in_stock": false,
+      "stock_label": "缺货",
+      "url": "https://www.16688.com.cn/goods/G81752800",
+      "goods_category_no": "C871952",
       "tags": [
         "美区"
       ]
@@ -12931,28 +12777,6 @@
       ]
     },
     {
-      "shop_id": "s16688-s155762",
-      "shop_name": "ai小铺",
-      "platform": "16688",
-      "goods_key": "G81752800",
-      "title": "【美区 Google 个人邮箱 2FA】谷歌 Gmail 精品 稳定",
-      "category_raw": "",
-      "list_price": 10.63,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 10.63,
-      "pay_mode": "rmb",
-      "stock_count": 0,
-      "in_stock": false,
-      "stock_label": "缺货",
-      "url": "https://www.16688.com.cn/goods/G81752800",
-      "goods_category_no": "C871952",
-      "tags": [
-        "美区"
-      ]
-    },
-    {
       "shop_id": "s16688-aiexpress",
       "shop_name": "AI极速补给站",
       "platform": "16688",
@@ -12993,6 +12817,86 @@
       "tags": [
         "美区"
       ]
+    },
+    {
+      "shop_id": "s16688-s379487",
+      "shop_name": "悟道啦",
+      "platform": "16688",
+      "goods_key": "G47546150",
+      "title": "【随机】个人谷歌邮箱gmail邮箱【稳定周号-带2fa-独立环境产出超稳定】",
+      "category_raw": "",
+      "list_price": 11,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 11,
+      "pay_mode": "rmb",
+      "stock_count": 0,
+      "in_stock": false,
+      "stock_label": "缺货",
+      "url": "https://www.16688.com.cn/goods/G47546150",
+      "goods_category_no": "C876707",
+      "tags": []
+    },
+    {
+      "shop_id": "16688-S516884",
+      "shop_name": "AI数字仓/低价/稳定",
+      "platform": "16688",
+      "goods_key": "G38417604",
+      "title": "【随机】个人谷歌邮箱gmail邮箱【稳定周号-带2fa-独立环境产出超稳定】",
+      "category_raw": "",
+      "list_price": 11,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 11,
+      "pay_mode": "rmb",
+      "stock_count": 0,
+      "in_stock": false,
+      "stock_label": "缺货",
+      "url": "https://www.16688.com.cn/goods/G38417604",
+      "goods_category_no": "C651171",
+      "tags": []
+    },
+    {
+      "shop_id": "s16688-s155762",
+      "shop_name": "ai小铺",
+      "platform": "16688",
+      "goods_key": "G89461683",
+      "title": "【随机】个人谷歌邮箱gmail邮箱【稳定周号-带2fa-独立环境产出超稳定】",
+      "category_raw": "",
+      "list_price": 11,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 11,
+      "pay_mode": "rmb",
+      "stock_count": 0,
+      "in_stock": false,
+      "stock_label": "缺货",
+      "url": "https://www.16688.com.cn/goods/G89461683",
+      "goods_category_no": "C871952",
+      "tags": []
+    },
+    {
+      "shop_id": "s16688-k4399",
+      "shop_name": "蓝博ai",
+      "platform": "16688",
+      "goods_key": "G51341690",
+      "title": "【随机】个人谷歌邮箱gmail邮箱【稳定周号-带2fa-独立环境产出超稳定】",
+      "category_raw": "",
+      "list_price": 11,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 11,
+      "pay_mode": "rmb",
+      "stock_count": 0,
+      "in_stock": false,
+      "stock_label": "缺货",
+      "url": "https://www.16688.com.cn/goods/G51341690",
+      "goods_category_no": "C755280",
+      "tags": []
     },
     {
       "shop_id": "s16688-dake",
@@ -13055,26 +12959,6 @@
       "tags": []
     },
     {
-      "shop_id": "s16688-s379487",
-      "shop_name": "悟道啦",
-      "platform": "16688",
-      "goods_key": "G47546150",
-      "title": "【随机】个人谷歌邮箱gmail邮箱【稳定周号-带2fa-独立环境产出超稳定】",
-      "category_raw": "",
-      "list_price": 11,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 11,
-      "pay_mode": "rmb",
-      "stock_count": 0,
-      "in_stock": false,
-      "stock_label": "缺货",
-      "url": "https://www.16688.com.cn/goods/G47546150",
-      "goods_category_no": "C876707",
-      "tags": []
-    },
-    {
       "shop_id": "s16688-s396961",
       "shop_name": "AI小墨（对接🐴：XIAOMO）",
       "platform": "16688",
@@ -13115,26 +12999,6 @@
       "tags": []
     },
     {
-      "shop_id": "16688-S516884",
-      "shop_name": "AI数字仓/低价/稳定",
-      "platform": "16688",
-      "goods_key": "G38417604",
-      "title": "【随机】个人谷歌邮箱gmail邮箱【稳定周号-带2fa-独立环境产出超稳定】",
-      "category_raw": "",
-      "list_price": 11,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 11,
-      "pay_mode": "rmb",
-      "stock_count": 0,
-      "in_stock": false,
-      "stock_label": "缺货",
-      "url": "https://www.16688.com.cn/goods/G38417604",
-      "goods_category_no": "C651171",
-      "tags": []
-    },
-    {
       "shop_id": "s16688-s236540",
       "shop_name": "AI源头批发",
       "platform": "16688",
@@ -13152,46 +13016,6 @@
       "stock_label": "缺货",
       "url": "https://www.16688.com.cn/goods/G11164029",
       "goods_category_no": "C861909",
-      "tags": []
-    },
-    {
-      "shop_id": "s16688-s155762",
-      "shop_name": "ai小铺",
-      "platform": "16688",
-      "goods_key": "G89461683",
-      "title": "【随机】个人谷歌邮箱gmail邮箱【稳定周号-带2fa-独立环境产出超稳定】",
-      "category_raw": "",
-      "list_price": 11,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 11,
-      "pay_mode": "rmb",
-      "stock_count": 0,
-      "in_stock": false,
-      "stock_label": "缺货",
-      "url": "https://www.16688.com.cn/goods/G89461683",
-      "goods_category_no": "C871952",
-      "tags": []
-    },
-    {
-      "shop_id": "s16688-k4399",
-      "shop_name": "蓝博ai",
-      "platform": "16688",
-      "goods_key": "G51341690",
-      "title": "【随机】个人谷歌邮箱gmail邮箱【稳定周号-带2fa-独立环境产出超稳定】",
-      "category_raw": "",
-      "list_price": 11,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 11,
-      "pay_mode": "rmb",
-      "stock_count": 0,
-      "in_stock": false,
-      "stock_label": "缺货",
-      "url": "https://www.16688.com.cn/goods/G51341690",
-      "goods_category_no": "C755280",
       "tags": []
     },
     {
@@ -13427,28 +13251,6 @@
       "tags": []
     },
     {
-      "shop_id": "s16688-s229772",
-      "shop_name": "AI创星【代理码1122】",
-      "platform": "16688",
-      "goods_key": "G68093305",
-      "title": "【美区】个人谷歌邮箱gmail邮箱【精养周号-带2fa-账号稳定测试在大量购买】",
-      "category_raw": "",
-      "list_price": 11.55,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 11.55,
-      "pay_mode": "rmb",
-      "stock_count": 0,
-      "in_stock": false,
-      "stock_label": "缺货",
-      "url": "https://www.16688.com.cn/goods/G68093305",
-      "goods_category_no": "C590723",
-      "tags": [
-        "美区"
-      ]
-    },
-    {
       "shop_id": "s16688-susuai",
       "shop_name": "速速上车ai源头专卖——缺货点击进店选购其他渠道——应有尽有",
       "platform": "16688",
@@ -13488,6 +13290,28 @@
       "stock_label": "缺货",
       "url": "https://www.16688.com.cn/goods/G13550521",
       "goods_category_no": "C343535",
+      "tags": [
+        "美区"
+      ]
+    },
+    {
+      "shop_id": "s16688-s229772",
+      "shop_name": "AI创星【代理码1122】",
+      "platform": "16688",
+      "goods_key": "G68093305",
+      "title": "【美区】个人谷歌邮箱gmail邮箱【精养周号-带2fa-账号稳定测试在大量购买】",
+      "category_raw": "",
+      "list_price": 11.55,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 11.55,
+      "pay_mode": "rmb",
+      "stock_count": 0,
+      "in_stock": false,
+      "stock_label": "缺货",
+      "url": "https://www.16688.com.cn/goods/G68093305",
+      "goods_category_no": "C590723",
       "tags": [
         "美区"
       ]
@@ -13549,6 +13373,26 @@
       "tags": [
         "仅保首登/短效"
       ]
+    },
+    {
+      "shop_id": "s16688-s155762",
+      "shop_name": "ai小铺",
+      "platform": "16688",
+      "goods_key": "G74017591",
+      "title": "【断货中 纯新随机】谷歌Gmail | 2FA认证  | 随机地区新号 | 干净白号 | 渠道C",
+      "category_raw": "",
+      "list_price": 11.73,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 11.73,
+      "pay_mode": "rmb",
+      "stock_count": 0,
+      "in_stock": false,
+      "stock_label": "缺货",
+      "url": "https://www.16688.com.cn/goods/G74017591",
+      "goods_category_no": "C871952",
+      "tags": []
     },
     {
       "shop_id": "s16688-s229772",
@@ -13674,19 +13518,19 @@
       "shop_id": "s16688-s155762",
       "shop_name": "ai小铺",
       "platform": "16688",
-      "goods_key": "G74017591",
-      "title": "【断货中 纯新随机】谷歌Gmail | 2FA认证  | 随机地区新号 | 干净白号 | 渠道C",
+      "goods_key": "G67867084",
+      "title": "【断货中 随机个人】谷歌Gmail |  2FA安全认证  | 全项目可测  | 干净白号 | 渠道B |",
       "category_raw": "",
-      "list_price": 11.73,
+      "list_price": 11.85,
       "fee_rate": 0,
       "fee_unknown": false,
       "buyer_pays_fee": false,
-      "final_price": 11.73,
+      "final_price": 11.85,
       "pay_mode": "rmb",
       "stock_count": 0,
       "in_stock": false,
       "stock_label": "缺货",
-      "url": "https://www.16688.com.cn/goods/G74017591",
+      "url": "https://www.16688.com.cn/goods/G67867084",
       "goods_category_no": "C871952",
       "tags": []
     },
@@ -13808,26 +13652,6 @@
       "stock_label": "缺货",
       "url": "https://www.16688.com.cn/goods/G62320054",
       "goods_category_no": "C507762",
-      "tags": []
-    },
-    {
-      "shop_id": "s16688-s155762",
-      "shop_name": "ai小铺",
-      "platform": "16688",
-      "goods_key": "G67867084",
-      "title": "【断货中 随机个人】谷歌Gmail |  2FA安全认证  | 全项目可测  | 干净白号 | 渠道B |",
-      "category_raw": "",
-      "list_price": 11.85,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 11.85,
-      "pay_mode": "rmb",
-      "stock_count": 0,
-      "in_stock": false,
-      "stock_label": "缺货",
-      "url": "https://www.16688.com.cn/goods/G67867084",
-      "goods_category_no": "C871952",
       "tags": []
     },
     {
@@ -14060,6 +13884,26 @@
       "tags": []
     },
     {
+      "shop_id": "s16688-s155762",
+      "shop_name": "ai小铺",
+      "platform": "16688",
+      "goods_key": "G22031718",
+      "title": "【断货中 尖货】谷歌Gmail |  尖货2FA | 稳定账号 | 全项目可测 | 随机地区 | 无原始号码 | 渠道A",
+      "category_raw": "",
+      "list_price": 12.85,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 12.85,
+      "pay_mode": "rmb",
+      "stock_count": 0,
+      "in_stock": false,
+      "stock_label": "缺货",
+      "url": "https://www.16688.com.cn/goods/G22031718",
+      "goods_category_no": "C871952",
+      "tags": []
+    },
+    {
       "shop_id": "s16688-s229772",
       "shop_name": "AI创星【代理码1122】",
       "platform": "16688",
@@ -14180,26 +14024,6 @@
       "tags": []
     },
     {
-      "shop_id": "s16688-s155762",
-      "shop_name": "ai小铺",
-      "platform": "16688",
-      "goods_key": "G22031718",
-      "title": "【断货中 尖货】谷歌Gmail |  尖货2FA | 稳定账号 | 全项目可测 | 随机地区 | 无原始号码 | 渠道A",
-      "category_raw": "",
-      "list_price": 12.85,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 12.85,
-      "pay_mode": "rmb",
-      "stock_count": 0,
-      "in_stock": false,
-      "stock_label": "缺货",
-      "url": "https://www.16688.com.cn/goods/G22031718",
-      "goods_category_no": "C871952",
-      "tags": []
-    },
-    {
       "shop_id": "s16688-s515788",
       "shop_name": "明月清风",
       "platform": "16688",
@@ -14282,28 +14106,6 @@
       ]
     },
     {
-      "shop_id": "s16688-dake",
-      "shop_name": "AI渠道供货商",
-      "platform": "16688",
-      "goods_key": "G39745170",
-      "title": "【美区】个人谷歌邮箱gmail邮箱【精养周号-带2fa-账号稳定测试在大量购买】",
-      "category_raw": "",
-      "list_price": 13.13,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 13.13,
-      "pay_mode": "rmb",
-      "stock_count": 0,
-      "in_stock": false,
-      "stock_label": "缺货",
-      "url": "https://www.16688.com.cn/goods/G39745170",
-      "goods_category_no": "C612273",
-      "tags": [
-        "美区"
-      ]
-    },
-    {
       "shop_id": "s16688-s379487",
       "shop_name": "悟道啦",
       "platform": "16688",
@@ -14321,6 +14123,50 @@
       "stock_label": "缺货",
       "url": "https://www.16688.com.cn/goods/G51060010",
       "goods_category_no": "C876707",
+      "tags": [
+        "美区"
+      ]
+    },
+    {
+      "shop_id": "s16688-s541072",
+      "shop_name": "小猫猫ai",
+      "platform": "16688",
+      "goods_key": "G69702628",
+      "title": "【美区】个人谷歌邮箱gmail邮箱【精养周号-带2fa-账号稳定测试在大量购买】",
+      "category_raw": "",
+      "list_price": 13.13,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 13.13,
+      "pay_mode": "rmb",
+      "stock_count": 0,
+      "in_stock": false,
+      "stock_label": "缺货",
+      "url": "https://www.16688.com.cn/goods/G69702628",
+      "goods_category_no": "",
+      "tags": [
+        "美区"
+      ]
+    },
+    {
+      "shop_id": "s16688-dake",
+      "shop_name": "AI渠道供货商",
+      "platform": "16688",
+      "goods_key": "G39745170",
+      "title": "【美区】个人谷歌邮箱gmail邮箱【精养周号-带2fa-账号稳定测试在大量购买】",
+      "category_raw": "",
+      "list_price": 13.13,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 13.13,
+      "pay_mode": "rmb",
+      "stock_count": 0,
+      "in_stock": false,
+      "stock_label": "缺货",
+      "url": "https://www.16688.com.cn/goods/G39745170",
+      "goods_category_no": "C612273",
       "tags": [
         "美区"
       ]
@@ -14365,28 +14211,6 @@
       "stock_label": "缺货",
       "url": "https://www.16688.com.cn/goods/G63390704",
       "goods_category_no": "C920562",
-      "tags": [
-        "美区"
-      ]
-    },
-    {
-      "shop_id": "s16688-s541072",
-      "shop_name": "小猫猫ai",
-      "platform": "16688",
-      "goods_key": "G69702628",
-      "title": "【美区】个人谷歌邮箱gmail邮箱【精养周号-带2fa-账号稳定测试在大量购买】",
-      "category_raw": "",
-      "list_price": 13.13,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 13.13,
-      "pay_mode": "rmb",
-      "stock_count": 0,
-      "in_stock": false,
-      "stock_label": "缺货",
-      "url": "https://www.16688.com.cn/goods/G69702628",
-      "goods_category_no": "",
       "tags": [
         "美区"
       ]
@@ -14656,6 +14480,46 @@
       "tags": []
     },
     {
+      "shop_id": "s16688-s155762",
+      "shop_name": "ai小铺",
+      "platform": "16688",
+      "goods_key": "G34511755",
+      "title": "【老号稳定 Google 谷歌邮箱 2FA+辅助邮箱】Gmail 谷歌 2017-2025注册",
+      "category_raw": "",
+      "list_price": 15.63,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 15.63,
+      "pay_mode": "rmb",
+      "stock_count": 0,
+      "in_stock": false,
+      "stock_label": "缺货",
+      "url": "https://www.16688.com.cn/goods/G34511755",
+      "goods_category_no": "C871952",
+      "tags": []
+    },
+    {
+      "shop_id": "s16688-k4399",
+      "shop_name": "蓝博ai",
+      "platform": "16688",
+      "goods_key": "G41228753",
+      "title": "【老号稳定 Google 谷歌邮箱 2FA+辅助邮箱】Gmail 谷歌 2017-2025注册",
+      "category_raw": "",
+      "list_price": 15.63,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 15.63,
+      "pay_mode": "rmb",
+      "stock_count": 0,
+      "in_stock": false,
+      "stock_label": "缺货",
+      "url": "https://www.16688.com.cn/goods/G41228753",
+      "goods_category_no": "C755280",
+      "tags": []
+    },
+    {
       "shop_id": "s16688-dake",
       "shop_name": "AI渠道供货商",
       "platform": "16688",
@@ -14713,46 +14577,6 @@
       "stock_label": "缺货",
       "url": "https://www.16688.com.cn/goods/G51654490",
       "goods_category_no": "C562954",
-      "tags": []
-    },
-    {
-      "shop_id": "s16688-s155762",
-      "shop_name": "ai小铺",
-      "platform": "16688",
-      "goods_key": "G34511755",
-      "title": "【老号稳定 Google 谷歌邮箱 2FA+辅助邮箱】Gmail 谷歌 2017-2025注册",
-      "category_raw": "",
-      "list_price": 15.63,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 15.63,
-      "pay_mode": "rmb",
-      "stock_count": 0,
-      "in_stock": false,
-      "stock_label": "缺货",
-      "url": "https://www.16688.com.cn/goods/G34511755",
-      "goods_category_no": "C871952",
-      "tags": []
-    },
-    {
-      "shop_id": "s16688-k4399",
-      "shop_name": "蓝博ai",
-      "platform": "16688",
-      "goods_key": "G41228753",
-      "title": "【老号稳定 Google 谷歌邮箱 2FA+辅助邮箱】Gmail 谷歌 2017-2025注册",
-      "category_raw": "",
-      "list_price": 15.63,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 15.63,
-      "pay_mode": "rmb",
-      "stock_count": 0,
-      "in_stock": false,
-      "stock_label": "缺货",
-      "url": "https://www.16688.com.cn/goods/G41228753",
-      "goods_category_no": "C755280",
       "tags": []
     },
     {
@@ -14898,26 +14722,6 @@
       "tags": []
     },
     {
-      "shop_id": "s16688-s981397",
-      "shop_name": "长虹AI",
-      "platform": "16688",
-      "goods_key": "G11512504",
-      "title": "【推荐优质GCP】稳定个人谷歌Gmail邮箱",
-      "category_raw": "",
-      "list_price": 16.5,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 16.5,
-      "pay_mode": "rmb",
-      "stock_count": 0,
-      "in_stock": false,
-      "stock_label": "缺货",
-      "url": "https://www.16688.com.cn/goods/G11512504",
-      "goods_category_no": "C829863",
-      "tags": []
-    },
-    {
       "shop_id": "s16688-s627299",
       "shop_name": "AI杂货铺",
       "platform": "16688",
@@ -14935,6 +14739,26 @@
       "stock_label": "缺货",
       "url": "https://www.16688.com.cn/goods/G54777847",
       "goods_category_no": "C876133",
+      "tags": []
+    },
+    {
+      "shop_id": "s16688-s981397",
+      "shop_name": "长虹AI",
+      "platform": "16688",
+      "goods_key": "G11512504",
+      "title": "【推荐优质GCP】稳定个人谷歌Gmail邮箱",
+      "category_raw": "",
+      "list_price": 16.5,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 16.5,
+      "pay_mode": "rmb",
+      "stock_count": 0,
+      "in_stock": false,
+      "stock_label": "缺货",
+      "url": "https://www.16688.com.cn/goods/G11512504",
+      "goods_category_no": "C829863",
       "tags": []
     },
     {
@@ -15042,26 +14866,6 @@
       ]
     },
     {
-      "shop_id": "s16688-s981397",
-      "shop_name": "长虹AI",
-      "platform": "16688",
-      "goods_key": "G60784582",
-      "title": "【优质GCP】个人谷歌Gmail邮箱（2FA. 推荐）",
-      "category_raw": "",
-      "list_price": 17.6,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 17.6,
-      "pay_mode": "rmb",
-      "stock_count": 0,
-      "in_stock": false,
-      "stock_label": "缺货",
-      "url": "https://www.16688.com.cn/goods/G60784582",
-      "goods_category_no": "C829863",
-      "tags": []
-    },
-    {
       "shop_id": "s16688-s627299",
       "shop_name": "AI杂货铺",
       "platform": "16688",
@@ -15079,6 +14883,26 @@
       "stock_label": "缺货",
       "url": "https://www.16688.com.cn/goods/G89528254",
       "goods_category_no": "C876133",
+      "tags": []
+    },
+    {
+      "shop_id": "s16688-s981397",
+      "shop_name": "长虹AI",
+      "platform": "16688",
+      "goods_key": "G60784582",
+      "title": "【优质GCP】个人谷歌Gmail邮箱（2FA. 推荐）",
+      "category_raw": "",
+      "list_price": 17.6,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 17.6,
+      "pay_mode": "rmb",
+      "stock_count": 0,
+      "in_stock": false,
+      "stock_label": "缺货",
+      "url": "https://www.16688.com.cn/goods/G60784582",
+      "goods_category_no": "C829863",
       "tags": []
     },
     {
@@ -15144,28 +14968,6 @@
       "tags": []
     },
     {
-      "shop_id": "s16688-s552918",
-      "shop_name": "华润",
-      "platform": "16688",
-      "goods_key": "G86323891",
-      "title": "【美区个人谷歌gmail】2023-2026混合年份老号｜2FA(不包GCP)",
-      "category_raw": "",
-      "list_price": 18.44,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 18.44,
-      "pay_mode": "rmb",
-      "stock_count": 0,
-      "in_stock": false,
-      "stock_label": "缺货",
-      "url": "https://www.16688.com.cn/goods/G86323891",
-      "goods_category_no": "C562954",
-      "tags": [
-        "美区"
-      ]
-    },
-    {
       "shop_id": "s16688-k4399",
       "shop_name": "蓝博ai",
       "platform": "16688",
@@ -15183,6 +14985,28 @@
       "stock_label": "缺货",
       "url": "https://www.16688.com.cn/goods/G13520445",
       "goods_category_no": "C755280",
+      "tags": [
+        "美区"
+      ]
+    },
+    {
+      "shop_id": "s16688-s552918",
+      "shop_name": "华润",
+      "platform": "16688",
+      "goods_key": "G86323891",
+      "title": "【美区个人谷歌gmail】2023-2026混合年份老号｜2FA(不包GCP)",
+      "category_raw": "",
+      "list_price": 18.44,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 18.44,
+      "pay_mode": "rmb",
+      "stock_count": 0,
+      "in_stock": false,
+      "stock_label": "缺货",
+      "url": "https://www.16688.com.cn/goods/G86323891",
+      "goods_category_no": "C562954",
       "tags": [
         "美区"
       ]
@@ -15473,26 +15297,6 @@
       "tags": []
     },
     {
-      "shop_id": "s16688-s229772",
-      "shop_name": "AI创星【代理码1122】",
-      "platform": "16688",
-      "goods_key": "G85726831",
-      "title": "【优质GCP】个人谷歌Gmail邮箱（2FA. 推荐）",
-      "category_raw": "",
-      "list_price": 20,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 20,
-      "pay_mode": "rmb",
-      "stock_count": 0,
-      "in_stock": false,
-      "stock_label": "缺货",
-      "url": "https://www.16688.com.cn/goods/G85726831",
-      "goods_category_no": "C590723",
-      "tags": []
-    },
-    {
       "shop_id": "s16688-luoerl",
       "shop_name": "与世隔绝的AI店铺",
       "platform": "16688",
@@ -15516,23 +15320,21 @@
       "shop_id": "s16688-s229772",
       "shop_name": "AI创星【代理码1122】",
       "platform": "16688",
-      "goods_key": "G56440311",
-      "title": "【美区】个人谷歌邮箱gmail邮箱【全新精养满周-带|2fa-独立环境产出超稳定】",
+      "goods_key": "G85726831",
+      "title": "【优质GCP】个人谷歌Gmail邮箱（2FA. 推荐）",
       "category_raw": "",
-      "list_price": 20.16,
+      "list_price": 20,
       "fee_rate": 0,
       "fee_unknown": false,
       "buyer_pays_fee": false,
-      "final_price": 20.16,
+      "final_price": 20,
       "pay_mode": "rmb",
       "stock_count": 0,
       "in_stock": false,
       "stock_label": "缺货",
-      "url": "https://www.16688.com.cn/goods/G56440311",
+      "url": "https://www.16688.com.cn/goods/G85726831",
       "goods_category_no": "C590723",
-      "tags": [
-        "美区"
-      ]
+      "tags": []
     },
     {
       "shop_id": "s16688-s986242",
@@ -15553,6 +15355,28 @@
       "url": "https://www.16688.com.cn/goods/G46051272",
       "goods_category_no": "C461688",
       "tags": []
+    },
+    {
+      "shop_id": "s16688-s229772",
+      "shop_name": "AI创星【代理码1122】",
+      "platform": "16688",
+      "goods_key": "G56440311",
+      "title": "【美区】个人谷歌邮箱gmail邮箱【全新精养满周-带|2fa-独立环境产出超稳定】",
+      "category_raw": "",
+      "list_price": 20.16,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 20.16,
+      "pay_mode": "rmb",
+      "stock_count": 0,
+      "in_stock": false,
+      "stock_label": "缺货",
+      "url": "https://www.16688.com.cn/goods/G56440311",
+      "goods_category_no": "C590723",
+      "tags": [
+        "美区"
+      ]
     },
     {
       "shop_id": "s16688-s229772",
@@ -15657,6 +15481,48 @@
       "tags": []
     },
     {
+      "shop_id": "s16688-susuai",
+      "shop_name": "速速上车ai源头专卖——缺货点击进店选购其他渠道——应有尽有",
+      "platform": "16688",
+      "goods_key": "G36061753",
+      "title": "【18-24老美区】个人谷歌邮箱gmail邮箱【带2fa-老邮箱稳定】",
+      "category_raw": "",
+      "list_price": 20.9,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 20.9,
+      "pay_mode": "rmb",
+      "stock_count": 0,
+      "in_stock": false,
+      "stock_label": "缺货",
+      "url": "https://www.16688.com.cn/goods/G36061753",
+      "goods_category_no": "C189089",
+      "tags": [
+        "美区"
+      ]
+    },
+    {
+      "shop_id": "s16688-s379487",
+      "shop_name": "悟道啦",
+      "platform": "16688",
+      "goods_key": "G92999109",
+      "title": "【超级老号】谷歌Gmail | 最少6年号龄 | 随机地区 | 确认辅助邮箱登录 | 老号专区",
+      "category_raw": "",
+      "list_price": 21,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 21,
+      "pay_mode": "rmb",
+      "stock_count": 0,
+      "in_stock": false,
+      "stock_label": "缺货",
+      "url": "https://www.16688.com.cn/goods/G92999109",
+      "goods_category_no": "C876707",
+      "tags": []
+    },
+    {
       "shop_id": "s16688-dake",
       "shop_name": "AI渠道供货商",
       "platform": "16688",
@@ -15694,26 +15560,6 @@
       "stock_label": "缺货",
       "url": "https://www.16688.com.cn/goods/G17499007",
       "goods_category_no": "C951864",
-      "tags": []
-    },
-    {
-      "shop_id": "s16688-s379487",
-      "shop_name": "悟道啦",
-      "platform": "16688",
-      "goods_key": "G92999109",
-      "title": "【超级老号】谷歌Gmail | 最少6年号龄 | 随机地区 | 确认辅助邮箱登录 | 老号专区",
-      "category_raw": "",
-      "list_price": 21,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 21,
-      "pay_mode": "rmb",
-      "stock_count": 0,
-      "in_stock": false,
-      "stock_label": "缺货",
-      "url": "https://www.16688.com.cn/goods/G92999109",
-      "goods_category_no": "C876707",
       "tags": []
     },
     {
@@ -15839,6 +15685,28 @@
       "tags": []
     },
     {
+      "shop_id": "s16688-s394476",
+      "shop_name": "AI技术源头商家秒发",
+      "platform": "16688",
+      "goods_key": "G83194357",
+      "title": "【18-24老美区】个人谷歌邮箱gmail邮箱【带2fa-老邮箱稳定】",
+      "category_raw": "",
+      "list_price": 21.66,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 21.66,
+      "pay_mode": "rmb",
+      "stock_count": 0,
+      "in_stock": false,
+      "stock_label": "缺货",
+      "url": "https://www.16688.com.cn/goods/G83194357",
+      "goods_category_no": "C471187",
+      "tags": [
+        "美区"
+      ]
+    },
+    {
       "shop_id": "ldxp-C3C5NVNK",
       "shop_name": "商家6725",
       "platform": "ldxp",
@@ -15857,6 +15725,86 @@
       "tags": [
         "仅保首登/短效"
       ]
+    },
+    {
+      "shop_id": "s16688-s379487",
+      "shop_name": "悟道啦",
+      "platform": "16688",
+      "goods_key": "G14234055",
+      "title": "【24-25随机】个人谷歌邮箱gmail邮箱【带2fa-老邮箱稳定】",
+      "category_raw": "",
+      "list_price": 22.5,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 22.5,
+      "pay_mode": "rmb",
+      "stock_count": 0,
+      "in_stock": false,
+      "stock_label": "缺货",
+      "url": "https://www.16688.com.cn/goods/G14234055",
+      "goods_category_no": "C876707",
+      "tags": []
+    },
+    {
+      "shop_id": "s16688-s155762",
+      "shop_name": "ai小铺",
+      "platform": "16688",
+      "goods_key": "G62740047",
+      "title": "【24-25随机】个人谷歌邮箱gmail邮箱【带2fa-老邮箱稳定】",
+      "category_raw": "",
+      "list_price": 22.5,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 22.5,
+      "pay_mode": "rmb",
+      "stock_count": 0,
+      "in_stock": false,
+      "stock_label": "缺货",
+      "url": "https://www.16688.com.cn/goods/G62740047",
+      "goods_category_no": "C871952",
+      "tags": []
+    },
+    {
+      "shop_id": "s16688-k4399",
+      "shop_name": "蓝博ai",
+      "platform": "16688",
+      "goods_key": "G53497394",
+      "title": "【24-25随机】个人谷歌邮箱gmail邮箱【带2fa-老邮箱稳定】",
+      "category_raw": "",
+      "list_price": 22.5,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 22.5,
+      "pay_mode": "rmb",
+      "stock_count": 0,
+      "in_stock": false,
+      "stock_label": "缺货",
+      "url": "https://www.16688.com.cn/goods/G53497394",
+      "goods_category_no": "C755280",
+      "tags": []
+    },
+    {
+      "shop_id": "s16688-s541072",
+      "shop_name": "小猫猫ai",
+      "platform": "16688",
+      "goods_key": "G77756167",
+      "title": "【24-25随机】个人谷歌邮箱gmail邮箱【带2fa-老邮箱稳定】",
+      "category_raw": "",
+      "list_price": 22.5,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 22.5,
+      "pay_mode": "rmb",
+      "stock_count": 0,
+      "in_stock": false,
+      "stock_label": "缺货",
+      "url": "https://www.16688.com.cn/goods/G77756167",
+      "goods_category_no": "",
+      "tags": []
     },
     {
       "shop_id": "s16688-dake",
@@ -15919,26 +15867,6 @@
       "tags": []
     },
     {
-      "shop_id": "s16688-s379487",
-      "shop_name": "悟道啦",
-      "platform": "16688",
-      "goods_key": "G14234055",
-      "title": "【24-25随机】个人谷歌邮箱gmail邮箱【带2fa-老邮箱稳定】",
-      "category_raw": "",
-      "list_price": 22.5,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 22.5,
-      "pay_mode": "rmb",
-      "stock_count": 0,
-      "in_stock": false,
-      "stock_label": "缺货",
-      "url": "https://www.16688.com.cn/goods/G14234055",
-      "goods_category_no": "C876707",
-      "tags": []
-    },
-    {
       "shop_id": "s16688-s396961",
       "shop_name": "AI小墨（对接🐴：XIAOMO）",
       "platform": "16688",
@@ -15979,46 +15907,6 @@
       "tags": []
     },
     {
-      "shop_id": "s16688-s155762",
-      "shop_name": "ai小铺",
-      "platform": "16688",
-      "goods_key": "G62740047",
-      "title": "【24-25随机】个人谷歌邮箱gmail邮箱【带2fa-老邮箱稳定】",
-      "category_raw": "",
-      "list_price": 22.5,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 22.5,
-      "pay_mode": "rmb",
-      "stock_count": 0,
-      "in_stock": false,
-      "stock_label": "缺货",
-      "url": "https://www.16688.com.cn/goods/G62740047",
-      "goods_category_no": "C871952",
-      "tags": []
-    },
-    {
-      "shop_id": "s16688-k4399",
-      "shop_name": "蓝博ai",
-      "platform": "16688",
-      "goods_key": "G53497394",
-      "title": "【24-25随机】个人谷歌邮箱gmail邮箱【带2fa-老邮箱稳定】",
-      "category_raw": "",
-      "list_price": 22.5,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 22.5,
-      "pay_mode": "rmb",
-      "stock_count": 0,
-      "in_stock": false,
-      "stock_label": "缺货",
-      "url": "https://www.16688.com.cn/goods/G53497394",
-      "goods_category_no": "C755280",
-      "tags": []
-    },
-    {
       "shop_id": "s16688-s515788",
       "shop_name": "明月清风",
       "platform": "16688",
@@ -16036,26 +15924,6 @@
       "stock_label": "缺货",
       "url": "https://www.16688.com.cn/goods/G50608259",
       "goods_category_no": "C920562",
-      "tags": []
-    },
-    {
-      "shop_id": "s16688-s541072",
-      "shop_name": "小猫猫ai",
-      "platform": "16688",
-      "goods_key": "G77756167",
-      "title": "【24-25随机】个人谷歌邮箱gmail邮箱【带2fa-老邮箱稳定】",
-      "category_raw": "",
-      "list_price": 22.5,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 22.5,
-      "pay_mode": "rmb",
-      "stock_count": 0,
-      "in_stock": false,
-      "stock_label": "缺货",
-      "url": "https://www.16688.com.cn/goods/G77756167",
-      "goods_category_no": "",
       "tags": []
     },
     {
@@ -16115,6 +15983,28 @@
       "tags": []
     },
     {
+      "shop_id": "s16688-s986242",
+      "shop_name": "AI小店",
+      "platform": "16688",
+      "goods_key": "G83629792",
+      "title": "【18-24老美区】个人谷歌邮箱gmail邮箱【带2fa-老邮箱稳定】",
+      "category_raw": "",
+      "list_price": 22.8,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 22.8,
+      "pay_mode": "rmb",
+      "stock_count": 0,
+      "in_stock": false,
+      "stock_label": "缺货",
+      "url": "https://www.16688.com.cn/goods/G83629792",
+      "goods_category_no": "C461688",
+      "tags": [
+        "美区"
+      ]
+    },
+    {
       "shop_id": "s16688-aizuidijia",
       "shop_name": "低价AI会员订阅，帮您省钱",
       "platform": "16688",
@@ -16133,6 +16023,72 @@
       "url": "https://www.16688.com.cn/goods/G21909179",
       "goods_category_no": "C734560",
       "tags": []
+    },
+    {
+      "shop_id": "s16688-s379487",
+      "shop_name": "悟道啦",
+      "platform": "16688",
+      "goods_key": "G62856648",
+      "title": "【18-24老美区】个人谷歌邮箱gmail邮箱【带2fa-老邮箱稳定】",
+      "category_raw": "",
+      "list_price": 23.75,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 23.75,
+      "pay_mode": "rmb",
+      "stock_count": 0,
+      "in_stock": false,
+      "stock_label": "缺货",
+      "url": "https://www.16688.com.cn/goods/G62856648",
+      "goods_category_no": "C876707",
+      "tags": [
+        "美区"
+      ]
+    },
+    {
+      "shop_id": "s16688-k4399",
+      "shop_name": "蓝博ai",
+      "platform": "16688",
+      "goods_key": "G21111369",
+      "title": "【18-24老美区】个人谷歌邮箱gmail邮箱【带2fa-老邮箱稳定】",
+      "category_raw": "",
+      "list_price": 23.75,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 23.75,
+      "pay_mode": "rmb",
+      "stock_count": 0,
+      "in_stock": false,
+      "stock_label": "缺货",
+      "url": "https://www.16688.com.cn/goods/G21111369",
+      "goods_category_no": "C755280",
+      "tags": [
+        "美区"
+      ]
+    },
+    {
+      "shop_id": "s16688-s541072",
+      "shop_name": "小猫猫ai",
+      "platform": "16688",
+      "goods_key": "G24910157",
+      "title": "【18-24老美区】个人谷歌邮箱gmail邮箱【带2fa-老邮箱稳定】",
+      "category_raw": "",
+      "list_price": 23.75,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 23.75,
+      "pay_mode": "rmb",
+      "stock_count": 0,
+      "in_stock": false,
+      "stock_label": "缺货",
+      "url": "https://www.16688.com.cn/goods/G24910157",
+      "goods_category_no": "",
+      "tags": [
+        "美区"
+      ]
     },
     {
       "shop_id": "s16688-aiexpress",

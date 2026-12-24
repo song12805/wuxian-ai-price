@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-23T19:02:54.583Z",
-  "generated_cst": "2026/12/24 03:02",
+  "generated_at": "2026-12-24T01:37:05.426Z",
+  "generated_cst": "2026/12/24 09:37",
   "sku": "gpt_plus_month",
   "category": "gpt",
   "category_name": "ChatGPT / OpenAI",
@@ -11,12 +11,12 @@
   "lowest_price": 26.29,
   "lowest_shop": "AI创星【代理码1122】",
   "lowest_url": "https://www.16688.com.cn/goods/G26875752",
-  "avg_price": 78.81,
+  "avg_price": 79.62,
   "save_percent": 82,
   "in_stock_shops": 116,
   "total_shops": 126,
-  "in_stock_offers": 654,
-  "total_offers": 790,
+  "in_stock_offers": 641,
+  "total_offers": 778,
   "offers": [
     {
       "shop_id": "s16688-s229772",
@@ -450,9 +450,9 @@
       "buyer_pays_fee": false,
       "final_price": 33.66,
       "pay_mode": "rmb",
-      "stock_count": 43,
+      "stock_count": 37,
       "in_stock": true,
-      "stock_label": "库存 43",
+      "stock_label": "库存 37",
       "url": "https://www.16688.com.cn/goods/G34856510",
       "goods_category_no": "C148976",
       "tags": [
@@ -551,30 +551,6 @@
       "shop_id": "s16688-s545395",
       "shop_name": "土豆AI小铺",
       "platform": "16688",
-      "goods_key": "G24496218",
-      "title": "🔥【自营】个人独享  plus老号封号和订阅 桌面已绑 带邮箱api 主打稳定质保15天 *自动发货*",
-      "category_raw": "",
-      "list_price": 34.11,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 34.11,
-      "pay_mode": "rmb",
-      "stock_count": 42,
-      "in_stock": true,
-      "stock_label": "库存 42",
-      "url": "https://www.16688.com.cn/goods/G24496218",
-      "goods_category_no": "C148976",
-      "tags": [
-        "独享成品号",
-        "带邮箱",
-        "自动发货"
-      ]
-    },
-    {
-      "shop_id": "s16688-s545395",
-      "shop_name": "土豆AI小铺",
-      "platform": "16688",
       "goods_key": "G69570056",
       "title": "【长期质保Plus】Plus独享成品号｜质保 15 天｜双质保｜可直登codex｜账号+密码+2FA+邮箱取件地址",
       "category_raw": "",
@@ -584,10 +560,32 @@
       "buyer_pays_fee": false,
       "final_price": 34.11,
       "pay_mode": "rmb",
-      "stock_count": 31,
+      "stock_count": 16,
       "in_stock": true,
-      "stock_label": "库存 31",
+      "stock_label": "库存 16",
       "url": "https://www.16688.com.cn/goods/G69570056",
+      "goods_category_no": "C148976",
+      "tags": [
+        "独享成品号"
+      ]
+    },
+    {
+      "shop_id": "s16688-s545395",
+      "shop_name": "土豆AI小铺",
+      "platform": "16688",
+      "goods_key": "G12267563",
+      "title": "个人独享成品PLUS  精选老号稳定质保15天 可网页可codex 帐密2FA 可使用6.3Astra新模型",
+      "category_raw": "",
+      "list_price": 34.43,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 34.43,
+      "pay_mode": "rmb",
+      "stock_count": 32,
+      "in_stock": true,
+      "stock_label": "库存 32",
+      "url": "https://www.16688.com.cn/goods/G12267563",
       "goods_category_no": "C148976",
       "tags": [
         "独享成品号"
@@ -727,28 +725,6 @@
       "shop_id": "s16688-s545395",
       "shop_name": "土豆AI小铺",
       "platform": "16688",
-      "goods_key": "G34870415",
-      "title": "【自营】plus独享成品号 | 双质保 | 主打稳定质保15天（实际可用大于15天）｜纯手搓｜独享账号| 账号+密码+2FA｜ic邮箱",
-      "category_raw": "",
-      "list_price": 35,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 35,
-      "pay_mode": "rmb",
-      "stock_count": 91,
-      "in_stock": true,
-      "stock_label": "库存 91",
-      "url": "https://www.16688.com.cn/goods/G34870415",
-      "goods_category_no": "C148976",
-      "tags": [
-        "独享成品号"
-      ]
-    },
-    {
-      "shop_id": "s16688-s545395",
-      "shop_name": "土豆AI小铺",
-      "platform": "16688",
       "goods_key": "G35383166",
       "title": "【质保Plus】Plus独享成品号｜质保 15 天（双质保）｜1人1号 | 非拼车可换自己邮箱 | 24H自动发货 ｜可直登codex｜账号+密码+2FA",
       "category_raw": "",
@@ -758,9 +734,9 @@
       "buyer_pays_fee": false,
       "final_price": 35,
       "pay_mode": "rmb",
-      "stock_count": 24,
+      "stock_count": 21,
       "in_stock": true,
-      "stock_label": "库存 24",
+      "stock_label": "库存 21",
       "url": "https://www.16688.com.cn/goods/G35383166",
       "goods_category_no": "C148976",
       "tags": [
@@ -781,37 +757,14 @@
       "buyer_pays_fee": false,
       "final_price": 35,
       "pay_mode": "rmb",
-      "stock_count": 24,
+      "stock_count": 20,
       "in_stock": true,
-      "stock_label": "库存 24",
+      "stock_label": "库存 20",
       "url": "https://www.16688.com.cn/goods/G82586543",
       "goods_category_no": "C437397",
       "tags": [
         "独享成品号",
         "自动发货"
-      ]
-    },
-    {
-      "shop_id": "s16688-s545395",
-      "shop_name": "土豆AI小铺",
-      "platform": "16688",
-      "goods_key": "G69171848",
-      "title": "（源头）独享plus成品--codex免验证-带30天长效邮箱链接不烧心（22号开通）（双质保15天）（活满1个月后大概率还能有挽留期）（账密2fa发货）推荐指数：⭐⭐⭐⭐⭐",
-      "category_raw": "",
-      "list_price": 35.07,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 35.07,
-      "pay_mode": "rmb",
-      "stock_count": 1,
-      "in_stock": true,
-      "stock_label": "库存 1",
-      "url": "https://www.16688.com.cn/goods/G69171848",
-      "goods_category_no": "C148976",
-      "tags": [
-        "质保30天",
-        "独享成品号"
       ]
     },
     {
@@ -827,32 +780,10 @@
       "buyer_pays_fee": false,
       "final_price": 35.07,
       "pay_mode": "rmb",
-      "stock_count": 30,
+      "stock_count": 21,
       "in_stock": true,
-      "stock_label": "库存 30",
+      "stock_label": "库存 21",
       "url": "https://www.16688.com.cn/goods/G93290727",
-      "goods_category_no": "C148976",
-      "tags": [
-        "独享成品号"
-      ]
-    },
-    {
-      "shop_id": "s16688-s545395",
-      "shop_name": "土豆AI小铺",
-      "platform": "16688",
-      "goods_key": "G12267563",
-      "title": "个人独享成品PLUS  精选老号稳定质保15天 可网页可codex 帐密2FA 可使用6.3Astra新模型",
-      "category_raw": "",
-      "list_price": 35.07,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 35.07,
-      "pay_mode": "rmb",
-      "stock_count": 39,
-      "in_stock": true,
-      "stock_label": "库存 39",
-      "url": "https://www.16688.com.cn/goods/G12267563",
       "goods_category_no": "C148976",
       "tags": [
         "独享成品号"
@@ -871,19 +802,19 @@
       "buyer_pays_fee": false,
       "final_price": 35.07,
       "pay_mode": "rmb",
-      "stock_count": 133,
+      "stock_count": 123,
       "in_stock": true,
-      "stock_label": "库存 133",
+      "stock_label": "库存 123",
       "url": "https://www.16688.com.cn/goods/G16402182",
       "goods_category_no": "C349619",
       "tags": []
     },
     {
-      "shop_id": "s16688-susuai",
-      "shop_name": "速速上车ai源头专卖——缺货点击进店选购其他渠道——应有尽有",
+      "shop_id": "s16688-s155762",
+      "shop_name": "ai小铺",
       "platform": "16688",
-      "goods_key": "G98697707",
-      "title": "（源头）独享plus成品--codex免验证-带30天长效邮箱链接不烧心（22号开通）（双质保15天）（活满1个月后大概率还能有挽留期）（账密2fa发货）推荐指数：⭐⭐⭐⭐⭐",
+      "goods_key": "G81651137",
+      "title": "个人独享成品PLUS  精选老号稳定质保15天 可网页可codex 帐密2FA 可使用6.3Astra新模型",
       "category_raw": "",
       "list_price": 35.07,
       "fee_rate": 0,
@@ -891,22 +822,21 @@
       "buyer_pays_fee": false,
       "final_price": 35.07,
       "pay_mode": "rmb",
-      "stock_count": 1,
+      "stock_count": 31,
       "in_stock": true,
-      "stock_label": "库存 1",
-      "url": "https://www.16688.com.cn/goods/G98697707",
-      "goods_category_no": "C349619",
+      "stock_label": "库存 31",
+      "url": "https://www.16688.com.cn/goods/G81651137",
+      "goods_category_no": "C589460",
       "tags": [
-        "质保30天",
         "独享成品号"
       ]
     },
     {
-      "shop_id": "s16688-susuai",
-      "shop_name": "速速上车ai源头专卖——缺货点击进店选购其他渠道——应有尽有",
+      "shop_id": "s16688-s155762",
+      "shop_name": "ai小铺",
       "platform": "16688",
-      "goods_key": "G29090911",
-      "title": "🔥【自营】个人独享  plus老号封号和订阅 桌面已绑 带邮箱api 主打稳定质保15天 *自动发货*",
+      "goods_key": "G97883235",
+      "title": "【长期质保Plus】Plus独享成品号｜质保 15 天｜双质保｜可直登codex｜账号+密码+2FA+邮箱取件地址",
       "category_raw": "",
       "list_price": 35.07,
       "fee_rate": 0,
@@ -914,16 +844,34 @@
       "buyer_pays_fee": false,
       "final_price": 35.07,
       "pay_mode": "rmb",
-      "stock_count": 42,
+      "stock_count": 13,
       "in_stock": true,
-      "stock_label": "库存 42",
-      "url": "https://www.16688.com.cn/goods/G29090911",
-      "goods_category_no": "C349619",
+      "stock_label": "库存 13",
+      "url": "https://www.16688.com.cn/goods/G97883235",
+      "goods_category_no": "C589460",
       "tags": [
-        "独享成品号",
-        "带邮箱",
-        "自动发货"
+        "独享成品号"
       ]
+    },
+    {
+      "shop_id": "s16688-s526627",
+      "shop_name": "AI批发",
+      "platform": "16688",
+      "goods_key": "G46949478",
+      "title": "自营2- Plus 成品 精品 稳定 双质保15天 codex已绑 张密2FA邮箱取件",
+      "category_raw": "",
+      "list_price": 35.07,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 35.07,
+      "pay_mode": "rmb",
+      "stock_count": 119,
+      "in_stock": true,
+      "stock_label": "库存 119",
+      "url": "https://www.16688.com.cn/goods/G46949478",
+      "goods_category_no": "",
+      "tags": []
     },
     {
       "shop_id": "s16688-maxai666",
@@ -1152,118 +1100,6 @@
       ]
     },
     {
-      "shop_id": "s16688-s155762",
-      "shop_name": "ai小铺",
-      "platform": "16688",
-      "goods_key": "G81651137",
-      "title": "个人独享成品PLUS  精选老号稳定质保15天 可网页可codex 帐密2FA 可使用6.3Astra新模型",
-      "category_raw": "",
-      "list_price": 35.07,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 35.07,
-      "pay_mode": "rmb",
-      "stock_count": 39,
-      "in_stock": true,
-      "stock_label": "库存 39",
-      "url": "https://www.16688.com.cn/goods/G81651137",
-      "goods_category_no": "C589460",
-      "tags": [
-        "独享成品号"
-      ]
-    },
-    {
-      "shop_id": "s16688-s155762",
-      "shop_name": "ai小铺",
-      "platform": "16688",
-      "goods_key": "G67678975",
-      "title": "🔥【自营】个人独享  plus老号封号和订阅 桌面已绑 带邮箱api 主打稳定质保15天 *自动发货*",
-      "category_raw": "",
-      "list_price": 35.07,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 35.07,
-      "pay_mode": "rmb",
-      "stock_count": 42,
-      "in_stock": true,
-      "stock_label": "库存 42",
-      "url": "https://www.16688.com.cn/goods/G67678975",
-      "goods_category_no": "C589460",
-      "tags": [
-        "独享成品号",
-        "带邮箱",
-        "自动发货"
-      ]
-    },
-    {
-      "shop_id": "s16688-s155762",
-      "shop_name": "ai小铺",
-      "platform": "16688",
-      "goods_key": "G97883235",
-      "title": "【长期质保Plus】Plus独享成品号｜质保 15 天｜双质保｜可直登codex｜账号+密码+2FA+邮箱取件地址",
-      "category_raw": "",
-      "list_price": 35.07,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 35.07,
-      "pay_mode": "rmb",
-      "stock_count": 31,
-      "in_stock": true,
-      "stock_label": "库存 31",
-      "url": "https://www.16688.com.cn/goods/G97883235",
-      "goods_category_no": "C589460",
-      "tags": [
-        "独享成品号"
-      ]
-    },
-    {
-      "shop_id": "s16688-s526627",
-      "shop_name": "AI批发",
-      "platform": "16688",
-      "goods_key": "G62686200",
-      "title": "🔥【自营】个人独享  plus老号封号和订阅 桌面已绑 带邮箱api 主打稳定质保15天 *自动发货*",
-      "category_raw": "",
-      "list_price": 35.07,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 35.07,
-      "pay_mode": "rmb",
-      "stock_count": 42,
-      "in_stock": true,
-      "stock_label": "库存 42",
-      "url": "https://www.16688.com.cn/goods/G62686200",
-      "goods_category_no": "",
-      "tags": [
-        "独享成品号",
-        "带邮箱",
-        "自动发货"
-      ]
-    },
-    {
-      "shop_id": "s16688-s526627",
-      "shop_name": "AI批发",
-      "platform": "16688",
-      "goods_key": "G46949478",
-      "title": "自营2- Plus 成品 精品 稳定 双质保15天 codex已绑 张密2FA邮箱取件",
-      "category_raw": "",
-      "list_price": 35.07,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 35.07,
-      "pay_mode": "rmb",
-      "stock_count": 133,
-      "in_stock": true,
-      "stock_label": "库存 133",
-      "url": "https://www.16688.com.cn/goods/G46949478",
-      "goods_category_no": "",
-      "tags": []
-    },
-    {
       "shop_id": "s16688-s751933",
       "shop_name": "云边AI小卖部｜反重力Gemini·OpenAI Plus/Team·Claude自动发卡",
       "platform": "16688",
@@ -1325,6 +1161,28 @@
       "tags": []
     },
     {
+      "shop_id": "s16688-s155762",
+      "shop_name": "ai小铺",
+      "platform": "16688",
+      "goods_key": "G74959556",
+      "title": "🔥独享成品PLUS 老号双质保15天（12.24开通） codex免验证 帐密2FA 可使用6.3Astra新模型",
+      "category_raw": "",
+      "list_price": 36.66,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 36.66,
+      "pay_mode": "rmb",
+      "stock_count": 18,
+      "in_stock": true,
+      "stock_label": "库存 18",
+      "url": "https://www.16688.com.cn/goods/G74959556",
+      "goods_category_no": "C589460",
+      "tags": [
+        "独享成品号"
+      ]
+    },
+    {
       "shop_id": "16688-AIXIAOJIA",
       "shop_name": "AI小家",
       "platform": "16688",
@@ -1343,50 +1201,6 @@
       "url": "https://www.16688.com.cn/goods/G72414855",
       "goods_category_no": "C593214",
       "tags": []
-    },
-    {
-      "shop_id": "s16688-s155762",
-      "shop_name": "ai小铺",
-      "platform": "16688",
-      "goods_key": "G53921391",
-      "title": "【自营】plus独享成品号 | 双质保 | 主打稳定质保15天（实际可用大于15天）｜纯手搓｜独享账号| 账号+密码+2FA｜ic邮箱",
-      "category_raw": "",
-      "list_price": 36.66,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 36.66,
-      "pay_mode": "rmb",
-      "stock_count": 91,
-      "in_stock": true,
-      "stock_label": "库存 91",
-      "url": "https://www.16688.com.cn/goods/G53921391",
-      "goods_category_no": "C589460",
-      "tags": [
-        "独享成品号"
-      ]
-    },
-    {
-      "shop_id": "s16688-s155762",
-      "shop_name": "ai小铺",
-      "platform": "16688",
-      "goods_key": "G74959556",
-      "title": "🔥独享成品PLUS 老号双质保15天（12.24开通） codex免验证 帐密2FA 可使用6.3Astra新模型",
-      "category_raw": "",
-      "list_price": 36.66,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 36.66,
-      "pay_mode": "rmb",
-      "stock_count": 30,
-      "in_stock": true,
-      "stock_label": "库存 30",
-      "url": "https://www.16688.com.cn/goods/G74959556",
-      "goods_category_no": "C589460",
-      "tags": [
-        "独享成品号"
-      ]
     },
     {
       "shop_id": "ldxp-ODI7TT6O",
@@ -1490,6 +1304,72 @@
       "in_stock": true,
       "stock_label": "库存 98",
       "url": "https://wzyp.cn/item/5uf4z3",
+      "tags": [
+        "独享成品号"
+      ]
+    },
+    {
+      "shop_id": "s16688-s282987",
+      "shop_name": "一帆商店",
+      "platform": "16688",
+      "goods_key": "G29473940",
+      "title": "🔥独享成品PLUS 老号双质保15天（12.24开通） codex免验证 帐密2FA 可使用6.3Astra新模型",
+      "category_raw": "",
+      "list_price": 38.26,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 38.26,
+      "pay_mode": "rmb",
+      "stock_count": 17,
+      "in_stock": true,
+      "stock_label": "库存 17",
+      "url": "https://www.16688.com.cn/goods/G29473940",
+      "goods_category_no": "C279850",
+      "tags": [
+        "独享成品号"
+      ]
+    },
+    {
+      "shop_id": "s16688-s282987",
+      "shop_name": "一帆商店",
+      "platform": "16688",
+      "goods_key": "G31563759",
+      "title": "个人独享成品PLUS  精选老号稳定质保15天 可网页可codex 帐密2FA 可使用6.3Astra新模型",
+      "category_raw": "",
+      "list_price": 38.26,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 38.26,
+      "pay_mode": "rmb",
+      "stock_count": 31,
+      "in_stock": true,
+      "stock_label": "库存 31",
+      "url": "https://www.16688.com.cn/goods/G31563759",
+      "goods_category_no": "C279850",
+      "tags": [
+        "独享成品号"
+      ]
+    },
+    {
+      "shop_id": "s16688-s472238",
+      "shop_name": "拥抱AI",
+      "platform": "16688",
+      "goods_key": "G79239178",
+      "title": "🔥独享成品PLUS 老号双质保15天（12.24开通） codex免验证 帐密2FA 可使用6.3Astra新模型",
+      "category_raw": "",
+      "list_price": 38.26,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 38.26,
+      "pay_mode": "rmb",
+      "stock_count": 17,
+      "in_stock": true,
+      "stock_label": "库存 17",
+      "url": "https://www.16688.com.cn/goods/G79239178",
+      "goods_category_no": "",
       "tags": [
         "独享成品号"
       ]
@@ -1698,118 +1578,6 @@
       ]
     },
     {
-      "shop_id": "s16688-s155762",
-      "shop_name": "ai小铺",
-      "platform": "16688",
-      "goods_key": "G89494225",
-      "title": "（源头）独享plus成品--codex免验证-带30天长效邮箱链接不烧心（22号开通）（双质保15天）（活满1个月后大概率还能有挽留期）（账密2fa发货）推荐指数：⭐⭐⭐⭐⭐",
-      "category_raw": "",
-      "list_price": 38.26,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 38.26,
-      "pay_mode": "rmb",
-      "stock_count": 1,
-      "in_stock": true,
-      "stock_label": "库存 1",
-      "url": "https://www.16688.com.cn/goods/G89494225",
-      "goods_category_no": "C589460",
-      "tags": [
-        "质保30天",
-        "独享成品号"
-      ]
-    },
-    {
-      "shop_id": "s16688-s986242",
-      "shop_name": "AI小店",
-      "platform": "16688",
-      "goods_key": "G79401476",
-      "title": "（源头）独享plus成品--codex免验证-带30天长效邮箱链接不烧心（22号开通）（双质保15天）（活满1个月后大概率还能有挽留期）（账密2fa发货）推荐指数：⭐⭐⭐⭐⭐",
-      "category_raw": "",
-      "list_price": 38.26,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 38.26,
-      "pay_mode": "rmb",
-      "stock_count": 1,
-      "in_stock": true,
-      "stock_label": "库存 1",
-      "url": "https://www.16688.com.cn/goods/G79401476",
-      "goods_category_no": "C781382",
-      "tags": [
-        "质保30天",
-        "独享成品号"
-      ]
-    },
-    {
-      "shop_id": "s16688-s282987",
-      "shop_name": "一帆商店",
-      "platform": "16688",
-      "goods_key": "G29473940",
-      "title": "🔥独享成品PLUS 老号双质保15天（12.24开通） codex免验证 帐密2FA 可使用6.3Astra新模型",
-      "category_raw": "",
-      "list_price": 38.26,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 38.26,
-      "pay_mode": "rmb",
-      "stock_count": 30,
-      "in_stock": true,
-      "stock_label": "库存 30",
-      "url": "https://www.16688.com.cn/goods/G29473940",
-      "goods_category_no": "C279850",
-      "tags": [
-        "独享成品号"
-      ]
-    },
-    {
-      "shop_id": "s16688-s282987",
-      "shop_name": "一帆商店",
-      "platform": "16688",
-      "goods_key": "G31563759",
-      "title": "个人独享成品PLUS  精选老号稳定质保15天 可网页可codex 帐密2FA 可使用6.3Astra新模型",
-      "category_raw": "",
-      "list_price": 38.26,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 38.26,
-      "pay_mode": "rmb",
-      "stock_count": 39,
-      "in_stock": true,
-      "stock_label": "库存 39",
-      "url": "https://www.16688.com.cn/goods/G31563759",
-      "goods_category_no": "C279850",
-      "tags": [
-        "独享成品号"
-      ]
-    },
-    {
-      "shop_id": "s16688-s472238",
-      "shop_name": "拥抱AI",
-      "platform": "16688",
-      "goods_key": "G79239178",
-      "title": "🔥独享成品PLUS 老号双质保15天（12.24开通） codex免验证 帐密2FA 可使用6.3Astra新模型",
-      "category_raw": "",
-      "list_price": 38.26,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 38.26,
-      "pay_mode": "rmb",
-      "stock_count": 30,
-      "in_stock": true,
-      "stock_label": "库存 30",
-      "url": "https://www.16688.com.cn/goods/G79239178",
-      "goods_category_no": "",
-      "tags": [
-        "独享成品号"
-      ]
-    },
-    {
       "shop_id": "s16688-aizuidijia",
       "shop_name": "低价AI会员订阅，帮您省钱",
       "platform": "16688",
@@ -1849,6 +1617,132 @@
       "stock_label": "在售",
       "url": "https://www.16688.com.cn/goods/G68486561",
       "goods_category_no": "C692268",
+      "tags": []
+    },
+    {
+      "shop_id": "s16688-s155762",
+      "shop_name": "ai小铺",
+      "platform": "16688",
+      "goods_key": "G34474412",
+      "title": "自营2- Plus 成品 精品 稳定 双质保15天 codex已绑 张密2FA邮箱取件",
+      "category_raw": "",
+      "list_price": 39.85,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 39.85,
+      "pay_mode": "rmb",
+      "stock_count": 120,
+      "in_stock": true,
+      "stock_label": "库存 120",
+      "url": "https://www.16688.com.cn/goods/G34474412",
+      "goods_category_no": "C589460",
+      "tags": []
+    },
+    {
+      "shop_id": "s16688-s986242",
+      "shop_name": "AI小店",
+      "platform": "16688",
+      "goods_key": "G84335768",
+      "title": "自营2- Plus 成品 精品 稳定 双质保15天 codex已绑 张密2FA邮箱取件",
+      "category_raw": "",
+      "list_price": 39.85,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 39.85,
+      "pay_mode": "rmb",
+      "stock_count": 120,
+      "in_stock": true,
+      "stock_label": "库存 120",
+      "url": "https://www.16688.com.cn/goods/G84335768",
+      "goods_category_no": "C781382",
+      "tags": []
+    },
+    {
+      "shop_id": "s16688-qyai",
+      "shop_name": "七月AI服务商",
+      "platform": "16688",
+      "goods_key": "G62291738",
+      "title": "个人独享成品PLUS  精选老号稳定质保15天 可网页可codex 帐密2FA 可使用6.3Astra新模型",
+      "category_raw": "",
+      "list_price": 39.85,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 39.85,
+      "pay_mode": "rmb",
+      "stock_count": 31,
+      "in_stock": true,
+      "stock_label": "库存 31",
+      "url": "https://www.16688.com.cn/goods/G62291738",
+      "goods_category_no": "C102558",
+      "tags": [
+        "独享成品号"
+      ]
+    },
+    {
+      "shop_id": "s16688-s482487",
+      "shop_name": "AI 卡券主理人",
+      "platform": "16688",
+      "goods_key": "G84083771",
+      "title": "🔥独享成品PLUS 老号双质保15天（12.24开通） codex免验证 帐密2FA 可使用6.3Astra新模型",
+      "category_raw": "",
+      "list_price": 39.85,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 39.85,
+      "pay_mode": "rmb",
+      "stock_count": 17,
+      "in_stock": true,
+      "stock_label": "库存 17",
+      "url": "https://www.16688.com.cn/goods/G84083771",
+      "goods_category_no": "C860170",
+      "tags": [
+        "独享成品号"
+      ]
+    },
+    {
+      "shop_id": "s16688-s482487",
+      "shop_name": "AI 卡券主理人",
+      "platform": "16688",
+      "goods_key": "G68569705",
+      "title": "个人独享成品PLUS  精选老号稳定质保15天 可网页可codex 帐密2FA 可使用6.3Astra新模型",
+      "category_raw": "",
+      "list_price": 39.85,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 39.85,
+      "pay_mode": "rmb",
+      "stock_count": 30,
+      "in_stock": true,
+      "stock_label": "库存 30",
+      "url": "https://www.16688.com.cn/goods/G68569705",
+      "goods_category_no": "C860170",
+      "tags": [
+        "独享成品号"
+      ]
+    },
+    {
+      "shop_id": "s16688-s345346",
+      "shop_name": "星陨AI",
+      "platform": "16688",
+      "goods_key": "G83931510",
+      "title": "自营2- Plus 成品 精品 稳定 双质保15天 codex已绑 张密2FA邮箱取件",
+      "category_raw": "",
+      "list_price": 39.85,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 39.85,
+      "pay_mode": "rmb",
+      "stock_count": 119,
+      "in_stock": true,
+      "stock_label": "库存 119",
+      "url": "https://www.16688.com.cn/goods/G83931510",
+      "goods_category_no": "",
       "tags": []
     },
     {
@@ -1958,97 +1852,6 @@
       "stock_label": "库存 1",
       "url": "https://www.16688.com.cn/goods/G45853473",
       "goods_category_no": "C418350",
-      "tags": [
-        "质保30天",
-        "独享成品号"
-      ]
-    },
-    {
-      "shop_id": "s16688-s627334",
-      "shop_name": "森_AI",
-      "platform": "16688",
-      "goods_key": "G76447058",
-      "title": "🔥【自营】个人独享  plus老号封号和订阅 桌面已绑 带邮箱api 主打稳定质保15天 *自动发货*",
-      "category_raw": "",
-      "list_price": 39.85,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 39.85,
-      "pay_mode": "rmb",
-      "stock_count": 42,
-      "in_stock": true,
-      "stock_label": "库存 42",
-      "url": "https://www.16688.com.cn/goods/G76447058",
-      "goods_category_no": "C593343",
-      "tags": [
-        "独享成品号",
-        "带邮箱",
-        "自动发货"
-      ]
-    },
-    {
-      "shop_id": "s16688-s482487",
-      "shop_name": "AI 卡券主理人",
-      "platform": "16688",
-      "goods_key": "G84083771",
-      "title": "🔥独享成品PLUS 老号双质保15天（12.24开通） codex免验证 帐密2FA 可使用6.3Astra新模型",
-      "category_raw": "",
-      "list_price": 39.85,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 39.85,
-      "pay_mode": "rmb",
-      "stock_count": 30,
-      "in_stock": true,
-      "stock_label": "库存 30",
-      "url": "https://www.16688.com.cn/goods/G84083771",
-      "goods_category_no": "C860170",
-      "tags": [
-        "独享成品号"
-      ]
-    },
-    {
-      "shop_id": "s16688-s482487",
-      "shop_name": "AI 卡券主理人",
-      "platform": "16688",
-      "goods_key": "G68569705",
-      "title": "个人独享成品PLUS  精选老号稳定质保15天 可网页可codex 帐密2FA 可使用6.3Astra新模型",
-      "category_raw": "",
-      "list_price": 39.85,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 39.85,
-      "pay_mode": "rmb",
-      "stock_count": 39,
-      "in_stock": true,
-      "stock_label": "库存 39",
-      "url": "https://www.16688.com.cn/goods/G68569705",
-      "goods_category_no": "C860170",
-      "tags": [
-        "独享成品号"
-      ]
-    },
-    {
-      "shop_id": "s16688-s482487",
-      "shop_name": "AI 卡券主理人",
-      "platform": "16688",
-      "goods_key": "G41859076",
-      "title": "（源头）独享plus成品--codex免验证-带30天长效邮箱链接不烧心（22号开通）（双质保15天）（活满1个月后大概率还能有挽留期）（账密2fa发货）推荐指数：⭐⭐⭐⭐⭐",
-      "category_raw": "",
-      "list_price": 39.85,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 39.85,
-      "pay_mode": "rmb",
-      "stock_count": 1,
-      "in_stock": true,
-      "stock_label": "库存 1",
-      "url": "https://www.16688.com.cn/goods/G41859076",
-      "goods_category_no": "C860170",
       "tags": [
         "质保30天",
         "独享成品号"
@@ -2165,88 +1968,6 @@
       "tags": []
     },
     {
-      "shop_id": "s16688-s155762",
-      "shop_name": "ai小铺",
-      "platform": "16688",
-      "goods_key": "G34474412",
-      "title": "自营2- Plus 成品 精品 稳定 双质保15天 codex已绑 张密2FA邮箱取件",
-      "category_raw": "",
-      "list_price": 39.85,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 39.85,
-      "pay_mode": "rmb",
-      "stock_count": 133,
-      "in_stock": true,
-      "stock_label": "库存 133",
-      "url": "https://www.16688.com.cn/goods/G34474412",
-      "goods_category_no": "C589460",
-      "tags": []
-    },
-    {
-      "shop_id": "s16688-s986242",
-      "shop_name": "AI小店",
-      "platform": "16688",
-      "goods_key": "G84335768",
-      "title": "自营2- Plus 成品 精品 稳定 双质保15天 codex已绑 张密2FA邮箱取件",
-      "category_raw": "",
-      "list_price": 39.85,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 39.85,
-      "pay_mode": "rmb",
-      "stock_count": 133,
-      "in_stock": true,
-      "stock_label": "库存 133",
-      "url": "https://www.16688.com.cn/goods/G84335768",
-      "goods_category_no": "C781382",
-      "tags": []
-    },
-    {
-      "shop_id": "s16688-qyai",
-      "shop_name": "七月AI服务商",
-      "platform": "16688",
-      "goods_key": "G62291738",
-      "title": "个人独享成品PLUS  精选老号稳定质保15天 可网页可codex 帐密2FA 可使用6.3Astra新模型",
-      "category_raw": "",
-      "list_price": 39.85,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 39.85,
-      "pay_mode": "rmb",
-      "stock_count": 39,
-      "in_stock": true,
-      "stock_label": "库存 39",
-      "url": "https://www.16688.com.cn/goods/G62291738",
-      "goods_category_no": "C102558",
-      "tags": [
-        "独享成品号"
-      ]
-    },
-    {
-      "shop_id": "s16688-s345346",
-      "shop_name": "星陨AI",
-      "platform": "16688",
-      "goods_key": "G83931510",
-      "title": "自营2- Plus 成品 精品 稳定 双质保15天 codex已绑 张密2FA邮箱取件",
-      "category_raw": "",
-      "list_price": 39.85,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 39.85,
-      "pay_mode": "rmb",
-      "stock_count": 133,
-      "in_stock": true,
-      "stock_label": "库存 133",
-      "url": "https://www.16688.com.cn/goods/G83931510",
-      "goods_category_no": "",
-      "tags": []
-    },
-    {
       "shop_id": "s16688-s751933",
       "shop_name": "云边AI小卖部｜反重力Gemini·OpenAI Plus/Team·Claude自动发卡",
       "platform": "16688",
@@ -2332,6 +2053,29 @@
       ]
     },
     {
+      "shop_id": "s16688-s989710",
+      "shop_name": "平价质保小店",
+      "platform": "16688",
+      "goods_key": "G34823369",
+      "title": "【双质保28天订阅】 Plus 成品号 独享 未接🐴 IC邮箱账密2FA格式 【活满一个月大概率有7-30天挽留期】可使用6.3Astra新模型 质保（订阅＋封号）",
+      "category_raw": "",
+      "list_price": 42,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 42,
+      "pay_mode": "rmb",
+      "stock_count": 27,
+      "in_stock": true,
+      "stock_label": "库存 27",
+      "url": "https://www.16688.com.cn/goods/G34823369",
+      "goods_category_no": "C529315",
+      "tags": [
+        "质保30天",
+        "独享成品号"
+      ]
+    },
+    {
       "shop_id": "s16688-s569657",
       "shop_name": "小鸟 ai",
       "platform": "16688",
@@ -2351,29 +2095,6 @@
       "goods_category_no": "C444259",
       "tags": [
         "质保30天"
-      ]
-    },
-    {
-      "shop_id": "s16688-s989710",
-      "shop_name": "平价质保小店",
-      "platform": "16688",
-      "goods_key": "G34823369",
-      "title": "【双质保28天订阅】 Plus 成品号 独享 未接🐴 IC邮箱账密2FA格式 【活满一个月大概率有7-30天挽留期】可使用6.3Astra新模型 质保（订阅＋封号）",
-      "category_raw": "",
-      "list_price": 42,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 42,
-      "pay_mode": "rmb",
-      "stock_count": 35,
-      "in_stock": true,
-      "stock_label": "库存 35",
-      "url": "https://www.16688.com.cn/goods/G34823369",
-      "goods_category_no": "C529315",
-      "tags": [
-        "质保30天",
-        "独享成品号"
       ]
     },
     {
@@ -2449,6 +2170,29 @@
       "shop_id": "s16688-s545395",
       "shop_name": "土豆AI小铺",
       "platform": "16688",
+      "goods_key": "G68482722",
+      "title": "【双质保28天订阅】 Plus 成品号 独享 未接🐴 IC邮箱账密2FA格式 【活满一个月大概率有7-30天挽留期】可使用6.3Astra新模型 质保（订阅＋封号）",
+      "category_raw": "",
+      "list_price": 43.2,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 43.2,
+      "pay_mode": "rmb",
+      "stock_count": 27,
+      "in_stock": true,
+      "stock_label": "库存 27",
+      "url": "https://www.16688.com.cn/goods/G68482722",
+      "goods_category_no": "C148976",
+      "tags": [
+        "质保30天",
+        "独享成品号"
+      ]
+    },
+    {
+      "shop_id": "s16688-s545395",
+      "shop_name": "土豆AI小铺",
+      "platform": "16688",
       "goods_key": "G10133721",
       "title": "【自营已售5000+】独享稳定plus 成品号双质保29天（保订阅保封号）已接codex  带二验链接买之前看一下说明 谢谢了",
       "category_raw": "",
@@ -2458,9 +2202,9 @@
       "buyer_pays_fee": false,
       "final_price": 43.2,
       "pay_mode": "rmb",
-      "stock_count": 26,
+      "stock_count": 10,
       "in_stock": true,
-      "stock_label": "库存 26",
+      "stock_label": "库存 10",
       "url": "https://www.16688.com.cn/goods/G10133721",
       "goods_category_no": "C148976",
       "tags": [
@@ -2468,25 +2212,24 @@
       ]
     },
     {
-      "shop_id": "s16688-s545395",
-      "shop_name": "土豆AI小铺",
+      "shop_id": "s16688-s155762",
+      "shop_name": "ai小铺",
       "platform": "16688",
-      "goods_key": "G68482722",
-      "title": "【双质保28天订阅】 Plus 成品号 独享 未接🐴 IC邮箱账密2FA格式 【活满一个月大概率有7-30天挽留期】可使用6.3Astra新模型 质保（订阅＋封号）",
+      "goods_key": "G23921156",
+      "title": "老号【源头直供】独享 Plus 成品号・Codex已验证｜长效邮箱・双质保25天.推荐指数：⭐⭐⭐⭐⭐",
       "category_raw": "",
-      "list_price": 43.84,
+      "list_price": 44,
       "fee_rate": 0,
       "fee_unknown": false,
       "buyer_pays_fee": false,
-      "final_price": 43.84,
+      "final_price": 44,
       "pay_mode": "rmb",
-      "stock_count": 35,
+      "stock_count": 20,
       "in_stock": true,
-      "stock_label": "库存 35",
-      "url": "https://www.16688.com.cn/goods/G68482722",
-      "goods_category_no": "C148976",
+      "stock_label": "库存 20",
+      "url": "https://www.16688.com.cn/goods/G23921156",
+      "goods_category_no": "C589460",
       "tags": [
-        "质保30天",
         "独享成品号"
       ]
     },
@@ -2675,9 +2418,9 @@
       "buyer_pays_fee": false,
       "final_price": 45.57,
       "pay_mode": "rmb",
-      "stock_count": 28,
+      "stock_count": 24,
       "in_stock": true,
-      "stock_label": "库存 28",
+      "stock_label": "库存 24",
       "url": "https://www.16688.com.cn/goods/G29524524",
       "goods_category_no": "C148976",
       "tags": [
@@ -2797,6 +2540,53 @@
       ]
     },
     {
+      "shop_id": "s16688-s545395",
+      "shop_name": "土豆AI小铺",
+      "platform": "16688",
+      "goods_key": "G31808023",
+      "title": "个人独享双质保30天【直登codex配长效邮箱】自营 已售5000+ 质保30天plus （可开发票）",
+      "category_raw": "",
+      "list_price": 47.96,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 47.96,
+      "pay_mode": "rmb",
+      "stock_count": 36,
+      "in_stock": true,
+      "stock_label": "库存 36",
+      "url": "https://www.16688.com.cn/goods/G31808023",
+      "goods_category_no": "C148976",
+      "tags": [
+        "质保30天",
+        "独享成品号",
+        "可开票"
+      ]
+    },
+    {
+      "shop_id": "s16688-s989710",
+      "shop_name": "平价质保小店",
+      "platform": "16688",
+      "goods_key": "G58237542",
+      "title": "🔥【自营 已售5000+】plus独享--（稳定双质保30天)(账密2fa发货）(12.24开通) codex已验证 可使用6.3Astra新模型",
+      "category_raw": "",
+      "list_price": 48,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 48,
+      "pay_mode": "rmb",
+      "stock_count": 37,
+      "in_stock": true,
+      "stock_label": "库存 37",
+      "url": "https://www.16688.com.cn/goods/G58237542",
+      "goods_category_no": "C529315",
+      "tags": [
+        "质保30天",
+        "独享成品号"
+      ]
+    },
+    {
       "shop_id": "s16688-s229772",
       "shop_name": "AI创星【代理码1122】",
       "platform": "16688",
@@ -2859,29 +2649,6 @@
       "stock_label": "库存 22",
       "url": "https://www.16688.com.cn/goods/G84086263",
       "goods_category_no": "C989452",
-      "tags": [
-        "质保30天",
-        "独享成品号"
-      ]
-    },
-    {
-      "shop_id": "s16688-s989710",
-      "shop_name": "平价质保小店",
-      "platform": "16688",
-      "goods_key": "G58237542",
-      "title": "🔥【自营 已售5000+】plus独享--（稳定双质保30天)(账密2fa发货）(12.24开通) codex已验证 可使用6.3Astra新模型",
-      "category_raw": "",
-      "list_price": 48,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 48,
-      "pay_mode": "rmb",
-      "stock_count": 46,
-      "in_stock": true,
-      "stock_label": "库存 46",
-      "url": "https://www.16688.com.cn/goods/G58237542",
-      "goods_category_no": "C529315",
       "tags": [
         "质保30天",
         "独享成品号"
@@ -3073,6 +2840,52 @@
       ]
     },
     {
+      "shop_id": "s16688-s545395",
+      "shop_name": "土豆AI小铺",
+      "platform": "16688",
+      "goods_key": "G88417954",
+      "title": "(个人独享）plus成品---（12.23耐活稳定双质保30天)（活满一个月大概率有7-30天挽留期） codex免验证 可使用6.3Astra新模型",
+      "category_raw": "",
+      "list_price": 50,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 50,
+      "pay_mode": "rmb",
+      "stock_count": 115,
+      "in_stock": true,
+      "stock_label": "库存 115",
+      "url": "https://www.16688.com.cn/goods/G88417954",
+      "goods_category_no": "C148976",
+      "tags": [
+        "质保30天",
+        "独享成品号"
+      ]
+    },
+    {
+      "shop_id": "s16688-s545395",
+      "shop_name": "土豆AI小铺",
+      "platform": "16688",
+      "goods_key": "G85572133",
+      "title": "🔥【自营 已售5000+】plus独享--（稳定双质保30天)(账密2fa发货）(12.24开通) codex已验证 可使用6.3Astra新模型",
+      "category_raw": "",
+      "list_price": 50,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 50,
+      "pay_mode": "rmb",
+      "stock_count": 37,
+      "in_stock": true,
+      "stock_label": "库存 37",
+      "url": "https://www.16688.com.cn/goods/G85572133",
+      "goods_category_no": "C148976",
+      "tags": [
+        "质保30天",
+        "独享成品号"
+      ]
+    },
+    {
       "shop_id": "s16688-susuai",
       "shop_name": "速速上车ai源头专卖——缺货点击进店选购其他渠道——应有尽有",
       "platform": "16688",
@@ -3085,11 +2898,100 @@
       "buyer_pays_fee": false,
       "final_price": 50,
       "pay_mode": "rmb",
-      "stock_count": 26,
+      "stock_count": 10,
       "in_stock": true,
-      "stock_label": "库存 26",
+      "stock_label": "库存 10",
       "url": "https://www.16688.com.cn/goods/G54274875",
       "goods_category_no": "C349619",
+      "tags": [
+        "独享成品号"
+      ]
+    },
+    {
+      "shop_id": "s16688-susuai",
+      "shop_name": "速速上车ai源头专卖——缺货点击进店选购其他渠道——应有尽有",
+      "platform": "16688",
+      "goods_key": "G23313474",
+      "title": "老号【源头直供】独享 Plus 成品号・Codex已验证｜长效邮箱・双质保25天.推荐指数：⭐⭐⭐⭐⭐",
+      "category_raw": "",
+      "list_price": 50,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 50,
+      "pay_mode": "rmb",
+      "stock_count": 20,
+      "in_stock": true,
+      "stock_label": "库存 20",
+      "url": "https://www.16688.com.cn/goods/G23313474",
+      "goods_category_no": "C349619",
+      "tags": [
+        "独享成品号"
+      ]
+    },
+    {
+      "shop_id": "s16688-s155762",
+      "shop_name": "ai小铺",
+      "platform": "16688",
+      "goods_key": "G51543825",
+      "title": "【双质保28天订阅】 Plus 成品号 独享 未接🐴 IC邮箱账密2FA格式 【活满一个月大概率有7-30天挽留期】可使用6.3Astra新模型 质保（订阅＋封号）",
+      "category_raw": "",
+      "list_price": 50,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 50,
+      "pay_mode": "rmb",
+      "stock_count": 27,
+      "in_stock": true,
+      "stock_label": "库存 27",
+      "url": "https://www.16688.com.cn/goods/G51543825",
+      "goods_category_no": "C589460",
+      "tags": [
+        "质保30天",
+        "独享成品号"
+      ]
+    },
+    {
+      "shop_id": "s16688-s472238",
+      "shop_name": "拥抱AI",
+      "platform": "16688",
+      "goods_key": "G94257117",
+      "title": "老号【源头直供】独享 Plus 成品号・Codex已验证｜长效邮箱・双质保25天.推荐指数：⭐⭐⭐⭐⭐",
+      "category_raw": "",
+      "list_price": 50,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 50,
+      "pay_mode": "rmb",
+      "stock_count": 20,
+      "in_stock": true,
+      "stock_label": "库存 20",
+      "url": "https://www.16688.com.cn/goods/G94257117",
+      "goods_category_no": "",
+      "tags": [
+        "独享成品号"
+      ]
+    },
+    {
+      "shop_id": "s16688-s482487",
+      "shop_name": "AI 卡券主理人",
+      "platform": "16688",
+      "goods_key": "G68694902",
+      "title": "老号【源头直供】独享 Plus 成品号・Codex已验证｜长效邮箱・双质保25天.推荐指数：⭐⭐⭐⭐⭐",
+      "category_raw": "",
+      "list_price": 50,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 50,
+      "pay_mode": "rmb",
+      "stock_count": 20,
+      "in_stock": true,
+      "stock_label": "库存 20",
+      "url": "https://www.16688.com.cn/goods/G68694902",
+      "goods_category_no": "C860170",
       "tags": [
         "独享成品号"
       ]
@@ -3114,29 +3016,6 @@
       "goods_category_no": "C758487",
       "tags": [
         "质保30天"
-      ]
-    },
-    {
-      "shop_id": "s16688-s155762",
-      "shop_name": "ai小铺",
-      "platform": "16688",
-      "goods_key": "G51543825",
-      "title": "【双质保28天订阅】 Plus 成品号 独享 未接🐴 IC邮箱账密2FA格式 【活满一个月大概率有7-30天挽留期】可使用6.3Astra新模型 质保（订阅＋封号）",
-      "category_raw": "",
-      "list_price": 50,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 50,
-      "pay_mode": "rmb",
-      "stock_count": 35,
-      "in_stock": true,
-      "stock_label": "库存 35",
-      "url": "https://www.16688.com.cn/goods/G51543825",
-      "goods_category_no": "C589460",
-      "tags": [
-        "质保30天",
-        "独享成品号"
       ]
     },
     {
@@ -3174,61 +3053,15 @@
       "buyer_pays_fee": false,
       "final_price": 50.5,
       "pay_mode": "rmb",
-      "stock_count": 39,
+      "stock_count": 36,
       "in_stock": true,
-      "stock_label": "库存 39",
+      "stock_label": "库存 36",
       "url": "https://www.16688.com.cn/goods/G48102708",
       "goods_category_no": "C349619",
       "tags": [
         "质保30天",
         "独享成品号",
         "可开票"
-      ]
-    },
-    {
-      "shop_id": "s16688-s545395",
-      "shop_name": "土豆AI小铺",
-      "platform": "16688",
-      "goods_key": "G88417954",
-      "title": "(个人独享）plus成品---（12.23耐活稳定双质保30天)（活满一个月大概率有7-30天挽留期） codex免验证 可使用6.3Astra新模型",
-      "category_raw": "",
-      "list_price": 50.51,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 50.51,
-      "pay_mode": "rmb",
-      "stock_count": 85,
-      "in_stock": true,
-      "stock_label": "库存 85",
-      "url": "https://www.16688.com.cn/goods/G88417954",
-      "goods_category_no": "C148976",
-      "tags": [
-        "质保30天",
-        "独享成品号"
-      ]
-    },
-    {
-      "shop_id": "s16688-s545395",
-      "shop_name": "土豆AI小铺",
-      "platform": "16688",
-      "goods_key": "G85572133",
-      "title": "🔥【自营 已售5000+】plus独享--（稳定双质保30天)(账密2fa发货）(12.24开通) codex已验证 可使用6.3Astra新模型",
-      "category_raw": "",
-      "list_price": 50.51,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 50.51,
-      "pay_mode": "rmb",
-      "stock_count": 46,
-      "in_stock": true,
-      "stock_label": "库存 46",
-      "url": "https://www.16688.com.cn/goods/G85572133",
-      "goods_category_no": "C148976",
-      "tags": [
-        "质保30天",
-        "独享成品号"
       ]
     },
     {
@@ -3434,54 +3267,6 @@
       ]
     },
     {
-      "shop_id": "s16688-s545395",
-      "shop_name": "土豆AI小铺",
-      "platform": "16688",
-      "goods_key": "G26621559",
-      "title": "🔥【自营】个人独享 plus老号质保封号和订阅 桌面已绑 带邮箱api  主打稳定质保30天 *自动发货*",
-      "category_raw": "",
-      "list_price": 51.61,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 51.61,
-      "pay_mode": "rmb",
-      "stock_count": 9,
-      "in_stock": true,
-      "stock_label": "库存 9",
-      "url": "https://www.16688.com.cn/goods/G26621559",
-      "goods_category_no": "C148976",
-      "tags": [
-        "质保30天",
-        "独享成品号",
-        "带邮箱",
-        "自动发货"
-      ]
-    },
-    {
-      "shop_id": "s16688-s545395",
-      "shop_name": "土豆AI小铺",
-      "platform": "16688",
-      "goods_key": "G84897485",
-      "title": "（源头）独享plus成品--codex免验证-带30天长效邮箱链接不烧心|22号新开通 |稳定耐活双质保30天| 活满1个月大概率有7-28天挽留期 | 账密2FA发货 | 推荐指数：⭐⭐⭐⭐⭐",
-      "category_raw": "",
-      "list_price": 51.7,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 51.7,
-      "pay_mode": "rmb",
-      "stock_count": 18,
-      "in_stock": true,
-      "stock_label": "库存 18",
-      "url": "https://www.16688.com.cn/goods/G84897485",
-      "goods_category_no": "C148976",
-      "tags": [
-        "质保30天",
-        "独享成品号"
-      ]
-    },
-    {
       "shop_id": "s16688-maxai666",
       "shop_name": "小北AI",
       "platform": "16688",
@@ -3521,79 +3306,6 @@
       "in_stock": true,
       "stock_label": "库存 9",
       "url": "https://www.16688.com.cn/goods/G74592172",
-      "goods_category_no": "",
-      "tags": [
-        "质保30天",
-        "独享成品号",
-        "带邮箱",
-        "自动发货"
-      ]
-    },
-    {
-      "shop_id": "s16688-s155762",
-      "shop_name": "ai小铺",
-      "platform": "16688",
-      "goods_key": "G42020592",
-      "title": "（源头）独享plus成品--codex免验证-带30天长效邮箱链接不烧心|22号新开通 |稳定耐活双质保30天| 活满1个月大概率有7-28天挽留期 | 账密2FA发货 | 推荐指数：⭐⭐⭐⭐⭐",
-      "category_raw": "",
-      "list_price": 51.7,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 51.7,
-      "pay_mode": "rmb",
-      "stock_count": 18,
-      "in_stock": true,
-      "stock_label": "库存 18",
-      "url": "https://www.16688.com.cn/goods/G42020592",
-      "goods_category_no": "C589460",
-      "tags": [
-        "质保30天",
-        "独享成品号"
-      ]
-    },
-    {
-      "shop_id": "s16688-s526627",
-      "shop_name": "AI批发",
-      "platform": "16688",
-      "goods_key": "G41678060",
-      "title": "🔥【自营】个人独享 plus老号质保封号和订阅 桌面已绑 带邮箱api  主打稳定质保30天 *自动发货*",
-      "category_raw": "",
-      "list_price": 51.7,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 51.7,
-      "pay_mode": "rmb",
-      "stock_count": 9,
-      "in_stock": true,
-      "stock_label": "库存 9",
-      "url": "https://www.16688.com.cn/goods/G41678060",
-      "goods_category_no": "",
-      "tags": [
-        "质保30天",
-        "独享成品号",
-        "带邮箱",
-        "自动发货"
-      ]
-    },
-    {
-      "shop_id": "s16688-s526627",
-      "shop_name": "AI批发",
-      "platform": "16688",
-      "goods_key": "G48181538",
-      "title": "🔥【自营】12.22 个人独享 plus老号质保封号和订阅 桌面已绑 带邮箱api  主打稳定质保30天 *自动发货*",
-      "category_raw": "",
-      "list_price": 51.7,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 51.7,
-      "pay_mode": "rmb",
-      "stock_count": 11,
-      "in_stock": true,
-      "stock_label": "库存 11",
-      "url": "https://www.16688.com.cn/goods/G48181538",
       "goods_category_no": "",
       "tags": [
         "质保30天",
@@ -3757,9 +3469,9 @@
       "buyer_pays_fee": false,
       "final_price": 54.74,
       "pay_mode": "rmb",
-      "stock_count": 85,
+      "stock_count": 111,
       "in_stock": true,
-      "stock_label": "库存 85",
+      "stock_label": "库存 111",
       "url": "https://www.16688.com.cn/goods/G87516074",
       "goods_category_no": "C860170",
       "tags": [
@@ -3813,6 +3525,30 @@
       ]
     },
     {
+      "shop_id": "16688-S516884",
+      "shop_name": "AI数字仓/低价/稳定",
+      "platform": "16688",
+      "goods_key": "G32726111",
+      "title": "个人独享双质保30天【直登codex配长效邮箱】自营 已售5000+ 质保30天plus （可开发票）",
+      "category_raw": "",
+      "list_price": 55,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 55,
+      "pay_mode": "rmb",
+      "stock_count": 35,
+      "in_stock": true,
+      "stock_label": "库存 35",
+      "url": "https://www.16688.com.cn/goods/G32726111",
+      "goods_category_no": "C916668",
+      "tags": [
+        "质保30天",
+        "独享成品号",
+        "可开票"
+      ]
+    },
+    {
       "shop_id": "s16688-s676320",
       "shop_name": "AI订阅小店",
       "platform": "16688",
@@ -3837,27 +3573,49 @@
       ]
     },
     {
-      "shop_id": "16688-S516884",
-      "shop_name": "AI数字仓/低价/稳定",
+      "shop_id": "s16688-s282987",
+      "shop_name": "一帆商店",
       "platform": "16688",
-      "goods_key": "G32726111",
-      "title": "个人独享双质保30天【直登codex配长效邮箱】自营 已售5000+ 质保30天plus （可开发票）",
+      "goods_key": "G89149560",
+      "title": "🔥【自营 已售5000+】plus独享--（稳定双质保30天)(账密2fa发货）(12.24开通) codex已验证 可使用6.3Astra新模型",
       "category_raw": "",
-      "list_price": 55,
+      "list_price": 55.2,
       "fee_rate": 0,
       "fee_unknown": false,
       "buyer_pays_fee": false,
-      "final_price": 55,
+      "final_price": 55.2,
       "pay_mode": "rmb",
-      "stock_count": 39,
+      "stock_count": 37,
       "in_stock": true,
-      "stock_label": "库存 39",
-      "url": "https://www.16688.com.cn/goods/G32726111",
-      "goods_category_no": "C916668",
+      "stock_label": "库存 37",
+      "url": "https://www.16688.com.cn/goods/G89149560",
+      "goods_category_no": "C279850",
       "tags": [
         "质保30天",
-        "独享成品号",
-        "可开票"
+        "独享成品号"
+      ]
+    },
+    {
+      "shop_id": "s16688-s282987",
+      "shop_name": "一帆商店",
+      "platform": "16688",
+      "goods_key": "G52398398",
+      "title": "(个人独享）plus成品---（12.23耐活稳定双质保30天)（活满一个月大概率有7-30天挽留期） codex免验证 可使用6.3Astra新模型",
+      "category_raw": "",
+      "list_price": 55.2,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 55.2,
+      "pay_mode": "rmb",
+      "stock_count": 111,
+      "in_stock": true,
+      "stock_label": "库存 111",
+      "url": "https://www.16688.com.cn/goods/G52398398",
+      "goods_category_no": "C279850",
+      "tags": [
+        "质保30天",
+        "独享成品号"
       ]
     },
     {
@@ -3901,52 +3659,6 @@
       "stock_label": "库存 85",
       "url": "https://www.16688.com.cn/goods/G71783661",
       "goods_category_no": "C289257",
-      "tags": [
-        "质保30天",
-        "独享成品号"
-      ]
-    },
-    {
-      "shop_id": "s16688-s282987",
-      "shop_name": "一帆商店",
-      "platform": "16688",
-      "goods_key": "G89149560",
-      "title": "🔥【自营 已售5000+】plus独享--（稳定双质保30天)(账密2fa发货）(12.24开通) codex已验证 可使用6.3Astra新模型",
-      "category_raw": "",
-      "list_price": 55.2,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 55.2,
-      "pay_mode": "rmb",
-      "stock_count": 46,
-      "in_stock": true,
-      "stock_label": "库存 46",
-      "url": "https://www.16688.com.cn/goods/G89149560",
-      "goods_category_no": "C279850",
-      "tags": [
-        "质保30天",
-        "独享成品号"
-      ]
-    },
-    {
-      "shop_id": "s16688-s282987",
-      "shop_name": "一帆商店",
-      "platform": "16688",
-      "goods_key": "G52398398",
-      "title": "(个人独享）plus成品---（12.23耐活稳定双质保30天)（活满一个月大概率有7-30天挽留期） codex免验证 可使用6.3Astra新模型",
-      "category_raw": "",
-      "list_price": 55.2,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 55.2,
-      "pay_mode": "rmb",
-      "stock_count": 85,
-      "in_stock": true,
-      "stock_label": "库存 85",
-      "url": "https://www.16688.com.cn/goods/G52398398",
-      "goods_category_no": "C279850",
       "tags": [
         "质保30天",
         "独享成品号"
@@ -4029,52 +3741,6 @@
       "stock_label": "库存 18",
       "url": "https://www.16688.com.cn/goods/G90956631",
       "goods_category_no": "C275605",
-      "tags": [
-        "质保30天",
-        "独享成品号"
-      ]
-    },
-    {
-      "shop_id": "s16688-s986242",
-      "shop_name": "AI小店",
-      "platform": "16688",
-      "goods_key": "G30335041",
-      "title": "（源头）独享plus成品--codex免验证-带30天长效邮箱链接不烧心|22号新开通 |稳定耐活双质保30天| 活满1个月大概率有7-28天挽留期 | 账密2FA发货 | 推荐指数：⭐⭐⭐⭐⭐",
-      "category_raw": "",
-      "list_price": 56.4,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 56.4,
-      "pay_mode": "rmb",
-      "stock_count": 18,
-      "in_stock": true,
-      "stock_label": "库存 18",
-      "url": "https://www.16688.com.cn/goods/G30335041",
-      "goods_category_no": "C781382",
-      "tags": [
-        "质保30天",
-        "独享成品号"
-      ]
-    },
-    {
-      "shop_id": "s16688-s472238",
-      "shop_name": "拥抱AI",
-      "platform": "16688",
-      "goods_key": "G85594999",
-      "title": "（源头）独享plus成品--codex免验证-带30天长效邮箱链接不烧心|22号新开通 |稳定耐活双质保30天| 活满1个月大概率有7-28天挽留期 | 账密2FA发货 | 推荐指数：⭐⭐⭐⭐⭐",
-      "category_raw": "",
-      "list_price": 56.4,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 56.4,
-      "pay_mode": "rmb",
-      "stock_count": 18,
-      "in_stock": true,
-      "stock_label": "库存 18",
-      "url": "https://www.16688.com.cn/goods/G85594999",
-      "goods_category_no": "",
       "tags": [
         "质保30天",
         "独享成品号"
@@ -4196,6 +3862,144 @@
       ]
     },
     {
+      "shop_id": "16688-S394358",
+      "shop_name": "【胖东来】阿度AI超市",
+      "platform": "16688",
+      "goods_key": "G57226020",
+      "title": "(个人独享）plus成品---（12.23耐活稳定双质保30天)（活满一个月大概率有7-30天挽留期） codex免验证 可使用6.3Astra新模型",
+      "category_raw": "",
+      "list_price": 57.5,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 57.5,
+      "pay_mode": "rmb",
+      "stock_count": 114,
+      "in_stock": true,
+      "stock_label": "库存 114",
+      "url": "https://www.16688.com.cn/goods/G57226020",
+      "goods_category_no": "C291247",
+      "tags": [
+        "质保30天",
+        "独享成品号"
+      ]
+    },
+    {
+      "shop_id": "s16688-s155762",
+      "shop_name": "ai小铺",
+      "platform": "16688",
+      "goods_key": "G47253121",
+      "title": "🔥【自营 已售5000+】plus独享--（稳定双质保30天)(账密2fa发货）(12.24开通) codex已验证 可使用6.3Astra新模型",
+      "category_raw": "",
+      "list_price": 57.5,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 57.5,
+      "pay_mode": "rmb",
+      "stock_count": 37,
+      "in_stock": true,
+      "stock_label": "库存 37",
+      "url": "https://www.16688.com.cn/goods/G47253121",
+      "goods_category_no": "",
+      "tags": [
+        "质保30天",
+        "独享成品号"
+      ]
+    },
+    {
+      "shop_id": "s16688-s155762",
+      "shop_name": "ai小铺",
+      "platform": "16688",
+      "goods_key": "G18763173",
+      "title": "(个人独享）plus成品---（12.23耐活稳定双质保30天)（活满一个月大概率有7-30天挽留期） codex免验证 可使用6.3Astra新模型",
+      "category_raw": "",
+      "list_price": 57.5,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 57.5,
+      "pay_mode": "rmb",
+      "stock_count": 112,
+      "in_stock": true,
+      "stock_label": "库存 112",
+      "url": "https://www.16688.com.cn/goods/G18763173",
+      "goods_category_no": "C589460",
+      "tags": [
+        "质保30天",
+        "独享成品号"
+      ]
+    },
+    {
+      "shop_id": "s16688-s472238",
+      "shop_name": "拥抱AI",
+      "platform": "16688",
+      "goods_key": "G58283300",
+      "title": "🔥【自营 已售5000+】plus独享--（稳定双质保30天)(账密2fa发货）(12.24开通) codex已验证 可使用6.3Astra新模型",
+      "category_raw": "",
+      "list_price": 57.5,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 57.5,
+      "pay_mode": "rmb",
+      "stock_count": 37,
+      "in_stock": true,
+      "stock_label": "库存 37",
+      "url": "https://www.16688.com.cn/goods/G58283300",
+      "goods_category_no": "",
+      "tags": [
+        "质保30天",
+        "独享成品号"
+      ]
+    },
+    {
+      "shop_id": "s16688-s472238",
+      "shop_name": "拥抱AI",
+      "platform": "16688",
+      "goods_key": "G53541905",
+      "title": "(个人独享）plus成品---（12.23耐活稳定双质保30天)（活满一个月大概率有7-30天挽留期） codex免验证 可使用6.3Astra新模型",
+      "category_raw": "",
+      "list_price": 57.5,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 57.5,
+      "pay_mode": "rmb",
+      "stock_count": 111,
+      "in_stock": true,
+      "stock_label": "库存 111",
+      "url": "https://www.16688.com.cn/goods/G53541905",
+      "goods_category_no": "",
+      "tags": [
+        "质保30天",
+        "独享成品号"
+      ]
+    },
+    {
+      "shop_id": "s16688-s482487",
+      "shop_name": "AI 卡券主理人",
+      "platform": "16688",
+      "goods_key": "G34191104",
+      "title": "🔥【自营 已售5000+】plus独享--（稳定双质保30天)(账密2fa发货）(12.24开通) codex已验证 可使用6.3Astra新模型",
+      "category_raw": "",
+      "list_price": 57.5,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 57.5,
+      "pay_mode": "rmb",
+      "stock_count": 37,
+      "in_stock": true,
+      "stock_label": "库存 37",
+      "url": "https://www.16688.com.cn/goods/G34191104",
+      "goods_category_no": "C860170",
+      "tags": [
+        "质保30天",
+        "独享成品号"
+      ]
+    },
+    {
       "shop_id": "s16688-aizuidijia",
       "shop_name": "低价AI会员订阅，帮您省钱",
       "platform": "16688",
@@ -4239,29 +4043,6 @@
       "tags": []
     },
     {
-      "shop_id": "s16688-s482487",
-      "shop_name": "AI 卡券主理人",
-      "platform": "16688",
-      "goods_key": "G34191104",
-      "title": "🔥【自营 已售5000+】plus独享--（稳定双质保30天)(账密2fa发货）(12.24开通) codex已验证 可使用6.3Astra新模型",
-      "category_raw": "",
-      "list_price": 57.5,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 57.5,
-      "pay_mode": "rmb",
-      "stock_count": 46,
-      "in_stock": true,
-      "stock_label": "库存 46",
-      "url": "https://www.16688.com.cn/goods/G34191104",
-      "goods_category_no": "C860170",
-      "tags": [
-        "质保30天",
-        "独享成品号"
-      ]
-    },
-    {
       "shop_id": "16688-S278597",
       "shop_name": "薯条AI",
       "platform": "16688",
@@ -4285,29 +4066,6 @@
       ]
     },
     {
-      "shop_id": "16688-S394358",
-      "shop_name": "【胖东来】阿度AI超市",
-      "platform": "16688",
-      "goods_key": "G57226020",
-      "title": "(个人独享）plus成品---（12.23耐活稳定双质保30天)（活满一个月大概率有7-30天挽留期） codex免验证 可使用6.3Astra新模型",
-      "category_raw": "",
-      "list_price": 57.5,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 57.5,
-      "pay_mode": "rmb",
-      "stock_count": 85,
-      "in_stock": true,
-      "stock_label": "库存 85",
-      "url": "https://www.16688.com.cn/goods/G57226020",
-      "goods_category_no": "C291247",
-      "tags": [
-        "质保30天",
-        "独享成品号"
-      ]
-    },
-    {
       "shop_id": "s16688-aitopup",
       "shop_name": "AI 卡券主理人",
       "platform": "16688",
@@ -4325,98 +4083,6 @@
       "stock_label": "库存 46",
       "url": "https://www.16688.com.cn/goods/G34191104",
       "goods_category_no": "C860170",
-      "tags": [
-        "质保30天",
-        "独享成品号"
-      ]
-    },
-    {
-      "shop_id": "s16688-s155762",
-      "shop_name": "ai小铺",
-      "platform": "16688",
-      "goods_key": "G47253121",
-      "title": "🔥【自营 已售5000+】plus独享--（稳定双质保30天)(账密2fa发货）(12.24开通) codex已验证 可使用6.3Astra新模型",
-      "category_raw": "",
-      "list_price": 57.5,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 57.5,
-      "pay_mode": "rmb",
-      "stock_count": 46,
-      "in_stock": true,
-      "stock_label": "库存 46",
-      "url": "https://www.16688.com.cn/goods/G47253121",
-      "goods_category_no": "",
-      "tags": [
-        "质保30天",
-        "独享成品号"
-      ]
-    },
-    {
-      "shop_id": "s16688-s155762",
-      "shop_name": "ai小铺",
-      "platform": "16688",
-      "goods_key": "G18763173",
-      "title": "(个人独享）plus成品---（12.23耐活稳定双质保30天)（活满一个月大概率有7-30天挽留期） codex免验证 可使用6.3Astra新模型",
-      "category_raw": "",
-      "list_price": 57.5,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 57.5,
-      "pay_mode": "rmb",
-      "stock_count": 85,
-      "in_stock": true,
-      "stock_label": "库存 85",
-      "url": "https://www.16688.com.cn/goods/G18763173",
-      "goods_category_no": "C589460",
-      "tags": [
-        "质保30天",
-        "独享成品号"
-      ]
-    },
-    {
-      "shop_id": "s16688-s472238",
-      "shop_name": "拥抱AI",
-      "platform": "16688",
-      "goods_key": "G58283300",
-      "title": "🔥【自营 已售5000+】plus独享--（稳定双质保30天)(账密2fa发货）(12.24开通) codex已验证 可使用6.3Astra新模型",
-      "category_raw": "",
-      "list_price": 57.5,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 57.5,
-      "pay_mode": "rmb",
-      "stock_count": 46,
-      "in_stock": true,
-      "stock_label": "库存 46",
-      "url": "https://www.16688.com.cn/goods/G58283300",
-      "goods_category_no": "",
-      "tags": [
-        "质保30天",
-        "独享成品号"
-      ]
-    },
-    {
-      "shop_id": "s16688-s472238",
-      "shop_name": "拥抱AI",
-      "platform": "16688",
-      "goods_key": "G53541905",
-      "title": "(个人独享）plus成品---（12.23耐活稳定双质保30天)（活满一个月大概率有7-30天挽留期） codex免验证 可使用6.3Astra新模型",
-      "category_raw": "",
-      "list_price": 57.5,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 57.5,
-      "pay_mode": "rmb",
-      "stock_count": 85,
-      "in_stock": true,
-      "stock_label": "库存 85",
-      "url": "https://www.16688.com.cn/goods/G53541905",
-      "goods_category_no": "",
       "tags": [
         "质保30天",
         "独享成品号"
@@ -4602,77 +4268,6 @@
       ]
     },
     {
-      "shop_id": "s16688-s482487",
-      "shop_name": "AI 卡券主理人",
-      "platform": "16688",
-      "goods_key": "G94656170",
-      "title": "（源头）独享plus成品--codex免验证-带30天长效邮箱链接不烧心|22号新开通 |稳定耐活双质保30天| 活满1个月大概率有7-28天挽留期 | 账密2FA发货 | 推荐指数：⭐⭐⭐⭐⭐",
-      "category_raw": "",
-      "list_price": 58.75,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 58.75,
-      "pay_mode": "rmb",
-      "stock_count": 18,
-      "in_stock": true,
-      "stock_label": "库存 18",
-      "url": "https://www.16688.com.cn/goods/G94656170",
-      "goods_category_no": "C860170",
-      "tags": [
-        "质保30天",
-        "独享成品号"
-      ]
-    },
-    {
-      "shop_id": "16688-S394358",
-      "shop_name": "【胖东来】阿度AI超市",
-      "platform": "16688",
-      "goods_key": "G61129073",
-      "title": "🔥【自营】个人独享 plus老号质保封号和订阅 桌面已绑 带邮箱api  主打稳定质保30天 *自动发货*",
-      "category_raw": "",
-      "list_price": 58.75,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 58.75,
-      "pay_mode": "rmb",
-      "stock_count": 9,
-      "in_stock": true,
-      "stock_label": "库存 9",
-      "url": "https://www.16688.com.cn/goods/G61129073",
-      "goods_category_no": "C291247",
-      "tags": [
-        "质保30天",
-        "独享成品号",
-        "带邮箱",
-        "自动发货"
-      ]
-    },
-    {
-      "shop_id": "16688-S516884",
-      "shop_name": "AI数字仓/低价/稳定",
-      "platform": "16688",
-      "goods_key": "G36269841",
-      "title": "（源头）独享plus成品--codex免验证-带30天长效邮箱链接不烧心|22号新开通 |稳定耐活双质保30天| 活满1个月大概率有7-28天挽留期 | 账密2FA发货 | 推荐指数：⭐⭐⭐⭐⭐",
-      "category_raw": "",
-      "list_price": 58.75,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 58.75,
-      "pay_mode": "rmb",
-      "stock_count": 18,
-      "in_stock": true,
-      "stock_label": "库存 18",
-      "url": "https://www.16688.com.cn/goods/G36269841",
-      "goods_category_no": "C916668",
-      "tags": [
-        "质保30天",
-        "独享成品号"
-      ]
-    },
-    {
       "shop_id": "s16688-aitopup",
       "shop_name": "AI 卡券主理人",
       "platform": "16688",
@@ -4742,31 +4337,6 @@
       ]
     },
     {
-      "shop_id": "s16688-s155762",
-      "shop_name": "ai小铺",
-      "platform": "16688",
-      "goods_key": "G99519515",
-      "title": "🔥【自营】个人独享 plus老号质保封号和订阅 桌面已绑 带邮箱api  主打稳定质保30天 *自动发货*",
-      "category_raw": "",
-      "list_price": 58.75,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 58.75,
-      "pay_mode": "rmb",
-      "stock_count": 9,
-      "in_stock": true,
-      "stock_label": "库存 9",
-      "url": "https://www.16688.com.cn/goods/G99519515",
-      "goods_category_no": "C589460",
-      "tags": [
-        "质保30天",
-        "独享成品号",
-        "带邮箱",
-        "自动发货"
-      ]
-    },
-    {
       "shop_id": "s16688-s965138",
       "shop_name": "Ai小店",
       "platform": "16688",
@@ -4814,6 +4384,52 @@
       ]
     },
     {
+      "shop_id": "s16688-s545395",
+      "shop_name": "土豆AI小铺",
+      "platform": "16688",
+      "goods_key": "G80891405",
+      "title": "【自营|稳定🔥】独享成品PLUS 新号双质保25天 桌面已绑|禁止反代 自动发货",
+      "category_raw": "",
+      "list_price": 59.18,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 59.18,
+      "pay_mode": "rmb",
+      "stock_count": 4,
+      "in_stock": true,
+      "stock_label": "库存 4",
+      "url": "https://www.16688.com.cn/goods/G80891405",
+      "goods_category_no": "C148976",
+      "tags": [
+        "独享成品号",
+        "自动发货"
+      ]
+    },
+    {
+      "shop_id": "s16688-s545395",
+      "shop_name": "土豆AI小铺",
+      "platform": "16688",
+      "goods_key": "G84897485",
+      "title": "（源头）独享plus成品--codex免验证-带30天长效邮箱链接不烧心|22号新开通 |稳定耐活双质保30天| 活满1个月大概率有7-28天挽留期 | 账密2FA发货 | 推荐指数：⭐⭐⭐⭐⭐",
+      "category_raw": "",
+      "list_price": 59.4,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 59.4,
+      "pay_mode": "rmb",
+      "stock_count": 4,
+      "in_stock": true,
+      "stock_label": "库存 4",
+      "url": "https://www.16688.com.cn/goods/G84897485",
+      "goods_category_no": "C148976",
+      "tags": [
+        "质保30天",
+        "独享成品号"
+      ]
+    },
+    {
       "shop_id": "s16688-s229772",
       "shop_name": "AI创星【代理码1122】",
       "platform": "16688",
@@ -4855,6 +4471,29 @@
       "tags": []
     },
     {
+      "shop_id": "s16688-s155762",
+      "shop_name": "ai小铺",
+      "platform": "16688",
+      "goods_key": "G13556760",
+      "title": "【自营|稳定🔥】独享成品PLUS 新号双质保25天 桌面已绑|禁止反代 自动发货",
+      "category_raw": "",
+      "list_price": 60.28,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 60.28,
+      "pay_mode": "rmb",
+      "stock_count": 4,
+      "in_stock": true,
+      "stock_label": "库存 4",
+      "url": "https://www.16688.com.cn/goods/G13556760",
+      "goods_category_no": "C589460",
+      "tags": [
+        "独享成品号",
+        "自动发货"
+      ]
+    },
+    {
       "shop_id": "s16688-maxai666",
       "shop_name": "小北AI",
       "platform": "16688",
@@ -4881,23 +4520,23 @@
       "shop_id": "s16688-s155762",
       "shop_name": "ai小铺",
       "platform": "16688",
-      "goods_key": "G13556760",
-      "title": "【自营|稳定🔥】独享成品PLUS 新号双质保25天 桌面已绑|禁止反代 自动发货",
+      "goods_key": "G42020592",
+      "title": "（源头）独享plus成品--codex免验证-带30天长效邮箱链接不烧心|22号新开通 |稳定耐活双质保30天| 活满1个月大概率有7-28天挽留期 | 账密2FA发货 | 推荐指数：⭐⭐⭐⭐⭐",
       "category_raw": "",
-      "list_price": 60.28,
+      "list_price": 60.5,
       "fee_rate": 0,
       "fee_unknown": false,
       "buyer_pays_fee": false,
-      "final_price": 60.28,
+      "final_price": 60.5,
       "pay_mode": "rmb",
-      "stock_count": 4,
+      "stock_count": 2,
       "in_stock": true,
-      "stock_label": "库存 4",
-      "url": "https://www.16688.com.cn/goods/G13556760",
+      "stock_label": "库存 2",
+      "url": "https://www.16688.com.cn/goods/G42020592",
       "goods_category_no": "C589460",
       "tags": [
-        "独享成品号",
-        "自动发货"
+        "质保30天",
+        "独享成品号"
       ]
     },
     {
@@ -4986,6 +4625,28 @@
       "goods_category_no": "C936437",
       "tags": [
         "菲区"
+      ]
+    },
+    {
+      "shop_id": "s16688-s545395",
+      "shop_name": "土豆AI小铺",
+      "platform": "16688",
+      "goods_key": "G71295755",
+      "title": "质保28天独享 🐔PT Plus 🍎pay的Plus成品号JPTPlus成品号质保订阅封号plus订阅",
+      "category_raw": "",
+      "list_price": 61.56,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 61.56,
+      "pay_mode": "rmb",
+      "stock_count": 8,
+      "in_stock": true,
+      "stock_label": "库存 8",
+      "url": "https://www.16688.com.cn/goods/G71295755",
+      "goods_category_no": "C148976",
+      "tags": [
+        "独享成品号"
       ]
     },
     {
@@ -5100,10 +4761,10 @@
       ]
     },
     {
-      "shop_id": "s16688-s545395",
-      "shop_name": "土豆AI小铺",
+      "shop_id": "s16688-s488801",
+      "shop_name": "反重力Pro·Gemini·Codex全系AI源头｜对接DC261126MPHW2BXM",
       "platform": "16688",
-      "goods_key": "G71295755",
+      "goods_key": "G69751983",
       "title": "质保28天独享 🐔PT Plus 🍎pay的Plus成品号JPTPlus成品号质保订阅封号plus订阅",
       "category_raw": "",
       "list_price": 62.7,
@@ -5112,11 +4773,55 @@
       "buyer_pays_fee": false,
       "final_price": 62.7,
       "pay_mode": "rmb",
-      "stock_count": 10,
+      "stock_count": 8,
       "in_stock": true,
-      "stock_label": "库存 10",
-      "url": "https://www.16688.com.cn/goods/G71295755",
-      "goods_category_no": "C148976",
+      "stock_label": "库存 8",
+      "url": "https://www.16688.com.cn/goods/G69751983",
+      "goods_category_no": "C551566",
+      "tags": [
+        "独享成品号"
+      ]
+    },
+    {
+      "shop_id": "s16688-qyai",
+      "shop_name": "七月AI服务商",
+      "platform": "16688",
+      "goods_key": "G95041060",
+      "title": "质保28天独享 🐔PT Plus 🍎pay的Plus成品号JPTPlus成品号质保订阅封号plus订阅",
+      "category_raw": "",
+      "list_price": 62.7,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 62.7,
+      "pay_mode": "rmb",
+      "stock_count": 7,
+      "in_stock": true,
+      "stock_label": "库存 7",
+      "url": "https://www.16688.com.cn/goods/G95041060",
+      "goods_category_no": "C102558",
+      "tags": [
+        "独享成品号"
+      ]
+    },
+    {
+      "shop_id": "s16688-s472238",
+      "shop_name": "拥抱AI",
+      "platform": "16688",
+      "goods_key": "G74200174",
+      "title": "质保28天独享 🐔PT Plus 🍎pay的Plus成品号JPTPlus成品号质保订阅封号plus订阅",
+      "category_raw": "",
+      "list_price": 62.7,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 62.7,
+      "pay_mode": "rmb",
+      "stock_count": 7,
+      "in_stock": true,
+      "stock_label": "库存 7",
+      "url": "https://www.16688.com.cn/goods/G74200174",
+      "goods_category_no": "",
       "tags": [
         "独享成品号"
       ]
@@ -5161,72 +4866,6 @@
       "stock_label": "库存 10",
       "url": "https://www.16688.com.cn/goods/G45237030",
       "goods_category_no": "C235435",
-      "tags": [
-        "独享成品号"
-      ]
-    },
-    {
-      "shop_id": "s16688-s488801",
-      "shop_name": "反重力Pro·Gemini·Codex全系AI源头｜对接DC261126MPHW2BXM",
-      "platform": "16688",
-      "goods_key": "G69751983",
-      "title": "质保28天独享 🐔PT Plus 🍎pay的Plus成品号JPTPlus成品号质保订阅封号plus订阅",
-      "category_raw": "",
-      "list_price": 62.7,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 62.7,
-      "pay_mode": "rmb",
-      "stock_count": 10,
-      "in_stock": true,
-      "stock_label": "库存 10",
-      "url": "https://www.16688.com.cn/goods/G69751983",
-      "goods_category_no": "C551566",
-      "tags": [
-        "独享成品号"
-      ]
-    },
-    {
-      "shop_id": "s16688-qyai",
-      "shop_name": "七月AI服务商",
-      "platform": "16688",
-      "goods_key": "G95041060",
-      "title": "质保28天独享 🐔PT Plus 🍎pay的Plus成品号JPTPlus成品号质保订阅封号plus订阅",
-      "category_raw": "",
-      "list_price": 62.7,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 62.7,
-      "pay_mode": "rmb",
-      "stock_count": 10,
-      "in_stock": true,
-      "stock_label": "库存 10",
-      "url": "https://www.16688.com.cn/goods/G95041060",
-      "goods_category_no": "C102558",
-      "tags": [
-        "独享成品号"
-      ]
-    },
-    {
-      "shop_id": "s16688-s472238",
-      "shop_name": "拥抱AI",
-      "platform": "16688",
-      "goods_key": "G74200174",
-      "title": "质保28天独享 🐔PT Plus 🍎pay的Plus成品号JPTPlus成品号质保订阅封号plus订阅",
-      "category_raw": "",
-      "list_price": 62.7,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 62.7,
-      "pay_mode": "rmb",
-      "stock_count": 10,
-      "in_stock": true,
-      "stock_label": "库存 10",
-      "url": "https://www.16688.com.cn/goods/G74200174",
-      "goods_category_no": "",
       "tags": [
         "独享成品号"
       ]
@@ -5426,6 +5065,51 @@
       ]
     },
     {
+      "shop_id": "s16688-s545395",
+      "shop_name": "土豆AI小铺",
+      "platform": "16688",
+      "goods_key": "G81251960",
+      "title": "自营 Plus  独享越南成品号  全程质保30天订阅和封号",
+      "category_raw": "",
+      "list_price": 64.8,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 64.8,
+      "pay_mode": "rmb",
+      "stock_count": 59,
+      "in_stock": true,
+      "stock_label": "库存 59",
+      "url": "https://www.16688.com.cn/goods/G81251960",
+      "goods_category_no": "C148976",
+      "tags": [
+        "质保30天",
+        "独享成品号"
+      ]
+    },
+    {
+      "shop_id": "s16688-s545395",
+      "shop_name": "土豆AI小铺",
+      "platform": "16688",
+      "goods_key": "G68654817",
+      "title": "自营 质保30天GP Plus 月卡 印度 UPI 支持Codex 6.3Astra（超稳成品号 ）全程质保订阅和封号",
+      "category_raw": "",
+      "list_price": 64.8,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 64.8,
+      "pay_mode": "rmb",
+      "stock_count": 77,
+      "in_stock": true,
+      "stock_label": "库存 77",
+      "url": "https://www.16688.com.cn/goods/G68654817",
+      "goods_category_no": "C148976",
+      "tags": [
+        "质保30天"
+      ]
+    },
+    {
       "shop_id": "s16688-s229772",
       "shop_name": "AI创星【代理码1122】",
       "platform": "16688",
@@ -5491,6 +5175,28 @@
       "goods_category_no": "",
       "tags": [
         "菲区"
+      ]
+    },
+    {
+      "shop_id": "s16688-s843375",
+      "shop_name": "源头AI实力/招代理",
+      "platform": "16688",
+      "goods_key": "G20863228",
+      "title": "【自营·iCloud/gmail邮箱保7天/未接】Codex PLUS独享成品号gmail手搓|稳定渠道|",
+      "category_raw": "",
+      "list_price": 65,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 65,
+      "pay_mode": "rmb",
+      "stock_count": null,
+      "in_stock": true,
+      "stock_label": "在售",
+      "url": "https://www.16688.com.cn/goods/G20863228",
+      "goods_category_no": "C133446",
+      "tags": [
+        "独享成品号"
       ]
     },
     {
@@ -5561,28 +5267,6 @@
       ]
     },
     {
-      "shop_id": "s16688-s843375",
-      "shop_name": "源头AI实力/招代理",
-      "platform": "16688",
-      "goods_key": "G20863228",
-      "title": "【自营·iCloud/gmail邮箱保7天/未接】Codex PLUS独享成品号gmail手搓|稳定渠道|",
-      "category_raw": "",
-      "list_price": 65,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 65,
-      "pay_mode": "rmb",
-      "stock_count": null,
-      "in_stock": true,
-      "stock_label": "在售",
-      "url": "https://www.16688.com.cn/goods/G20863228",
-      "goods_category_no": "C133446",
-      "tags": [
-        "独享成品号"
-      ]
-    },
-    {
       "shop_id": "s16688-s155762",
       "shop_name": "ai小铺",
       "platform": "16688",
@@ -5595,9 +5279,9 @@
       "buyer_pays_fee": false,
       "final_price": 65.55,
       "pay_mode": "rmb",
-      "stock_count": 10,
+      "stock_count": 7,
       "in_stock": true,
-      "stock_label": "库存 10",
+      "stock_label": "库存 7",
       "url": "https://www.16688.com.cn/goods/G28097748",
       "goods_category_no": "C589460",
       "tags": [
@@ -5667,6 +5351,98 @@
       "stock_label": "库存 22",
       "url": "https://www.16688.com.cn/goods/G15965561",
       "goods_category_no": "C148976",
+      "tags": [
+        "质保30天",
+        "独享成品号"
+      ]
+    },
+    {
+      "shop_id": "s16688-s394476",
+      "shop_name": "AI技术源头商家秒发",
+      "platform": "16688",
+      "goods_key": "G16328744",
+      "title": "自营 Plus  独享越南成品号  全程质保30天订阅和封号",
+      "category_raw": "",
+      "list_price": 66,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 66,
+      "pay_mode": "rmb",
+      "stock_count": 59,
+      "in_stock": true,
+      "stock_label": "库存 59",
+      "url": "https://www.16688.com.cn/goods/G16328744",
+      "goods_category_no": "C343535",
+      "tags": [
+        "质保30天",
+        "独享成品号"
+      ]
+    },
+    {
+      "shop_id": "s16688-s986242",
+      "shop_name": "AI小店",
+      "platform": "16688",
+      "goods_key": "G30335041",
+      "title": "（源头）独享plus成品--codex免验证-带30天长效邮箱链接不烧心|22号新开通 |稳定耐活双质保30天| 活满1个月大概率有7-28天挽留期 | 账密2FA发货 | 推荐指数：⭐⭐⭐⭐⭐",
+      "category_raw": "",
+      "list_price": 66,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 66,
+      "pay_mode": "rmb",
+      "stock_count": 1,
+      "in_stock": true,
+      "stock_label": "库存 1",
+      "url": "https://www.16688.com.cn/goods/G30335041",
+      "goods_category_no": "C781382",
+      "tags": [
+        "质保30天",
+        "独享成品号"
+      ]
+    },
+    {
+      "shop_id": "s16688-s472238",
+      "shop_name": "拥抱AI",
+      "platform": "16688",
+      "goods_key": "G85594999",
+      "title": "（源头）独享plus成品--codex免验证-带30天长效邮箱链接不烧心|22号新开通 |稳定耐活双质保30天| 活满1个月大概率有7-28天挽留期 | 账密2FA发货 | 推荐指数：⭐⭐⭐⭐⭐",
+      "category_raw": "",
+      "list_price": 66,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 66,
+      "pay_mode": "rmb",
+      "stock_count": 1,
+      "in_stock": true,
+      "stock_label": "库存 1",
+      "url": "https://www.16688.com.cn/goods/G85594999",
+      "goods_category_no": "",
+      "tags": [
+        "质保30天",
+        "独享成品号"
+      ]
+    },
+    {
+      "shop_id": "s16688-s472238",
+      "shop_name": "拥抱AI",
+      "platform": "16688",
+      "goods_key": "G70401617",
+      "title": "自营 Plus 越南成品号支持codex 6.3Astra 独享 全程质保30天订阅和封号",
+      "category_raw": "",
+      "list_price": 66,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 66,
+      "pay_mode": "rmb",
+      "stock_count": 21,
+      "in_stock": true,
+      "stock_label": "库存 21",
+      "url": "https://www.16688.com.cn/goods/G70401617",
+      "goods_category_no": "",
       "tags": [
         "质保30天",
         "独享成品号"
@@ -5762,51 +5538,6 @@
       ]
     },
     {
-      "shop_id": "s16688-s545395",
-      "shop_name": "土豆AI小铺",
-      "platform": "16688",
-      "goods_key": "G81251960",
-      "title": "自营 Plus  独享越南成品号  全程质保30天订阅和封号",
-      "category_raw": "",
-      "list_price": 66,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 66,
-      "pay_mode": "rmb",
-      "stock_count": 59,
-      "in_stock": true,
-      "stock_label": "库存 59",
-      "url": "https://www.16688.com.cn/goods/G81251960",
-      "goods_category_no": "C148976",
-      "tags": [
-        "质保30天",
-        "独享成品号"
-      ]
-    },
-    {
-      "shop_id": "s16688-s545395",
-      "shop_name": "土豆AI小铺",
-      "platform": "16688",
-      "goods_key": "G68654817",
-      "title": "自营 质保30天GP Plus 月卡 印度 UPI 支持Codex 6.3Astra（超稳成品号 ）全程质保订阅和封号",
-      "category_raw": "",
-      "list_price": 66,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 66,
-      "pay_mode": "rmb",
-      "stock_count": 12,
-      "in_stock": true,
-      "stock_label": "库存 12",
-      "url": "https://www.16688.com.cn/goods/G68654817",
-      "goods_category_no": "C148976",
-      "tags": [
-        "质保30天"
-      ]
-    },
-    {
       "shop_id": "s16688-maxai666",
       "shop_name": "小北AI",
       "platform": "16688",
@@ -5875,52 +5606,6 @@
       ]
     },
     {
-      "shop_id": "s16688-s394476",
-      "shop_name": "AI技术源头商家秒发",
-      "platform": "16688",
-      "goods_key": "G16328744",
-      "title": "自营 Plus  独享越南成品号  全程质保30天订阅和封号",
-      "category_raw": "",
-      "list_price": 66,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 66,
-      "pay_mode": "rmb",
-      "stock_count": 59,
-      "in_stock": true,
-      "stock_label": "库存 59",
-      "url": "https://www.16688.com.cn/goods/G16328744",
-      "goods_category_no": "C343535",
-      "tags": [
-        "质保30天",
-        "独享成品号"
-      ]
-    },
-    {
-      "shop_id": "s16688-s472238",
-      "shop_name": "拥抱AI",
-      "platform": "16688",
-      "goods_key": "G70401617",
-      "title": "自营 Plus 越南成品号支持codex 6.3Astra 独享 全程质保30天订阅和封号",
-      "category_raw": "",
-      "list_price": 66,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 66,
-      "pay_mode": "rmb",
-      "stock_count": 22,
-      "in_stock": true,
-      "stock_label": "库存 22",
-      "url": "https://www.16688.com.cn/goods/G70401617",
-      "goods_category_no": "",
-      "tags": [
-        "质保30天",
-        "独享成品号"
-      ]
-    },
-    {
       "shop_id": "s16688-sole",
       "shop_name": "方糖AI",
       "platform": "16688",
@@ -5955,9 +5640,9 @@
       "buyer_pays_fee": false,
       "final_price": 66.12,
       "pay_mode": "rmb",
-      "stock_count": 10,
+      "stock_count": 8,
       "in_stock": true,
-      "stock_label": "库存 10",
+      "stock_label": "库存 8",
       "url": "https://www.16688.com.cn/goods/G80836503",
       "goods_category_no": "C343535",
       "tags": [
@@ -6043,9 +5728,9 @@
       "buyer_pays_fee": false,
       "final_price": 66.69,
       "pay_mode": "rmb",
-      "stock_count": 10,
+      "stock_count": 7,
       "in_stock": true,
-      "stock_label": "库存 10",
+      "stock_label": "库存 7",
       "url": "https://www.16688.com.cn/goods/G59187346",
       "goods_category_no": "C860170",
       "tags": [
@@ -6109,6 +5794,52 @@
       "stock_label": "在售",
       "url": "https://wzyp.cn/item/4hdas4",
       "tags": []
+    },
+    {
+      "shop_id": "s16688-s472238",
+      "shop_name": "拥抱AI",
+      "platform": "16688",
+      "goods_key": "G19028806",
+      "title": "直codex最稳渠道质保30天Plus越南实卡｜gmail邮箱独享成品号",
+      "category_raw": "",
+      "list_price": 67,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 67,
+      "pay_mode": "rmb",
+      "stock_count": 14,
+      "in_stock": true,
+      "stock_label": "库存 14",
+      "url": "https://www.16688.com.cn/goods/G19028806",
+      "goods_category_no": "",
+      "tags": [
+        "质保30天",
+        "独享成品号"
+      ]
+    },
+    {
+      "shop_id": "s16688-s472238",
+      "shop_name": "拥抱AI",
+      "platform": "16688",
+      "goods_key": "G26428095",
+      "title": "自营 Plus  独享越南成品号  全程质保30天订阅和封号",
+      "category_raw": "",
+      "list_price": 67,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 67,
+      "pay_mode": "rmb",
+      "stock_count": 59,
+      "in_stock": true,
+      "stock_label": "库存 59",
+      "url": "https://www.16688.com.cn/goods/G26428095",
+      "goods_category_no": "",
+      "tags": [
+        "质保30天",
+        "独享成品号"
+      ]
     },
     {
       "shop_id": "s16688-s412526",
@@ -6176,52 +5907,6 @@
       "url": "https://www.16688.com.cn/goods/G32209075",
       "goods_category_no": "C287381",
       "tags": [
-        "独享成品号"
-      ]
-    },
-    {
-      "shop_id": "s16688-s472238",
-      "shop_name": "拥抱AI",
-      "platform": "16688",
-      "goods_key": "G19028806",
-      "title": "直codex最稳渠道质保30天Plus越南实卡｜gmail邮箱独享成品号",
-      "category_raw": "",
-      "list_price": 67,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 67,
-      "pay_mode": "rmb",
-      "stock_count": 14,
-      "in_stock": true,
-      "stock_label": "库存 14",
-      "url": "https://www.16688.com.cn/goods/G19028806",
-      "goods_category_no": "",
-      "tags": [
-        "质保30天",
-        "独享成品号"
-      ]
-    },
-    {
-      "shop_id": "s16688-s472238",
-      "shop_name": "拥抱AI",
-      "platform": "16688",
-      "goods_key": "G26428095",
-      "title": "自营 Plus  独享越南成品号  全程质保30天订阅和封号",
-      "category_raw": "",
-      "list_price": 67,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 67,
-      "pay_mode": "rmb",
-      "stock_count": 59,
-      "in_stock": true,
-      "stock_label": "库存 59",
-      "url": "https://www.16688.com.cn/goods/G26428095",
-      "goods_category_no": "",
-      "tags": [
-        "质保30天",
         "独享成品号"
       ]
     },
@@ -6475,9 +6160,9 @@
       "buyer_pays_fee": false,
       "final_price": 68.04,
       "pay_mode": "rmb",
-      "stock_count": 53,
+      "stock_count": 52,
       "in_stock": true,
-      "stock_label": "库存 53",
+      "stock_label": "库存 52",
       "url": "https://www.16688.com.cn/goods/G93497982",
       "goods_category_no": "C148976",
       "tags": [
@@ -6711,6 +6396,52 @@
       ]
     },
     {
+      "shop_id": "16688-S516884",
+      "shop_name": "AI数字仓/低价/稳定",
+      "platform": "16688",
+      "goods_key": "G36269841",
+      "title": "（源头）独享plus成品--codex免验证-带30天长效邮箱链接不烧心|22号新开通 |稳定耐活双质保30天| 活满1个月大概率有7-28天挽留期 | 账密2FA发货 | 推荐指数：⭐⭐⭐⭐⭐",
+      "category_raw": "",
+      "list_price": 68.75,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 68.75,
+      "pay_mode": "rmb",
+      "stock_count": 3,
+      "in_stock": true,
+      "stock_label": "库存 3",
+      "url": "https://www.16688.com.cn/goods/G36269841",
+      "goods_category_no": "C916668",
+      "tags": [
+        "质保30天",
+        "独享成品号"
+      ]
+    },
+    {
+      "shop_id": "s16688-s482487",
+      "shop_name": "AI 卡券主理人",
+      "platform": "16688",
+      "goods_key": "G94656170",
+      "title": "（源头）独享plus成品--codex免验证-带30天长效邮箱链接不烧心|22号新开通 |稳定耐活双质保30天| 活满1个月大概率有7-28天挽留期 | 账密2FA发货 | 推荐指数：⭐⭐⭐⭐⭐",
+      "category_raw": "",
+      "list_price": 68.75,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 68.75,
+      "pay_mode": "rmb",
+      "stock_count": 1,
+      "in_stock": true,
+      "stock_label": "库存 1",
+      "url": "https://www.16688.com.cn/goods/G94656170",
+      "goods_category_no": "C860170",
+      "tags": [
+        "质保30天",
+        "独享成品号"
+      ]
+    },
+    {
       "shop_id": "s16688-llidme",
       "shop_name": "出海账号底价批发 对接：LLID",
       "platform": "16688",
@@ -6767,11 +6498,34 @@
       "buyer_pays_fee": false,
       "final_price": 69.3,
       "pay_mode": "rmb",
-      "stock_count": 53,
+      "stock_count": 52,
       "in_stock": true,
-      "stock_label": "库存 53",
+      "stock_label": "库存 52",
       "url": "https://www.16688.com.cn/goods/G61962326",
       "goods_category_no": "C802634",
+      "tags": [
+        "质保30天",
+        "日区"
+      ]
+    },
+    {
+      "shop_id": "s16688-s472238",
+      "shop_name": "拥抱AI",
+      "platform": "16688",
+      "goods_key": "G78709731",
+      "title": "质保30天GP Plus 月卡  日本实卡 用日本IP  支持Codex （超稳成品号 ）质保订阅",
+      "category_raw": "",
+      "list_price": 69.3,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 69.3,
+      "pay_mode": "rmb",
+      "stock_count": 52,
+      "in_stock": true,
+      "stock_label": "库存 52",
+      "url": "https://www.16688.com.cn/goods/G78709731",
+      "goods_category_no": "",
       "tags": [
         "质保30天",
         "日区"
@@ -6817,29 +6571,6 @@
       "in_stock": true,
       "stock_label": "库存 53",
       "url": "https://www.16688.com.cn/goods/G48519946",
-      "goods_category_no": "",
-      "tags": [
-        "质保30天",
-        "日区"
-      ]
-    },
-    {
-      "shop_id": "s16688-s472238",
-      "shop_name": "拥抱AI",
-      "platform": "16688",
-      "goods_key": "G78709731",
-      "title": "质保30天GP Plus 月卡  日本实卡 用日本IP  支持Codex （超稳成品号 ）质保订阅",
-      "category_raw": "",
-      "list_price": 69.3,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 69.3,
-      "pay_mode": "rmb",
-      "stock_count": 53,
-      "in_stock": true,
-      "stock_label": "库存 53",
-      "url": "https://www.16688.com.cn/goods/G78709731",
       "goods_category_no": "",
       "tags": [
         "质保30天",
@@ -7154,9 +6885,9 @@
       "buyer_pays_fee": false,
       "final_price": 71,
       "pay_mode": "rmb",
-      "stock_count": 10,
+      "stock_count": 8,
       "in_stock": true,
-      "stock_label": "库存 10",
+      "stock_label": "库存 8",
       "url": "https://www.16688.com.cn/goods/G55953028",
       "goods_category_no": "C291247",
       "tags": [
@@ -7176,15 +6907,37 @@
       "buyer_pays_fee": false,
       "final_price": 71,
       "pay_mode": "rmb",
-      "stock_count": 6,
+      "stock_count": 5,
       "in_stock": true,
-      "stock_label": "库存 6",
+      "stock_label": "库存 5",
       "url": "https://www.16688.com.cn/goods/G35789321",
       "goods_category_no": "",
       "tags": [
         "质保30天",
         "独享成品号",
         "可开票"
+      ]
+    },
+    {
+      "shop_id": "s16688-s541072",
+      "shop_name": "小猫猫ai",
+      "platform": "16688",
+      "goods_key": "G26604940",
+      "title": "质保28天独享 🐔PT Plus 🍎pay的Plus成品号JPTPlus成品号质保订阅封号plus订阅",
+      "category_raw": "",
+      "list_price": 71.25,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 71.25,
+      "pay_mode": "rmb",
+      "stock_count": 7,
+      "in_stock": true,
+      "stock_label": "库存 7",
+      "url": "https://www.16688.com.cn/goods/G26604940",
+      "goods_category_no": "",
+      "tags": [
+        "独享成品号"
       ]
     },
     {
@@ -7210,28 +6963,6 @@
       ]
     },
     {
-      "shop_id": "s16688-s541072",
-      "shop_name": "小猫猫ai",
-      "platform": "16688",
-      "goods_key": "G26604940",
-      "title": "质保28天独享 🐔PT Plus 🍎pay的Plus成品号JPTPlus成品号质保订阅封号plus订阅",
-      "category_raw": "",
-      "list_price": 71.25,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 71.25,
-      "pay_mode": "rmb",
-      "stock_count": 10,
-      "in_stock": true,
-      "stock_label": "库存 10",
-      "url": "https://www.16688.com.cn/goods/G26604940",
-      "goods_category_no": "",
-      "tags": [
-        "独享成品号"
-      ]
-    },
-    {
       "shop_id": "s16688-newbee",
       "shop_name": "AI普渡大师的店铺（安富佳文化出海扶持的AI店3）",
       "platform": "16688",
@@ -7250,6 +6981,52 @@
       "url": "https://www.16688.com.cn/goods/G65309026",
       "goods_category_no": "C782715",
       "tags": [
+        "独享成品号"
+      ]
+    },
+    {
+      "shop_id": "s16688-susuai",
+      "shop_name": "速速上车ai源头专卖——缺货点击进店选购其他渠道——应有尽有",
+      "platform": "16688",
+      "goods_key": "G16928212",
+      "title": "直登codex（双质保）Plus质保30天越南实卡新渠道gmail邮箱个人独享成品号",
+      "category_raw": "",
+      "list_price": 71.5,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 71.5,
+      "pay_mode": "rmb",
+      "stock_count": 9,
+      "in_stock": true,
+      "stock_label": "库存 9",
+      "url": "https://www.16688.com.cn/goods/G16928212",
+      "goods_category_no": "C943180",
+      "tags": [
+        "质保30天",
+        "独享成品号"
+      ]
+    },
+    {
+      "shop_id": "s16688-s155762",
+      "shop_name": "ai小铺",
+      "platform": "16688",
+      "goods_key": "G17702321",
+      "title": "直登codex（双质保）Plus质保30天越南实卡新渠道gmail邮箱个人独享成品号",
+      "category_raw": "",
+      "list_price": 71.5,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 71.5,
+      "pay_mode": "rmb",
+      "stock_count": 9,
+      "in_stock": true,
+      "stock_label": "库存 9",
+      "url": "https://www.16688.com.cn/goods/G17702321",
+      "goods_category_no": "C589460",
+      "tags": [
+        "质保30天",
         "独享成品号"
       ]
     },
@@ -7292,29 +7069,6 @@
       "url": "https://www.16688.com.cn/goods/G60699322",
       "goods_category_no": "C405126",
       "tags": []
-    },
-    {
-      "shop_id": "s16688-susuai",
-      "shop_name": "速速上车ai源头专卖——缺货点击进店选购其他渠道——应有尽有",
-      "platform": "16688",
-      "goods_key": "G16928212",
-      "title": "直登codex（双质保）Plus质保30天越南实卡新渠道gmail邮箱个人独享成品号",
-      "category_raw": "",
-      "list_price": 71.5,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 71.5,
-      "pay_mode": "rmb",
-      "stock_count": 12,
-      "in_stock": true,
-      "stock_label": "库存 12",
-      "url": "https://www.16688.com.cn/goods/G16928212",
-      "goods_category_no": "C943180",
-      "tags": [
-        "质保30天",
-        "独享成品号"
-      ]
     },
     {
       "shop_id": "s16688-maxai666",
@@ -7386,29 +7140,6 @@
       ]
     },
     {
-      "shop_id": "s16688-s155762",
-      "shop_name": "ai小铺",
-      "platform": "16688",
-      "goods_key": "G17702321",
-      "title": "直登codex（双质保）Plus质保30天越南实卡新渠道gmail邮箱个人独享成品号",
-      "category_raw": "",
-      "list_price": 71.5,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 71.5,
-      "pay_mode": "rmb",
-      "stock_count": 12,
-      "in_stock": true,
-      "stock_label": "库存 12",
-      "url": "https://www.16688.com.cn/goods/G17702321",
-      "goods_category_no": "C589460",
-      "tags": [
-        "质保30天",
-        "独享成品号"
-      ]
-    },
-    {
       "shop_id": "s16688-djpz",
       "shop_name": "独家铺子",
       "platform": "16688",
@@ -7421,9 +7152,9 @@
       "buyer_pays_fee": false,
       "final_price": 71.75,
       "pay_mode": "rmb",
-      "stock_count": 12,
+      "stock_count": 77,
       "in_stock": true,
-      "stock_label": "库存 12",
+      "stock_label": "库存 77",
       "url": "https://www.16688.com.cn/goods/G20617041",
       "goods_category_no": "C221066",
       "tags": [
@@ -7450,6 +7181,52 @@
       "goods_category_no": "C865684",
       "tags": [
         "质保30天"
+      ]
+    },
+    {
+      "shop_id": "s16688-s155762",
+      "shop_name": "ai小铺",
+      "platform": "16688",
+      "goods_key": "G62116913",
+      "title": "自营 Plus  独享越南成品号  全程质保30天订阅和封号",
+      "category_raw": "",
+      "list_price": 72,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 72,
+      "pay_mode": "rmb",
+      "stock_count": 59,
+      "in_stock": true,
+      "stock_label": "库存 59",
+      "url": "https://www.16688.com.cn/goods/G62116913",
+      "goods_category_no": "C589460",
+      "tags": [
+        "质保30天",
+        "独享成品号"
+      ]
+    },
+    {
+      "shop_id": "s16688-s986242",
+      "shop_name": "AI小店",
+      "platform": "16688",
+      "goods_key": "G97401780",
+      "title": "自营 Plus  独享越南成品号  全程质保30天订阅和封号",
+      "category_raw": "",
+      "list_price": 72,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 72,
+      "pay_mode": "rmb",
+      "stock_count": 59,
+      "in_stock": true,
+      "stock_label": "库存 59",
+      "url": "https://www.16688.com.cn/goods/G97401780",
+      "goods_category_no": "C781382",
+      "tags": [
+        "质保30天",
+        "独享成品号"
       ]
     },
     {
@@ -7546,52 +7323,6 @@
       "shop_id": "s16688-s155762",
       "shop_name": "ai小铺",
       "platform": "16688",
-      "goods_key": "G62116913",
-      "title": "自营 Plus  独享越南成品号  全程质保30天订阅和封号",
-      "category_raw": "",
-      "list_price": 72,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 72,
-      "pay_mode": "rmb",
-      "stock_count": 59,
-      "in_stock": true,
-      "stock_label": "库存 59",
-      "url": "https://www.16688.com.cn/goods/G62116913",
-      "goods_category_no": "C589460",
-      "tags": [
-        "质保30天",
-        "独享成品号"
-      ]
-    },
-    {
-      "shop_id": "s16688-s986242",
-      "shop_name": "AI小店",
-      "platform": "16688",
-      "goods_key": "G97401780",
-      "title": "自营 Plus  独享越南成品号  全程质保30天订阅和封号",
-      "category_raw": "",
-      "list_price": 72,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 72,
-      "pay_mode": "rmb",
-      "stock_count": 59,
-      "in_stock": true,
-      "stock_label": "库存 59",
-      "url": "https://www.16688.com.cn/goods/G97401780",
-      "goods_category_no": "C781382",
-      "tags": [
-        "质保30天",
-        "独享成品号"
-      ]
-    },
-    {
-      "shop_id": "s16688-s155762",
-      "shop_name": "ai小铺",
-      "platform": "16688",
       "goods_key": "G70070379",
       "title": "质保30天GP Plus 月卡  日本实卡 用日本IP  支持Codex （超稳成品号 ）质保订阅",
       "category_raw": "",
@@ -7601,9 +7332,9 @@
       "buyer_pays_fee": false,
       "final_price": 72.45,
       "pay_mode": "rmb",
-      "stock_count": 53,
+      "stock_count": 52,
       "in_stock": true,
-      "stock_label": "库存 53",
+      "stock_label": "库存 52",
       "url": "https://www.16688.com.cn/goods/G70070379",
       "goods_category_no": "C589460",
       "tags": [
@@ -7809,9 +7540,9 @@
       "buyer_pays_fee": false,
       "final_price": 73,
       "pay_mode": "rmb",
-      "stock_count": 11,
+      "stock_count": 10,
       "in_stock": true,
-      "stock_label": "库存 11",
+      "stock_label": "库存 10",
       "url": "https://www.16688.com.cn/goods/G55461798",
       "goods_category_no": "",
       "tags": [
@@ -7882,53 +7613,6 @@
       "stock_label": "库存 59",
       "url": "https://www.16688.com.cn/goods/G87750542",
       "goods_category_no": "C340565",
-      "tags": [
-        "质保30天",
-        "独享成品号"
-      ]
-    },
-    {
-      "shop_id": "s16688-s545395",
-      "shop_name": "土豆AI小铺",
-      "platform": "16688",
-      "goods_key": "G45648806",
-      "title": "【直登codex】 质保30天plus｜个人独享成品号 （可开发票）",
-      "category_raw": "",
-      "list_price": 73.44,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 73.44,
-      "pay_mode": "rmb",
-      "stock_count": 6,
-      "in_stock": true,
-      "stock_label": "库存 6",
-      "url": "https://www.16688.com.cn/goods/G45648806",
-      "goods_category_no": "C148976",
-      "tags": [
-        "质保30天",
-        "独享成品号",
-        "可开票"
-      ]
-    },
-    {
-      "shop_id": "s16688-s545395",
-      "shop_name": "土豆AI小铺",
-      "platform": "16688",
-      "goods_key": "G81034138",
-      "title": "（直登codex）双保30天plus 独享稳定成品号",
-      "category_raw": "",
-      "list_price": 73.44,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 73.44,
-      "pay_mode": "rmb",
-      "stock_count": 11,
-      "in_stock": true,
-      "stock_label": "库存 11",
-      "url": "https://www.16688.com.cn/goods/G81034138",
-      "goods_category_no": "C148976",
       "tags": [
         "质保30天",
         "独享成品号"
@@ -8115,6 +7799,96 @@
       ]
     },
     {
+      "shop_id": "s16688-s379487",
+      "shop_name": "悟道啦",
+      "platform": "16688",
+      "goods_key": "G43116129",
+      "title": "自营 Plus  独享越南成品号  全程质保30天订阅和封号",
+      "category_raw": "",
+      "list_price": 75,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 75,
+      "pay_mode": "rmb",
+      "stock_count": 59,
+      "in_stock": true,
+      "stock_label": "库存 59",
+      "url": "https://www.16688.com.cn/goods/G43116129",
+      "goods_category_no": "C777766",
+      "tags": [
+        "质保30天",
+        "独享成品号"
+      ]
+    },
+    {
+      "shop_id": "s16688-s155762",
+      "shop_name": "ai小铺",
+      "platform": "16688",
+      "goods_key": "G14528649",
+      "title": "自营 质保30天GP Plus 月卡 印度 UPI 支持Codex 6.3Astra（超稳成品号 ）全程质保订阅和封号",
+      "category_raw": "",
+      "list_price": 75,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 75,
+      "pay_mode": "rmb",
+      "stock_count": 77,
+      "in_stock": true,
+      "stock_label": "库存 77",
+      "url": "https://www.16688.com.cn/goods/G14528649",
+      "goods_category_no": "C589460",
+      "tags": [
+        "质保30天"
+      ]
+    },
+    {
+      "shop_id": "s16688-s482487",
+      "shop_name": "AI 卡券主理人",
+      "platform": "16688",
+      "goods_key": "G80859367",
+      "title": "自营 Plus  独享越南成品号  全程质保30天订阅和封号",
+      "category_raw": "",
+      "list_price": 75,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 75,
+      "pay_mode": "rmb",
+      "stock_count": 59,
+      "in_stock": true,
+      "stock_label": "库存 59",
+      "url": "https://www.16688.com.cn/goods/G80859367",
+      "goods_category_no": "C860170",
+      "tags": [
+        "质保30天",
+        "独享成品号"
+      ]
+    },
+    {
+      "shop_id": "s16688-s482487",
+      "shop_name": "AI 卡券主理人",
+      "platform": "16688",
+      "goods_key": "G63100433",
+      "title": "自营 质保30天GP Plus 月卡 印度 UPI 支持Codex 6.3Astra（超稳成品号 ）全程质保订阅和封号",
+      "category_raw": "",
+      "list_price": 75,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 75,
+      "pay_mode": "rmb",
+      "stock_count": 77,
+      "in_stock": true,
+      "stock_label": "库存 77",
+      "url": "https://www.16688.com.cn/goods/G63100433",
+      "goods_category_no": "C860170",
+      "tags": [
+        "质保30天"
+      ]
+    },
+    {
       "shop_id": "s16688-s165977",
       "shop_name": "Muse老大的小点",
       "platform": "16688",
@@ -8160,29 +7934,6 @@
       ]
     },
     {
-      "shop_id": "s16688-s379487",
-      "shop_name": "悟道啦",
-      "platform": "16688",
-      "goods_key": "G43116129",
-      "title": "自营 Plus  独享越南成品号  全程质保30天订阅和封号",
-      "category_raw": "",
-      "list_price": 75,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 75,
-      "pay_mode": "rmb",
-      "stock_count": 59,
-      "in_stock": true,
-      "stock_label": "库存 59",
-      "url": "https://www.16688.com.cn/goods/G43116129",
-      "goods_category_no": "C777766",
-      "tags": [
-        "质保30天",
-        "独享成品号"
-      ]
-    },
-    {
       "shop_id": "s16688-s412526",
       "shop_name": "Free- life的AI小店",
       "platform": "16688",
@@ -8202,51 +7953,6 @@
       "goods_category_no": "C989452",
       "tags": [
         "菲区"
-      ]
-    },
-    {
-      "shop_id": "s16688-s482487",
-      "shop_name": "AI 卡券主理人",
-      "platform": "16688",
-      "goods_key": "G80859367",
-      "title": "自营 Plus  独享越南成品号  全程质保30天订阅和封号",
-      "category_raw": "",
-      "list_price": 75,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 75,
-      "pay_mode": "rmb",
-      "stock_count": 59,
-      "in_stock": true,
-      "stock_label": "库存 59",
-      "url": "https://www.16688.com.cn/goods/G80859367",
-      "goods_category_no": "C860170",
-      "tags": [
-        "质保30天",
-        "独享成品号"
-      ]
-    },
-    {
-      "shop_id": "s16688-s482487",
-      "shop_name": "AI 卡券主理人",
-      "platform": "16688",
-      "goods_key": "G63100433",
-      "title": "自营 质保30天GP Plus 月卡 印度 UPI 支持Codex 6.3Astra（超稳成品号 ）全程质保订阅和封号",
-      "category_raw": "",
-      "list_price": 75,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 75,
-      "pay_mode": "rmb",
-      "stock_count": 12,
-      "in_stock": true,
-      "stock_label": "库存 12",
-      "url": "https://www.16688.com.cn/goods/G63100433",
-      "goods_category_no": "C860170",
-      "tags": [
-        "质保30天"
       ]
     },
     {
@@ -8365,28 +8071,6 @@
       ]
     },
     {
-      "shop_id": "s16688-s155762",
-      "shop_name": "ai小铺",
-      "platform": "16688",
-      "goods_key": "G14528649",
-      "title": "自营 质保30天GP Plus 月卡 印度 UPI 支持Codex 6.3Astra（超稳成品号 ）全程质保订阅和封号",
-      "category_raw": "",
-      "list_price": 75,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 75,
-      "pay_mode": "rmb",
-      "stock_count": 12,
-      "in_stock": true,
-      "stock_label": "库存 12",
-      "url": "https://www.16688.com.cn/goods/G14528649",
-      "goods_category_no": "C589460",
-      "tags": [
-        "质保30天"
-      ]
-    },
-    {
       "shop_id": "s16688-gptai",
       "shop_name": "源头AI - Bot | 对接：team",
       "platform": "16688",
@@ -8477,6 +8161,29 @@
       ]
     },
     {
+      "shop_id": "s16688-s986242",
+      "shop_name": "AI小店",
+      "platform": "16688",
+      "goods_key": "G35089446",
+      "title": "质保30天GP Plus 月卡  日本实卡 用日本IP  支持Codex （超稳成品号 ）质保订阅",
+      "category_raw": "",
+      "list_price": 75.6,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 75.6,
+      "pay_mode": "rmb",
+      "stock_count": 52,
+      "in_stock": true,
+      "stock_label": "库存 52",
+      "url": "https://www.16688.com.cn/goods/G35089446",
+      "goods_category_no": "C781382",
+      "tags": [
+        "质保30天",
+        "日区"
+      ]
+    },
+    {
       "shop_id": "s16688-s229772",
       "shop_name": "AI创星【代理码1122】",
       "platform": "16688",
@@ -8494,29 +8201,6 @@
       "stock_label": "库存 53",
       "url": "https://www.16688.com.cn/goods/G95596513",
       "goods_category_no": "C289257",
-      "tags": [
-        "质保30天",
-        "日区"
-      ]
-    },
-    {
-      "shop_id": "s16688-s986242",
-      "shop_name": "AI小店",
-      "platform": "16688",
-      "goods_key": "G35089446",
-      "title": "质保30天GP Plus 月卡  日本实卡 用日本IP  支持Codex （超稳成品号 ）质保订阅",
-      "category_raw": "",
-      "list_price": 75.6,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 75.6,
-      "pay_mode": "rmb",
-      "stock_count": 53,
-      "in_stock": true,
-      "stock_label": "库存 53",
-      "url": "https://www.16688.com.cn/goods/G35089446",
-      "goods_category_no": "C781382",
       "tags": [
         "质保30天",
         "日区"
@@ -8623,33 +8307,11 @@
       "buyer_pays_fee": false,
       "final_price": 77,
       "pay_mode": "rmb",
-      "stock_count": 13,
+      "stock_count": 11,
       "in_stock": true,
-      "stock_label": "库存 13",
+      "stock_label": "库存 11",
       "url": "https://www.16688.com.cn/goods/G49804435",
       "goods_category_no": "C159941",
-      "tags": [
-        "菲区"
-      ]
-    },
-    {
-      "shop_id": "s16688-maxai666",
-      "shop_name": "小北AI",
-      "platform": "16688",
-      "goods_key": "G73275799",
-      "title": "菲区-plus成品号，由半价资格号开通，正规卡充，质保三十天",
-      "category_raw": "",
-      "list_price": 77,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 77,
-      "pay_mode": "rmb",
-      "stock_count": 13,
-      "in_stock": true,
-      "stock_label": "库存 13",
-      "url": "https://www.16688.com.cn/goods/G73275799",
-      "goods_category_no": "",
       "tags": [
         "菲区"
       ]
@@ -8677,6 +8339,28 @@
         "菲区",
         "带官方账单",
         "可开票"
+      ]
+    },
+    {
+      "shop_id": "s16688-maxai666",
+      "shop_name": "小北AI",
+      "platform": "16688",
+      "goods_key": "G73275799",
+      "title": "菲区-plus成品号，由半价资格号开通，正规卡充，质保三十天",
+      "category_raw": "",
+      "list_price": 77,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 77,
+      "pay_mode": "rmb",
+      "stock_count": 13,
+      "in_stock": true,
+      "stock_label": "库存 13",
+      "url": "https://www.16688.com.cn/goods/G73275799",
+      "goods_category_no": "",
+      "tags": [
+        "菲区"
       ]
     },
     {
@@ -9004,9 +8688,9 @@
       "buyer_pays_fee": false,
       "final_price": 78.75,
       "pay_mode": "rmb",
-      "stock_count": 53,
+      "stock_count": 52,
       "in_stock": true,
-      "stock_label": "库存 53",
+      "stock_label": "库存 52",
       "url": "https://www.16688.com.cn/goods/G90681447",
       "goods_category_no": "C777766",
       "tags": [
@@ -9027,9 +8711,9 @@
       "buyer_pays_fee": false,
       "final_price": 78.75,
       "pay_mode": "rmb",
-      "stock_count": 53,
+      "stock_count": 52,
       "in_stock": true,
-      "stock_label": "库存 53",
+      "stock_label": "库存 52",
       "url": "https://www.16688.com.cn/goods/G39726705",
       "goods_category_no": "C860170",
       "tags": [
@@ -9814,9 +9498,9 @@
       "buyer_pays_fee": false,
       "final_price": 83,
       "pay_mode": "rmb",
-      "stock_count": 11,
+      "stock_count": 10,
       "in_stock": true,
-      "stock_label": "库存 11",
+      "stock_label": "库存 10",
       "url": "https://www.16688.com.cn/goods/G57419987",
       "goods_category_no": "C675368",
       "tags": [
@@ -10524,6 +10208,30 @@
       ]
     },
     {
+      "shop_id": "s16688-s843375",
+      "shop_name": "源头AI实力/招代理",
+      "platform": "16688",
+      "goods_key": "G92149903",
+      "title": "【自营/越南实卡保30天/未接*M】Codex PLUS独享成品号越南gmail手搓iphone/ios pay/google pay|实卡稳定渠道|",
+      "category_raw": "",
+      "list_price": 90,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 90,
+      "pay_mode": "rmb",
+      "stock_count": null,
+      "in_stock": true,
+      "stock_label": "在售",
+      "url": "https://www.16688.com.cn/goods/G92149903",
+      "goods_category_no": "C133446",
+      "tags": [
+        "质保30天",
+        "独享成品号",
+        "iOS渠道"
+      ]
+    },
+    {
       "shop_id": "s16688-s229772",
       "shop_name": "AI创星【代理码1122】",
       "platform": "16688",
@@ -10566,30 +10274,6 @@
       "goods_category_no": "C289257",
       "tags": [
         "菲区"
-      ]
-    },
-    {
-      "shop_id": "s16688-s843375",
-      "shop_name": "源头AI实力/招代理",
-      "platform": "16688",
-      "goods_key": "G92149903",
-      "title": "【自营/越南实卡保30天/未接*M】Codex PLUS独享成品号越南gmail手搓iphone/ios pay/google pay|实卡稳定渠道|",
-      "category_raw": "",
-      "list_price": 90,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 90,
-      "pay_mode": "rmb",
-      "stock_count": null,
-      "in_stock": true,
-      "stock_label": "在售",
-      "url": "https://www.16688.com.cn/goods/G92149903",
-      "goods_category_no": "C133446",
-      "tags": [
-        "质保30天",
-        "独享成品号",
-        "iOS渠道"
       ]
     },
     {
@@ -11958,11 +11642,34 @@
       "buyer_pays_fee": false,
       "final_price": 117.42,
       "pay_mode": "rmb",
-      "stock_count": 31,
+      "stock_count": 29,
       "in_stock": true,
-      "stock_label": "库存 31",
+      "stock_label": "库存 29",
       "url": "https://www.16688.com.cn/goods/G22281931",
       "goods_category_no": "C424356",
+      "tags": [
+        "质保30天",
+        "菲区"
+      ]
+    },
+    {
+      "shop_id": "s16688-s482826",
+      "shop_name": "橘子源头AI",
+      "platform": "16688",
+      "goods_key": "G22859682",
+      "title": "Plus 质保订阅30天月卡（菲区卡充）",
+      "category_raw": "",
+      "list_price": 118,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 118,
+      "pay_mode": "rmb",
+      "stock_count": null,
+      "in_stock": true,
+      "stock_label": "在售",
+      "url": "https://www.16688.com.cn/goods/G22859682",
+      "goods_category_no": "",
       "tags": [
         "质保30天",
         "菲区"
@@ -11991,26 +11698,27 @@
       ]
     },
     {
-      "shop_id": "s16688-s482826",
-      "shop_name": "橘子源头AI",
+      "shop_id": "s16688-s155762",
+      "shop_name": "ai小铺",
       "platform": "16688",
-      "goods_key": "G22859682",
-      "title": "Plus 质保订阅30天月卡（菲区卡充）",
+      "goods_key": "G57214890",
+      "title": "【可开票】菲区plus / 一卡一冲 / 官网正价 / 直冲自己账号 / 质保订阅30天",
       "category_raw": "",
-      "list_price": 118,
+      "list_price": 118.8,
       "fee_rate": 0,
       "fee_unknown": false,
       "buyer_pays_fee": false,
-      "final_price": 118,
+      "final_price": 118.8,
       "pay_mode": "rmb",
-      "stock_count": null,
+      "stock_count": 10,
       "in_stock": true,
-      "stock_label": "在售",
-      "url": "https://www.16688.com.cn/goods/G22859682",
-      "goods_category_no": "",
+      "stock_label": "库存 10",
+      "url": "https://www.16688.com.cn/goods/G57214890",
+      "goods_category_no": "C636017",
       "tags": [
         "质保30天",
-        "菲区"
+        "菲区",
+        "可开票"
       ]
     },
     {
@@ -12033,30 +11741,6 @@
       "goods_category_no": "C758487",
       "tags": [
         "带官方账单",
-        "可开票"
-      ]
-    },
-    {
-      "shop_id": "s16688-s155762",
-      "shop_name": "ai小铺",
-      "platform": "16688",
-      "goods_key": "G57214890",
-      "title": "【可开票】菲区plus / 一卡一冲 / 官网正价 / 直冲自己账号 / 质保订阅30天",
-      "category_raw": "",
-      "list_price": 118.8,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 118.8,
-      "pay_mode": "rmb",
-      "stock_count": 12,
-      "in_stock": true,
-      "stock_label": "库存 12",
-      "url": "https://www.16688.com.cn/goods/G57214890",
-      "goods_category_no": "C636017",
-      "tags": [
-        "质保30天",
-        "菲区",
         "可开票"
       ]
     },
@@ -12180,9 +11864,9 @@
       "buyer_pays_fee": false,
       "final_price": 120.84,
       "pay_mode": "rmb",
-      "stock_count": 31,
+      "stock_count": 29,
       "in_stock": true,
-      "stock_label": "库存 31",
+      "stock_label": "库存 29",
       "url": "https://www.16688.com.cn/goods/G54117041",
       "goods_category_no": "C313107",
       "tags": [
@@ -12335,9 +12019,9 @@
       "buyer_pays_fee": false,
       "final_price": 122.04,
       "pay_mode": "rmb",
-      "stock_count": 12,
+      "stock_count": 10,
       "in_stock": true,
-      "stock_label": "库存 12",
+      "stock_label": "库存 10",
       "url": "https://www.16688.com.cn/goods/G23415538",
       "goods_category_no": "C343535",
       "tags": [
@@ -12456,6 +12140,98 @@
       ]
     },
     {
+      "shop_id": "s16688-s394476",
+      "shop_name": "AI技术源头商家秒发",
+      "platform": "16688",
+      "goods_key": "G15531986",
+      "title": "【菲区卡充】G Plus 20刀 官充 月卡 【质保订阅30天】",
+      "category_raw": "",
+      "list_price": 125.4,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 125.4,
+      "pay_mode": "rmb",
+      "stock_count": 29,
+      "in_stock": true,
+      "stock_label": "库存 29",
+      "url": "https://www.16688.com.cn/goods/G15531986",
+      "goods_category_no": "C343535",
+      "tags": [
+        "质保30天",
+        "菲区"
+      ]
+    },
+    {
+      "shop_id": "s16688-s394476",
+      "shop_name": "AI技术源头商家秒发",
+      "platform": "16688",
+      "goods_key": "G69330602",
+      "title": "【菲区卡充】G Plus 20刀 官充 月卡 【质保订阅30天】充值",
+      "category_raw": "",
+      "list_price": 125.4,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 125.4,
+      "pay_mode": "rmb",
+      "stock_count": 13,
+      "in_stock": true,
+      "stock_label": "库存 13",
+      "url": "https://www.16688.com.cn/goods/G69330602",
+      "goods_category_no": "C343535",
+      "tags": [
+        "质保30天",
+        "菲区"
+      ]
+    },
+    {
+      "shop_id": "s16688-s155762",
+      "shop_name": "ai小铺",
+      "platform": "16688",
+      "goods_key": "G18734926",
+      "title": "【菲区卡充】G Plus 20刀 官充 月卡 【质保订阅30天】",
+      "category_raw": "",
+      "list_price": 125.4,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 125.4,
+      "pay_mode": "rmb",
+      "stock_count": 29,
+      "in_stock": true,
+      "stock_label": "库存 29",
+      "url": "https://www.16688.com.cn/goods/G18734926",
+      "goods_category_no": "C636017",
+      "tags": [
+        "质保30天",
+        "菲区"
+      ]
+    },
+    {
+      "shop_id": "s16688-s526627",
+      "shop_name": "AI批发",
+      "platform": "16688",
+      "goods_key": "G34172136",
+      "title": "【菲区卡充】G Plus 20刀 官充 月卡 【质保订阅30天】",
+      "category_raw": "",
+      "list_price": 125.4,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 125.4,
+      "pay_mode": "rmb",
+      "stock_count": 29,
+      "in_stock": true,
+      "stock_label": "库存 29",
+      "url": "https://www.16688.com.cn/goods/G34172136",
+      "goods_category_no": "",
+      "tags": [
+        "质保30天",
+        "菲区"
+      ]
+    },
+    {
       "shop_id": "s16688-s713963",
       "shop_name": "小杨AI售货店",
       "platform": "16688",
@@ -12502,52 +12278,6 @@
       ]
     },
     {
-      "shop_id": "s16688-s394476",
-      "shop_name": "AI技术源头商家秒发",
-      "platform": "16688",
-      "goods_key": "G15531986",
-      "title": "【菲区卡充】G Plus 20刀 官充 月卡 【质保订阅30天】",
-      "category_raw": "",
-      "list_price": 125.4,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 125.4,
-      "pay_mode": "rmb",
-      "stock_count": 31,
-      "in_stock": true,
-      "stock_label": "库存 31",
-      "url": "https://www.16688.com.cn/goods/G15531986",
-      "goods_category_no": "C343535",
-      "tags": [
-        "质保30天",
-        "菲区"
-      ]
-    },
-    {
-      "shop_id": "s16688-s394476",
-      "shop_name": "AI技术源头商家秒发",
-      "platform": "16688",
-      "goods_key": "G69330602",
-      "title": "【菲区卡充】G Plus 20刀 官充 月卡 【质保订阅30天】充值",
-      "category_raw": "",
-      "list_price": 125.4,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 125.4,
-      "pay_mode": "rmb",
-      "stock_count": 13,
-      "in_stock": true,
-      "stock_label": "库存 13",
-      "url": "https://www.16688.com.cn/goods/G69330602",
-      "goods_category_no": "C343535",
-      "tags": [
-        "质保30天",
-        "菲区"
-      ]
-    },
-    {
       "shop_id": "s16688-s981397",
       "shop_name": "长虹AI",
       "platform": "16688",
@@ -12571,52 +12301,6 @@
       ]
     },
     {
-      "shop_id": "s16688-s155762",
-      "shop_name": "ai小铺",
-      "platform": "16688",
-      "goods_key": "G18734926",
-      "title": "【菲区卡充】G Plus 20刀 官充 月卡 【质保订阅30天】",
-      "category_raw": "",
-      "list_price": 125.4,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 125.4,
-      "pay_mode": "rmb",
-      "stock_count": 31,
-      "in_stock": true,
-      "stock_label": "库存 31",
-      "url": "https://www.16688.com.cn/goods/G18734926",
-      "goods_category_no": "C636017",
-      "tags": [
-        "质保30天",
-        "菲区"
-      ]
-    },
-    {
-      "shop_id": "s16688-s526627",
-      "shop_name": "AI批发",
-      "platform": "16688",
-      "goods_key": "G34172136",
-      "title": "【菲区卡充】G Plus 20刀 官充 月卡 【质保订阅30天】",
-      "category_raw": "",
-      "list_price": 125.4,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 125.4,
-      "pay_mode": "rmb",
-      "stock_count": 31,
-      "in_stock": true,
-      "stock_label": "库存 31",
-      "url": "https://www.16688.com.cn/goods/G34172136",
-      "goods_category_no": "",
-      "tags": [
-        "质保30天",
-        "菲区"
-      ]
-    },
-    {
       "shop_id": "s16688-iost",
       "shop_name": "零度小店",
       "platform": "16688",
@@ -12629,9 +12313,9 @@
       "buyer_pays_fee": false,
       "final_price": 126.21,
       "pay_mode": "rmb",
-      "stock_count": 7,
+      "stock_count": 5,
       "in_stock": true,
-      "stock_label": "库存 7",
+      "stock_label": "库存 5",
       "url": "https://www.16688.com.cn/goods/G23754128",
       "goods_category_no": "C755040",
       "tags": [
@@ -12757,9 +12441,9 @@
       "buyer_pays_fee": false,
       "final_price": 128.8,
       "pay_mode": "rmb",
-      "stock_count": 7,
+      "stock_count": 5,
       "in_stock": true,
-      "stock_label": "库存 7",
+      "stock_label": "库存 5",
       "url": "https://www.16688.com.cn/goods/G28653939",
       "goods_category_no": "",
       "tags": [
@@ -12827,13 +12511,36 @@
       "buyer_pays_fee": false,
       "final_price": 130,
       "pay_mode": "rmb",
-      "stock_count": 39,
+      "stock_count": 37,
       "in_stock": true,
-      "stock_label": "库存 39",
+      "stock_label": "库存 37",
       "url": "https://www.16688.com.cn/goods/G30314687",
       "goods_category_no": "C364018",
       "tags": [
         "自动发货"
+      ]
+    },
+    {
+      "shop_id": "s16688-s986242",
+      "shop_name": "AI小店",
+      "platform": "16688",
+      "goods_key": "G32497248",
+      "title": "【plus官方直冲】（质保一个月订阅）带官方发票账单 充值个人账号-可开票-可自助升级高等级套餐",
+      "category_raw": "",
+      "list_price": 130.56,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 130.56,
+      "pay_mode": "rmb",
+      "stock_count": 5,
+      "in_stock": true,
+      "stock_label": "库存 5",
+      "url": "https://www.16688.com.cn/goods/G32497248",
+      "goods_category_no": "C660026",
+      "tags": [
+        "带官方账单",
+        "可开票"
       ]
     },
     {
@@ -12854,29 +12561,6 @@
       "stock_label": "库存 7",
       "url": "https://www.16688.com.cn/goods/G28507125",
       "goods_category_no": "C100362",
-      "tags": [
-        "带官方账单",
-        "可开票"
-      ]
-    },
-    {
-      "shop_id": "s16688-s986242",
-      "shop_name": "AI小店",
-      "platform": "16688",
-      "goods_key": "G32497248",
-      "title": "【plus官方直冲】（质保一个月订阅）带官方发票账单 充值个人账号-可开票-可自助升级高等级套餐",
-      "category_raw": "",
-      "list_price": 130.56,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 130.56,
-      "pay_mode": "rmb",
-      "stock_count": 7,
-      "in_stock": true,
-      "stock_label": "库存 7",
-      "url": "https://www.16688.com.cn/goods/G32497248",
-      "goods_category_no": "C660026",
       "tags": [
         "带官方账单",
         "可开票"
@@ -12926,6 +12610,28 @@
         "质保30天",
         "美区",
         "iOS渠道"
+      ]
+    },
+    {
+      "shop_id": "s16688-s295083",
+      "shop_name": "海帆科技",
+      "platform": "16688",
+      "goods_key": "G79753726",
+      "title": "Plus官方卡充月卡(质保一个月)-自动发货(24h全自动充值)",
+      "category_raw": "",
+      "list_price": 132,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 132,
+      "pay_mode": "rmb",
+      "stock_count": 5,
+      "in_stock": true,
+      "stock_label": "库存 5",
+      "url": "https://www.16688.com.cn/goods/G79753726",
+      "goods_category_no": "C322992",
+      "tags": [
+        "自动发货"
       ]
     },
     {
@@ -13022,28 +12728,6 @@
       ]
     },
     {
-      "shop_id": "s16688-s295083",
-      "shop_name": "海帆科技",
-      "platform": "16688",
-      "goods_key": "G79753726",
-      "title": "Plus官方卡充月卡(质保一个月)-自动发货(24h全自动充值)",
-      "category_raw": "",
-      "list_price": 132,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 132,
-      "pay_mode": "rmb",
-      "stock_count": 5,
-      "in_stock": true,
-      "stock_label": "库存 5",
-      "url": "https://www.16688.com.cn/goods/G79753726",
-      "goods_category_no": "C322992",
-      "tags": [
-        "自动发货"
-      ]
-    },
-    {
       "shop_id": "s16688-s627299",
       "shop_name": "AI杂货铺",
       "platform": "16688",
@@ -13056,9 +12740,9 @@
       "buyer_pays_fee": false,
       "final_price": 133.9,
       "pay_mode": "rmb",
-      "stock_count": 7,
+      "stock_count": 6,
       "in_stock": true,
-      "stock_label": "库存 7",
+      "stock_label": "库存 6",
       "url": "https://www.16688.com.cn/goods/G76466876",
       "goods_category_no": "C424356",
       "tags": [
@@ -13142,9 +12826,9 @@
       "buyer_pays_fee": false,
       "final_price": 134.51,
       "pay_mode": "rmb",
-      "stock_count": 33,
+      "stock_count": 12,
       "in_stock": true,
-      "stock_label": "库存 33",
+      "stock_label": "库存 12",
       "url": "https://www.16688.com.cn/goods/G58027664",
       "goods_category_no": "C334289",
       "tags": [
@@ -13237,9 +12921,9 @@
       "buyer_pays_fee": false,
       "final_price": 136.8,
       "pay_mode": "rmb",
-      "stock_count": 31,
+      "stock_count": 29,
       "in_stock": true,
-      "stock_label": "库存 31",
+      "stock_label": "库存 29",
       "url": "https://www.16688.com.cn/goods/G94440514",
       "goods_category_no": "",
       "tags": [
@@ -13260,9 +12944,9 @@
       "buyer_pays_fee": false,
       "final_price": 136.8,
       "pay_mode": "rmb",
-      "stock_count": 31,
+      "stock_count": 29,
       "in_stock": true,
-      "stock_label": "库存 31",
+      "stock_label": "库存 29",
       "url": "https://www.16688.com.cn/goods/G77267127",
       "goods_category_no": "C660026",
       "tags": [
@@ -13359,6 +13043,29 @@
       "tags": []
     },
     {
+      "shop_id": "s16688-k4399",
+      "shop_name": "蓝博ai",
+      "platform": "16688",
+      "goods_key": "G50967153",
+      "title": "【菲区卡充】G Plus 20刀 官充 月卡 【质保订阅30天】",
+      "category_raw": "",
+      "list_price": 138,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 138,
+      "pay_mode": "rmb",
+      "stock_count": 29,
+      "in_stock": true,
+      "stock_label": "库存 29",
+      "url": "https://www.16688.com.cn/goods/G50967153",
+      "goods_category_no": "C412451",
+      "tags": [
+        "质保30天",
+        "菲区"
+      ]
+    },
+    {
       "shop_id": "s16688-s229772",
       "shop_name": "AI创星【代理码1122】",
       "platform": "16688",
@@ -13378,29 +13085,6 @@
       "goods_category_no": "C100362",
       "tags": [
         "质保30天"
-      ]
-    },
-    {
-      "shop_id": "s16688-k4399",
-      "shop_name": "蓝博ai",
-      "platform": "16688",
-      "goods_key": "G50967153",
-      "title": "【菲区卡充】G Plus 20刀 官充 月卡 【质保订阅30天】",
-      "category_raw": "",
-      "list_price": 138,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 138,
-      "pay_mode": "rmb",
-      "stock_count": 31,
-      "in_stock": true,
-      "stock_label": "库存 31",
-      "url": "https://www.16688.com.cn/goods/G50967153",
-      "goods_category_no": "C412451",
-      "tags": [
-        "质保30天",
-        "菲区"
       ]
     },
     {
@@ -13440,11 +13124,35 @@
       "buyer_pays_fee": false,
       "final_price": 140.4,
       "pay_mode": "rmb",
-      "stock_count": 7,
+      "stock_count": 6,
       "in_stock": true,
-      "stock_label": "库存 7",
+      "stock_label": "库存 6",
       "url": "https://www.16688.com.cn/goods/G18056448",
       "goods_category_no": "C313107",
+      "tags": [
+        "质保30天",
+        "美区",
+        "iOS渠道"
+      ]
+    },
+    {
+      "shop_id": "s16688-s155762",
+      "shop_name": "ai小铺",
+      "platform": "16688",
+      "goods_key": "G18586871",
+      "title": "【iOS美区】G Plus 20美金月卡官方充值 质保订阅30天【正规实付】",
+      "category_raw": "",
+      "list_price": 140.91,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 140.91,
+      "pay_mode": "rmb",
+      "stock_count": 32,
+      "in_stock": true,
+      "stock_label": "库存 32",
+      "url": "https://www.16688.com.cn/goods/G18586871",
+      "goods_category_no": "C775380",
       "tags": [
         "质保30天",
         "美区",
@@ -13524,30 +13232,6 @@
       ]
     },
     {
-      "shop_id": "s16688-s155762",
-      "shop_name": "ai小铺",
-      "platform": "16688",
-      "goods_key": "G18586871",
-      "title": "【iOS美区】G Plus 20美金月卡官方充值 质保订阅30天【正规实付】",
-      "category_raw": "",
-      "list_price": 140.91,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 140.91,
-      "pay_mode": "rmb",
-      "stock_count": 33,
-      "in_stock": true,
-      "stock_label": "库存 33",
-      "url": "https://www.16688.com.cn/goods/G18586871",
-      "goods_category_no": "C775380",
-      "tags": [
-        "质保30天",
-        "美区",
-        "iOS渠道"
-      ]
-    },
-    {
       "shop_id": "s16688-s515788",
       "shop_name": "明月清风",
       "platform": "16688",
@@ -13583,35 +13267,11 @@
       "buyer_pays_fee": false,
       "final_price": 143,
       "pay_mode": "rmb",
-      "stock_count": 7,
+      "stock_count": 6,
       "in_stock": true,
-      "stock_label": "库存 7",
+      "stock_label": "库存 6",
       "url": "https://www.16688.com.cn/goods/G41871497",
       "goods_category_no": "C343535",
-      "tags": [
-        "质保30天",
-        "美区",
-        "iOS渠道"
-      ]
-    },
-    {
-      "shop_id": "s16688-s981397",
-      "shop_name": "长虹AI",
-      "platform": "16688",
-      "goods_key": "G49281997",
-      "title": "【IOS美区】G Plus 官充 月卡【质保订阅30天】",
-      "category_raw": "",
-      "list_price": 143,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 143,
-      "pay_mode": "rmb",
-      "stock_count": 7,
-      "in_stock": true,
-      "stock_label": "库存 7",
-      "url": "https://www.16688.com.cn/goods/G49281997",
-      "goods_category_no": "C235435",
       "tags": [
         "质保30天",
         "美区",
@@ -13631,9 +13291,9 @@
       "buyer_pays_fee": false,
       "final_price": 143,
       "pay_mode": "rmb",
-      "stock_count": 7,
+      "stock_count": 6,
       "in_stock": true,
-      "stock_label": "库存 7",
+      "stock_label": "库存 6",
       "url": "https://www.16688.com.cn/goods/G40425122",
       "goods_category_no": "C636017",
       "tags": [
@@ -13665,6 +13325,30 @@
         "美区",
         "iOS渠道",
         "可开票"
+      ]
+    },
+    {
+      "shop_id": "s16688-s981397",
+      "shop_name": "长虹AI",
+      "platform": "16688",
+      "goods_key": "G49281997",
+      "title": "【IOS美区】G Plus 官充 月卡【质保订阅30天】",
+      "category_raw": "",
+      "list_price": 143,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 143,
+      "pay_mode": "rmb",
+      "stock_count": 7,
+      "in_stock": true,
+      "stock_label": "库存 7",
+      "url": "https://www.16688.com.cn/goods/G49281997",
+      "goods_category_no": "C235435",
+      "tags": [
+        "质保30天",
+        "美区",
+        "iOS渠道"
       ]
     },
     {
@@ -13746,9 +13430,9 @@
       "buyer_pays_fee": false,
       "final_price": 145.6,
       "pay_mode": "rmb",
-      "stock_count": 7,
+      "stock_count": 6,
       "in_stock": true,
-      "stock_label": "库存 7",
+      "stock_label": "库存 6",
       "url": "https://www.16688.com.cn/goods/G41100427",
       "goods_category_no": "C593343",
       "tags": [
@@ -14040,6 +13724,30 @@
       "tags": []
     },
     {
+      "shop_id": "s16688-k4399",
+      "shop_name": "蓝博ai",
+      "platform": "16688",
+      "goods_key": "G43071544",
+      "title": "【IOS美区】G Plus 官充 月卡【质保订阅30天】",
+      "category_raw": "",
+      "list_price": 156,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 156,
+      "pay_mode": "rmb",
+      "stock_count": 6,
+      "in_stock": true,
+      "stock_label": "库存 6",
+      "url": "https://www.16688.com.cn/goods/G43071544",
+      "goods_category_no": "C412451",
+      "tags": [
+        "质保30天",
+        "美区",
+        "iOS渠道"
+      ]
+    },
+    {
       "shop_id": "s16688-s229772",
       "shop_name": "AI创星【代理码1122】",
       "platform": "16688",
@@ -14107,30 +13815,6 @@
       "url": "https://www.16688.com.cn/goods/G39010550",
       "goods_category_no": "C100362",
       "tags": [
-        "iOS渠道"
-      ]
-    },
-    {
-      "shop_id": "s16688-k4399",
-      "shop_name": "蓝博ai",
-      "platform": "16688",
-      "goods_key": "G43071544",
-      "title": "【IOS美区】G Plus 官充 月卡【质保订阅30天】",
-      "category_raw": "",
-      "list_price": 156,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 156,
-      "pay_mode": "rmb",
-      "stock_count": 7,
-      "in_stock": true,
-      "stock_label": "库存 7",
-      "url": "https://www.16688.com.cn/goods/G43071544",
-      "goods_category_no": "C412451",
-      "tags": [
-        "质保30天",
-        "美区",
         "iOS渠道"
       ]
     },
@@ -14852,6 +14536,28 @@
       "tags": []
     },
     {
+      "shop_id": "s16688-s545395",
+      "shop_name": "土豆AI小铺",
+      "platform": "16688",
+      "goods_key": "G93590484",
+      "title": "G PLUS独享成品号.质保15天",
+      "category_raw": "",
+      "list_price": 30.8,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 30.8,
+      "pay_mode": "rmb",
+      "stock_count": 0,
+      "in_stock": false,
+      "stock_label": "缺货",
+      "url": "https://www.16688.com.cn/goods/G93590484",
+      "goods_category_no": "C148976",
+      "tags": [
+        "独享成品号"
+      ]
+    },
+    {
       "shop_id": "ldxp-aishop86",
       "shop_name": "AI小店",
       "platform": "ldxp",
@@ -14890,26 +14596,6 @@
       "tags": []
     },
     {
-      "shop_id": "s16688-s229772",
-      "shop_name": "AI创星【代理码1122】",
-      "platform": "16688",
-      "goods_key": "G87673081",
-      "title": "[越南Visa/Master渠道]G PLUS未绑plus成品号",
-      "category_raw": "",
-      "list_price": 32.2,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 32.2,
-      "pay_mode": "rmb",
-      "stock_count": 0,
-      "in_stock": false,
-      "stock_label": "缺货",
-      "url": "https://www.16688.com.cn/goods/G87673081",
-      "goods_category_no": "C289257",
-      "tags": []
-    },
-    {
       "shop_id": "s16688-s282987",
       "shop_name": "一帆商店",
       "platform": "16688",
@@ -14927,6 +14613,26 @@
       "stock_label": "缺货",
       "url": "https://www.16688.com.cn/goods/G85431696",
       "goods_category_no": "",
+      "tags": []
+    },
+    {
+      "shop_id": "s16688-s229772",
+      "shop_name": "AI创星【代理码1122】",
+      "platform": "16688",
+      "goods_key": "G87673081",
+      "title": "[越南Visa/Master渠道]G PLUS未绑plus成品号",
+      "category_raw": "",
+      "list_price": 32.2,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 32.2,
+      "pay_mode": "rmb",
+      "stock_count": 0,
+      "in_stock": false,
+      "stock_label": "缺货",
+      "url": "https://www.16688.com.cn/goods/G87673081",
+      "goods_category_no": "C289257",
       "tags": []
     },
     {
@@ -14970,29 +14676,6 @@
       "tags": []
     },
     {
-      "shop_id": "s16688-s185834",
-      "shop_name": "JW精选超市",
-      "platform": "16688",
-      "goods_key": "G66861075",
-      "title": "源头Plus独享成品账号|手机号已验证Codex·账密+2FA· upi渠道 30天长效邮箱 双质保15天",
-      "category_raw": "",
-      "list_price": 33.55,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 33.55,
-      "pay_mode": "rmb",
-      "stock_count": 0,
-      "in_stock": false,
-      "stock_label": "缺货",
-      "url": "https://www.16688.com.cn/goods/G66861075",
-      "goods_category_no": "C832919",
-      "tags": [
-        "质保30天",
-        "独享成品号"
-      ]
-    },
-    {
       "shop_id": "s16688-s155762",
       "shop_name": "ai小铺",
       "platform": "16688",
@@ -15010,6 +14693,29 @@
       "stock_label": "缺货",
       "url": "https://www.16688.com.cn/goods/G31066662",
       "goods_category_no": "C796071",
+      "tags": [
+        "质保30天",
+        "独享成品号"
+      ]
+    },
+    {
+      "shop_id": "s16688-s185834",
+      "shop_name": "JW精选超市",
+      "platform": "16688",
+      "goods_key": "G66861075",
+      "title": "源头Plus独享成品账号|手机号已验证Codex·账密+2FA· upi渠道 30天长效邮箱 双质保15天",
+      "category_raw": "",
+      "list_price": 33.55,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 33.55,
+      "pay_mode": "rmb",
+      "stock_count": 0,
+      "in_stock": false,
+      "stock_label": "缺货",
+      "url": "https://www.16688.com.cn/goods/G66861075",
+      "goods_category_no": "C832919",
       "tags": [
         "质保30天",
         "独享成品号"
@@ -15099,6 +14805,52 @@
       "url": "https://www.16688.com.cn/goods/G39118419",
       "goods_category_no": "C349619",
       "tags": [
+        "独享成品号"
+      ]
+    },
+    {
+      "shop_id": "s16688-s545395",
+      "shop_name": "土豆AI小铺",
+      "platform": "16688",
+      "goods_key": "G69171848",
+      "title": "（源头）独享plus成品--codex免验证-带30天长效邮箱链接不烧心（22号开通）（双质保15天）（活满1个月后大概率还能有挽留期）（账密2fa发货）推荐指数：⭐⭐⭐⭐⭐",
+      "category_raw": "",
+      "list_price": 35.07,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 35.07,
+      "pay_mode": "rmb",
+      "stock_count": 0,
+      "in_stock": false,
+      "stock_label": "缺货",
+      "url": "https://www.16688.com.cn/goods/G69171848",
+      "goods_category_no": "C148976",
+      "tags": [
+        "质保30天",
+        "独享成品号"
+      ]
+    },
+    {
+      "shop_id": "s16688-susuai",
+      "shop_name": "速速上车ai源头专卖——缺货点击进店选购其他渠道——应有尽有",
+      "platform": "16688",
+      "goods_key": "G98697707",
+      "title": "（源头）独享plus成品--codex免验证-带30天长效邮箱链接不烧心（22号开通）（双质保15天）（活满1个月后大概率还能有挽留期）（账密2fa发货）推荐指数：⭐⭐⭐⭐⭐",
+      "category_raw": "",
+      "list_price": 35.07,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 35.07,
+      "pay_mode": "rmb",
+      "stock_count": 0,
+      "in_stock": false,
+      "stock_label": "缺货",
+      "url": "https://www.16688.com.cn/goods/G98697707",
+      "goods_category_no": "C349619",
+      "tags": [
+        "质保30天",
         "独享成品号"
       ]
     },
@@ -15266,28 +15018,6 @@
       "tags": []
     },
     {
-      "shop_id": "s16688-s229772",
-      "shop_name": "AI创星【代理码1122】",
-      "platform": "16688",
-      "goods_key": "G41710068",
-      "title": "双质保20天 20号开通 Plus 成品号 未接🐴 独享   IC邮箱账密2FA格式",
-      "category_raw": "",
-      "list_price": 38.02,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 38.02,
-      "pay_mode": "rmb",
-      "stock_count": 0,
-      "in_stock": false,
-      "stock_label": "缺货",
-      "url": "https://www.16688.com.cn/goods/G41710068",
-      "goods_category_no": "C289257",
-      "tags": [
-        "独享成品号"
-      ]
-    },
-    {
       "shop_id": "s16688-s155762",
       "shop_name": "ai小铺",
       "platform": "16688",
@@ -15310,6 +15040,28 @@
       ]
     },
     {
+      "shop_id": "s16688-s229772",
+      "shop_name": "AI创星【代理码1122】",
+      "platform": "16688",
+      "goods_key": "G41710068",
+      "title": "双质保20天 20号开通 Plus 成品号 未接🐴 独享   IC邮箱账密2FA格式",
+      "category_raw": "",
+      "list_price": 38.02,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 38.02,
+      "pay_mode": "rmb",
+      "stock_count": 0,
+      "in_stock": false,
+      "stock_label": "缺货",
+      "url": "https://www.16688.com.cn/goods/G41710068",
+      "goods_category_no": "C289257",
+      "tags": [
+        "独享成品号"
+      ]
+    },
+    {
       "shop_id": "ldxp-IRPBFS50",
       "shop_name": "玩去了的AI提效工具店",
       "platform": "ldxp",
@@ -15326,6 +15078,52 @@
       "stock_label": "缺货",
       "url": "https://wzyp.cn/item/obc3bw",
       "tags": []
+    },
+    {
+      "shop_id": "s16688-s155762",
+      "shop_name": "ai小铺",
+      "platform": "16688",
+      "goods_key": "G89494225",
+      "title": "（源头）独享plus成品--codex免验证-带30天长效邮箱链接不烧心（22号开通）（双质保15天）（活满1个月后大概率还能有挽留期）（账密2fa发货）推荐指数：⭐⭐⭐⭐⭐",
+      "category_raw": "",
+      "list_price": 38.26,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 38.26,
+      "pay_mode": "rmb",
+      "stock_count": 0,
+      "in_stock": false,
+      "stock_label": "缺货",
+      "url": "https://www.16688.com.cn/goods/G89494225",
+      "goods_category_no": "C589460",
+      "tags": [
+        "质保30天",
+        "独享成品号"
+      ]
+    },
+    {
+      "shop_id": "s16688-s986242",
+      "shop_name": "AI小店",
+      "platform": "16688",
+      "goods_key": "G79401476",
+      "title": "（源头）独享plus成品--codex免验证-带30天长效邮箱链接不烧心（22号开通）（双质保15天）（活满1个月后大概率还能有挽留期）（账密2fa发货）推荐指数：⭐⭐⭐⭐⭐",
+      "category_raw": "",
+      "list_price": 38.26,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 38.26,
+      "pay_mode": "rmb",
+      "stock_count": 0,
+      "in_stock": false,
+      "stock_label": "缺货",
+      "url": "https://www.16688.com.cn/goods/G79401476",
+      "goods_category_no": "C781382",
+      "tags": [
+        "质保30天",
+        "独享成品号"
+      ]
     },
     {
       "shop_id": "s16688-susuai",
@@ -15410,6 +15208,29 @@
       ]
     },
     {
+      "shop_id": "s16688-s482487",
+      "shop_name": "AI 卡券主理人",
+      "platform": "16688",
+      "goods_key": "G41859076",
+      "title": "（源头）独享plus成品--codex免验证-带30天长效邮箱链接不烧心（22号开通）（双质保15天）（活满1个月后大概率还能有挽留期）（账密2fa发货）推荐指数：⭐⭐⭐⭐⭐",
+      "category_raw": "",
+      "list_price": 39.85,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 39.85,
+      "pay_mode": "rmb",
+      "stock_count": 0,
+      "in_stock": false,
+      "stock_label": "缺货",
+      "url": "https://www.16688.com.cn/goods/G41859076",
+      "goods_category_no": "C860170",
+      "tags": [
+        "质保30天",
+        "独享成品号"
+      ]
+    },
+    {
       "shop_id": "s16688-s569657",
       "shop_name": "小鸟 ai",
       "platform": "16688",
@@ -15452,6 +15273,30 @@
       "tags": [
         "独享成品号",
         "日区"
+      ]
+    },
+    {
+      "shop_id": "s16688-s986242",
+      "shop_name": "AI小店",
+      "platform": "16688",
+      "goods_key": "G66084455",
+      "title": "【自营+登录codex免验证】Plus个人独享成品号｜自动发货｜15天质保掉订阅和封号双质保  可开发票  强推 不烧心！",
+      "category_raw": "",
+      "list_price": 42,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 42,
+      "pay_mode": "rmb",
+      "stock_count": 0,
+      "in_stock": false,
+      "stock_label": "缺货",
+      "url": "https://www.16688.com.cn/goods/G66084455",
+      "goods_category_no": "C781382",
+      "tags": [
+        "独享成品号",
+        "自动发货",
+        "可开票"
       ]
     },
     {
@@ -15525,30 +15370,6 @@
       ]
     },
     {
-      "shop_id": "s16688-s986242",
-      "shop_name": "AI小店",
-      "platform": "16688",
-      "goods_key": "G66084455",
-      "title": "【自营+登录codex免验证】Plus个人独享成品号｜自动发货｜15天质保掉订阅和封号双质保  可开发票  强推 不烧心！",
-      "category_raw": "",
-      "list_price": 42,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 42,
-      "pay_mode": "rmb",
-      "stock_count": 0,
-      "in_stock": false,
-      "stock_label": "缺货",
-      "url": "https://www.16688.com.cn/goods/G66084455",
-      "goods_category_no": "C781382",
-      "tags": [
-        "独享成品号",
-        "自动发货",
-        "可开票"
-      ]
-    },
-    {
       "shop_id": "s16688-s185834",
       "shop_name": "JW精选超市",
       "platform": "16688",
@@ -15566,28 +15387,6 @@
       "stock_label": "缺货",
       "url": "https://www.16688.com.cn/goods/G96987749",
       "goods_category_no": "C832919",
-      "tags": [
-        "独享成品号"
-      ]
-    },
-    {
-      "shop_id": "s16688-s155762",
-      "shop_name": "ai小铺",
-      "platform": "16688",
-      "goods_key": "G23921156",
-      "title": "老号【源头直供】独享 Plus 成品号・Codex已验证｜长效邮箱・双质保25天.推荐指数：⭐⭐⭐⭐⭐",
-      "category_raw": "",
-      "list_price": 42.9,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 42.9,
-      "pay_mode": "rmb",
-      "stock_count": 0,
-      "in_stock": false,
-      "stock_label": "缺货",
-      "url": "https://www.16688.com.cn/goods/G23921156",
-      "goods_category_no": "C589460",
       "tags": [
         "独享成品号"
       ]
@@ -15613,6 +15412,28 @@
       ]
     },
     {
+      "shop_id": "s16688-s482487",
+      "shop_name": "AI 卡券主理人",
+      "platform": "16688",
+      "goods_key": "G92181944",
+      "title": "🐔PT Plus VIP 成品号 10天 全程保修 独享账号 当天发货",
+      "category_raw": "",
+      "list_price": 43.75,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 43.75,
+      "pay_mode": "rmb",
+      "stock_count": 0,
+      "in_stock": false,
+      "stock_label": "缺货",
+      "url": "https://www.16688.com.cn/goods/G92181944",
+      "goods_category_no": "C860170",
+      "tags": [
+        "独享成品号"
+      ]
+    },
+    {
       "shop_id": "s16688-s165977",
       "shop_name": "Muse老大的小点",
       "platform": "16688",
@@ -15634,28 +15455,6 @@
         "独享成品号",
         "自动发货",
         "可开票"
-      ]
-    },
-    {
-      "shop_id": "s16688-s482487",
-      "shop_name": "AI 卡券主理人",
-      "platform": "16688",
-      "goods_key": "G92181944",
-      "title": "🐔PT Plus VIP 成品号 10天 全程保修 独享账号 当天发货",
-      "category_raw": "",
-      "list_price": 43.75,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 43.75,
-      "pay_mode": "rmb",
-      "stock_count": 0,
-      "in_stock": false,
-      "stock_label": "缺货",
-      "url": "https://www.16688.com.cn/goods/G92181944",
-      "goods_category_no": "C860170",
-      "tags": [
-        "独享成品号"
       ]
     },
     {
@@ -15826,50 +15625,6 @@
       "tags": []
     },
     {
-      "shop_id": "s16688-susuai",
-      "shop_name": "速速上车ai源头专卖——缺货点击进店选购其他渠道——应有尽有",
-      "platform": "16688",
-      "goods_key": "G23313474",
-      "title": "老号【源头直供】独享 Plus 成品号・Codex已验证｜长效邮箱・双质保25天.推荐指数：⭐⭐⭐⭐⭐",
-      "category_raw": "",
-      "list_price": 48.75,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 48.75,
-      "pay_mode": "rmb",
-      "stock_count": 0,
-      "in_stock": false,
-      "stock_label": "缺货",
-      "url": "https://www.16688.com.cn/goods/G23313474",
-      "goods_category_no": "C349619",
-      "tags": [
-        "独享成品号"
-      ]
-    },
-    {
-      "shop_id": "s16688-s482487",
-      "shop_name": "AI 卡券主理人",
-      "platform": "16688",
-      "goods_key": "G68694902",
-      "title": "老号【源头直供】独享 Plus 成品号・Codex已验证｜长效邮箱・双质保25天.推荐指数：⭐⭐⭐⭐⭐",
-      "category_raw": "",
-      "list_price": 48.75,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 48.75,
-      "pay_mode": "rmb",
-      "stock_count": 0,
-      "in_stock": false,
-      "stock_label": "缺货",
-      "url": "https://www.16688.com.cn/goods/G68694902",
-      "goods_category_no": "C860170",
-      "tags": [
-        "独享成品号"
-      ]
-    },
-    {
       "shop_id": "s16688-aitopup",
       "shop_name": "AI 卡券主理人",
       "platform": "16688",
@@ -15887,28 +15642,6 @@
       "stock_label": "缺货",
       "url": "https://www.16688.com.cn/goods/G68694902",
       "goods_category_no": "C860170",
-      "tags": [
-        "独享成品号"
-      ]
-    },
-    {
-      "shop_id": "s16688-s472238",
-      "shop_name": "拥抱AI",
-      "platform": "16688",
-      "goods_key": "G94257117",
-      "title": "老号【源头直供】独享 Plus 成品号・Codex已验证｜长效邮箱・双质保25天.推荐指数：⭐⭐⭐⭐⭐",
-      "category_raw": "",
-      "list_price": 48.75,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 48.75,
-      "pay_mode": "rmb",
-      "stock_count": 0,
-      "in_stock": false,
-      "stock_label": "缺货",
-      "url": "https://www.16688.com.cn/goods/G94257117",
-      "goods_category_no": "",
       "tags": [
         "独享成品号"
       ]
@@ -16640,6 +16373,58 @@
       ]
     },
     {
+      "shop_id": "s16688-s394476",
+      "shop_name": "AI技术源头商家秒发",
+      "platform": "16688",
+      "goods_key": "G15705665",
+      "title": "🔥已售25000+  Plus菲区半价实付独享成品号 有官方账单 主打稳定 质保30天 可开发票 千人售后群 全天无禁言！",
+      "category_raw": "",
+      "list_price": 70.4,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 70.4,
+      "pay_mode": "rmb",
+      "stock_count": 0,
+      "in_stock": false,
+      "stock_label": "缺货",
+      "url": "https://www.16688.com.cn/goods/G15705665",
+      "goods_category_no": "C343535",
+      "tags": [
+        "质保30天",
+        "独享成品号",
+        "菲区",
+        "带官方账单",
+        "可开票"
+      ]
+    },
+    {
+      "shop_id": "s16688-s472238",
+      "shop_name": "拥抱AI",
+      "platform": "16688",
+      "goods_key": "G63606514",
+      "title": "🔥已售25000+  Plus菲区半价实付独享成品号 有官方账单 主打稳定 质保30天 可开发票 千人售后群 全天无禁言！",
+      "category_raw": "",
+      "list_price": 70.4,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 70.4,
+      "pay_mode": "rmb",
+      "stock_count": 0,
+      "in_stock": false,
+      "stock_label": "缺货",
+      "url": "https://www.16688.com.cn/goods/G63606514",
+      "goods_category_no": "",
+      "tags": [
+        "质保30天",
+        "独享成品号",
+        "菲区",
+        "带官方账单",
+        "可开票"
+      ]
+    },
+    {
       "shop_id": "s16688-aiexpress",
       "shop_name": "AI极速补给站",
       "platform": "16688",
@@ -16692,32 +16477,6 @@
       ]
     },
     {
-      "shop_id": "s16688-s394476",
-      "shop_name": "AI技术源头商家秒发",
-      "platform": "16688",
-      "goods_key": "G15705665",
-      "title": "🔥已售25000+  Plus菲区半价实付独享成品号 有官方账单 主打稳定 质保30天 可开发票 千人售后群 全天无禁言！",
-      "category_raw": "",
-      "list_price": 70.4,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 70.4,
-      "pay_mode": "rmb",
-      "stock_count": 0,
-      "in_stock": false,
-      "stock_label": "缺货",
-      "url": "https://www.16688.com.cn/goods/G15705665",
-      "goods_category_no": "C343535",
-      "tags": [
-        "质保30天",
-        "独享成品号",
-        "菲区",
-        "带官方账单",
-        "可开票"
-      ]
-    },
-    {
       "shop_id": "s16688-s170432",
       "shop_name": "ai小铺",
       "platform": "16688",
@@ -16734,32 +16493,6 @@
       "in_stock": false,
       "stock_label": "缺货",
       "url": "https://www.16688.com.cn/goods/G45160064",
-      "goods_category_no": "",
-      "tags": [
-        "质保30天",
-        "独享成品号",
-        "菲区",
-        "带官方账单",
-        "可开票"
-      ]
-    },
-    {
-      "shop_id": "s16688-s472238",
-      "shop_name": "拥抱AI",
-      "platform": "16688",
-      "goods_key": "G63606514",
-      "title": "🔥已售25000+  Plus菲区半价实付独享成品号 有官方账单 主打稳定 质保30天 可开发票 千人售后群 全天无禁言！",
-      "category_raw": "",
-      "list_price": 70.4,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 70.4,
-      "pay_mode": "rmb",
-      "stock_count": 0,
-      "in_stock": false,
-      "stock_label": "缺货",
-      "url": "https://www.16688.com.cn/goods/G63606514",
       "goods_category_no": "",
       "tags": [
         "质保30天",
@@ -17361,28 +17094,6 @@
       "stock_label": "缺货",
       "url": "https://wzyp.cn/item/epjay7",
       "tags": []
-    },
-    {
-      "shop_id": "s16688-s545395",
-      "shop_name": "土豆AI小铺",
-      "platform": "16688",
-      "goods_key": "G87021544",
-      "title": "自营 Ai Plus K12  Edu 教育版 独享 6.3Astra",
-      "category_raw": "",
-      "list_price": 105.93,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 105.93,
-      "pay_mode": "rmb",
-      "stock_count": 0,
-      "in_stock": false,
-      "stock_label": "缺货",
-      "url": "https://www.16688.com.cn/goods/G87021544",
-      "goods_category_no": "C148976",
-      "tags": [
-        "独享成品号"
-      ]
     },
     {
       "shop_id": "s16688-s155762",
