@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-24T18:47:43.010Z",
-  "generated_cst": "2026/12/25 02:47",
+  "generated_at": "2026-12-25T01:22:45.589Z",
+  "generated_cst": "2026/12/25 09:22",
   "sku": "ai_otp",
   "category": "otp",
   "category_name": "海外接码",
@@ -11,12 +11,12 @@
   "lowest_price": 0.38,
   "lowest_shop": "AI贝贝【对接：aibeibei】",
   "lowest_url": "https://www.16688.com.cn/goods/G33233930",
-  "avg_price": 7.58,
+  "avg_price": 7.79,
   "save_percent": null,
-  "in_stock_shops": 40,
-  "total_shops": 43,
-  "in_stock_offers": 107,
-  "total_offers": 146,
+  "in_stock_shops": 41,
+  "total_shops": 44,
+  "in_stock_offers": 108,
+  "total_offers": 147,
   "offers": [
     {
       "shop_id": "s16688-s335138",
@@ -1986,6 +1986,28 @@
       "stock_label": "在售",
       "url": "https://www.16688.com.cn/goods/G50786562",
       "goods_category_no": "C692268",
+      "tags": [
+        "仅保首登/短效"
+      ]
+    },
+    {
+      "shop_id": "s16688-s545395",
+      "shop_name": "土豆AI小铺",
+      "platform": "16688",
+      "goods_key": "G90457163",
+      "title": "UPI渠道 手搓plus 带账密2FA 未接马 质保一小时内首登",
+      "category_raw": "",
+      "list_price": 30.8,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 30.8,
+      "pay_mode": "rmb",
+      "stock_count": null,
+      "in_stock": true,
+      "stock_label": "在售",
+      "url": "https://www.16688.com.cn/goods/G90457163",
+      "goods_category_no": "C148976",
       "tags": [
         "仅保首登/短效"
       ]
