@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-25T10:31:48.207Z",
-  "generated_cst": "2026/12/25 18:31",
+  "generated_at": "2026-12-25T18:46:19.102Z",
+  "generated_cst": "2026/12/26 02:46",
   "sku": "gemini_pro_short",
   "category": "gemini",
   "category_name": "Google Gemini",
@@ -11,12 +11,12 @@
   "lowest_price": 25.75,
   "lowest_shop": "知识平权ai小店铺",
   "lowest_url": "https://wzyp.cn/item/cdwmhe",
-  "avg_price": 74.49,
+  "avg_price": 71.75,
   "save_percent": null,
-  "in_stock_shops": 13,
-  "total_shops": 54,
-  "in_stock_offers": 20,
-  "total_offers": 157,
+  "in_stock_shops": 17,
+  "total_shops": 58,
+  "in_stock_offers": 24,
+  "total_offers": 159,
   "offers": [
     {
       "shop_id": "ldxp-CA1AHXEC",
@@ -35,28 +35,6 @@
       "stock_label": "在售",
       "url": "https://wzyp.cn/item/cdwmhe",
       "tags": []
-    },
-    {
-      "shop_id": "s16688-s545395",
-      "shop_name": "土豆AI小铺",
-      "platform": "16688",
-      "goods_key": "G60677129",
-      "title": "Gemini Pro 3个月成品号 | 不质保订阅｜不可用反重力【质保2H内首登】",
-      "category_raw": "",
-      "list_price": 31.3,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 31.3,
-      "pay_mode": "rmb",
-      "stock_count": 33,
-      "in_stock": true,
-      "stock_label": "库存 33",
-      "url": "https://www.16688.com.cn/goods/G60677129",
-      "goods_category_no": "C301805",
-      "tags": [
-        "仅保首登/短效"
-      ]
     },
     {
       "shop_id": "ldxp-pixelshop",
@@ -116,6 +94,50 @@
       "shop_id": "s16688-s545395",
       "shop_name": "土豆AI小铺",
       "platform": "16688",
+      "goods_key": "G89030549",
+      "title": "Gemini 3个月Pro 成品号 反重力不可用 质保首登",
+      "category_raw": "",
+      "list_price": 48.11,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 48.11,
+      "pay_mode": "rmb",
+      "stock_count": 41,
+      "in_stock": true,
+      "stock_label": "库存 41",
+      "url": "https://www.16688.com.cn/goods/G89030549",
+      "goods_category_no": "C301805",
+      "tags": [
+        "仅保首登/短效"
+      ]
+    },
+    {
+      "shop_id": "s16688-s412526",
+      "shop_name": "Free- life的AI小店",
+      "platform": "16688",
+      "goods_key": "G85263919",
+      "title": "Gemini 3个月Pro 成品号 反重力不可用 质保首登",
+      "category_raw": "",
+      "list_price": 50,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 50,
+      "pay_mode": "rmb",
+      "stock_count": 41,
+      "in_stock": true,
+      "stock_label": "库存 41",
+      "url": "https://www.16688.com.cn/goods/G85263919",
+      "goods_category_no": "C342315",
+      "tags": [
+        "仅保首登/短效"
+      ]
+    },
+    {
+      "shop_id": "s16688-s545395",
+      "shop_name": "土豆AI小铺",
+      "platform": "16688",
       "goods_key": "G74786608",
       "title": "Gemini Pro 3 个月丨真机订阅丨稳定成品号",
       "category_raw": "",
@@ -153,6 +175,28 @@
       "tags": []
     },
     {
+      "shop_id": "s16688-s676849",
+      "shop_name": "Plus直充｜全系AI成品",
+      "platform": "16688",
+      "goods_key": "G50966710",
+      "title": "Gemini 3个月Pro 成品号 反重力不可用 质保首登",
+      "category_raw": "",
+      "list_price": 53,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 53,
+      "pay_mode": "rmb",
+      "stock_count": 41,
+      "in_stock": true,
+      "stock_label": "库存 41",
+      "url": "https://www.16688.com.cn/goods/G50966710",
+      "goods_category_no": "C257894",
+      "tags": [
+        "仅保首登/短效"
+      ]
+    },
+    {
       "shop_id": "s16688-youzhi",
       "shop_name": "优质AI科技",
       "platform": "16688",
@@ -171,6 +215,50 @@
       "url": "https://www.16688.com.cn/goods/G64023647",
       "goods_category_no": "C402605",
       "tags": []
+    },
+    {
+      "shop_id": "s16688-s676320",
+      "shop_name": "AI订阅小店",
+      "platform": "16688",
+      "goods_key": "G49801602",
+      "title": "Gemini 3个月Pro 成品号 反重力不可用 质保首登",
+      "category_raw": "",
+      "list_price": 56.25,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 56.25,
+      "pay_mode": "rmb",
+      "stock_count": 41,
+      "in_stock": true,
+      "stock_label": "库存 41",
+      "url": "https://www.16688.com.cn/goods/G49801602",
+      "goods_category_no": "C769503",
+      "tags": [
+        "仅保首登/短效"
+      ]
+    },
+    {
+      "shop_id": "s16688-qyai",
+      "shop_name": "七月AI服务商",
+      "platform": "16688",
+      "goods_key": "G11104500",
+      "title": "Gemini 3个月Pro 成品号 反重力不可用 质保首登",
+      "category_raw": "",
+      "list_price": 56.25,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 56.25,
+      "pay_mode": "rmb",
+      "stock_count": 41,
+      "in_stock": true,
+      "stock_label": "库存 41",
+      "url": "https://www.16688.com.cn/goods/G11104500",
+      "goods_category_no": "C960087",
+      "tags": [
+        "仅保首登/短效"
+      ]
     },
     {
       "shop_id": "s16688-s229772",
@@ -710,26 +798,6 @@
       "tags": []
     },
     {
-      "shop_id": "s16688-lazyai",
-      "shop_name": "Lazy叔的AI订阅站",
-      "platform": "16688",
-      "goods_key": "G25390212",
-      "title": "Gemini18个月Pro激活链接|质保1小时|无需绑卡|直接激活|",
-      "category_raw": "",
-      "list_price": 14.88,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 14.88,
-      "pay_mode": "rmb",
-      "stock_count": 0,
-      "in_stock": false,
-      "stock_label": "缺货",
-      "url": "https://www.16688.com.cn/goods/G25390212",
-      "goods_category_no": "C199374",
-      "tags": []
-    },
-    {
       "shop_id": "s16688-s926670",
       "shop_name": "AI老皮",
       "platform": "16688",
@@ -747,6 +815,26 @@
       "stock_label": "缺货",
       "url": "https://www.16688.com.cn/goods/G72923981",
       "goods_category_no": "",
+      "tags": []
+    },
+    {
+      "shop_id": "s16688-lazyai",
+      "shop_name": "Lazy叔的AI订阅站",
+      "platform": "16688",
+      "goods_key": "G25390212",
+      "title": "Gemini18个月Pro激活链接|质保1小时|无需绑卡|直接激活|",
+      "category_raw": "",
+      "list_price": 14.88,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 14.88,
+      "pay_mode": "rmb",
+      "stock_count": 0,
+      "in_stock": false,
+      "stock_label": "缺货",
+      "url": "https://www.16688.com.cn/goods/G25390212",
+      "goods_category_no": "C199374",
       "tags": []
     },
     {
@@ -1354,28 +1442,6 @@
       ]
     },
     {
-      "shop_id": "16688-S969433",
-      "shop_name": "Gemini 小当家 【代理对接 X-AI-HEIMAO】",
-      "platform": "16688",
-      "goods_key": "G25609261",
-      "title": "Gemini Pro 3个月成品号 | 不质保订阅｜不可用反重力【质保2H内首登】",
-      "category_raw": "",
-      "list_price": 34,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 34,
-      "pay_mode": "rmb",
-      "stock_count": 0,
-      "in_stock": false,
-      "stock_label": "缺货",
-      "url": "https://www.16688.com.cn/goods/G25609261",
-      "goods_category_no": "C269824",
-      "tags": [
-        "仅保首登/短效"
-      ]
-    },
-    {
       "shop_id": "ldxp-mirage",
       "shop_name": "幻境MirageAI",
       "platform": "ldxp",
@@ -1508,28 +1574,6 @@
       "tags": []
     },
     {
-      "shop_id": "s16688-s545395",
-      "shop_name": "土豆AI小铺",
-      "platform": "16688",
-      "goods_key": "G89030549",
-      "title": "Gemini 3个月Pro 成品号 反重力不可用 质保首登",
-      "category_raw": "",
-      "list_price": 36.35,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 36.35,
-      "pay_mode": "rmb",
-      "stock_count": 0,
-      "in_stock": false,
-      "stock_label": "缺货",
-      "url": "https://www.16688.com.cn/goods/G89030549",
-      "goods_category_no": "C301805",
-      "tags": [
-        "仅保首登/短效"
-      ]
-    },
-    {
       "shop_id": "ldxp-Z6I0VZ0Q",
       "shop_name": "AI 云智聪聪",
       "platform": "ldxp",
@@ -1566,28 +1610,6 @@
       "tags": []
     },
     {
-      "shop_id": "s16688-s229772",
-      "shop_name": "AI创星【代理码1122】",
-      "platform": "16688",
-      "goods_key": "G22526765",
-      "title": "Gemini Pro 3个月成品号 | 不质保订阅｜不可用反重力【质保2H内首登】",
-      "category_raw": "",
-      "list_price": 37.5,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 37.5,
-      "pay_mode": "rmb",
-      "stock_count": 0,
-      "in_stock": false,
-      "stock_label": "缺货",
-      "url": "https://www.16688.com.cn/goods/G22526765",
-      "goods_category_no": "C504604",
-      "tags": [
-        "仅保首登/短效"
-      ]
-    },
-    {
       "shop_id": "s16688-s552918",
       "shop_name": "华润",
       "platform": "16688",
@@ -1605,26 +1627,6 @@
       "stock_label": "缺货",
       "url": "https://www.16688.com.cn/goods/G59605032",
       "goods_category_no": "C359042",
-      "tags": []
-    },
-    {
-      "shop_id": "s16688-s751933",
-      "shop_name": "云边AI小卖部｜反重力Gemini·OpenAI Plus/Team·Claude自动发卡",
-      "platform": "16688",
-      "goods_key": "G27805540",
-      "title": "谷歌Gemini Pro 成品号3个月会员【高质量邮箱-带2fa】",
-      "category_raw": "",
-      "list_price": 37.5,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 37.5,
-      "pay_mode": "rmb",
-      "stock_count": 0,
-      "in_stock": false,
-      "stock_label": "缺货",
-      "url": "https://www.16688.com.cn/goods/G27805540",
-      "goods_category_no": "C164069",
       "tags": []
     },
     {
@@ -1788,6 +1790,28 @@
       ]
     },
     {
+      "shop_id": "s16688-s545395",
+      "shop_name": "土豆AI小铺",
+      "platform": "16688",
+      "goods_key": "G60677129",
+      "title": "Gemini Pro 3个月成品号 | 不质保订阅｜不可用反重力【质保2H内首登】",
+      "category_raw": "",
+      "list_price": 43.3,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 43.3,
+      "pay_mode": "rmb",
+      "stock_count": 0,
+      "in_stock": false,
+      "stock_label": "缺货",
+      "url": "https://www.16688.com.cn/goods/G60677129",
+      "goods_category_no": "C301805",
+      "tags": [
+        "仅保首登/短效"
+      ]
+    },
+    {
       "shop_id": "s16688-s552918",
       "shop_name": "华润",
       "platform": "16688",
@@ -1805,6 +1829,28 @@
       "stock_label": "缺货",
       "url": "https://www.16688.com.cn/goods/G83078023",
       "goods_category_no": "C359042",
+      "tags": [
+        "仅保首登/短效"
+      ]
+    },
+    {
+      "shop_id": "16688-S969433",
+      "shop_name": "Gemini 小当家 【代理对接 X-AI-HEIMAO】",
+      "platform": "16688",
+      "goods_key": "G25609261",
+      "title": "Gemini Pro 3个月成品号 | 不质保订阅｜不可用反重力【质保2H内首登】",
+      "category_raw": "",
+      "list_price": 46,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 46,
+      "pay_mode": "rmb",
+      "stock_count": 0,
+      "in_stock": false,
+      "stock_label": "缺货",
+      "url": "https://www.16688.com.cn/goods/G25609261",
+      "goods_category_no": "C269824",
       "tags": [
         "仅保首登/短效"
       ]
@@ -1870,28 +1916,6 @@
       "url": "https://www.16688.com.cn/goods/G15019676",
       "goods_category_no": "C842725",
       "tags": []
-    },
-    {
-      "shop_id": "s16688-s676849",
-      "shop_name": "Plus直充｜全系AI成品",
-      "platform": "16688",
-      "goods_key": "G50966710",
-      "title": "Gemini 3个月Pro 成品号 反重力不可用 质保首登",
-      "category_raw": "",
-      "list_price": 48,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 48,
-      "pay_mode": "rmb",
-      "stock_count": 0,
-      "in_stock": false,
-      "stock_label": "缺货",
-      "url": "https://www.16688.com.cn/goods/G50966710",
-      "goods_category_no": "C257894",
-      "tags": [
-        "仅保首登/短效"
-      ]
     },
     {
       "shop_id": "s16688-s545395",
@@ -1998,6 +2022,26 @@
       "tags": []
     },
     {
+      "shop_id": "s16688-s396961",
+      "shop_name": "AI小墨（对接🐴：XIAOMO）",
+      "platform": "16688",
+      "goods_key": "G11424802",
+      "title": "反重力成品号 | Gemini Pro 3个月会员 |带json |百分百活着",
+      "category_raw": "",
+      "list_price": 50,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 50,
+      "pay_mode": "rmb",
+      "stock_count": 0,
+      "in_stock": false,
+      "stock_label": "缺货",
+      "url": "https://www.16688.com.cn/goods/G11424802",
+      "goods_category_no": "C951864",
+      "tags": []
+    },
+    {
       "shop_id": "s16688-s552918",
       "shop_name": "华润",
       "platform": "16688",
@@ -2018,7 +2062,7 @@
       "tags": []
     },
     {
-      "shop_id": "s16688-s396961",
+      "shop_id": "16688-XIAOMO",
       "shop_name": "AI小墨（对接🐴：XIAOMO）",
       "platform": "16688",
       "goods_key": "G11424802",
@@ -2089,6 +2133,28 @@
       "in_stock": false,
       "stock_label": "缺货",
       "url": "https://wzyp.cn/item/osvi1h",
+      "tags": [
+        "仅保首登/短效"
+      ]
+    },
+    {
+      "shop_id": "s16688-s229772",
+      "shop_name": "AI创星【代理码1122】",
+      "platform": "16688",
+      "goods_key": "G22526765",
+      "title": "Gemini Pro 3个月成品号 | 不质保订阅｜不可用反重力【质保2H内首登】",
+      "category_raw": "",
+      "list_price": 52.5,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 52.5,
+      "pay_mode": "rmb",
+      "stock_count": 0,
+      "in_stock": false,
+      "stock_label": "缺货",
+      "url": "https://www.16688.com.cn/goods/G22526765",
+      "goods_category_no": "C504604",
       "tags": [
         "仅保首登/短效"
       ]
@@ -2377,26 +2443,6 @@
       "tags": [
         "独享成品号"
       ]
-    },
-    {
-      "shop_id": "s16688-s751933",
-      "shop_name": "云边AI小卖部｜反重力Gemini·OpenAI Plus/Team·Claude自动发卡",
-      "platform": "16688",
-      "goods_key": "G33941893",
-      "title": "【随机地区】包反重力Gemini3个月Pro会员成品号-antigravity-带rt-反重力模型全开",
-      "category_raw": "",
-      "list_price": 64.9,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 64.9,
-      "pay_mode": "rmb",
-      "stock_count": 0,
-      "in_stock": false,
-      "stock_label": "缺货",
-      "url": "https://www.16688.com.cn/goods/G33941893",
-      "goods_category_no": "C164069",
-      "tags": []
     },
     {
       "shop_id": "s16688-s552918",
@@ -2885,26 +2931,6 @@
       ]
     },
     {
-      "shop_id": "s16688-gptai",
-      "shop_name": "源头AI - Bot | 对接：team",
-      "platform": "16688",
-      "goods_key": "G89770557",
-      "title": "Gemini Pro 成品号3个月会员【高质量邮箱-带2fa】可用反重力Antigravity但是需要自己扫码（需要自己扫码验证会过的买）",
-      "category_raw": "",
-      "list_price": 93.5,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 93.5,
-      "pay_mode": "rmb",
-      "stock_count": 0,
-      "in_stock": false,
-      "stock_label": "缺货",
-      "url": "https://www.16688.com.cn/goods/G89770557",
-      "goods_category_no": "C451571",
-      "tags": []
-    },
-    {
       "shop_id": "s16688-s751933",
       "shop_name": "云边AI小卖部｜反重力Gemini·OpenAI Plus/Team·Claude自动发卡",
       "platform": "16688",
@@ -2922,6 +2948,26 @@
       "stock_label": "缺货",
       "url": "https://www.16688.com.cn/goods/G83377783",
       "goods_category_no": "C164069",
+      "tags": []
+    },
+    {
+      "shop_id": "s16688-gptai",
+      "shop_name": "源头AI - Bot | 对接：team",
+      "platform": "16688",
+      "goods_key": "G89770557",
+      "title": "Gemini Pro 成品号3个月会员【高质量邮箱-带2fa】可用反重力Antigravity但是需要自己扫码（需要自己扫码验证会过的买）",
+      "category_raw": "",
+      "list_price": 93.5,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 93.5,
+      "pay_mode": "rmb",
+      "stock_count": 0,
+      "in_stock": false,
+      "stock_label": "缺货",
+      "url": "https://www.16688.com.cn/goods/G89770557",
+      "goods_category_no": "C451571",
       "tags": []
     },
     {

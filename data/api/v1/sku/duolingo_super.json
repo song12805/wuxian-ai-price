@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-25T10:31:48.207Z",
-  "generated_cst": "2026/12/25 18:31",
+  "generated_at": "2026-12-25T18:46:19.102Z",
+  "generated_cst": "2026/12/26 02:46",
   "sku": "duolingo_super",
   "category": "other",
   "category_name": "其他 AI 周边",
@@ -11,11 +11,11 @@
   "lowest_price": 6,
   "lowest_shop": "AI创星【代理码1122】",
   "lowest_url": "https://www.16688.com.cn/goods/G49279480",
-  "avg_price": 8.63,
+  "avg_price": 8.9,
   "save_percent": null,
-  "in_stock_shops": 3,
+  "in_stock_shops": 4,
   "total_shops": 5,
-  "in_stock_offers": 4,
+  "in_stock_offers": 5,
   "total_offers": 7,
   "offers": [
     {
@@ -105,6 +105,28 @@
       ]
     },
     {
+      "shop_id": "16688-XIAOMO",
+      "shop_name": "AI小墨（对接🐴：XIAOMO）",
+      "platform": "16688",
+      "goods_key": "G33870635",
+      "title": "🦉✨ 多邻国 Super 2 个月｜🔒独享非家庭｜🌍无需印度环境｜💎全权益解锁｜🏷️独家自营｜🛡️24H质保",
+      "category_raw": "",
+      "list_price": 10,
+      "fee_rate": 0,
+      "fee_unknown": false,
+      "buyer_pays_fee": false,
+      "final_price": 10,
+      "pay_mode": "rmb",
+      "stock_count": 9,
+      "in_stock": true,
+      "stock_label": "库存 9",
+      "url": "https://www.16688.com.cn/goods/G33870635",
+      "goods_category_no": "C109974",
+      "tags": [
+        "独享成品号"
+      ]
+    },
+    {
       "shop_id": "s16688-s444368",
       "shop_name": "伽马AI小铺 对接：GMai",
       "platform": "16688",
@@ -142,26 +164,6 @@
       "stock_label": "缺货",
       "url": "https://www.16688.com.cn/goods/G21407969",
       "goods_category_no": "C740158",
-      "tags": []
-    },
-    {
-      "shop_id": "s16688-s751933",
-      "shop_name": "云边AI小卖部｜反重力Gemini·OpenAI Plus/Team·Claude自动发卡",
-      "platform": "16688",
-      "goods_key": "G77767313",
-      "title": "Super Duolingo 12个月国际服成品号|多邻国 12个月 质保24小时",
-      "category_raw": "",
-      "list_price": 18.75,
-      "fee_rate": 0,
-      "fee_unknown": false,
-      "buyer_pays_fee": false,
-      "final_price": 18.75,
-      "pay_mode": "rmb",
-      "stock_count": 0,
-      "in_stock": false,
-      "stock_label": "缺货",
-      "url": "https://www.16688.com.cn/goods/G77767313",
-      "goods_category_no": "C901696",
       "tags": []
     }
   ]
